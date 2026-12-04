@@ -1,0 +1,13 @@
+ README.md               |  38 ++++++++++++++++
+ docs/assumptions.md     |  12 +++++
+ pyproject.toml          |   5 ++-
+ scripts/export_gee.py   |  71 ++++++------------------------
+ scripts/prepare_real.py |  75 +++++++------------------------
+ src/ecofm/cli.py        |  13 +++++-
+ src/ecofm/config.py     |  13 +++++-
+ src/ecofm/data.py       |  21 +++++----
+ src/ecofm/ecology.py    | 115 ++++++++++++++++++++++++++++++++++--------------
+ src/ecofm/evaluation.py |   8 ++--
+ src/ecofm/pipeline.py   |  13 +++---
+ src/ecofm/windows.py    |  12 +++--
+ 12 files changed, 224 insertions(+), 172 deletions(-)

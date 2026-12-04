@@ -1,0 +1,15 @@
+year,value,documented_forest_type,pixels,area_m2,nodata,area_method
+1990,2,NF,1872171,1872171000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+1990,33,PF,466855,466855000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+1995,2,NF,1846976,1846976000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+1995,33,PF,514151,514151000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+2000,2,NF,1811248,1811248000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+2000,33,PF,559089,559089000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+2005,2,NF,1816054,1816054000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+2005,33,PF,579119,579119000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+2010,2,NF,1705712,1705712000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+2010,33,PF,718845,718845000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+2015,2,NF,1645125,1645125000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+2015,33,PF,789749,789749000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+2020,2,NF,1653084,1653084000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres
+2020,33,PF,903131,903131000000.0,-128.0,Native documented equal-area CRS; affine determinant in square metres

@@ -1,0 +1,40 @@
+{
+  "status": "PASS_REAL",
+  "live_gee_wkt": "PROJCS[\"MODIS Sinusoidal\", \n  GEOGCS[\"WGS 84\", \n    DATUM[\"World Geodetic System 1984\", \n      SPHEROID[\"WGS 84\", 6378137.0, 298.257223563, AUTHORITY[\"EPSG\",\"7030\"]], \n      AUTHORITY[\"EPSG\",\"6326\"]], \n    PRIMEM[\"Greenwich\", 0.0, AUTHORITY[\"EPSG\",\"8901\"]], \n    UNIT[\"degree\", 0.017453292519943295], \n    AXIS[\"Geodetic longitude\", EAST], \n    AXIS[\"Geodetic latitude\", NORTH], \n    AUTHORITY[\"EPSG\",\"4326\"]], \n  PROJECTION[\"Sinusoidal\"], \n  PARAMETER[\"semi_major\", 6371007.181], \n  PARAMETER[\"semi_minor\", 6371007.181], \n  PARAMETER[\"central_meridian\", 0.0], \n  PARAMETER[\"false_easting\", 0.0], \n  PARAMETER[\"false_northing\", 0.0], \n  UNIT[\"m\", 1.0], \n  AXIS[\"x\", EAST], \n  AXIS[\"y\", NORTH], \n  AUTHORITY[\"SR-ORG\",\"6974\"]]",
+  "verified_local_crs": "+proj=sinu +a=6371007.181 +b=6371007.181 +lon_0=0.0 +x_0=0.0 +y_0=0.0 +units=m +no_defs",
+  "checks": [
+    {
+      "grid_id": "ERA5_x2988_y614",
+      "latitude": 28.60104166410678,
+      "longitude": 118.80212393250537,
+      "x": 136466.5,
+      "y": 24671.5,
+      "local_longitude": 118.80212393250537,
+      "local_latitude": 28.60104166410678,
+      "max_coordinate_error_degrees": 0.0
+    },
+    {
+      "grid_id": "ERA5_x3039_y370",
+      "latitude": 53.001041661922905,
+      "longitude": 123.9042250011527,
+      "x": 122191.5,
+      "y": 12959.5,
+      "local_longitude": 123.9042250011527,
+      "local_latitude": 53.001041661922905,
+      "max_coordinate_error_degrees": 0.0
+    },
+    {
+      "grid_id": "ERA5_x2781_y651",
+      "latitude": 24.901041664437944,
+      "longitude": 98.09993545728345,
+      "x": 129110.5,
+      "y": 26447.5,
+      "local_longitude": 98.09993545728345,
+      "local_latitude": 24.901041664437944,
+      "max_coordinate_error_degrees": 0.0
+    }
+  ],
+  "official_source": "https://modis-land.gsfc.nasa.gov/GCTP.html",
+  "issue": "GDAL/GeoTIFF interpretation dropped GEE WKT semi_major/semi_minor projection parameters, selecting WGS84 ellipsoid. Raw downloaded TIFFs remain untouched; coordinate interpretation is explicitly corrected using verified source metadata.",
+  "raw_file_preserved": true
+}

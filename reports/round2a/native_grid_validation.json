@@ -1,0 +1,52 @@
+{
+  "status": "PASS_REAL",
+  "projection": {
+    "type": "Projection",
+    "crs": "EPSG:4326",
+    "transform": [
+      0.1,
+      0,
+      -180.05,
+      0,
+      -0.1,
+      90.05
+    ]
+  },
+  "checks": [
+    {
+      "expected_x": 2988,
+      "expected_y": 614,
+      "grid_id": "ERA5_x2988_y614",
+      "x": 2988.5,
+      "y": 614.5,
+      "match": true
+    },
+    {
+      "expected_x": 3039,
+      "expected_y": 370,
+      "grid_id": "ERA5_x3039_y370",
+      "x": 3039.5,
+      "y": 370.5,
+      "match": true
+    },
+    {
+      "expected_x": 2781,
+      "expected_y": 651,
+      "grid_id": "ERA5_x2781_y651",
+      "x": 2781.5,
+      "y": 651.5,
+      "match": true
+    }
+  ],
+  "pixel_coordinates_convention": "Earth Engine returns continuous native coordinates at centres: integer index + 0.5. Affine maps integer coordinates to corners. Initial integer-equality check rejected and was corrected from actual API evidence.",
+  "area_method": "Exact intersection of original CVP map polygons in native Albers equal-area CRS; dense geographic grid boundaries",
+  "datum_limitation": "Unspecified Krasovsky datum; no high-precision datum shift claimed",
+  "candidate_universe": "Seed42 bounded pool of at most 2400 screened stable mixed-forest cells; not a national exhaustive count",
+  "candidate_count": 2400,
+  "threshold_counts": {
+    "10": 1115,
+    "20": 345,
+    "30": 67
+  },
+  "grid_file_sha256": "37e081462497bdc728f18cebff946f94a841e370cb3f580090676bd06c402278"
+}

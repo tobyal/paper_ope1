@@ -1,0 +1,8 @@
+experiment,status,scope,record_type,reason,available_grids,available_forest_samples,actual_valid_event_count,independent_event_grids,confidence_interval
+2A-E1,PASS_REAL,Batch 0 data quality only,experiment_status,"actual native-area, dates, units and QA audited",3.0,6.0,,,
+2A-E2,BLOCKED,,experiment_status,No downloaded 1981-2000 reference or multi-year pre-event vegetation baseline; UNKNOWN EECU blocks expansion,,,,,
+2A-E3,BLOCKED,,experiment_status,No downloaded 1981-2000 reference or multi-year pre-event vegetation baseline; UNKNOWN EECU blocks expansion,,,,,
+2A-E4,BLOCKED,,experiment_status,No downloaded 1981-2000 reference or multi-year pre-event vegetation baseline; UNKNOWN EECU blocks expansion,,,,,
+2A-E5,BLOCKED,,experiment_status,No downloaded 1981-2000 reference or multi-year pre-event vegetation baseline; UNKNOWN EECU blocks expansion,,,,,
+2A-E6,BLOCKED,,experiment_status,No downloaded 1981-2000 reference or multi-year pre-event vegetation baseline; UNKNOWN EECU blocks expansion,,,,,
+2A-E7,NOT_RUN,,experiment_status,No downloaded 1981-2000 reference or multi-year pre-event vegetation baseline; UNKNOWN EECU blocks expansion,,,,,

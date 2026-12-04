@@ -1,0 +1,17 @@
+{
+  "stage": "cvp-audit",
+  "started_utc": "2026-12-04T19:46:23.012131+00:00",
+  "config_path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\configs\\real_micro_round2a.yaml",
+  "config_hash": "6ed3022c3ef8ed07b473dd55254460133b489ed9c55ccc0a42e00afd65e399bc",
+  "log": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\reports\\round2a\\logs\\20261204T194623012131Z_cvp-audit.log",
+  "data_mode": "real",
+  "status": "PASS_REAL",
+  "result": {
+    "status": "PASS_REAL",
+    "years": 7,
+    "categories": {
+      "NF": 2,
+      "PF": 33
+    }
+  }
+}

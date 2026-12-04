@@ -1,0 +1,8 @@
+{
+  "commit": "0bd21295490fa7197c0731672edd184fc2954592",
+  "branch": "main",
+  "verification": "SSH git rev-parse HEAD, branch --show-current and clean status before Round 2A source sync",
+  "local_git_directory": false,
+  "remote_root": "/mnt/sda/ubuntu/lkx/papers/paper_ope1",
+  "automatic_commit_or_push": false
+}

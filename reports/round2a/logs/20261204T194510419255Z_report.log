@@ -1,0 +1,16 @@
+{
+  "stage": "report",
+  "started_utc": "2026-12-04T19:45:10.419255+00:00",
+  "config_path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\configs\\real_micro_round2a.yaml",
+  "config_hash": "6ed3022c3ef8ed07b473dd55254460133b489ed9c55ccc0a42e00afd65e399bc",
+  "log": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\reports\\round2a\\logs\\20261204T194510419255Z_report.log",
+  "data_mode": "real",
+  "status": "PARTIAL",
+  "result": {
+    "status": "PARTIAL",
+    "report": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\reports\\round2a\\round2a_report.md",
+    "batch0": "PASS_REAL",
+    "micro": "BLOCKED_UNKNOWN_EECU",
+    "scientific_results": "NOT_RUN_EXCEPT_DATA_QUALITY"
+  }
+}

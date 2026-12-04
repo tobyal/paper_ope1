@@ -1,0 +1,67 @@
+{
+  "type": "FeatureCollection",
+  "columns": {
+    "expected_x": "Integer",
+    "expected_y": "Integer",
+    "grid_id": "String",
+    "system:index": "String",
+    "x": "Float",
+    "y": "Float"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          118.80000000000001,
+          28.599999999999994
+        ]
+      },
+      "id": "0",
+      "properties": {
+        "expected_x": 2988,
+        "expected_y": 614,
+        "grid_id": "ERA5_x2988_y614",
+        "x": 2988.5,
+        "y": 614.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          123.9,
+          52.99999999999999
+        ]
+      },
+      "id": "1",
+      "properties": {
+        "expected_x": 3039,
+        "expected_y": 370,
+        "grid_id": "ERA5_x3039_y370",
+        "x": 3039.5,
+        "y": 370.5
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          98.1,
+          24.899999999999995
+        ]
+      },
+      "id": "2",
+      "properties": {
+        "expected_x": 2781,
+        "expected_y": 651,
+        "grid_id": "ERA5_x2781_y651",
+        "x": 2781.5,
+        "y": 651.5
+      }
+    }
+  ]
+}

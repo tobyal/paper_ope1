@@ -1,0 +1,31 @@
+ M README.md
+ M docs/assumptions.md
+ M pyproject.toml
+ M scripts/export_gee.py
+ M scripts/prepare_real.py
+ M src/ecofm/cli.py
+ M src/ecofm/config.py
+ M src/ecofm/data.py
+ M src/ecofm/ecology.py
+ M src/ecofm/evaluation.py
+ M src/ecofm/pipeline.py
+ M src/ecofm/windows.py
+?? configs/real_micro_round2a.yaml
+?? reports/round2a/
+?? requirements-round2a-lock.txt
+?? requirements-round2a.txt
+?? scripts/round2a_gee_preflight.py
+?? scripts/round2a_validate_native.py
+?? scripts/round2a_verify_modis_crs.py
+?? scripts/run_round2a.py
+?? scripts/select_round2a_grids.py
+?? src/ecofm/round2a.py
+?? src/ecofm/round2a_batch0.py
+?? src/ecofm/round2a_cvp.py
+?? src/ecofm/round2a_data.py
+?? src/ecofm/round2a_gee.py
+?? src/ecofm/round2a_grids.py
+?? src/ecofm/round2a_micro.py
+?? src/ecofm/round2a_observe.py
+?? src/ecofm/round2a_report.py
+?? tests/test_round2a.py

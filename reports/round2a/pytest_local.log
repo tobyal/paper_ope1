@@ -1,0 +1,21 @@
+............................................................             [100%]
+============================== warnings summary ===============================
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+  E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\rasterio\transform.py:178: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Affine.translation(west, north) * Affine.scale(xsize, -ysize)
+
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+  E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\rasterio\windows.py:360: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    x, y = transform * (window.col_off or 0.0, window.row_off or 0.0)
+
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+  E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\rasterio\windows.py:361: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Affine.translation(
+
+tests/test_spatial.py: 40 warnings
+  E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\spatial.py:21: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Polygon([affine*(u,v) for u,v in [(col,row),(col+1,row),(col+1,row+1),(col,row+1)]])
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+60 passed, 44 warnings in 2.27s

@@ -1,0 +1,4 @@
+artifact,tests,failures,errors,skipped,passed,seconds
+pytest_pre_batch0.xml,55,0,0,0,55,1.312
+pytest_local.xml,60,0,0,0,60,2.094
+pytest_server.xml,90,0,0,0,90,29.816

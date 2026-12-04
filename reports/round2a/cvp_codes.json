@@ -1,0 +1,29 @@
+{
+  "categories": {
+    "NF": 2,
+    "PF": 33
+  },
+  "documentation_sha256": "5fe9601d0e0408201b35020c985a88f35bdf457a9a6dda26a09ea81876a7d0f9",
+  "documentation_path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\cvp\\9e13e6c5ccd9\\中国人工林与天然林地图\\PNF_Maps\\Data description.docx",
+  "version": "v1.0",
+  "source": "Data description.docx classification table",
+  "table_rows": [
+    [
+      [
+        "Label",
+        "Type",
+        "Spatial resolution"
+      ],
+      [
+        "2",
+        "Natural forest",
+        "1 km"
+      ],
+      [
+        "33",
+        "Planted forest",
+        ""
+      ]
+    ]
+  ]
+}

@@ -1,0 +1,41 @@
+E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\data.py:5: UserWarning: A NumPy version >=2.0.0 and <2.8.0 is required for this version of SciPy (detected version 1.26.4)
+  from scipy.special import ndtri
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\round2a_batch0.py", line 111, in validate
+    if max(check['PF_closure_error'],check['NF_closure_error'],check['modis_grid_coverage_error_fraction'])>1e-4: raise ValueError('Native overlap area closure failed')
+                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Native overlap area closure failed
+E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\data.py:5: UserWarning: A NumPy version >=2.0.0 and <2.8.0 is required for this version of SciPy (detected version 1.26.4)
+  from scipy.special import ndtri
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\round2a_batch0.py", line 112, in validate
+    if max(check['PF_closure_error'],check['NF_closure_error'],check['modis_grid_coverage_error_fraction'])>1e-4: raise ValueError('Native overlap area closure failed')
+                                                                                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Native overlap area closure failed
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\round2a_batch0.py", line 123, in validate
+    manifest=import_frames(pd.DataFrame(samples),raw_climate,modis,cfg,proof,[Path(j['output']) for j in jobs]+[Path(cvp['path'])],destination)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\round2a_data.py", line 95, in import_frames
+    for name,frame in frames.items(): frame.to_parquet(destination/f'{name}.parquet',index=False)
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pandas\util\_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pandas\core\frame.py", line 3113, in to_parquet
+    return to_parquet(
+           ^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pandas\io\parquet.py", line 476, in to_parquet
+    impl = get_engine(engine)
+           ^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pandas\io\parquet.py", line 67, in get_engine
+    raise ImportError(
+ImportError: Unable to find a usable engine; tried using: 'pyarrow', 'fastparquet'.
+A suitable version of pyarrow or fastparquet is required for parquet support.
+Trying to import the above resulted in these errors:
+ - Missing optional dependency 'pyarrow'. pyarrow is required for parquet support. Use pip or conda to install pyarrow.
+ - Missing optional dependency 'fastparquet'. fastparquet is required for parquet support. Use pip or conda to install fastparquet.
+{'status': 'PASS_REAL', 'counts': {'samples': 6, 'hydro_daily': 1095, 'hydro_pentad': 219, 'eco_series': 138}, 'evi_valid_slots': 55, 'ndvi_valid_slots': 55, 'actual_eecu': 'UNKNOWN'}

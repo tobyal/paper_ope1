@@ -1,0 +1,30 @@
+{
+  "status": "PASS_ARTIFACT_COMPLETENESS_ONLY",
+  "required_files": [
+    "round2a_report.md",
+    "execution_environment.md",
+    "cvp_inventory.csv",
+    "cvp_classification_audit.md",
+    "cvp_year_manifest.csv",
+    "gee_preflight.json",
+    "gee_task_manifest.jsonl",
+    "gee_usage_report.csv",
+    "acquisition_blockers.md",
+    "batch0_validation.md",
+    "code_fix_report.md",
+    "test_report.md",
+    "data_manifest.json",
+    "data_quality_report.md",
+    "candidate_grid_audit.csv",
+    "cohort_statistics.csv",
+    "drought_statistics.csv",
+    "response_coverage.csv",
+    "paired_forest_results.csv",
+    "recovery_statistics.csv",
+    "history_analysis.csv",
+    "scenario_support_diagnostic.csv",
+    "round2b_readiness.md"
+  ],
+  "missing": [],
+  "not_scientific_completion": true
+}

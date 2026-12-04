@@ -1,0 +1,86 @@
+{
+  "status": "PASS_REAL",
+  "checks": [
+    {
+      "grid_id": "ERA5_x2988_y614",
+      "modis_grid_coverage_error_fraction": 3.1799227423605864e-10,
+      "area_crs": "PROJCS[\"Krasovsky_1940_Albers\",GEOGCS[\"Unknown datum based upon the Krassowsky 1940 ellipsoid\",DATUM[\"Not_specified_based_on_Krassowsky_1940_ellipsoid\",SPHEROID[\"Krassowsky 1940\",6378245,298.3,AUTHORITY[\"EPSG\",\"7024\"]],AUTHORITY[\"EPSG\",\"6024\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4024\"]],PROJECTION[\"Albers_Conic_Equal_Area\"],PARAMETER[\"latitude_of_center\",0],PARAMETER[\"longitude_of_center\",105],PARAMETER[\"standard_parallel_1\",25],PARAMETER[\"standard_parallel_2\",47],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "verified_modis_crs": "+proj=sinu +a=6371007.181 +b=6371007.181 +lon_0=0.0 +x_0=0.0 +y_0=0.0 +units=m +no_defs",
+      "method": "original_MODIS_pixel_polygons_intersect_original_CVP_forest_polygons",
+      "crs": "PROJCS[\"MODIS Sinusoidal\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "transform": [
+        231.65635826395825,
+        0.0,
+        11587682.696727451,
+        0.0,
+        -231.65635826395834,
+        3185969.895204219
+      ],
+      "shape": [
+        49,
+        90
+      ],
+      "bands": 115,
+      "exact_PF_area_sum_m2": 35287245.011380024,
+      "exact_NF_area_sum_m2": 72951541.3232274,
+      "source_PF_area_m2": 35287245.01653788,
+      "source_NF_area_m2": 72951541.35254206,
+      "PF_closure_error": 1.4616777622902367e-10,
+      "NF_closure_error": 4.018373229928029e-10
+    },
+    {
+      "grid_id": "ERA5_x3039_y370",
+      "modis_grid_coverage_error_fraction": 7.397992103523885e-10,
+      "area_crs": "PROJCS[\"Krasovsky_1940_Albers\",GEOGCS[\"Unknown datum based upon the Krassowsky 1940 ellipsoid\",DATUM[\"Not_specified_based_on_Krassowsky_1940_ellipsoid\",SPHEROID[\"Krassowsky 1940\",6378245,298.3,AUTHORITY[\"EPSG\",\"7024\"]],AUTHORITY[\"EPSG\",\"6024\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4024\"]],PROJECTION[\"Albers_Conic_Equal_Area\"],PARAMETER[\"latitude_of_center\",0],PARAMETER[\"longitude_of_center\",105],PARAMETER[\"standard_parallel_1\",25],PARAMETER[\"standard_parallel_2\",47],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "verified_modis_crs": "+proj=sinu +a=6371007.181 +b=6371007.181 +lon_0=0.0 +x_0=0.0 +y_0=0.0 +units=m +no_defs",
+      "method": "original_MODIS_pixel_polygons_intersect_original_CVP_forest_polygons",
+      "crs": "PROJCS[\"MODIS Sinusoidal\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "transform": [
+        231.65635826395825,
+        0.0,
+        8278239.962568544,
+        0.0,
+        -231.65635826395834,
+        5899129.163191699
+      ],
+      "shape": [
+        49,
+        113
+      ],
+      "bands": 115,
+      "exact_PF_area_sum_m2": 38613604.10305063,
+      "exact_NF_area_sum_m2": 36103411.55915038,
+      "source_PF_area_m2": 38613604.10305046,
+      "source_NF_area_m2": 36103411.614426136,
+      "PF_closure_error": 4.244948818941642e-15,
+      "NF_closure_error": 1.531039607302999e-09
+    },
+    {
+      "grid_id": "ERA5_x2781_y651",
+      "modis_grid_coverage_error_fraction": 3.4137033924826156e-10,
+      "area_crs": "PROJCS[\"Krasovsky_1940_Albers\",GEOGCS[\"Unknown datum based upon the Krassowsky 1940 ellipsoid\",DATUM[\"Not_specified_based_on_Krassowsky_1940_ellipsoid\",SPHEROID[\"Krassowsky 1940\",6378245,298.3,AUTHORITY[\"EPSG\",\"7024\"]],AUTHORITY[\"EPSG\",\"6024\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4024\"]],PROJECTION[\"Albers_Conic_Equal_Area\"],PARAMETER[\"latitude_of_center\",0],PARAMETER[\"longitude_of_center\",105],PARAMETER[\"standard_parallel_1\",25],PARAMETER[\"standard_parallel_2\",47],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "verified_modis_crs": "+proj=sinu +a=6371007.181 +b=6371007.181 +lon_0=0.0 +x_0=0.0 +y_0=0.0 +units=m +no_defs",
+      "method": "original_MODIS_pixel_polygons_intersect_original_CVP_forest_polygons",
+      "crs": "PROJCS[\"MODIS Sinusoidal\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "transform": [
+        231.65635826395825,
+        0.0,
+        9885008.463487357,
+        0.0,
+        -231.65635826395834,
+        2774548.202927429
+      ],
+      "shape": [
+        49,
+        79
+      ],
+      "bands": 115,
+      "exact_PF_area_sum_m2": 38174356.65853324,
+      "exact_NF_area_sum_m2": 71743654.6934462,
+      "source_PF_area_m2": 38174356.65853314,
+      "source_NF_area_m2": 71743654.73165174,
+      "PF_closure_error": 2.5372411282891685e-15,
+      "NF_closure_error": 5.325284077406552e-10
+    }
+  ]
+}

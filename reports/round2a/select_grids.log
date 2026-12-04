@@ -1,0 +1,32 @@
+Traceback (most recent call last):
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\scripts\select_round2a_grids.py", line 7, in <module>
+    print(select(load(p.parse_args().config)))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\round2a_grids.py", line 71, in select
+    stable=stable_mask(cfg); codes=stable['categories']; rng=np.random.default_rng(cfg['run']['seed'])
+           ^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\round2a_grids.py", line 40, in stable_mask
+    codes=json.loads((REPORT/'cvp_codes.json').read_text())
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ProgramData\anaconda3\Lib\pathlib.py", line 1028, in read_text
+    return f.read()
+           ^^^^^^^^
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xad in position 263: illegal multibyte sequence
+Traceback (most recent call last):
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\scripts\select_round2a_grids.py", line 7, in <module>
+    print(select(load(p.parse_args().config)))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\round2a_grids.py", line 71, in select
+    stable=stable_mask(cfg); codes=stable['categories']; rng=np.random.default_rng(cfg['run']['seed'])
+           ^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\round2a_grids.py", line 53, in stable_mask
+    raise Blocked('CVP map grids differ; explicit categorical alignment required before stable intersection')
+ecofm.config.Blocked: CVP map grids differ; explicit categorical alignment required before stable intersection
+Traceback (most recent call last):
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\scripts\select_round2a_grids.py", line 7, in <module>
+    print(select(load(p.parse_args().config)))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\round2a_grids.py", line 164, in select
+    if not all(c['match'] for c in checks): raise ValueError('ERA5 pixelCoordinates disagrees with native grid convention')
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: ERA5 pixelCoordinates disagrees with native grid convention

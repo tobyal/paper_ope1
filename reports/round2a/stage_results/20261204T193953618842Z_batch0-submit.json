@@ -1,0 +1,32 @@
+{
+  "stage": "batch0-submit",
+  "started_utc": "2026-12-04T19:39:53.618842+00:00",
+  "config_path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\configs\\real_micro_round2a.yaml",
+  "config_hash": "6ed3022c3ef8ed07b473dd55254460133b489ed9c55ccc0a42e00afd65e399bc",
+  "log": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\reports\\round2a\\logs\\20261204T193953618842Z_batch0-submit.log",
+  "data_mode": "real",
+  "status": "EXECUTED",
+  "result": [
+    {
+      "logical_id": "R2A_climate_batch0_37e08146_2005_6ed3022c",
+      "state": "CACHED_VERIFIED"
+    },
+    {
+      "logical_id": "R2A_dem_batch0_37e08146_static_6ed3022c",
+      "state": "CACHED_VERIFIED"
+    },
+    {
+      "logical_id": "R2A_modis_batch0_ERA5_x2988_y614_2005_6ed3022c",
+      "state": "CACHED_VERIFIED"
+    },
+    {
+      "logical_id": "R2A_modis_batch0_ERA5_x3039_y370_2005_6ed3022c",
+      "state": "CACHED_VERIFIED"
+    },
+    {
+      "logical_id": "R2A_modis_batch0_ERA5_x2781_y651_2005_6ed3022c",
+      "state": "CACHED_VERIFIED"
+    }
+  ],
+  "finished_utc": "2026-12-04T19:39:59.223680+00:00"
+}

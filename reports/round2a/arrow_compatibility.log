@@ -1,0 +1,17 @@
+Collecting pyarrow==18.1.0
+  Downloading pyarrow-18.1.0-cp312-cp312-win_amd64.whl.metadata (3.4 kB)
+Downloading pyarrow-18.1.0-cp312-cp312-win_amd64.whl (25.1 MB)
+   ---------------------------------------- 25.1/25.1 MB 32.7 MB/s eta 0:00:00
+Installing collected packages: pyarrow
+  Attempting uninstall: pyarrow
+    Found existing installation: pyarrow 26.0.1
+    Uninstalling pyarrow-26.0.1:
+      Successfully uninstalled pyarrow-26.0.1
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ecofm-rag-cf 0.1.0 requires scikit-learn, which is not installed.
+ecofm-rag-cf 0.1.0 requires torch, which is not installed.
+ecofm-rag-cf 0.1.0 requires xgboost, which is not installed.
+Successfully installed pyarrow-18.1.0
+
+[notice] A new release of pip is available: 24.0 -> 26.3
+[notice] To update, run: E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Scripts\python.exe -m pip install --upgrade pip

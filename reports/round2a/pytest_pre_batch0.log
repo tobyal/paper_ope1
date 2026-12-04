@@ -1,0 +1,40 @@
+.......................................................                  [100%]
+============================== warnings summary ===============================
+src\ecofm\data.py:5
+  E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\data.py:5: UserWarning: A NumPy version >=2.0.0 and <2.8.0 is required for this version of SciPy (detected version 1.26.4)
+    from scipy.special import ndtri
+
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+  E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\spatial.py:33: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+    grid=transform_geometry(wgs_to_area,grid_wgs84)
+
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+  E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\spatial.py:37: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+    gf=transform_geometry(Transformer.from_crs('EPSG:4326',forest.crs,always_xy=True).transform,grid_wgs84)
+
+tests/test_spatial.py: 40 warnings
+  E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\spatial.py:21: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Polygon([affine*(u,v) for u,v in [(col,row),(col+1,row),(col+1,row+1),(col,row+1)]])
+
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+  E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\spatial.py:45: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+    poly=transform_geometry(transform_f,native_pixel_polygon(forest.transform,row+int(win.row_off),col+int(win.col_off))).intersection(grid)
+
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+  E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\spatial.py:48: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+    gm=transform_geometry(Transformer.from_crs('EPSG:4326',modis.crs,always_xy=True).transform,grid_wgs84)
+
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+  E:\codex_projects\paper_ope1\EcoFM-RAG-CF\src\ecofm\spatial.py:55: DeprecationWarning: The 'shapely.ops.transform()' function is deprecated. Use 'shapely.transform()' or 'shapely.transform_coordseq()' instead. See https://shapely.readthedocs.io/en/latest/manual.html#shapely.ops.transform for more details.
+    poly=transform_geometry(transform_m,native_pixel_polygon(modis.transform,row,col)).intersection(grid)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+55 passed, 54 warnings in 1.49s

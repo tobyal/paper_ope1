@@ -1,0 +1,56 @@
+Collecting setuptools==75.8.0
+  Downloading setuptools-75.8.0-py3-none-any.whl.metadata (6.7 kB)
+Collecting wheel
+  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)
+Collecting numpy==1.26.4
+  Downloading numpy-1.26.4-cp312-cp312-win_amd64.whl.metadata (61 kB)
+     ---------------------------------------- 61.0/61.0 kB 1.1 MB/s eta 0:00:00
+Collecting pandas==2.2.3
+  Downloading pandas-2.2.3-cp312-cp312-win_amd64.whl.metadata (19 kB)
+Requirement already satisfied: python-dateutil>=2.8.2 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from pandas==2.2.3) (4.0.0)
+Collecting pytz>=2020.1 (from pandas==2.2.3)
+  Downloading pytz-2026.6-py2.py3-none-any.whl.metadata (22 kB)
+Requirement already satisfied: tzdata>=2022.7 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from pandas==2.2.3) (2026.6)
+Requirement already satisfied: packaging>=24.0 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from wheel) (26.4)
+Downloading setuptools-75.8.0-py3-none-any.whl (1.2 MB)
+   ---------------------------------------- 1.2/1.2 MB 2.4 MB/s eta 0:00:00
+Downloading numpy-1.26.4-cp312-cp312-win_amd64.whl (15.5 MB)
+   ---------------------------------------- 15.5/15.5 MB 36.4 MB/s eta 0:00:00
+Downloading pandas-2.2.3-cp312-cp312-win_amd64.whl (11.5 MB)
+   ---------------------------------------- 11.5/11.5 MB 43.5 MB/s eta 0:00:00
+Downloading wheel-0.48.0-py3-none-any.whl (33 kB)
+Downloading pytz-2026.6-py2.py3-none-any.whl (506 kB)
+   ---------------------------------------- 506.3/506.3 kB ? eta 0:00:00
+Installing collected packages: pytz, wheel, setuptools, numpy, pandas
+  Attempting uninstall: numpy
+    Found existing installation: numpy 2.5.5
+    Uninstalling numpy-2.5.5:
+      Successfully uninstalled numpy-2.5.5
+  Attempting uninstall: pandas
+    Found existing installation: pandas 3.1.2
+    Uninstalling pandas-3.1.2:
+      Successfully uninstalled pandas-3.1.2
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+geopandas 1.2.1 requires numpy>=2, but you have numpy 1.26.4 which is incompatible.
+rasterio 1.5.2 requires numpy>=2, but you have numpy 1.26.4 which is incompatible.
+Successfully installed numpy-1.26.4 pandas-2.2.3 pytz-2026.6 setuptools-75.8.0 wheel-0.48.0
+scipy 1.18.1 requires numpy<2.8,>=2.0.0, but you have numpy 1.26.4 which is incompatible.
+
+[notice] A new release of pip is available: 24.0 -> 26.3
+[notice] To update, run: E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Scripts\python.exe -m pip install --upgrade pip
+Obtaining file:///E:/codex_projects/paper_ope1/EcoFM-RAG-CF
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: ecofm-rag-cf
+  Building editable for ecofm-rag-cf (pyproject.toml): started
+  Building editable for ecofm-rag-cf (pyproject.toml): finished with status 'done'
+  Created wheel for ecofm-rag-cf: filename=ecofm_rag_cf-0.1.0-0.editable-py3-none-any.whl size=1578 sha256=8d200605bf0cfcdd875f6f1a4436af04ed423cd5a12d742b535d0181b5923c23
+  Stored in directory: C:\Users\tobyal\AppData\Local\Temp\pip-ephem-wheel-cache-wvjfln39\wheels\05\0a\fd\9fbf7c017477905a4065c428f21eed9ff402090f368f0ef064
+Successfully built ecofm-rag-cf
+Installing collected packages: ecofm-rag-cf
+Successfully installed ecofm-rag-cf-0.1.0
+
+[notice] A new release of pip is available: 24.0 -> 26.3
+[notice] To update, run: E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Scripts\python.exe -m pip install --upgrade pip

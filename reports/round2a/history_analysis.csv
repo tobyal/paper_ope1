@@ -1,0 +1,2 @@
+experiment,status,record_type,reason,actual_valid_event_count,independent_event_grids,confidence_interval
+2A-E6,BLOCKED,experiment_status,No downloaded 1981-2000 reference or multi-year pre-event vegetation baseline; UNKNOWN EECU blocks expansion,,,

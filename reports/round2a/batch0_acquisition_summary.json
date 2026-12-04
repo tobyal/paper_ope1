@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "logical_id": "R2A_climate_batch0_37e08146_2005_6ed3022c",
+      "state": "CACHED_VERIFIED"
+    },
+    {
+      "logical_id": "R2A_dem_batch0_37e08146_static_6ed3022c",
+      "state": "CACHED_VERIFIED"
+    },
+    {
+      "logical_id": "R2A_modis_batch0_ERA5_x2988_y614_2005_6ed3022c",
+      "state": "CACHED_VERIFIED"
+    },
+    {
+      "logical_id": "R2A_modis_batch0_ERA5_x3039_y370_2005_6ed3022c",
+      "state": "CACHED_VERIFIED"
+    },
+    {
+      "logical_id": "R2A_modis_batch0_ERA5_x2781_y651_2005_6ed3022c",
+      "state": "CACHED_VERIFIED"
+    }
+  ],
+  "status": "COLLECTED"
+}

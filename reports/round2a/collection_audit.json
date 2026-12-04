@@ -1,0 +1,35 @@
+{
+  "status": "PASS_REAL",
+  "files": [
+    {
+      "logical_id": "R2A_climate_batch0_37e08146_2005_6ed3022c",
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\climate\\R2A_climate_batch0_37e08146_2005_6ed3022c.csv",
+      "bytes": 169308
+    },
+    {
+      "logical_id": "R2A_dem_batch0_37e08146_static_6ed3022c",
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\dem\\R2A_dem_batch0_37e08146_static_6ed3022c.csv",
+      "bytes": 1547
+    },
+    {
+      "logical_id": "R2A_modis_batch0_ERA5_x2988_y614_2005_6ed3022c",
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\modis\\R2A_modis_batch0_ERA5_x2988_y614_2005_6ed3022c.tif",
+      "bytes": 592845
+    },
+    {
+      "logical_id": "R2A_modis_batch0_ERA5_x3039_y370_2005_6ed3022c",
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\modis\\R2A_modis_batch0_ERA5_x3039_y370_2005_6ed3022c.tif",
+      "bytes": 745448
+    },
+    {
+      "logical_id": "R2A_modis_batch0_ERA5_x2781_y651_2005_6ed3022c",
+      "status": "DOWNLOADED_VERIFIED",
+      "path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\modis\\R2A_modis_batch0_ERA5_x2781_y651_2005_6ed3022c.tif",
+      "bytes": 551514
+    }
+  ]
+}

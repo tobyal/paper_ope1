@@ -1,0 +1,255 @@
+{
+  "status": "PLANNED",
+  "plan_schema": 2,
+  "grid_hash": "37e081462497bdc728f18cebff946f94a841e370cb3f580090676bd06c402278",
+  "config_hash": "6ed3022c3ef8ed07b473dd55254460133b489ed9c55ccc0a42e00afd65e399bc",
+  "tasks": [
+    {
+      "batch": 0,
+      "year": 2005,
+      "cohort_policy": "batch0_single_year",
+      "grid_hash": "37e081462497bdc728f18cebff946f94a841e370cb3f580090676bd06c402278",
+      "config_hash": "6ed3022c3ef8ed07b473dd55254460133b489ed9c55ccc0a42e00afd65e399bc",
+      "project_id": "myproject-516718",
+      "batchEecuUsageSeconds": "UNKNOWN",
+      "task_id": null,
+      "logical_id": "R2A_climate_batch0_37e08146_2005_6ed3022c",
+      "kind": "climate",
+      "grid_ids": [
+        "ERA5_x2988_y614",
+        "ERA5_x3039_y370",
+        "ERA5_x2781_y651"
+      ],
+      "output": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\climate\\R2A_climate_batch0_37e08146_2005_6ed3022c.csv",
+      "api": "ee.data.computeFeatures",
+      "expected_rows": 1095,
+      "state": "PLANNED"
+    },
+    {
+      "batch": 0,
+      "year": 2005,
+      "cohort_policy": "batch0_single_year",
+      "grid_hash": "37e081462497bdc728f18cebff946f94a841e370cb3f580090676bd06c402278",
+      "config_hash": "6ed3022c3ef8ed07b473dd55254460133b489ed9c55ccc0a42e00afd65e399bc",
+      "project_id": "myproject-516718",
+      "batchEecuUsageSeconds": "UNKNOWN",
+      "task_id": null,
+      "logical_id": "R2A_dem_batch0_37e08146_static_6ed3022c",
+      "kind": "dem",
+      "grid_ids": [
+        "ERA5_x2988_y614",
+        "ERA5_x3039_y370",
+        "ERA5_x2781_y651"
+      ],
+      "output": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\dem\\R2A_dem_batch0_37e08146_static_6ed3022c.csv",
+      "api": "ee.data.computeFeatures",
+      "expected_rows": 3,
+      "state": "PLANNED"
+    },
+    {
+      "batch": 0,
+      "year": 2005,
+      "cohort_policy": "batch0_single_year",
+      "grid_hash": "37e081462497bdc728f18cebff946f94a841e370cb3f580090676bd06c402278",
+      "config_hash": "6ed3022c3ef8ed07b473dd55254460133b489ed9c55ccc0a42e00afd65e399bc",
+      "project_id": "myproject-516718",
+      "batchEecuUsageSeconds": "UNKNOWN",
+      "task_id": null,
+      "logical_id": "R2A_modis_batch0_ERA5_x2988_y614_2005_6ed3022c",
+      "kind": "modis",
+      "grid_ids": [
+        "ERA5_x2988_y614"
+      ],
+      "output": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\modis\\R2A_modis_batch0_ERA5_x2988_y614_2005_6ed3022c.tif",
+      "api": "ee.Image.getDownloadURL",
+      "crs": "SR-ORG:6974",
+      "crs_transform": [
+        231.65635826395825,
+        0.0,
+        11587682.696727451,
+        0.0,
+        -231.65635826395834,
+        3185969.895204219
+      ],
+      "dimensions": [
+        90,
+        49
+      ],
+      "native_offset": [
+        136421,
+        24647
+      ],
+      "bands": [
+        "EVI",
+        "NDVI",
+        "SummaryQA",
+        "DetailedQA",
+        "DayOfYear"
+      ],
+      "dates_ms": [
+        1104537600000,
+        1105920000000,
+        1107302400000,
+        1108684800000,
+        1110067200000,
+        1111449600000,
+        1112832000000,
+        1114214400000,
+        1115596800000,
+        1116979200000,
+        1118361600000,
+        1119744000000,
+        1121126400000,
+        1122508800000,
+        1123891200000,
+        1125273600000,
+        1126656000000,
+        1128038400000,
+        1129420800000,
+        1130803200000,
+        1132185600000,
+        1133568000000,
+        1134950400000
+      ],
+      "state": "PLANNED"
+    },
+    {
+      "batch": 0,
+      "year": 2005,
+      "cohort_policy": "batch0_single_year",
+      "grid_hash": "37e081462497bdc728f18cebff946f94a841e370cb3f580090676bd06c402278",
+      "config_hash": "6ed3022c3ef8ed07b473dd55254460133b489ed9c55ccc0a42e00afd65e399bc",
+      "project_id": "myproject-516718",
+      "batchEecuUsageSeconds": "UNKNOWN",
+      "task_id": null,
+      "logical_id": "R2A_modis_batch0_ERA5_x3039_y370_2005_6ed3022c",
+      "kind": "modis",
+      "grid_ids": [
+        "ERA5_x3039_y370"
+      ],
+      "output": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\modis\\R2A_modis_batch0_ERA5_x3039_y370_2005_6ed3022c.tif",
+      "api": "ee.Image.getDownloadURL",
+      "crs": "SR-ORG:6974",
+      "crs_transform": [
+        231.65635826395825,
+        0.0,
+        8278239.962568544,
+        0.0,
+        -231.65635826395834,
+        5899129.163191699
+      ],
+      "dimensions": [
+        113,
+        49
+      ],
+      "native_offset": [
+        122135,
+        12935
+      ],
+      "bands": [
+        "EVI",
+        "NDVI",
+        "SummaryQA",
+        "DetailedQA",
+        "DayOfYear"
+      ],
+      "dates_ms": [
+        1104537600000,
+        1105920000000,
+        1107302400000,
+        1108684800000,
+        1110067200000,
+        1111449600000,
+        1112832000000,
+        1114214400000,
+        1115596800000,
+        1116979200000,
+        1118361600000,
+        1119744000000,
+        1121126400000,
+        1122508800000,
+        1123891200000,
+        1125273600000,
+        1126656000000,
+        1128038400000,
+        1129420800000,
+        1130803200000,
+        1132185600000,
+        1133568000000,
+        1134950400000
+      ],
+      "state": "PLANNED"
+    },
+    {
+      "batch": 0,
+      "year": 2005,
+      "cohort_policy": "batch0_single_year",
+      "grid_hash": "37e081462497bdc728f18cebff946f94a841e370cb3f580090676bd06c402278",
+      "config_hash": "6ed3022c3ef8ed07b473dd55254460133b489ed9c55ccc0a42e00afd65e399bc",
+      "project_id": "myproject-516718",
+      "batchEecuUsageSeconds": "UNKNOWN",
+      "task_id": null,
+      "logical_id": "R2A_modis_batch0_ERA5_x2781_y651_2005_6ed3022c",
+      "kind": "modis",
+      "grid_ids": [
+        "ERA5_x2781_y651"
+      ],
+      "output": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\modis\\R2A_modis_batch0_ERA5_x2781_y651_2005_6ed3022c.tif",
+      "api": "ee.Image.getDownloadURL",
+      "crs": "SR-ORG:6974",
+      "crs_transform": [
+        231.65635826395825,
+        0.0,
+        9885008.463487357,
+        0.0,
+        -231.65635826395834,
+        2774548.202927429
+      ],
+      "dimensions": [
+        79,
+        49
+      ],
+      "native_offset": [
+        129071,
+        26423
+      ],
+      "bands": [
+        "EVI",
+        "NDVI",
+        "SummaryQA",
+        "DetailedQA",
+        "DayOfYear"
+      ],
+      "dates_ms": [
+        1104537600000,
+        1105920000000,
+        1107302400000,
+        1108684800000,
+        1110067200000,
+        1111449600000,
+        1112832000000,
+        1114214400000,
+        1115596800000,
+        1116979200000,
+        1118361600000,
+        1119744000000,
+        1121126400000,
+        1122508800000,
+        1123891200000,
+        1125273600000,
+        1126656000000,
+        1128038400000,
+        1129420800000,
+        1130803200000,
+        1132185600000,
+        1133568000000,
+        1134950400000
+      ],
+      "state": "PLANNED"
+    }
+  ],
+  "route": "Native MODIS windows downloaded; CVP stays local",
+  "eecu_usage": "UNKNOWN",
+  "no_private_upload": true,
+  "budget_scaleup_gate": "UNKNOWN usage prevents Batch 1 without measured project use or explicit bounded additional authorization"
+}

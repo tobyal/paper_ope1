@@ -1,0 +1,55 @@
+{
+  "path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\masks\\stable_retrospective_c5246da942226611.tif",
+  "sha256": "a312539e4b0738d869d3d1c8893207641909c05cbca114cd62dc951ac1886b21",
+  "mask_version": "c5246da942226611",
+  "cohort_policy": "stable_retrospective",
+  "mask_reference_years": [
+    2000,
+    2005,
+    2010,
+    2015,
+    2020
+  ],
+  "source_hashes": {
+    "2000": "9c560bfa3c3eeb5a1fb1388fb4b1244838e787dd22bc1188983e1b869c37c5f6",
+    "2005": "560904e34f6a7acbce749d4eb5fc9bfbbb44c9d853befe6003d36836bdb30759",
+    "2010": "e33cb7390ee57399dcc814cb5cd7bd679a2b7a02712c434265f83f617dd82969",
+    "2015": "a92a9e6af1f4017bd0443089c0ed176364870134964b3da19618e27bd84fc018",
+    "2020": "58927a5150c3a171ca35dbf15311ce4420de67ce32014b2dce2dad3750abb434"
+  },
+  "categories": {
+    "NF": 2,
+    "PF": 33
+  },
+  "rule": "Nearest-categorical aligned screening only; final candidate areas use intersection of original-year polygons",
+  "alignment": [
+    {
+      "year": 2015,
+      "method": "nearest categorical; candidate screening only",
+      "source_transform": [
+        1000.0,
+        0.0,
+        -4008565.142593946,
+        0.0,
+        -1000.0,
+        6377332.732127314
+      ],
+      "source_crs": "PROJCS[\"Krasovsky_1940_Albers\",GEOGCS[\"Unknown datum based upon the Krassowsky 1940 ellipsoid\",DATUM[\"Not_specified_based_on_Krassowsky_1940_ellipsoid\",SPHEROID[\"Krassowsky 1940\",6378245,298.3,AUTHORITY[\"EPSG\",\"7024\"]],AUTHORITY[\"EPSG\",\"6024\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4024\"]],PROJECTION[\"Albers_Conic_Equal_Area\"],PARAMETER[\"latitude_of_center\",0],PARAMETER[\"longitude_of_center\",105],PARAMETER[\"standard_parallel_1\",25],PARAMETER[\"standard_parallel_2\",47],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]"
+    },
+    {
+      "year": 2020,
+      "method": "nearest categorical; candidate screening only",
+      "source_transform": [
+        1000.0,
+        0.0,
+        -3348663.895463581,
+        0.0,
+        -1000.0,
+        6141679.924589608
+      ],
+      "source_crs": "PROJCS[\"Krasovsky_1940_Albers\",GEOGCS[\"Unknown datum based upon the Krassowsky 1940 ellipsoid\",DATUM[\"Not_specified_based_on_Krassowsky_1940_ellipsoid\",SPHEROID[\"Krassowsky 1940\",6378245,298.3,AUTHORITY[\"EPSG\",\"7024\"]],AUTHORITY[\"EPSG\",\"6024\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4024\"]],PROJECTION[\"Albers_Conic_Equal_Area\"],PARAMETER[\"latitude_of_center\",0],PARAMETER[\"longitude_of_center\",105],PARAMETER[\"standard_parallel_1\",25],PARAMETER[\"standard_parallel_2\",47],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]"
+    }
+  ],
+  "interpretation": "Retrospective survivor/stability cohort; not a prospective forest map",
+  "private_upload": false
+}

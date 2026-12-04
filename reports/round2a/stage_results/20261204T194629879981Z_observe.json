@@ -1,0 +1,11 @@
+{
+  "stage": "observe",
+  "started_utc": "2026-12-04T19:46:29.879981+00:00",
+  "config_path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\configs\\real_micro_round2a.yaml",
+  "config_hash": "6ed3022c3ef8ed07b473dd55254460133b489ed9c55ccc0a42e00afd65e399bc",
+  "log": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\reports\\round2a\\logs\\20261204T194629879981Z_observe.log",
+  "data_mode": "real",
+  "status": "BLOCKED",
+  "reason": "No verified Micro-pilot import at E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\processed\\round2a\\micro_v1; Batch 0 is stored separately",
+  "finished_utc": "2026-12-04T19:46:30.526584+00:00"
+}

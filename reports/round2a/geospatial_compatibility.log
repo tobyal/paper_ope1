@@ -1,0 +1,48 @@
+Collecting rasterio==1.4.3
+  Downloading rasterio-1.4.3-cp312-cp312-win_amd64.whl.metadata (9.4 kB)
+Collecting geopandas==1.0.1
+  Downloading geopandas-1.0.1-py3-none-any.whl.metadata (2.2 kB)
+Collecting shapely==2.0.6
+  Downloading shapely-2.0.6-cp312-cp312-win_amd64.whl.metadata (7.2 kB)
+Requirement already satisfied: affine in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from rasterio==1.4.3) (3.0.1)
+Requirement already satisfied: attrs in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from rasterio==1.4.3) (26.1.0)
+Requirement already satisfied: certifi in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from rasterio==1.4.3) (2026.11.20)
+Requirement already satisfied: click>=4.0 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from rasterio==1.4.3) (8.5.1)
+Collecting cligj>=0.5 (from rasterio==1.4.3)
+  Downloading cligj-0.7.2-py3-none-any.whl.metadata (5.0 kB)
+Requirement already satisfied: numpy>=1.24 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from rasterio==1.4.3) (1.26.4)
+Collecting click-plugins (from rasterio==1.4.3)
+  Downloading click_plugins-1.1.1.2-py2.py3-none-any.whl.metadata (6.5 kB)
+Requirement already satisfied: pyparsing in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from rasterio==1.4.3) (3.3.3)
+Requirement already satisfied: pyogrio>=0.7.2 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from geopandas==1.0.1) (0.13.0)
+Requirement already satisfied: packaging in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from geopandas==1.0.1) (26.4)
+Requirement already satisfied: pandas>=1.4.0 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from geopandas==1.0.1) (2.2.3)
+Requirement already satisfied: pyproj>=3.3.0 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from geopandas==1.0.1) (3.8.0)
+Requirement already satisfied: python-dateutil>=2.8.2 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from pandas>=1.4.0->geopandas==1.0.1) (4.0.0)
+Requirement already satisfied: pytz>=2020.1 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from pandas>=1.4.0->geopandas==1.0.1) (2026.6)
+Requirement already satisfied: tzdata>=2022.7 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from pandas>=1.4.0->geopandas==1.0.1) (2026.6)
+Downloading rasterio-1.4.3-cp312-cp312-win_amd64.whl (25.4 MB)
+   ---------------------------------------- 25.4/25.4 MB 27.3 MB/s eta 0:00:00
+Downloading geopandas-1.0.1-py3-none-any.whl (323 kB)
+   --------------------------------------- 323.6/323.6 kB 19.6 MB/s eta 0:00:00
+Downloading shapely-2.0.6-cp312-cp312-win_amd64.whl (1.4 MB)
+   ---------------------------------------- 1.4/1.4 MB 46.2 MB/s eta 0:00:00
+Downloading cligj-0.7.2-py3-none-any.whl (7.1 kB)
+Downloading click_plugins-1.1.1.2-py2.py3-none-any.whl (11 kB)
+Installing collected packages: shapely, cligj, click-plugins, rasterio, geopandas
+  Attempting uninstall: shapely
+    Found existing installation: shapely 2.2.0
+    Uninstalling shapely-2.2.0:
+      Successfully uninstalled shapely-2.2.0
+  Attempting uninstall: rasterio
+    Found existing installation: rasterio 1.5.2
+    Uninstalling rasterio-1.5.2:
+      Successfully uninstalled rasterio-1.5.2
+  Attempting uninstall: geopandas
+    Found existing installation: geopandas 1.2.1
+    Uninstalling geopandas-1.2.1:
+      Successfully uninstalled geopandas-1.2.1
+Successfully installed click-plugins-1.1.1.2 cligj-0.7.2 geopandas-1.0.1 rasterio-1.4.3 shapely-2.0.6
+
+[notice] A new release of pip is available: 24.0 -> 26.3
+[notice] To update, run: E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Scripts\python.exe -m pip install --upgrade pip

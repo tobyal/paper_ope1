@@ -1,0 +1,20 @@
+Obtaining file:///E:/codex_projects/paper_ope1/EcoFM-RAG-CF
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: ecofm-rag-cf
+  Building editable for ecofm-rag-cf (pyproject.toml): started
+  Building editable for ecofm-rag-cf (pyproject.toml): finished with status 'done'
+  Created wheel for ecofm-rag-cf: filename=ecofm_rag_cf-0.1.0-0.editable-py3-none-any.whl size=1681 sha256=b0b66fb2ac6a25ff754ccfd10c40d1f61408578f316a7c9e64dafa7174da31e6
+  Stored in directory: C:\Users\tobyal\AppData\Local\Temp\pip-ephem-wheel-cache-sm0wqjuh\wheels\05\0a\fd\9fbf7c017477905a4065c428f21eed9ff402090f368f0ef064
+Successfully built ecofm-rag-cf
+Installing collected packages: ecofm-rag-cf
+  Attempting uninstall: ecofm-rag-cf
+    Found existing installation: ecofm-rag-cf 0.1.0
+    Uninstalling ecofm-rag-cf-0.1.0:
+      Successfully uninstalled ecofm-rag-cf-0.1.0
+Successfully installed ecofm-rag-cf-0.1.0
+
+[notice] A new release of pip is available: 24.0 -> 26.3
+[notice] To update, run: E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Scripts\python.exe -m pip install --upgrade pip

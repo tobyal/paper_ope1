@@ -1,0 +1,12 @@
+{
+  "grids": 3,
+  "samples": 6,
+  "blocks": 3,
+  "daily_rows": 1095,
+  "vegetation_slots": 138,
+  "evi_valid": 55,
+  "common_valid_grid_slots": 26,
+  "possible_common_grid_slots": 69,
+  "reference_years_downloaded": 0,
+  "scientific_event_count": null
+}

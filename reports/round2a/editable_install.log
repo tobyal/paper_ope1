@@ -1,0 +1,74 @@
+Obtaining file:///E:/codex_projects/paper_ope1/EcoFM-RAG-CF
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+ERROR: Exception:
+Traceback (most recent call last):
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\cli\base_command.py", line 180, in exc_logging_wrapper
+    status = run_func(*args)
+             ^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\cli\req_command.py", line 245, in wrapper
+    return func(self, options, args)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\commands\install.py", line 377, in run
+    requirement_set = resolver.resolve(
+                      ^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\resolution\resolvelib\resolver.py", line 76, in resolve
+    collected = self.factory.collect_root_requirements(root_reqs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\resolution\resolvelib\factory.py", line 534, in collect_root_requirements
+    reqs = list(
+           ^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\resolution\resolvelib\factory.py", line 490, in _make_requirements_from_install_req
+    cand = self._make_base_candidate_from_link(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\resolution\resolvelib\factory.py", line 207, in _make_base_candidate_from_link
+    self._editable_candidate_cache[link] = EditableCandidate(
+                                           ^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\resolution\resolvelib\candidates.py", line 315, in __init__
+    super().__init__(
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\resolution\resolvelib\candidates.py", line 156, in __init__
+    self.dist = self._prepare()
+                ^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\resolution\resolvelib\candidates.py", line 222, in _prepare
+    dist = self._prepare_distribution()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\resolution\resolvelib\candidates.py", line 325, in _prepare_distribution
+    return self._factory.preparer.prepare_editable_requirement(self._ireq)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\operations\prepare.py", line 696, in prepare_editable_requirement
+    dist = _get_prepared_distribution(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\operations\prepare.py", line 71, in _get_prepared_distribution
+    abstract_dist.prepare_distribution_metadata(
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\distributions\sdist.py", line 67, in prepare_distribution_metadata
+    self.req.prepare_metadata()
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\req\req_install.py", line 571, in prepare_metadata
+    and self.supports_pyproject_editable()
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_internal\req\req_install.py", line 257, in supports_pyproject_editable
+    return "build_editable" in self.pep517_backend._supported_features()
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_vendor\pyproject_hooks\_impl.py", line 153, in _supported_features
+    return self._call_hook('_supported_features', {})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_vendor\pyproject_hooks\_impl.py", line 321, in _call_hook
+    raise BackendUnavailable(data.get('traceback', ''))
+pip._vendor.pyproject_hooks._impl.BackendUnavailable: Traceback (most recent call last):
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 77, in _build_backend
+    obj = import_module(mod_path)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\ProgramData\anaconda3\Lib\importlib\__init__.py", line 90, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1310, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'setuptools'
+
+
+[notice] A new release of pip is available: 24.0 -> 26.3
+[notice] To update, run: E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Scripts\python.exe -m pip install --upgrade pip

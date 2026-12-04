@@ -1,0 +1,77 @@
+{
+  "stage": "status",
+  "started_utc": "2026-12-04T19:48:33.918206+00:00",
+  "config_path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\configs\\real_micro_round2a.yaml",
+  "config_hash": "6ed3022c3ef8ed07b473dd55254460133b489ed9c55ccc0a42e00afd65e399bc",
+  "log": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\reports\\round2a\\logs\\20261204T194833918206Z_status.log",
+  "data_mode": "real",
+  "status": "RECORDED",
+  "result": {
+    "status": "RECORDED",
+    "logical_tasks": 5,
+    "tasks": [
+      {
+        "logical_id": "R2A_climate_batch0_37e08146_2005_6ed3022c",
+        "batch": 0,
+        "state": "VALIDATED",
+        "api": "ee.data.computeFeatures",
+        "task_id": null,
+        "actual_eecu_seconds": "UNKNOWN",
+        "wall_seconds_not_eecu": 5.311999999990803,
+        "download_status": "DOWNLOADED",
+        "output": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\climate\\R2A_climate_batch0_37e08146_2005_6ed3022c.csv",
+        "sha256": "724c3bfccf79c5ab53ea33ea3bd00d7bca4c88b0c3759e227aa5f02b78c8d988"
+      },
+      {
+        "logical_id": "R2A_dem_batch0_37e08146_static_6ed3022c",
+        "batch": 0,
+        "state": "VALIDATED",
+        "api": "ee.data.computeFeatures",
+        "task_id": null,
+        "actual_eecu_seconds": "UNKNOWN",
+        "wall_seconds_not_eecu": 0.7660000000032596,
+        "download_status": "DOWNLOADED",
+        "output": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\dem\\R2A_dem_batch0_37e08146_static_6ed3022c.csv",
+        "sha256": "a32dadc68c558f8d9596a2614f101cfbb33fdc276be59371a8b621b962dfad3b"
+      },
+      {
+        "logical_id": "R2A_modis_batch0_ERA5_x2988_y614_2005_6ed3022c",
+        "batch": 0,
+        "state": "VALIDATED",
+        "api": "ee.Image.getDownloadURL",
+        "task_id": null,
+        "actual_eecu_seconds": "UNKNOWN",
+        "wall_seconds_not_eecu": 3.812000000005355,
+        "download_status": "DOWNLOADED",
+        "output": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\modis\\R2A_modis_batch0_ERA5_x2988_y614_2005_6ed3022c.tif",
+        "sha256": "f7fcd060e8fc1d6a60478662348f4f25efcbe3644a80370ae8938255d7cc9221"
+      },
+      {
+        "logical_id": "R2A_modis_batch0_ERA5_x3039_y370_2005_6ed3022c",
+        "batch": 0,
+        "state": "VALIDATED",
+        "api": "ee.Image.getDownloadURL",
+        "task_id": null,
+        "actual_eecu_seconds": "UNKNOWN",
+        "wall_seconds_not_eecu": 3.4680000000080327,
+        "download_status": "DOWNLOADED",
+        "output": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\modis\\R2A_modis_batch0_ERA5_x3039_y370_2005_6ed3022c.tif",
+        "sha256": "86b4a9185ced2e760e07f5b4ce6d3aa6d33771f604a1f9764668e05570385fce"
+      },
+      {
+        "logical_id": "R2A_modis_batch0_ERA5_x2781_y651_2005_6ed3022c",
+        "batch": 0,
+        "state": "VALIDATED",
+        "api": "ee.Image.getDownloadURL",
+        "task_id": null,
+        "actual_eecu_seconds": "UNKNOWN",
+        "wall_seconds_not_eecu": 3.3589999999967404,
+        "download_status": "DOWNLOADED",
+        "output": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\modis\\R2A_modis_batch0_ERA5_x2781_y651_2005_6ed3022c.tif",
+        "sha256": "6bd5ce940fc62db272e4a2ccda55ffbf2aec3ae56db3b7d4a930f6b797d3bf71"
+      }
+    ],
+    "usage": "UNKNOWN"
+  },
+  "finished_utc": "2026-12-04T19:48:34.458051+00:00"
+}

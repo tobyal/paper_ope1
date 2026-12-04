@@ -1,0 +1,4 @@
+scripts/export_gee.py:22: trailing whitespace.
++if __name__=='__main__': main()
+scripts/prepare_real.py:22: trailing whitespace.
++if __name__=='__main__': main()

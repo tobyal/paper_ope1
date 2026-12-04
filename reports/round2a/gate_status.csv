@@ -1,0 +1,8 @@
+gate,status,evidence_or_blocker
+2A-G0,PASS_REAL,CVP files/classes/maps/CRS audited; local-only license route
+2A-G1,PASS_REAL,Actual Python project/product/projection queries succeeded
+2A-G2,PASS_REAL,3 grids/1 year retrieved and validated; EECU UNKNOWN explicitly recorded
+2A-G3,PASS,"Unified ecology parameters, path/cohort/QA tests; see test_report.md"
+2A-G4,BLOCKED,20–30 grid long-history Micro-pilot not acquired; 5-grid finite plan awaits budget decision
+2A-G5,INSUFFICIENT_SUPPORT,No eligible real drought/canopy event metrics yet
+2A-G6,PARTIAL,Quality identifies sparse optical coverage; cost/true-event evidence still missing

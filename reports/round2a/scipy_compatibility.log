@@ -1,0 +1,33 @@
+Collecting scipy==1.14.1
+  Downloading scipy-1.14.1-cp312-cp312-win_amd64.whl.metadata (60 kB)
+     -------------------------------------- 60.8/60.8 kB 216.0 kB/s eta 0:00:00
+Collecting statsmodels==0.14.4
+  Downloading statsmodels-0.14.4-cp312-cp312-win_amd64.whl.metadata (9.5 kB)
+Requirement already satisfied: numpy<2.3,>=1.23.5 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from scipy==1.14.1) (1.26.4)
+Requirement already satisfied: pandas!=2.1.0,>=1.4 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from statsmodels==0.14.4) (2.2.3)
+Requirement already satisfied: patsy>=0.5.6 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from statsmodels==0.14.4) (1.0.3)
+Requirement already satisfied: packaging>=21.3 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from statsmodels==0.14.4) (26.4)
+Requirement already satisfied: python-dateutil>=2.8.2 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from pandas!=2.1.0,>=1.4->statsmodels==0.14.4) (4.0.0)
+Requirement already satisfied: pytz>=2020.1 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from pandas!=2.1.0,>=1.4->statsmodels==0.14.4) (2026.6)
+Requirement already satisfied: tzdata>=2022.7 in e:\codex_projects\paper_ope1\ecofm-rag-cf\.venv_round2a\lib\site-packages (from pandas!=2.1.0,>=1.4->statsmodels==0.14.4) (2026.6)
+Downloading scipy-1.14.1-cp312-cp312-win_amd64.whl (44.5 MB)
+   ---------------------------------------- 44.5/44.5 MB 12.1 MB/s eta 0:00:00
+Downloading statsmodels-0.14.4-cp312-cp312-win_amd64.whl (9.8 MB)
+   ---------------------------------------- 9.8/9.8 MB 12.5 MB/s eta 0:00:00
+Installing collected packages: scipy, statsmodels
+  Attempting uninstall: scipy
+    Found existing installation: scipy 1.18.1
+    Uninstalling scipy-1.18.1:
+      Successfully uninstalled scipy-1.18.1
+  Attempting uninstall: statsmodels
+    Found existing installation: statsmodels 0.15.0
+    Uninstalling statsmodels-0.15.0:
+      Successfully uninstalled statsmodels-0.15.0
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+ecofm-rag-cf 0.1.0 requires scikit-learn, which is not installed.
+ecofm-rag-cf 0.1.0 requires torch, which is not installed.
+ecofm-rag-cf 0.1.0 requires xgboost, which is not installed.
+Successfully installed scipy-1.14.1 statsmodels-0.14.4
+
+[notice] A new release of pip is available: 24.0 -> 26.3
+[notice] To update, run: E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Scripts\python.exe -m pip install --upgrade pip

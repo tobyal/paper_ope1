@@ -1,0 +1,61 @@
+{
+  "status": "PLANNED",
+  "batch": 1,
+  "scope": "micro_partial",
+  "grid_ids": [
+    "ERA5_x2988_y614",
+    "ERA5_x3039_y370",
+    "ERA5_x2781_y651",
+    "ERA5_x2899_y713",
+    "ERA5_x2969_y493"
+  ],
+  "reference_years": [
+    1981,
+    1982,
+    1983,
+    1984,
+    1985,
+    1986,
+    1987,
+    1988,
+    1989,
+    1990,
+    1991,
+    1992,
+    1993,
+    1994,
+    1995,
+    1996,
+    1997,
+    1998,
+    1999,
+    2000
+  ],
+  "study_years": [
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008
+  ],
+  "research_end": "2008-12-31",
+  "geographic_selection": "first five frozen spatially dispersed CVP-selected cells",
+  "cohort_policy": "stable_retrospective",
+  "mask_reference_years": [
+    2000,
+    2005,
+    2010,
+    2015,
+    2020
+  ],
+  "max_new_logical_requests": 66,
+  "batch0_raw_reuse": "2005 MODIS for first three grids, climate for first three grids, DEM for first three grids",
+  "actual_eecu": "UNKNOWN",
+  "requires_bounded_authorization_or_measured_usage": true,
+  "batch2": "NOT_AUTHORIZED",
+  "complete_20_to_30_grid_micro_pilot": false,
+  "scope_hash": "bc01e422edece45355d5f4fea578ff1d2af382071217f9fb6a94ec096f7aab01"
+}
