@@ -1,0 +1,3 @@
+Loading weights from local directory
+{"status": "PASS", "parameters": 13827528, "device": "cuda", "output_shape": [96, 30, 12], "elapsed_seconds": 3.534262750297785, "future_covariate_response_mean_abs": 0.0012362053385004401}
+

@@ -1,0 +1,114 @@
+Requirement already satisfied: numpy==1.26.4 in /usr/local/lib/python3.10/dist-packages (from -r requirements-core.txt (line 1)) (1.26.4)
+Collecting pandas==2.2.3
+  Using cached pandas-2.2.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.1 MB)
+Collecting pyarrow==19.0.1
+  Using cached pyarrow-19.0.1-cp310-cp310-manylinux_2_28_x86_64.whl (42.1 MB)
+Collecting scipy==1.11.4
+  Downloading scipy-1.11.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (36.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 36.4/36.4 MB 8.2 MB/s eta 0:00:00
+Collecting scikit-learn==1.5.2
+  Downloading scikit_learn-1.5.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (13.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 13.3/13.3 MB 9.5 MB/s eta 0:00:00
+Collecting xgboost==2.1.4
+  Using cached xgboost-2.1.4-py3-none-manylinux_2_28_x86_64.whl (223.6 MB)
+Collecting PyYAML==6.0.3
+  Using cached pyyaml-6.0.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (770 kB)
+Collecting pytest==8.3.5
+  Downloading pytest-8.3.5-py3-none-any.whl (343 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 343.6/343.6 KB 10.7 MB/s eta 0:00:00
+Collecting requests==2.32.3
+  Downloading requests-2.32.3-py3-none-any.whl (64 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 64.9/64.9 KB 12.8 MB/s eta 0:00:00
+Collecting statsmodels==0.14.4
+  Downloading statsmodels-0.14.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (10.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.8/10.8 MB 9.8 MB/s eta 0:00:00
+Collecting pyproj==3.7.1
+  Downloading pyproj-3.7.1-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (9.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 10.0 MB/s eta 0:00:00
+Collecting shapely==2.0.7
+  Downloading shapely-2.0.7-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.5/2.5 MB 9.4 MB/s eta 0:00:00
+Collecting rasterio==1.4.3
+  Downloading rasterio-1.4.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (22.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 22.2/22.2 MB 8.8 MB/s eta 0:00:00
+Collecting xarray==2024.11.0
+  Downloading xarray-2024.11.0-py3-none-any.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 9.3 MB/s eta 0:00:00
+Collecting netCDF4==1.7.2
+  Downloading netcdf4-1.7.2-cp310-cp310-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.5/9.5 MB 10.2 MB/s eta 0:00:00
+Requirement already satisfied: tzdata>=2022.7 in /usr/local/lib/python3.10/dist-packages (from pandas==2.2.3->-r requirements-core.txt (line 2)) (2025.2)
+Requirement already satisfied: pytz>=2020.1 in /usr/lib/python3/dist-packages (from pandas==2.2.3->-r requirements-core.txt (line 2)) (2022.1)
+Requirement already satisfied: python-dateutil>=2.8.2 in /usr/local/lib/python3.10/dist-packages (from pandas==2.2.3->-r requirements-core.txt (line 2)) (2.9.0.post0)
+Requirement already satisfied: threadpoolctl>=3.1.0 in /usr/local/lib/python3.10/dist-packages (from scikit-learn==1.5.2->-r requirements-core.txt (line 5)) (3.6.0)
+Requirement already satisfied: joblib>=1.2.0 in /usr/local/lib/python3.10/dist-packages (from scikit-learn==1.5.2->-r requirements-core.txt (line 5)) (1.5.2)
+Requirement already satisfied: nvidia-nccl-cu12 in /usr/local/lib/python3.10/dist-packages (from xgboost==2.1.4->-r requirements-core.txt (line 6)) (2.27.3)
+Collecting packaging
+  Using cached packaging-26.4-py3-none-any.whl (140 kB)
+Collecting pluggy<2,>=1.5
+  Using cached pluggy-1.7.0-py3-none-any.whl (27 kB)
+Requirement already satisfied: exceptiongroup>=1.0.0rc8 in /usr/local/lib/python3.10/dist-packages (from pytest==8.3.5->-r requirements-core.txt (line 8)) (1.3.0)
+Collecting iniconfig
+  Using cached iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+Collecting tomli>=1
+  Using cached tomli-2.5.0-py3-none-any.whl (14 kB)
+Requirement already satisfied: charset-normalizer<4,>=2 in /usr/local/lib/python3.10/dist-packages (from requests==2.32.3->-r requirements-core.txt (line 9)) (3.4.3)
+Requirement already satisfied: certifi>=2017.4.17 in /usr/lib/python3/dist-packages (from requests==2.32.3->-r requirements-core.txt (line 9)) (2020.6.20)
+Requirement already satisfied: idna<4,>=2.5 in /usr/lib/python3/dist-packages (from requests==2.32.3->-r requirements-core.txt (line 9)) (3.3)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /usr/lib/python3/dist-packages (from requests==2.32.3->-r requirements-core.txt (line 9)) (1.26.5)
+Collecting patsy>=0.5.6
+  Downloading patsy-1.0.3-py2.py3-none-any.whl (233 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 233.3/233.3 KB 9.8 MB/s eta 0:00:00
+Collecting click-plugins
+  Downloading click_plugins-1.1.1.2-py2.py3-none-any.whl (11 kB)
+Collecting affine
+  Downloading affine-3.0.1-py3-none-any.whl (10 kB)
+Requirement already satisfied: click>=4.0 in /usr/local/lib/python3.10/dist-packages (from rasterio==1.4.3->-r requirements-core.txt (line 13)) (8.3.3)
+Requirement already satisfied: attrs in /usr/lib/python3/dist-packages (from rasterio==1.4.3->-r requirements-core.txt (line 13)) (21.2.0)
+Collecting cligj>=0.5
+  Downloading cligj-0.7.2-py3-none-any.whl (7.1 kB)
+Requirement already satisfied: pyparsing in /usr/lib/python3/dist-packages (from rasterio==1.4.3->-r requirements-core.txt (line 13)) (2.4.7)
+Collecting cftime
+  Downloading cftime-1.6.5-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 9.6 MB/s eta 0:00:00
+Requirement already satisfied: typing-extensions>=4.6.0 in /usr/local/lib/python3.10/dist-packages (from exceptiongroup>=1.0.0rc8->pytest==8.3.5->-r requirements-core.txt (line 8)) (4.15.0)
+Requirement already satisfied: six>=1.5 in /usr/lib/python3/dist-packages (from python-dateutil>=2.8.2->pandas==2.2.3->-r requirements-core.txt (line 2)) (1.16.0)
+Collecting attrs
+  Using cached attrs-26.1.0-py3-none-any.whl (67 kB)
+Installing collected packages: tomli, shapely, scipy, requests, PyYAML, pyproj, pyarrow, pluggy, packaging, iniconfig, cligj, click-plugins, cftime, attrs, xgboost, scikit-learn, pytest, patsy, pandas, netCDF4, affine, xarray, statsmodels, rasterio
+  Attempting uninstall: requests
+    Found existing installation: requests 2.32.5
+    Not uninstalling requests at /usr/local/lib/python3.10/dist-packages, outside environment /mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv
+    Can't uninstall 'requests'. No files were found to uninstall.
+  Attempting uninstall: PyYAML
+    Found existing installation: PyYAML 5.4.1
+    Not uninstalling pyyaml at /usr/lib/python3/dist-packages, outside environment /mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv
+    Can't uninstall 'PyYAML'. No files were found to uninstall.
+  Attempting uninstall: pyarrow
+    Found existing installation: pyarrow 21.0.0
+    Not uninstalling pyarrow at /usr/local/lib/python3.10/dist-packages, outside environment /mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv
+    Can't uninstall 'pyarrow'. No files were found to uninstall.
+  Attempting uninstall: attrs
+    Found existing installation: attrs 21.2.0
+    Not uninstalling attrs at /usr/lib/python3/dist-packages, outside environment /mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv
+    Can't uninstall 'attrs'. No files were found to uninstall.
+  Attempting uninstall: scikit-learn
+    Found existing installation: scikit-learn 1.7.1
+    Not uninstalling scikit-learn at /usr/local/lib/python3.10/dist-packages, outside environment /mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv
+    Can't uninstall 'scikit-learn'. No files were found to uninstall.
+  Attempting uninstall: pandas
+    Found existing installation: pandas 2.3.2
+    Not uninstalling pandas at /usr/local/lib/python3.10/dist-packages, outside environment /mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv
+    Can't uninstall 'pandas'. No files were found to uninstall.
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+matplotlib 3.10.6 requires cycler>=0.10, which is not installed.
+matplotlib 3.10.6 requires fonttools>=4.22.0, which is not installed.
+matplotlib 3.10.6 requires kiwisolver>=1.3.1, which is not installed.
+librosa 0.11.0 requires decorator>=4.3.0, which is not installed.
+Successfully installed PyYAML-6.0.3 affine-3.0.1 attrs-26.1.0 cftime-1.6.5 click-plugins-1.1.1.2 cligj-0.7.2 iniconfig-2.3.1 netCDF4-1.7.2 packaging-26.4 pandas-2.2.3 patsy-1.0.3 pluggy-1.7.0 pyarrow-19.0.1 pyproj-3.7.1 pytest-8.3.5 rasterio-1.4.3 requests-2.32.3 scikit-learn-1.5.2 scipy-1.11.4 shapely-2.0.7 statsmodels-0.14.4 tomli-2.5.0 xarray-2024.11.0 xgboost-2.1.4
+Obtaining file:///mnt/sda/ubuntu/lkx/papers/paper_ope1
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+ERROR: Project file:///mnt/sda/ubuntu/lkx/papers/paper_ope1 has a 'pyproject.toml' and its build backend is missing the 'build_editable' hook. Since it does not have a 'setup.py' nor a 'setup.cfg', it cannot be installed in editable mode. Consider using a build backend that supports PEP 660.

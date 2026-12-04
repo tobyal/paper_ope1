@@ -1,0 +1,94 @@
+run:
+  data_mode: real
+  seed: 42
+  max_workers: 4
+  device: auto
+  run_id: round1_real_spatial_seed42
+data:
+  analysis_start: '2001-01-01'
+  analysis_end: '2020-12-31'
+  moisture_reference_start: '1981-01-01'
+  moisture_reference_end: '2000-12-31'
+  min_forest_fraction: 0.2
+  min_qa_area_fraction: 0.6
+  allow_synthetic_fallback_in_real_run: false
+  pilot_grids_min: 100
+  pilot_grids_target: 300
+  forest_map_policy: past_reference_year
+  target: EVI
+ecology:
+  baseline_min_years: 3
+  baseline_min_evi: 0.1
+  min_reference_years: 15
+  recovery_ratio: 0.9
+  recovery_consecutive_slots: 2
+  loss_detection_fraction: 0.1
+  min_target_coverage: 0.75
+  flash_rate_pp_per_pentad: 5
+  minimum_pentads: 4
+  rate_definition: threshold40
+split:
+  protocol: spatial
+  spatial_block_deg: 2.0
+  spatial_buffer_km: 50
+  minimum_blocks: 10
+model:
+  context_length: 46
+  context_candidates:
+  - 23
+  - 46
+  - 69
+  prediction_length: 12
+  train_stride_slots: 4
+  min_history_coverage: 0.7
+  max_train_windows: 20000
+  max_val_windows: 3000
+  max_test_windows: 6000
+  bigru_hidden: 64
+  bigru_layers: 2
+  bigru_max_epochs: 30
+  early_stop_patience: 5
+  batch_size: 32
+  xgb_trees: 300
+  moirai_checkpoint: Salesforce/moirai-1.1-R-small
+  moirai_patch_size: 8
+  moirai_num_samples: 100
+  moirai_batch_size: 8
+retrieval:
+  k: 5
+  min_donors: 3
+  weights:
+    climate: 0.25
+    drought: 0.3
+    history: 0.3
+    environment: 0.15
+  tau: 1.0
+  lambda_candidates:
+  - 0
+  - 0.25
+  - 0.5
+  - 0.75
+  - 1
+  season_caliper_slots: 2
+  group_caliper: 1.0
+  support_train_distance_quantile: 0.95
+scenarios:
+  required:
+  - CF0
+  - CF1
+  - CF2
+  - CF4
+  min_percentile_caliper_pp: 5
+  duration_caliper_pentads: 2
+  elevation_caliper_m: 300
+  high_history_quantile: 0.75
+  normal_history_quantiles:
+  - 0.25
+  - 0.75
+  min_state_stratum: 8
+  max_anchors: 12
+  reject_unsupported: true
+analysis:
+  primary_model_selection_metric: anomaly_mae
+  primary_scientific_endpoint: loss_cum
+  bootstrap_replicates: 500

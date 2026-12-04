@@ -1,0 +1,180 @@
+{
+  "run_id": "round1_real_pilot_seed42_59d75b2c",
+  "data_mode": "real",
+  "cache_key": "59d75b2c9d4be6fb618e2e4c49610323f1bea729b2f793320c6d5387d9fc1f5f",
+  "created_utc": "2026-12-04T17:50:14.990546+00:00",
+  "client_date": "2026-12-05",
+  "config_hash": "379959a55e0bd0788074d280c006bc913b571c9c2998d2da16d9c3b3b95194bf",
+  "code_hashes": {
+    "src/ecofm/__init__.py": "48142c1d6ac033594d46b126f48ae4db64bb923e8180f969d17fbd00830381f6",
+    "src/ecofm/acquisition.py": "0fb0271986f8473096e6ee9d7c4af5782bd7d572bb3a8cb8069cee2395a9c4a1",
+    "src/ecofm/analysis.py": "f3a1d958c76ad61966942c252253200e7081548d4bdfb309ad6394dd79b46275",
+    "src/ecofm/cli.py": "87f790d920f596fda54d6a304202b447dd9098f971b1d967ef50a79e8b0c49c2",
+    "src/ecofm/config.py": "d2a720b869bd8957a401a729a20d3624124f6702879b9a937a627423045ab8e1",
+    "src/ecofm/data.py": "955caa0602f80a08f42b97c00fd0bc7b8d0d4db4d4c0a177e2781438e2ef8594",
+    "src/ecofm/ecology.py": "d7567ee9f94df5b4f0df670a4b5066fe29362e9656cb0d61cc43f0016db499cd",
+    "src/ecofm/evaluation.py": "a46ca06ac303f1c0901a172908c4b49eefce71eb676369b3363db3e581282e72",
+    "src/ecofm/models.py": "cec432a3d163c3e27a989d51141c403f5e68cb5528ea411dda55e3c98baac993",
+    "src/ecofm/pipeline.py": "49e1cad12ec64494f6e1a64dd2bd3769b501ab764e6ba10e6ae614325630b6dd",
+    "src/ecofm/reporting.py": "ad3c3434e387ebcaa91fe87423de5f2630e52026bc1190ca07175a53f77f4341",
+    "src/ecofm/retrieval.py": "cdd2bc9bd5ac07c15dfb4355531d598715a88e01a774448230b80c340cf9bd9b",
+    "src/ecofm/scenarios.py": "07d9c5f94e37c5642702af54e7e4f03fbe8c84c5677e0226f390a937fe4a294f",
+    "src/ecofm/spatial.py": "9fb6e9c9a6a55b3cfb3c994c8428834301f9bb06e5208c9495f8aecfdf4b7a6d",
+    "src/ecofm/windows.py": "ac8a292a164374d9b8f5074814ce9c6f52b71e05f139595e0857bee6c20034ab",
+    "scripts/acquire_public.py": "03bf9e089e2a395bc3952ce2981c75fd113db4e1025b0e3a07bea17bdd6c934f",
+    "scripts/export_gee.py": "d7637833d992812a1ed93cc37b476854e3b0146f18911255cada25ec533c162a",
+    "scripts/finalize_delivery.py": "306b50d145acc5d2eb49a1c30d072d5c29dfce19039cca0f1cae375dc8ddaccd",
+    "scripts/make_configs.py": "a631eddc6f9103568e6a594dd062356c698e93864d6fd8493d19de2004932629",
+    "scripts/moirai_worker.py": "95e58e547fa0a3d3d592a1731294b4265b53764c17b64c2320854dcab77b934d",
+    "scripts/prepare_real.py": "ed9109dbdc2e80d69efced90f28524e403b6b13a2d2f3d4f22dd96ecffd6075e",
+    "scripts/run_round1.py": "082d7c9754c08ba824842d6144d7af2426e9c335f2212e6ee318edf13b8ff9db",
+    "scripts/sample_pilot_grids.py": "844edcbee6bc6f7486c28aee40ce19441e777618c660e714d65aa6f894579850"
+  },
+  "real_input_hashes": {},
+  "fold": "T",
+  "seed": 42,
+  "actual_commands": [
+    "/mnt/sda/ubuntu/lkx/papers/paper_ope1/src/ecofm/cli.py run --config configs/real_pilot.yaml --resume"
+  ],
+  "stages": {
+    "preflight": {
+      "status": "PASS",
+      "elapsed_seconds": 1.3130738008767366
+    },
+    "acquire": {
+      "status": "PASS",
+      "elapsed_seconds": 0.1431042104959488
+    },
+    "prepare": {
+      "status": "BLOCKED",
+      "reason": "Missing verified real inputs: /mnt/sda/ubuntu/lkx/papers/paper_ope1/data/processed/real/samples.parquet, /mnt/sda/ubuntu/lkx/papers/paper_ope1/data/processed/real/hydro_daily.parquet, /mnt/sda/ubuntu/lkx/papers/paper_ope1/data/processed/real/eco_series.parquet",
+      "elapsed_seconds": 0.00034939125180244446
+    },
+    "events": {
+      "status": "BLOCKED",
+      "reason": "Prerequisite stage failed/blocked"
+    },
+    "split": {
+      "status": "BLOCKED",
+      "reason": "Prerequisite stage failed/blocked"
+    },
+    "fit": {
+      "status": "BLOCKED",
+      "reason": "Prerequisite stage failed/blocked"
+    },
+    "retrieve": {
+      "status": "BLOCKED",
+      "reason": "Prerequisite stage failed/blocked"
+    },
+    "scenario": {
+      "status": "BLOCKED",
+      "reason": "Prerequisite stage failed/blocked"
+    },
+    "evaluate": {
+      "status": "BLOCKED",
+      "reason": "Prerequisite stage failed/blocked"
+    },
+    "report": {
+      "status": "PASS",
+      "elapsed_seconds": 0.03774050623178482
+    }
+  },
+  "artifact_status": {
+    "data/source_manifest.csv": {
+      "status": "PASS",
+      "rows": 5,
+      "sha256": "94c358236ed7e96264357643e2a176c91a3b11ccd2a3b51f3b42f2c31be544b0"
+    },
+    "tables/model_metrics.csv": {
+      "status": "PASS",
+      "rows": 9,
+      "sha256": "f8afdf7d52d239df6134b579bb9874cf1c2276f34f1466c05a88b1e16136036f"
+    },
+    "tables/ablation_metrics.csv": {
+      "status": "PASS",
+      "rows": 10,
+      "sha256": "92b6a465986d0f9dcbb57e97aac68823880097da40b897fa754bd0c5d8be6919"
+    },
+    "tables/science_results.csv": {
+      "status": "PASS",
+      "rows": 7,
+      "sha256": "3c31d9b9f5128299d93186b43475e21bdd6d5625e46eefbd702f77a36d4a0d23"
+    },
+    "tables/counterfactual_results.csv": {
+      "status": "PASS",
+      "rows": 6,
+      "sha256": "59768bf6b4efd522b49f80e0a59465ab692cd7a182b479e5f7dac236ae04340f"
+    },
+    "tables/robustness.csv": {
+      "status": "PASS",
+      "rows": 2,
+      "sha256": "9d27f9f29e9291432e57d6768875c9e4706e0203046932005d2384a94dab67b1"
+    },
+    "data/quality_report.csv": {
+      "status": "PASS",
+      "rows": 1,
+      "sha256": "2454d0c530c82e060a7cbae5fc55ba592570300af3f1dc9c59c16893093c230c"
+    },
+    "samples.parquet": {
+      "status": "BLOCKED",
+      "reason": "No verified real source tables; no fake placeholder Parquet written"
+    },
+    "drought_events.parquet": {
+      "status": "BLOCKED",
+      "reason": "No verified real source tables; no fake placeholder Parquet written"
+    },
+    "eco_events.parquet": {
+      "status": "BLOCKED",
+      "reason": "No verified real source tables; no fake placeholder Parquet written"
+    },
+    "split_manifest.parquet": {
+      "status": "BLOCKED",
+      "reason": "No verified real source tables; no fake placeholder Parquet written"
+    },
+    "predictions.parquet": {
+      "status": "BLOCKED",
+      "reason": "No verified real source tables; no fake placeholder Parquet written"
+    },
+    "scenario_manifest.parquet": {
+      "status": "BLOCKED",
+      "reason": "No verified real source tables; no fake placeholder Parquet written"
+    }
+  },
+  "scientific_claims_permitted": false,
+  "environment": {
+    "data_mode": "real",
+    "python": "3.10.12 (main, Jun 22 2026, 18:55:27) [GCC 11.4.0]",
+    "executable": "/mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv/bin/python",
+    "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+    "cpu_count": 144,
+    "disk_free_bytes": 587180855296,
+    "torch_version": "2.8.0+cu128",
+    "cuda_available": true,
+    "gpu_inventory": "name, memory.total [MiB], memory.free [MiB]\nNVIDIA RTX A6000, 49140 MiB, 26890 MiB\nNVIDIA RTX A6000, 49140 MiB, 43610 MiB\nNVIDIA RTX A6000, 49140 MiB, 31149 MiB\nNVIDIA RTX A6000, 49140 MiB, 43513 MiB",
+    "credential_files_present": {
+      "CDS": false,
+      "Earthdata_netrc": false,
+      "GEE": false
+    },
+    "project_env_present": false,
+    "root": "/mnt/sda/ubuntu/lkx/papers/paper_ope1"
+  },
+  "public_partial_data": {
+    "status": "PASS",
+    "dates": 8,
+    "pixel_observations": 648,
+    "unique_service_cells": 81,
+    "accepted_pixel_observations": 206,
+    "complete_research_samples": 0,
+    "scientific_use": "none; version and forest-origin unresolved"
+  },
+  "gates": {
+    "G0": "PASS",
+    "G1": "BLOCKED",
+    "G2": "BLOCKED",
+    "G3": "BLOCKED",
+    "G4": "BLOCKED",
+    "G5": "BLOCKED",
+    "G6": "BLOCKED"
+  }
+}

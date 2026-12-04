@@ -1,0 +1,5 @@
+model,status,elapsed_seconds,params,run_id,data_mode
+A0_Seasonal,SYNTHETIC_SMOKE,0.00968538410961628,,round1_smoke_seed42_27b93caf,synthetic
+A1_XGBoost,SYNTHETIC_SMOKE,23.055863516405225,,round1_smoke_seed42_27b93caf,synthetic
+A2_BiGRU,SYNTHETIC_SMOKE,3.9151575434952974,253324.0,round1_smoke_seed42_27b93caf,synthetic
+A3_Moirai,SYNTHETIC_SMOKE,51.13149118423462,,round1_smoke_seed42_27b93caf,synthetic

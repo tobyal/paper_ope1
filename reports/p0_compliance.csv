@@ -1,0 +1,13 @@
+id,task,priority,synthetic_status,real_status,reason
+E01,data_ecology_QA,P0,SYNTHETIC_SMOKE,BLOCKED,No complete verified real cohort; scenario common support is separately reported
+E02,observed_metrics_pairing,P0,SYNTHETIC_SMOKE,BLOCKED,No complete verified real cohort; scenario common support is separately reported
+E03,baselines_real_checkpoint_on_synthetic,P0,SYNTHETIC_SMOKE,BLOCKED,No complete verified real cohort; scenario common support is separately reported
+E04,EcoRAG_B0_B4,P0,SYNTHETIC_SMOKE,BLOCKED,No complete verified real cohort; scenario common support is separately reported
+E05,B5_B6,P0,SYNTHETIC_SMOKE,BLOCKED,No complete verified real cohort; scenario common support is separately reported
+E06,history_23_46_69,P0,SYNTHETIC_SMOKE,BLOCKED,No complete verified real cohort; scenario common support is separately reported
+E07,CF0_CF1_CF2_CF4,P0,SYNTHETIC_SMOKE,BLOCKED,No complete verified real cohort; scenario common support is separately reported
+E08,observed_interaction_regression,P0,SYNTHETIC_SMOKE,BLOCKED,No complete verified real cohort; scenario common support is separately reported
+E09,recovery_and_drought_definition,P0,SYNTHETIC_SMOKE,BLOCKED,No complete verified real cohort; scenario common support is separately reported
+E10,spatial_and_extreme,P0,SYNTHETIC_SMOKE_extreme; INSUFFICIENT_SUPPORT_S,BLOCKED,No complete verified real cohort; scenario common support is separately reported
+E11,adaptation_extra_products,P1,NOT_RUN,NOT_RUN,
+E12,ARM_DoFlow,P2,NOT_RUN,NOT_RUN,

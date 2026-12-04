@@ -1,0 +1,16 @@
+{
+  "data_mode": "synthetic",
+  "parent_run_id": "round1_smoke_seed42_27b93caf",
+  "script_sha256": "d306fba547eb56664656c168cc7234d0fd6386fc7f228f4c38eb38e5e3b5bd0b",
+  "static_audit_run_id": "static_information_audit_df8c4dc2fc",
+  "source_inputs": {
+    "artifacts/synthetic/round1_smoke_seed42_27b93caf/windows.pkl": "e721a161c2ecd06c79b75759f25e24e4e8e0dfa04d64b863cef2465c1785122a",
+    "artifacts/synthetic/round1_smoke_seed42_27b93caf/supports.pkl": "6763d5e30fcc9b0727bc86a43030635c8cbc06dfc199ff5d2d53e6467996d913",
+    "artifacts/synthetic/round1_smoke_seed42_27b93caf/manifest.json": "a4c74408adf70f7cf398c421e814ff84e18cb0c2a028acf2a02ec3cc1739b7e5"
+  },
+  "derived_outputs": {
+    "reports/support_coverage_by_stratum.csv": "aa1a67cee929d6cd6ab4d9c28f5cc3bc7179ab1558d45eee1dfe9a24306347ec",
+    "reports/model_resource_usage.csv": "4567ebbd9166e8d0e3e532f6686f467eb05b74704933c257e36a7f5738801c44",
+    "round1_report.md": "1548004f47693cae8d7f613341c2e0b1c5cb0bf20ee702b577b83fa2722b708a"
+  }
+}

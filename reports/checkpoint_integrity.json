@@ -1,0 +1,102 @@
+{
+  "status": "PASS",
+  "note": "Moirai result JSON is a changing call-evidence file; immutable per-stage evidence copies and official weight hash are separate. No model weights changed between scenarios.",
+  "files": {
+    "checkpoints/moirai/moirai_result.json": {
+      "fit_stage_sha256": "fbbc267a01f48a7f0f1b2d9b706d3397c0eacbade881540d4a1c2888a0b31b70",
+      "current_sha256": "f13b3577f68a478dcc217cdbe39f3da95aa98f05996e2c98f72c33f8447a3f0d",
+      "match": false,
+      "kind": "volatile_inference_metadata"
+    },
+    "checkpoints/A1_XGBoost/xgb_h09.json": {
+      "fit_stage_sha256": "5c9bd11b8f8fbb25aa559132ebf02426fa8268c1f8c6306a46a4a5b8a3f06a12",
+      "current_sha256": "5c9bd11b8f8fbb25aa559132ebf02426fa8268c1f8c6306a46a4a5b8a3f06a12",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A1_XGBoost/xgb_h00.json": {
+      "fit_stage_sha256": "c209a6e0a017b4b9b2dfbd57049d4aa3b8fa59b51aebcbd747ae94bc02f2433f",
+      "current_sha256": "c209a6e0a017b4b9b2dfbd57049d4aa3b8fa59b51aebcbd747ae94bc02f2433f",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A1_XGBoost/xgb_h06.json": {
+      "fit_stage_sha256": "d2785b802bc2f1545bc3d5cc941a48aaaf49ff5c30f6beb20765a318da4cf436",
+      "current_sha256": "d2785b802bc2f1545bc3d5cc941a48aaaf49ff5c30f6beb20765a318da4cf436",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A1_XGBoost/xgb_h01.json": {
+      "fit_stage_sha256": "335951b8c2cfde24ee6e00cf59ce716d73a0c7cb214e4366104fe405c4fc4e8c",
+      "current_sha256": "335951b8c2cfde24ee6e00cf59ce716d73a0c7cb214e4366104fe405c4fc4e8c",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A1_XGBoost/xgb_h07.json": {
+      "fit_stage_sha256": "72084ba5b255995e57ec235945e822c44700dc8d2a2afcd2b0a75d128446d29c",
+      "current_sha256": "72084ba5b255995e57ec235945e822c44700dc8d2a2afcd2b0a75d128446d29c",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A1_XGBoost/xgb_h02.json": {
+      "fit_stage_sha256": "2d295ec42de1439cc85351056c4ec718bc9056c2634fd35c13ca2243dc82147f",
+      "current_sha256": "2d295ec42de1439cc85351056c4ec718bc9056c2634fd35c13ca2243dc82147f",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A1_XGBoost/xgb_h05.json": {
+      "fit_stage_sha256": "ea1652ab32f6090400ebb8b9d605b55437770e4b3f4d1851231b5019cb6d4045",
+      "current_sha256": "ea1652ab32f6090400ebb8b9d605b55437770e4b3f4d1851231b5019cb6d4045",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A1_XGBoost/xgb_h03.json": {
+      "fit_stage_sha256": "04f80771d6e6abbc40243291a19ac2c798f7be98021d59e23d03e46f0dee340e",
+      "current_sha256": "04f80771d6e6abbc40243291a19ac2c798f7be98021d59e23d03e46f0dee340e",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A1_XGBoost/xgb_h08.json": {
+      "fit_stage_sha256": "e7436540ab46ca3c9cfb84d9d2d27535f33ff5d2cc8933e780f17b2e4ee6d53c",
+      "current_sha256": "e7436540ab46ca3c9cfb84d9d2d27535f33ff5d2cc8933e780f17b2e4ee6d53c",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A1_XGBoost/xgb_h04.json": {
+      "fit_stage_sha256": "f5a9819afe2819cbdf40e1690d89581d709447af35e5cc64d1a44fe2c718bf88",
+      "current_sha256": "f5a9819afe2819cbdf40e1690d89581d709447af35e5cc64d1a44fe2c718bf88",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A1_XGBoost/xgb_h10.json": {
+      "fit_stage_sha256": "688bb8393dc1a7c0c807d428cf19c2b89ec4e36c0ee53f2e566a50b66f4beaa5",
+      "current_sha256": "688bb8393dc1a7c0c807d428cf19c2b89ec4e36c0ee53f2e566a50b66f4beaa5",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A1_XGBoost/xgb_h11.json": {
+      "fit_stage_sha256": "1bcdcf3b66f25f1af40c222d602bfa8b6c9830e76a8bb48a36475b7e320f412b",
+      "current_sha256": "1bcdcf3b66f25f1af40c222d602bfa8b6c9830e76a8bb48a36475b7e320f412b",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A2_BiGRU/bigru_scalers.pkl": {
+      "fit_stage_sha256": "d9a963a33734af56ff482d3772a4aa32d48a56bfe7da12324fd46976e8a17098",
+      "current_sha256": "d9a963a33734af56ff482d3772a4aa32d48a56bfe7da12324fd46976e8a17098",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A2_BiGRU/bigru.pt": {
+      "fit_stage_sha256": "6da8a1c58abb370839d50cfda953e2c4f1075695f112e3fb76fd1228c3f06bb6",
+      "current_sha256": "6da8a1c58abb370839d50cfda953e2c4f1075695f112e3fb76fd1228c3f06bb6",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    },
+    "checkpoints/A2_BiGRU/bigru_training.json": {
+      "fit_stage_sha256": "5fe20f4935c39b74f5abca557ded313916a5177951567b429bc75b19c6aa19ab",
+      "current_sha256": "5fe20f4935c39b74f5abca557ded313916a5177951567b429bc75b19c6aa19ab",
+      "match": true,
+      "kind": "saved_weights_or_scaler"
+    }
+  }
+}

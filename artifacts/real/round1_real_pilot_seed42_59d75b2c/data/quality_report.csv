@@ -1,0 +1,2 @@
+source,count,status,reason,run_id,data_mode
+complete_main_study_samples,0,BLOCKED,"Missing verified real inputs: /mnt/sda/ubuntu/lkx/papers/paper_ope1/data/processed/real/samples.parquet, /mnt/sda/ubuntu/lkx/papers/paper_ope1/data/processed/real/hydro_daily.parquet, /mnt/sda/ubuntu/lkx/papers/paper_ope1/data/processed/real/eco_series.parquet",round1_real_pilot_seed42_59d75b2c,real

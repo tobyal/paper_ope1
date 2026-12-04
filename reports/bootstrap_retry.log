@@ -1,0 +1,85 @@
+Collecting pip==25.0.1
+  Downloading pip-25.0.1-py3-none-any.whl (1.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.8/1.8 MB 7.8 MB/s eta 0:00:00
+Collecting setuptools==75.8.0
+  Downloading setuptools-75.8.0-py3-none-any.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 8.4 MB/s eta 0:00:00
+Requirement already satisfied: wheel in /usr/lib/python3/dist-packages (0.37.1)
+Installing collected packages: setuptools, pip
+  Attempting uninstall: setuptools
+    Found existing installation: setuptools 59.6.0
+    Uninstalling setuptools-59.6.0:
+      Successfully uninstalled setuptools-59.6.0
+  Attempting uninstall: pip
+    Found existing installation: pip 22.0.2
+    Uninstalling pip-22.0.2:
+      Successfully uninstalled pip-22.0.2
+Successfully installed pip-25.0.1 setuptools-75.8.0
+Requirement already satisfied: numpy==1.26.4 in /usr/local/lib/python3.10/dist-packages (from -r requirements-core.txt (line 1)) (1.26.4)
+Requirement already satisfied: pandas==2.2.3 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 2)) (2.2.3)
+Requirement already satisfied: pyarrow==19.0.1 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 3)) (19.0.1)
+Requirement already satisfied: scipy==1.11.4 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 4)) (1.11.4)
+Requirement already satisfied: scikit-learn==1.5.2 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 5)) (1.5.2)
+Requirement already satisfied: xgboost==2.1.4 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 6)) (2.1.4)
+Requirement already satisfied: PyYAML==6.0.3 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 7)) (6.0.3)
+Requirement already satisfied: pytest==8.3.5 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 8)) (8.3.5)
+Requirement already satisfied: requests==2.32.3 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 9)) (2.32.3)
+Requirement already satisfied: statsmodels==0.14.4 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 10)) (0.14.4)
+Requirement already satisfied: pyproj==3.7.1 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 11)) (3.7.1)
+Requirement already satisfied: shapely==2.0.7 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 12)) (2.0.7)
+Requirement already satisfied: rasterio==1.4.3 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 13)) (1.4.3)
+Requirement already satisfied: xarray==2024.11.0 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 14)) (2024.11.0)
+Requirement already satisfied: netCDF4==1.7.2 in ./.venv/lib/python3.10/site-packages (from -r requirements-core.txt (line 15)) (1.7.2)
+Requirement already satisfied: python-dateutil>=2.8.2 in /usr/local/lib/python3.10/dist-packages (from pandas==2.2.3->-r requirements-core.txt (line 2)) (2.9.0.post0)
+Requirement already satisfied: pytz>=2020.1 in /usr/lib/python3/dist-packages (from pandas==2.2.3->-r requirements-core.txt (line 2)) (2022.1)
+Requirement already satisfied: tzdata>=2022.7 in /usr/local/lib/python3.10/dist-packages (from pandas==2.2.3->-r requirements-core.txt (line 2)) (2025.2)
+Requirement already satisfied: joblib>=1.2.0 in /usr/local/lib/python3.10/dist-packages (from scikit-learn==1.5.2->-r requirements-core.txt (line 5)) (1.5.2)
+Requirement already satisfied: threadpoolctl>=3.1.0 in /usr/local/lib/python3.10/dist-packages (from scikit-learn==1.5.2->-r requirements-core.txt (line 5)) (3.6.0)
+Requirement already satisfied: nvidia-nccl-cu12 in /usr/local/lib/python3.10/dist-packages (from xgboost==2.1.4->-r requirements-core.txt (line 6)) (2.27.3)
+Requirement already satisfied: exceptiongroup>=1.0.0rc8 in /usr/local/lib/python3.10/dist-packages (from pytest==8.3.5->-r requirements-core.txt (line 8)) (1.3.0)
+Requirement already satisfied: iniconfig in ./.venv/lib/python3.10/site-packages (from pytest==8.3.5->-r requirements-core.txt (line 8)) (2.3.1)
+Requirement already satisfied: packaging in ./.venv/lib/python3.10/site-packages (from pytest==8.3.5->-r requirements-core.txt (line 8)) (26.4)
+Requirement already satisfied: pluggy<2,>=1.5 in ./.venv/lib/python3.10/site-packages (from pytest==8.3.5->-r requirements-core.txt (line 8)) (1.7.0)
+Requirement already satisfied: tomli>=1 in ./.venv/lib/python3.10/site-packages (from pytest==8.3.5->-r requirements-core.txt (line 8)) (2.5.0)
+Requirement already satisfied: charset-normalizer<4,>=2 in /usr/local/lib/python3.10/dist-packages (from requests==2.32.3->-r requirements-core.txt (line 9)) (3.4.3)
+Requirement already satisfied: idna<4,>=2.5 in /usr/lib/python3/dist-packages (from requests==2.32.3->-r requirements-core.txt (line 9)) (3.3)
+Requirement already satisfied: urllib3<3,>=1.21.1 in /usr/lib/python3/dist-packages (from requests==2.32.3->-r requirements-core.txt (line 9)) (1.26.5)
+Requirement already satisfied: certifi>=2017.4.17 in /usr/lib/python3/dist-packages (from requests==2.32.3->-r requirements-core.txt (line 9)) (2020.6.20)
+Requirement already satisfied: patsy>=0.5.6 in ./.venv/lib/python3.10/site-packages (from statsmodels==0.14.4->-r requirements-core.txt (line 10)) (1.0.3)
+Requirement already satisfied: affine in ./.venv/lib/python3.10/site-packages (from rasterio==1.4.3->-r requirements-core.txt (line 13)) (3.0.1)
+Requirement already satisfied: attrs in ./.venv/lib/python3.10/site-packages (from rasterio==1.4.3->-r requirements-core.txt (line 13)) (26.1.0)
+Requirement already satisfied: click>=4.0 in /usr/local/lib/python3.10/dist-packages (from rasterio==1.4.3->-r requirements-core.txt (line 13)) (8.3.3)
+Requirement already satisfied: cligj>=0.5 in ./.venv/lib/python3.10/site-packages (from rasterio==1.4.3->-r requirements-core.txt (line 13)) (0.7.2)
+Requirement already satisfied: click-plugins in ./.venv/lib/python3.10/site-packages (from rasterio==1.4.3->-r requirements-core.txt (line 13)) (1.1.1.2)
+Requirement already satisfied: pyparsing in /usr/lib/python3/dist-packages (from rasterio==1.4.3->-r requirements-core.txt (line 13)) (2.4.7)
+Requirement already satisfied: cftime in ./.venv/lib/python3.10/site-packages (from netCDF4==1.7.2->-r requirements-core.txt (line 15)) (1.6.5)
+Requirement already satisfied: typing-extensions>=4.6.0 in /usr/local/lib/python3.10/dist-packages (from exceptiongroup>=1.0.0rc8->pytest==8.3.5->-r requirements-core.txt (line 8)) (4.15.0)
+Requirement already satisfied: six>=1.5 in /usr/lib/python3/dist-packages (from python-dateutil>=2.8.2->pandas==2.2.3->-r requirements-core.txt (line 2)) (1.16.0)
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: /mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv/bin/python -m pip install --upgrade pip
+Obtaining file:///mnt/sda/ubuntu/lkx/papers/paper_ope1
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: ecofm-rag-cf
+  Building editable for ecofm-rag-cf (pyproject.toml): started
+  Building editable for ecofm-rag-cf (pyproject.toml): finished with status 'done'
+  Created wheel for ecofm-rag-cf: filename=ecofm_rag_cf-0.1.0-0.editable-py3-none-any.whl size=1562 sha256=b16d7b4512799f70e714afae4422c85c78640baabdccf50d9f48c4f16724674c
+  Stored in directory: /tmp/pip-ephem-wheel-cache-aoe7x_5a/wheels/81/53/fe/64aa3f10af514963d388b2d1bc01a1bb840824ac47e67d3674
+Successfully built ecofm-rag-cf
+Installing collected packages: ecofm-rag-cf
+Successfully installed ecofm-rag-cf-0.1.0
+
+[notice] A new release of pip is available: 25.0.1 -> 26.3
+[notice] To update, run: /mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv/bin/python -m pip install --upgrade pip
+Looking in indexes: https://download.pytorch.org/whl/cpu
+WARNING: Retrying (Retry(total=4, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)'))': /whl/cpu/torch/
+WARNING: Retrying (Retry(total=3, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)'))': /whl/cpu/torch/
+WARNING: Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)'))': /whl/cpu/torch/
+WARNING: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)'))': /whl/cpu/torch/
+WARNING: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)'))': /whl/cpu/torch/
+Could not fetch URL https://download.pytorch.org/whl/cpu/torch/: There was a problem confirming the ssl certificate: HTTPSConnectionPool(host='download.pytorch.org', port=443): Max retries exceeded with url: /whl/cpu/torch/ (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)'))) - skipping
+ERROR: Could not find a version that satisfies the requirement torch==2.4.1+cpu (from versions: none)
+ERROR: No matching distribution found for torch==2.4.1+cpu

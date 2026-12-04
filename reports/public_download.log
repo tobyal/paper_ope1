@@ -1,0 +1,27 @@
+PASS doflow_paper.pdf 1780865
+PASS tsrag_paper.pdf 1435790
+FAILED e1.html HTTPError: 403 Client Error: Forbidden for url: https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+FAILED e3.html HTTPError: 403 Client Error: Forbidden for url: https://www.sciopen.com/article/10.1016/j.fecs.2026.100481
+PASS moirai_paper.pdf 1387318
+FAILED e4.html HTTPError: 403 Client Error: Forbidden for url: https://www.sciopen.com/article/10.1016/j.fecs.2026.100520
+PASS cvp_metadata.json 5351
+PASS cvp_files.json 84
+PASS zenodo_alternative.json 11072
+PASS era5_land.html 159261
+PASS mod13q1.html 118261
+FAILED uni2ts_commit.json HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/SalesforceAIResearch/uni2ts/commits/main
+FAILED tsrag_commit.json HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/UConn-DSIS/TS-RAG/commits/main
+PASS srtm.html 101860
+FAILED doflow_commit.json HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/StatFusion/DoFlow_Causal_Time_Series/commits/main
+PASS uni2ts_license.txt 11411
+PASS tsrag_readme.md 5108
+PASS doflow_readme.md 3383
+PASS ornl_products.json 7732
+PASS ornl_bands.json 2366
+PASS moirai_metadata.json 1287
+PASS ornl_dates.json 36297
+PASS moirai_config.json 682
+PASS moirai_README.md 1185
+PASS moirai_model.safetensors 55320200
+PASS modis_public_micro_subset.json 57568
+ACQUISITION_FINISHED

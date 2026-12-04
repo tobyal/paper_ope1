@@ -1,0 +1,466 @@
+{
+  "status": "PASS",
+  "data_mode": "synthetic",
+  "parameters": 13827528,
+  "trainable_parameters": 0,
+  "checkpoint_sha256": "cc46831272ea07e99d78fe05c09e730c7c76a1b272cddbdaf5173dae371cb238",
+  "revision": "0c24ab99db2c1a70ea2a0fc03bf113329772ac64",
+  "device": "cuda",
+  "torch": "2.8.0+cu128",
+  "uni2ts_source": "/mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv_moirai/lib/python3.10/site-packages/uni2ts/model/moirai/forecast.py",
+  "forward_source_sha256": "ed03dca4076b2329b2785d17dbe7ca8ab86d3cac28c2ab6f918c7da1ee642e20",
+  "patch_sizes": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "actual_input_shapes": [
+    {
+      "past_target": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_target": [
+        8,
+        46,
+        1
+      ],
+      "past_is_pad": [
+        8,
+        46
+      ],
+      "feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "observed_feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "past_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ]
+    },
+    {
+      "past_target": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_target": [
+        8,
+        46,
+        1
+      ],
+      "past_is_pad": [
+        8,
+        46
+      ],
+      "feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "observed_feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "past_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ]
+    },
+    {
+      "past_target": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_target": [
+        8,
+        46,
+        1
+      ],
+      "past_is_pad": [
+        8,
+        46
+      ],
+      "feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "observed_feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "past_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ]
+    },
+    {
+      "past_target": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_target": [
+        8,
+        46,
+        1
+      ],
+      "past_is_pad": [
+        8,
+        46
+      ],
+      "feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "observed_feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "past_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ]
+    },
+    {
+      "past_target": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_target": [
+        8,
+        46,
+        1
+      ],
+      "past_is_pad": [
+        8,
+        46
+      ],
+      "feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "observed_feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "past_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ]
+    },
+    {
+      "past_target": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_target": [
+        8,
+        46,
+        1
+      ],
+      "past_is_pad": [
+        8,
+        46
+      ],
+      "feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "observed_feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "past_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ]
+    },
+    {
+      "past_target": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_target": [
+        8,
+        46,
+        1
+      ],
+      "past_is_pad": [
+        8,
+        46
+      ],
+      "feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "observed_feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "past_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ]
+    },
+    {
+      "past_target": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_target": [
+        8,
+        46,
+        1
+      ],
+      "past_is_pad": [
+        8,
+        46
+      ],
+      "feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "observed_feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "past_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ]
+    },
+    {
+      "past_target": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_target": [
+        8,
+        46,
+        1
+      ],
+      "past_is_pad": [
+        8,
+        46
+      ],
+      "feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "observed_feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "past_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ]
+    },
+    {
+      "past_target": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_target": [
+        8,
+        46,
+        1
+      ],
+      "past_is_pad": [
+        8,
+        46
+      ],
+      "feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "observed_feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "past_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ]
+    },
+    {
+      "past_target": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_target": [
+        8,
+        46,
+        1
+      ],
+      "past_is_pad": [
+        8,
+        46
+      ],
+      "feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "observed_feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "past_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ]
+    },
+    {
+      "past_target": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_target": [
+        8,
+        46,
+        1
+      ],
+      "past_is_pad": [
+        8,
+        46
+      ],
+      "feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "observed_feat_dynamic_real": [
+        8,
+        58,
+        14
+      ],
+      "past_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ],
+      "past_observed_feat_dynamic_real": [
+        8,
+        46,
+        1
+      ]
+    }
+  ],
+  "output_shape": [
+    96,
+    30,
+    12
+  ],
+  "future_covariate_response_mean_abs": 0.0012362053385004401,
+  "future_covariate_response_is_ecological_effect": false,
+  "elapsed_seconds": 3.534262750297785,
+  "peak_cuda_bytes": 197043200,
+  "out_of_range_fraction": 0.0,
+  "scaling": "Official internal scaling; raw physical covariates and broadcast static features; missing observed mask",
+  "sample_dependence": "Native predictive sample output; marginal samples do not establish ecological temporal joint dependence",
+  "compatibility_note": "Uni2TS declares torch<2.5; installed torch2.8 tested here after CPU index TLS failure."
+}

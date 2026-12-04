@@ -1,0 +1,256 @@
+[
+  {
+    "name": "doflow_paper.pdf",
+    "url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/f2affea1fddbdf2e7b5542dac3614640-Paper-Conference.pdf",
+    "acquired_utc": "2026-12-04T17:10:14.718260+00:00",
+    "local_path": "docs/sources/doflow_paper.pdf",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "ba5d3c42cf256e1c26fac60ede6aaff0aed8267e1e852cad64f32c6676783a9e",
+    "bytes": 1780865
+  },
+  {
+    "name": "tsrag_paper.pdf",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/eed25c037bc08afcbefab6f7a6b700e0-Paper-Conference.pdf",
+    "acquired_utc": "2026-12-04T17:10:14.709975+00:00",
+    "local_path": "docs/sources/tsrag_paper.pdf",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "4abb0f1cc75941bd1ebd9f328049c5c4e3a692b89aa2419477193e188eaef66d",
+    "bytes": 1435790
+  },
+  {
+    "name": "e1.html",
+    "url": "https://www.sciopen.com/article/10.1016/j.fecs.2026.100462",
+    "acquired_utc": "2026-12-04T17:10:16.163133+00:00",
+    "local_path": "docs/sources/e1.html",
+    "http_status": 403,
+    "status": "FAILED",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sciopen.com/article/10.1016/j.fecs.2026.100462"
+  },
+  {
+    "name": "e3.html",
+    "url": "https://www.sciopen.com/article/10.1016/j.fecs.2026.100481",
+    "acquired_utc": "2026-12-04T17:10:16.255406+00:00",
+    "local_path": "docs/sources/e3.html",
+    "http_status": 403,
+    "status": "FAILED",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sciopen.com/article/10.1016/j.fecs.2026.100481"
+  },
+  {
+    "name": "moirai_paper.pdf",
+    "url": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/woo24a/woo24a.pdf",
+    "acquired_utc": "2026-12-04T17:10:14.702999+00:00",
+    "local_path": "docs/sources/moirai_paper.pdf",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "5fcb14bdeb323fdeaf268181c2d9b49b00447ff7b5f11db9cb6cd2c761a3c1f2",
+    "bytes": 1387318
+  },
+  {
+    "name": "e4.html",
+    "url": "https://www.sciopen.com/article/10.1016/j.fecs.2026.100520",
+    "acquired_utc": "2026-12-04T17:10:16.450461+00:00",
+    "local_path": "docs/sources/e4.html",
+    "http_status": 403,
+    "status": "FAILED",
+    "error": "HTTPError: 403 Client Error: Forbidden for url: https://www.sciopen.com/article/10.1016/j.fecs.2026.100520"
+  },
+  {
+    "name": "cvp_metadata.json",
+    "url": "https://nesdc.org.cn/api/sdoMetadata/672d67777e28174998e6324a",
+    "acquired_utc": "2026-12-04T17:10:16.473189+00:00",
+    "local_path": "docs/sources/cvp_metadata.json",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "d33210dc2808971582da6e42e87ba07e01f3b0bf2c15a9d292da35520406f4ef",
+    "bytes": 5351
+  },
+  {
+    "name": "cvp_files.json",
+    "url": "https://nesdc.org.cn/api/getFileListByResourceId?resourceId=672d67777e28174998e6324a&pageNum=10&curPage=1",
+    "acquired_utc": "2026-12-04T17:10:16.552422+00:00",
+    "local_path": "docs/sources/cvp_files.json",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "a65174d095a08622b68c051c013b021ddfe19bfed03ed0cf634835651b5ccbf1",
+    "bytes": 84
+  },
+  {
+    "name": "zenodo_alternative.json",
+    "url": "https://zenodo.org/api/records/15559086",
+    "acquired_utc": "2026-12-04T17:10:16.683495+00:00",
+    "local_path": "docs/sources/zenodo_alternative.json",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "218fe35abbf153518ace53eb0c81cf154d1f354e73c856a24c02de9d1c31f2d1",
+    "bytes": 11072
+  },
+  {
+    "name": "era5_land.html",
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_DAILY_AGGR",
+    "acquired_utc": "2026-12-04T17:10:16.919260+00:00",
+    "local_path": "docs/sources/era5_land.html",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "31f511028af8c4d46b152db15b381f25bd5d2f0f03c44c6400e98bb87d81b349",
+    "bytes": 159261
+  },
+  {
+    "name": "mod13q1.html",
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD13Q1",
+    "acquired_utc": "2026-12-04T17:10:16.807904+00:00",
+    "local_path": "docs/sources/mod13q1.html",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "d63a2e1b160752efbb33e071236427dd7197b70adeb8d89dec88c9072346e096",
+    "bytes": 118261
+  },
+  {
+    "name": "uni2ts_commit.json",
+    "url": "https://api.github.com/repos/SalesforceAIResearch/uni2ts/commits/main",
+    "acquired_utc": "2026-12-04T17:10:18.115600+00:00",
+    "local_path": "docs/sources/uni2ts_commit.json",
+    "http_status": 403,
+    "status": "FAILED",
+    "error": "HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/SalesforceAIResearch/uni2ts/commits/main"
+  },
+  {
+    "name": "tsrag_commit.json",
+    "url": "https://api.github.com/repos/UConn-DSIS/TS-RAG/commits/main",
+    "acquired_utc": "2026-12-04T17:10:18.284454+00:00",
+    "local_path": "docs/sources/tsrag_commit.json",
+    "http_status": 403,
+    "status": "FAILED",
+    "error": "HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/UConn-DSIS/TS-RAG/commits/main"
+  },
+  {
+    "name": "srtm.html",
+    "url": "https://developers.google.com/earth-engine/datasets/catalog/USGS_SRTMGL1_003",
+    "acquired_utc": "2026-12-04T17:10:17.878065+00:00",
+    "local_path": "docs/sources/srtm.html",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "941d32edf8272a805c4d0a80bf30869fbfd6c9b96575f812be43e3f43e99fb76",
+    "bytes": 101860
+  },
+  {
+    "name": "doflow_commit.json",
+    "url": "https://api.github.com/repos/StatFusion/DoFlow_Causal_Time_Series/commits/main",
+    "acquired_utc": "2026-12-04T17:10:18.739670+00:00",
+    "local_path": "docs/sources/doflow_commit.json",
+    "http_status": 403,
+    "status": "FAILED",
+    "error": "HTTPError: 403 Client Error: rate limit exceeded for url: https://api.github.com/repos/StatFusion/DoFlow_Causal_Time_Series/commits/main"
+  },
+  {
+    "name": "uni2ts_license.txt",
+    "url": "https://raw.githubusercontent.com/SalesforceAIResearch/uni2ts/main/LICENSE.txt",
+    "acquired_utc": "2026-12-04T17:10:18.959936+00:00",
+    "local_path": "docs/sources/uni2ts_license.txt",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "f5f58eb4b77c4b1709334b97f1f04772df7e97c7863be1c0d4c639ee1a871cae",
+    "bytes": 11411
+  },
+  {
+    "name": "tsrag_readme.md",
+    "url": "https://raw.githubusercontent.com/UConn-DSIS/TS-RAG/main/README.md",
+    "acquired_utc": "2026-12-04T17:10:19.037294+00:00",
+    "local_path": "docs/sources/tsrag_readme.md",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "109de290f2ac96481bebb78e3aaec4b7fecbb99162087169c98d3461e4bbd38d",
+    "bytes": 5108
+  },
+  {
+    "name": "doflow_readme.md",
+    "url": "https://raw.githubusercontent.com/StatFusion/DoFlow_Causal_Time_Series/main/README.md",
+    "acquired_utc": "2026-12-04T17:10:19.393262+00:00",
+    "local_path": "docs/sources/doflow_readme.md",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "e433c6158e8efc03122c36a9655e778bf835f7fa185b3446413459111594e7ef",
+    "bytes": 3383
+  },
+  {
+    "name": "ornl_products.json",
+    "url": "https://modis.ornl.gov/rst/api/v1/products",
+    "acquired_utc": "2026-12-04T17:10:19.694896+00:00",
+    "local_path": "docs/sources/ornl_products.json",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "0df4ae68a69e83956143e84f1ec94d777a72fafc4ce86af0832747e012aa7724",
+    "bytes": 7732
+  },
+  {
+    "name": "ornl_bands.json",
+    "url": "https://modis.ornl.gov/rst/api/v1/MOD13Q1/bands",
+    "acquired_utc": "2026-12-04T17:10:19.873190+00:00",
+    "local_path": "docs/sources/ornl_bands.json",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "d41dc06bed934ea5f032e0eb88b047c1c3c65df1c46db58aa6420be791475303",
+    "bytes": 2366
+  },
+  {
+    "name": "moirai_metadata.json",
+    "url": "https://huggingface.co/api/models/Salesforce/moirai-1.1-R-small",
+    "acquired_utc": "2026-12-04T17:10:29.059278+00:00",
+    "local_path": "docs/sources/moirai_metadata.json",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "3cc77c3173ba8d5e0ed3b6bf8310db64275c16bff437233a780b0ef61a396e2d",
+    "bytes": 1287
+  },
+  {
+    "name": "ornl_dates.json",
+    "url": "https://modis.ornl.gov/rst/api/v1/MOD13Q1/dates?latitude=26.75&longitude=115.0667",
+    "acquired_utc": "2026-12-04T17:10:20.212624+00:00",
+    "local_path": "docs/sources/ornl_dates.json",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "cf0a4eeb0c56dd00d2f02c2b2920eaf26773765cc3358e0f07762d22730e41a7",
+    "bytes": 36297
+  },
+  {
+    "name": "moirai_config.json",
+    "url": "https://huggingface.co/Salesforce/moirai-1.1-R-small/resolve/0c24ab99db2c1a70ea2a0fc03bf113329772ac64/config.json",
+    "acquired_utc": "2026-12-04T17:10:29.942208+00:00",
+    "local_path": "weights/moirai-1.1-R-small/config.json",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "37b9eca5a0c3e58c2cdac3ecdbf897acbd009a20d6ba0f8a2ae0e8d92002fd47",
+    "bytes": 682
+  },
+  {
+    "name": "moirai_README.md",
+    "url": "https://huggingface.co/Salesforce/moirai-1.1-R-small/resolve/0c24ab99db2c1a70ea2a0fc03bf113329772ac64/README.md",
+    "acquired_utc": "2026-12-04T17:10:30.833864+00:00",
+    "local_path": "weights/moirai-1.1-R-small/README.md",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "6af4bdf28250daca3766ec8a69af6218593391f8f7b32410f2841039d230f2a9",
+    "bytes": 1185
+  },
+  {
+    "name": "moirai_model.safetensors",
+    "url": "https://huggingface.co/Salesforce/moirai-1.1-R-small/resolve/0c24ab99db2c1a70ea2a0fc03bf113329772ac64/model.safetensors",
+    "acquired_utc": "2026-12-04T17:10:31.804549+00:00",
+    "local_path": "weights/moirai-1.1-R-small/model.safetensors",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "cc46831272ea07e99d78fe05c09e730c7c76a1b272cddbdaf5173dae371cb238",
+    "bytes": 55320200
+  },
+  {
+    "name": "modis_public_micro_subset.json",
+    "url": "https://modis.ornl.gov/rst/api/v1/MOD13Q1/subset?latitude=26.75&longitude=115.0667&startDate=A2005161&endDate=A2005273&kmAboveBelow=1&kmLeftRight=1",
+    "acquired_utc": "2026-12-04T17:10:55.598741+00:00",
+    "local_path": "data/raw/MOD13Q1_partial/subset_2005.json",
+    "http_status": 200,
+    "status": "PASS",
+    "sha256": "3f0de7cfc54e2d9e6f7d6e6e04e5667c638d188e12ce327b94a5544d5d11b597",
+    "bytes": 57568
+  }
+]

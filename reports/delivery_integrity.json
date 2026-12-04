@@ -1,0 +1,12 @@
+{
+  "synthetic": {
+    "code_mismatches": [],
+    "artifact_mismatches": [],
+    "status": "PASS"
+  },
+  "real": {
+    "code_mismatches": [],
+    "artifact_mismatches": [],
+    "status": "PASS"
+  }
+}

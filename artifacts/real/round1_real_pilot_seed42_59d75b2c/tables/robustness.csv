@@ -1,0 +1,3 @@
+experiment,status,reason,n_real_samples,run_id,data_mode
+recovery_85_90_95,BLOCKED,No complete verified real PF/NF + climate + EVI sample,0,round1_real_pilot_seed42_59d75b2c,real
+drought_slope_definition,BLOCKED,No complete verified real PF/NF + climate + EVI sample,0,round1_real_pilot_seed42_59d75b2c,real

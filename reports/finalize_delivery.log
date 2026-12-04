@@ -1,0 +1,58 @@
+{
+  "tests": {
+    "tests": 63,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 63
+  },
+  "gates": [
+    {
+      "Gate": "G0",
+      "synthetic_engineering": "PASS",
+      "real_research": "PASS"
+    },
+    {
+      "Gate": "G1",
+      "synthetic_engineering": "SYNTHETIC_SMOKE",
+      "real_research": "BLOCKED"
+    },
+    {
+      "Gate": "G2",
+      "synthetic_engineering": "SYNTHETIC_SMOKE",
+      "real_research": "BLOCKED"
+    },
+    {
+      "Gate": "G3",
+      "synthetic_engineering": "SYNTHETIC_SMOKE",
+      "real_research": "BLOCKED"
+    },
+    {
+      "Gate": "G4",
+      "synthetic_engineering": "SYNTHETIC_SMOKE",
+      "real_research": "BLOCKED"
+    },
+    {
+      "Gate": "G5",
+      "synthetic_engineering": "SYNTHETIC_SMOKE",
+      "real_research": "BLOCKED"
+    },
+    {
+      "Gate": "G6",
+      "synthetic_engineering": "NA",
+      "real_research": "BLOCKED"
+    }
+  ],
+  "integrity": {
+    "synthetic": {
+      "code_mismatches": [],
+      "artifact_mismatches": [],
+      "status": "PASS"
+    },
+    "real": {
+      "code_mismatches": [],
+      "artifact_mismatches": [],
+      "status": "PASS"
+    }
+  }
+}

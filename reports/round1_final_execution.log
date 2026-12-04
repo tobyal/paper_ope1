@@ -1,0 +1,62 @@
+2026-12-05 01:43:07,096 INFO START preflight data_mode=synthetic
+2026-12-05 01:43:08,423 INFO END preflight PASS 1.33s
+2026-12-05 01:43:08,423 INFO START acquire data_mode=synthetic
+2026-12-05 01:43:08,432 INFO END acquire PASS 0.01s
+2026-12-05 01:43:08,433 INFO START prepare data_mode=synthetic
+2026-12-05 01:43:09,486 INFO END prepare SYNTHETIC_SMOKE 1.05s
+2026-12-05 01:43:09,487 INFO START events data_mode=synthetic
+2026-12-05 01:43:37,453 INFO END events SYNTHETIC_SMOKE 27.96s
+2026-12-05 01:43:37,453 INFO START split data_mode=synthetic
+2026-12-05 01:44:45,773 INFO END split SYNTHETIC_SMOKE 68.32s
+2026-12-05 01:44:45,773 INFO START fit data_mode=synthetic
+2026-12-05 01:46:04,208 INFO END fit SYNTHETIC_SMOKE 78.43s
+2026-12-05 01:46:04,209 INFO START retrieve data_mode=synthetic
+2026-12-05 01:46:13,498 INFO END retrieve SYNTHETIC_SMOKE 9.28s
+2026-12-05 01:46:13,498 INFO START scenario data_mode=synthetic
+/usr/local/lib/python3.10/dist-packages/torch/nn/modules/rnn.py:1391: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at /pytorch/aten/src/ATen/native/cudnn/RNN.cpp:1479.)
+  result = _VF.gru(
+/usr/local/lib/python3.10/dist-packages/torch/nn/modules/rnn.py:1391: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at /pytorch/aten/src/ATen/native/cudnn/RNN.cpp:1479.)
+  result = _VF.gru(
+2026-12-05 01:46:56,665 INFO END scenario SYNTHETIC_SMOKE 43.16s
+2026-12-05 01:46:56,666 INFO START evaluate data_mode=synthetic
+2026-12-05 01:50:08,468 INFO END evaluate SYNTHETIC_SMOKE 191.79s
+2026-12-05 01:50:08,468 INFO START report data_mode=synthetic
+2026-12-05 01:50:08,495 INFO END report PASS 0.02s
+RUN smoke: actual_exit_code=0
+2026-12-05 01:50:15,003 INFO START preflight data_mode=real
+2026-12-05 01:50:16,317 INFO END preflight PASS 1.31s
+2026-12-05 01:50:16,318 INFO START acquire data_mode=real
+2026-12-05 01:50:16,462 INFO END acquire PASS 0.14s
+2026-12-05 01:50:16,462 INFO START prepare data_mode=real
+2026-12-05 01:50:16,462 WARNING BLOCKED prepare: Missing verified real inputs: /mnt/sda/ubuntu/lkx/papers/paper_ope1/data/processed/real/samples.parquet, /mnt/sda/ubuntu/lkx/papers/paper_ope1/data/processed/real/hydro_daily.parquet, /mnt/sda/ubuntu/lkx/papers/paper_ope1/data/processed/real/eco_series.parquet
+2026-12-05 01:50:16,463 INFO END prepare BLOCKED 0.00s
+2026-12-05 01:50:16,475 INFO START report data_mode=real
+2026-12-05 01:50:16,514 INFO END report PASS 0.04s
+2026-12-05 01:50:16,514 INFO RESUME report cache=59d75b2c9d4b
+RUN real_pilot: actual_exit_code=2
+...............................................................          [100%]
+=============================== warnings summary ===============================
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+  /mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv/lib/python3.10/site-packages/rasterio/transform.py:178: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Affine.translation(west, north) * Affine.scale(xsize, -ysize)
+
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+  /mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv/lib/python3.10/site-packages/rasterio/windows.py:360: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    x, y = transform * (window.col_off or 0.0, window.row_off or 0.0)
+
+tests/test_spatial.py::test_original_pixel_area_overlap_not_resampled_count
+  /mnt/sda/ubuntu/lkx/papers/paper_ope1/.venv/lib/python3.10/site-packages/rasterio/windows.py:361: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Affine.translation(
+
+tests/test_spatial.py: 40 warnings
+  /mnt/sda/ubuntu/lkx/papers/paper_ope1/src/ecofm/spatial.py:21: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    return Polygon([affine*(u,v) for u,v in [(col,row),(col+1,row),(col+1,row+1),(col,row+1)]])
+
+tests/test_splits.py::test_spatial_buffer_to_block_boundary_and_grid_pairing
+  /mnt/sda/ubuntu/lkx/papers/paper_ope1/tests/test_splits.py:30: FutureWarning: Setting an item of incompatible dtype is deprecated and will raise an error in a future version of pandas. Value '112.01' has dtype incompatible with int64, please explicitly cast to a compatible dtype first.
+    s.loc[s.grid_id==f'g{i}','lon']=(110+2*j-.01) if i<j else (112+2*j+.01)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /mnt/sda/ubuntu/lkx/papers/paper_ope1/reports/pytest_results.xml -
+63 passed, 45 warnings in 47.08s

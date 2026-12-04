@@ -1,0 +1,11 @@
+experiment,status,reason,n_real_samples,run_id,data_mode
+B0,BLOCKED,No complete verified real PF/NF + climate + EVI sample,0,round1_real_pilot_seed42_59d75b2c,real
+B1,BLOCKED,No complete verified real PF/NF + climate + EVI sample,0,round1_real_pilot_seed42_59d75b2c,real
+B2,BLOCKED,No complete verified real PF/NF + climate + EVI sample,0,round1_real_pilot_seed42_59d75b2c,real
+B3,BLOCKED,No complete verified real PF/NF + climate + EVI sample,0,round1_real_pilot_seed42_59d75b2c,real
+B4,BLOCKED,No complete verified real PF/NF + climate + EVI sample,0,round1_real_pilot_seed42_59d75b2c,real
+B5,BLOCKED,No complete verified real PF/NF + climate + EVI sample,0,round1_real_pilot_seed42_59d75b2c,real
+B6,BLOCKED,No complete verified real PF/NF + climate + EVI sample,0,round1_real_pilot_seed42_59d75b2c,real
+B7,BLOCKED,No complete verified real PF/NF + climate + EVI sample,0,round1_real_pilot_seed42_59d75b2c,real
+B8,BLOCKED,No complete verified real PF/NF + climate + EVI sample,0,round1_real_pilot_seed42_59d75b2c,real
+E06_history_length,BLOCKED,No complete verified real PF/NF + climate + EVI sample,0,round1_real_pilot_seed42_59d75b2c,real
