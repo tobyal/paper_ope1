@@ -1,0 +1,435 @@
+{
+  "status": "SAMPLE_VERIFIED",
+  "files": [
+    {
+      "dataset": "D6",
+      "filename": "D6_2003_native_pilot.tif",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_landcover\\D6_2003_native_pilot.tif",
+      "expected_bytes": null,
+      "source_collection": "MODIS/061/MCD12Q1",
+      "bands": [
+        "LC_Type1",
+        "QC"
+      ],
+      "source_dates_ms": [
+        1041379200000
+      ],
+      "year": 2003,
+      "status": "SAMPLE_VERIFIED",
+      "actual_bytes": 3684,
+      "sha256": "9e904a1b3527bb633da421f37927612e01cdf2053eae6b0c5e7c6fed7ee77409",
+      "checksum_verified": false,
+      "downloaded_utc": "2026-12-05T10:14:44.264465+00:00",
+      "raster": {
+        "driver": "GTiff",
+        "width": 48,
+        "height": 48,
+        "bands": 2,
+        "dtypes": [
+          "uint16",
+          "uint16"
+        ],
+        "crs_wkt": "PROJCS[\"MODIS Sinusoidal\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          463.3127165279165,
+          0.0,
+          11586987.727652658,
+          0.0,
+          -463.3127165279167,
+          3191761.3041608175
+        ],
+        "bounds": [
+          11586987.727652658,
+          3169522.2937674774,
+          11609226.738045998,
+          3191761.3041608175
+        ],
+        "resolution": [
+          463.3127165279165,
+          463.3127165279167
+        ],
+        "nodata": [
+          65535.0,
+          65535.0
+        ],
+        "scales": [
+          1.0,
+          1.0
+        ],
+        "offsets": [
+          0.0,
+          0.0
+        ],
+        "units": [
+          null,
+          null
+        ],
+        "band_descriptions": [
+          "2003-01-01_LC_Type1",
+          "2003-01-01_QC"
+        ],
+        "tags": {
+          "TIFFTAG_XRESOLUTION": "1",
+          "TIFFTAG_YRESOLUTION": "1",
+          "TIFFTAG_RESOLUTIONUNIT": "1 (unitless)",
+          "native_resolution": "true",
+          "resampling": "none",
+          "source_collection": "MODIS/061/MCD12Q1",
+          "AREA_OR_POINT": "Area"
+        },
+        "sample_unique_raw_values": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          8,
+          9,
+          11,
+          17
+        ],
+        "sample_valid_pixels": 4608,
+        "no_resampling": true
+      },
+      "source_url": "https://earthengine.googleapis.com/",
+      "actual_eecu": "UNKNOWN",
+      "no_resampling": true,
+      "export_fill_value": 65535,
+      "native_projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      }
+    },
+    {
+      "dataset": "D6",
+      "filename": "D6_2010_native_pilot.tif",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_landcover\\D6_2010_native_pilot.tif",
+      "expected_bytes": null,
+      "source_collection": "MODIS/061/MCD12Q1",
+      "bands": [
+        "LC_Type1",
+        "QC"
+      ],
+      "source_dates_ms": [
+        1262304000000
+      ],
+      "year": 2010,
+      "status": "SAMPLE_VERIFIED",
+      "actual_bytes": 3602,
+      "sha256": "208e9707562187eb737f1f6c4218896590b25c8f9ad2dc7486e633c47010ac89",
+      "checksum_verified": false,
+      "downloaded_utc": "2026-12-05T10:14:46.036180+00:00",
+      "raster": {
+        "driver": "GTiff",
+        "width": 48,
+        "height": 48,
+        "bands": 2,
+        "dtypes": [
+          "uint16",
+          "uint16"
+        ],
+        "crs_wkt": "PROJCS[\"MODIS Sinusoidal\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          463.3127165279165,
+          0.0,
+          11586987.727652658,
+          0.0,
+          -463.3127165279167,
+          3191761.3041608175
+        ],
+        "bounds": [
+          11586987.727652658,
+          3169522.2937674774,
+          11609226.738045998,
+          3191761.3041608175
+        ],
+        "resolution": [
+          463.3127165279165,
+          463.3127165279167
+        ],
+        "nodata": [
+          65535.0,
+          65535.0
+        ],
+        "scales": [
+          1.0,
+          1.0
+        ],
+        "offsets": [
+          0.0,
+          0.0
+        ],
+        "units": [
+          null,
+          null
+        ],
+        "band_descriptions": [
+          "2010-01-01_LC_Type1",
+          "2010-01-01_QC"
+        ],
+        "tags": {
+          "TIFFTAG_XRESOLUTION": "1",
+          "TIFFTAG_YRESOLUTION": "1",
+          "TIFFTAG_RESOLUTIONUNIT": "1 (unitless)",
+          "native_resolution": "true",
+          "resampling": "none",
+          "source_collection": "MODIS/061/MCD12Q1",
+          "AREA_OR_POINT": "Area"
+        },
+        "sample_unique_raw_values": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          8,
+          9,
+          11,
+          17
+        ],
+        "sample_valid_pixels": 4608,
+        "no_resampling": true
+      },
+      "source_url": "https://earthengine.googleapis.com/",
+      "actual_eecu": "UNKNOWN",
+      "no_resampling": true,
+      "export_fill_value": 65535,
+      "native_projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      }
+    },
+    {
+      "dataset": "D6",
+      "filename": "D6_2018_native_pilot.tif",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_landcover\\D6_2018_native_pilot.tif",
+      "expected_bytes": null,
+      "source_collection": "MODIS/061/MCD12Q1",
+      "bands": [
+        "LC_Type1",
+        "QC"
+      ],
+      "source_dates_ms": [
+        1514764800000
+      ],
+      "year": 2018,
+      "status": "SAMPLE_VERIFIED",
+      "actual_bytes": 3712,
+      "sha256": "7c88aa1288511601fb8c4cf712a190089c36c388457867f0fd759ac973b095c3",
+      "checksum_verified": false,
+      "downloaded_utc": "2026-12-05T10:14:47.925102+00:00",
+      "raster": {
+        "driver": "GTiff",
+        "width": 48,
+        "height": 48,
+        "bands": 2,
+        "dtypes": [
+          "uint16",
+          "uint16"
+        ],
+        "crs_wkt": "PROJCS[\"MODIS Sinusoidal\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          463.3127165279165,
+          0.0,
+          11586987.727652658,
+          0.0,
+          -463.3127165279167,
+          3191761.3041608175
+        ],
+        "bounds": [
+          11586987.727652658,
+          3169522.2937674774,
+          11609226.738045998,
+          3191761.3041608175
+        ],
+        "resolution": [
+          463.3127165279165,
+          463.3127165279167
+        ],
+        "nodata": [
+          65535.0,
+          65535.0
+        ],
+        "scales": [
+          1.0,
+          1.0
+        ],
+        "offsets": [
+          0.0,
+          0.0
+        ],
+        "units": [
+          null,
+          null
+        ],
+        "band_descriptions": [
+          "2018-01-01_LC_Type1",
+          "2018-01-01_QC"
+        ],
+        "tags": {
+          "TIFFTAG_XRESOLUTION": "1",
+          "TIFFTAG_YRESOLUTION": "1",
+          "TIFFTAG_RESOLUTIONUNIT": "1 (unitless)",
+          "native_resolution": "true",
+          "resampling": "none",
+          "source_collection": "MODIS/061/MCD12Q1",
+          "AREA_OR_POINT": "Area"
+        },
+        "sample_unique_raw_values": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          8,
+          9,
+          10,
+          11,
+          17
+        ],
+        "sample_valid_pixels": 4608,
+        "no_resampling": true
+      },
+      "source_url": "https://earthengine.googleapis.com/",
+      "actual_eecu": "UNKNOWN",
+      "no_resampling": true,
+      "export_fill_value": 65535,
+      "native_projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      }
+    },
+    {
+      "dataset": "D6",
+      "filename": "D6_2020_native_pilot.tif",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_landcover\\D6_2020_native_pilot.tif",
+      "expected_bytes": null,
+      "source_collection": "MODIS/061/MCD12Q1",
+      "bands": [
+        "LC_Type1",
+        "QC"
+      ],
+      "source_dates_ms": [
+        1577836800000
+      ],
+      "year": 2020,
+      "status": "SAMPLE_VERIFIED",
+      "actual_bytes": 3694,
+      "sha256": "e78d8fdc9b5940012c592b0908c87f5d4f81aa85fe599420aad150d3528b6fce",
+      "checksum_verified": false,
+      "downloaded_utc": "2026-12-05T10:14:50.025437+00:00",
+      "raster": {
+        "driver": "GTiff",
+        "width": 48,
+        "height": 48,
+        "bands": 2,
+        "dtypes": [
+          "uint16",
+          "uint16"
+        ],
+        "crs_wkt": "PROJCS[\"MODIS Sinusoidal\",GEOGCS[\"WGS 84\",DATUM[\"WGS_1984\",SPHEROID[\"WGS 84\",6378137,298.257223563,AUTHORITY[\"EPSG\",\"7030\"]],AUTHORITY[\"EPSG\",\"6326\"]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]],AUTHORITY[\"EPSG\",\"4326\"]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          463.3127165279165,
+          0.0,
+          11586987.727652658,
+          0.0,
+          -463.3127165279167,
+          3191761.3041608175
+        ],
+        "bounds": [
+          11586987.727652658,
+          3169522.2937674774,
+          11609226.738045998,
+          3191761.3041608175
+        ],
+        "resolution": [
+          463.3127165279165,
+          463.3127165279167
+        ],
+        "nodata": [
+          65535.0,
+          65535.0
+        ],
+        "scales": [
+          1.0,
+          1.0
+        ],
+        "offsets": [
+          0.0,
+          0.0
+        ],
+        "units": [
+          null,
+          null
+        ],
+        "band_descriptions": [
+          "2020-01-01_LC_Type1",
+          "2020-01-01_QC"
+        ],
+        "tags": {
+          "TIFFTAG_XRESOLUTION": "1",
+          "TIFFTAG_YRESOLUTION": "1",
+          "TIFFTAG_RESOLUTIONUNIT": "1 (unitless)",
+          "native_resolution": "true",
+          "resampling": "none",
+          "source_collection": "MODIS/061/MCD12Q1",
+          "AREA_OR_POINT": "Area"
+        },
+        "sample_unique_raw_values": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          8,
+          9,
+          11,
+          17
+        ],
+        "sample_valid_pixels": 4608,
+        "no_resampling": true
+      },
+      "source_url": "https://earthengine.googleapis.com/",
+      "actual_eecu": "UNKNOWN",
+      "no_resampling": true,
+      "export_fill_value": 65535,
+      "native_projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      }
+    }
+  ],
+  "scope": "native geographic window; no national completeness claim"
+}

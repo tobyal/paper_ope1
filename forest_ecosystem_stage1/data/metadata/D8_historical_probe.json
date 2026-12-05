@@ -1,0 +1,74 @@
+[
+  {
+    "year": 2003,
+    "returned_items": 1,
+    "item_ids": [
+      "MCD64A1.A2003182.h28v06.061.2021308094731"
+    ],
+    "asset_keys": [
+      "QA",
+      "hdf",
+      "Last_Day",
+      "metadata",
+      "tilejson",
+      "Burn_Date",
+      "First_Day",
+      "rendered_preview",
+      "Burn_Date_Uncertainty"
+    ]
+  },
+  {
+    "year": 2010,
+    "returned_items": 1,
+    "item_ids": [
+      "MCD64A1.A2010182.h28v06.061.2021309001502"
+    ],
+    "asset_keys": [
+      "QA",
+      "hdf",
+      "Last_Day",
+      "metadata",
+      "tilejson",
+      "Burn_Date",
+      "First_Day",
+      "rendered_preview",
+      "Burn_Date_Uncertainty"
+    ]
+  },
+  {
+    "year": 2018,
+    "returned_items": 1,
+    "item_ids": [
+      "MCD64A1.A2018182.h28v06.061.2021359083916"
+    ],
+    "asset_keys": [
+      "QA",
+      "hdf",
+      "Last_Day",
+      "metadata",
+      "tilejson",
+      "Burn_Date",
+      "First_Day",
+      "rendered_preview",
+      "Burn_Date_Uncertainty"
+    ]
+  },
+  {
+    "year": 2020,
+    "returned_items": 1,
+    "item_ids": [
+      "MCD64A1.A2020183.h28v06.061.2021309111838"
+    ],
+    "asset_keys": [
+      "QA",
+      "hdf",
+      "Last_Day",
+      "metadata",
+      "tilejson",
+      "Burn_Date",
+      "First_Day",
+      "rendered_preview",
+      "Burn_Date_Uncertainty"
+    ]
+  }
+]

@@ -1,0 +1,130 @@
+{
+  "status": "MANIFEST_READY",
+  "years": [
+    1981,
+    2020
+  ],
+  "months": 480,
+  "spatial_tiles": [
+    [
+      2530,
+      355,
+      160,
+      160
+    ],
+    [
+      2530,
+      515,
+      160,
+      160
+    ],
+    [
+      2530,
+      675,
+      160,
+      160
+    ],
+    [
+      2530,
+      835,
+      160,
+      41
+    ],
+    [
+      2690,
+      355,
+      160,
+      160
+    ],
+    [
+      2690,
+      515,
+      160,
+      160
+    ],
+    [
+      2690,
+      675,
+      160,
+      160
+    ],
+    [
+      2690,
+      835,
+      160,
+      41
+    ],
+    [
+      2850,
+      355,
+      160,
+      160
+    ],
+    [
+      2850,
+      515,
+      160,
+      160
+    ],
+    [
+      2850,
+      675,
+      160,
+      160
+    ],
+    [
+      2850,
+      835,
+      160,
+      41
+    ],
+    [
+      3010,
+      355,
+      151,
+      160
+    ],
+    [
+      3010,
+      515,
+      151,
+      160
+    ],
+    [
+      3010,
+      675,
+      151,
+      160
+    ],
+    [
+      3010,
+      835,
+      151,
+      41
+    ]
+  ],
+  "jobs": 7680,
+  "maximum_bands_per_job": 217,
+  "maximum_uncompressed_job_bytes": 22220800,
+  "envelope_uncompressed_bytes": 134485459080,
+  "filter_required": "Clip jobs to verified China D1 footprint before full mode; envelope is not an administrative boundary",
+  "native_projection": {
+    "type": "Projection",
+    "crs": "EPSG:4326",
+    "transform": [
+      0.1,
+      0,
+      -180.05,
+      0,
+      -0.1,
+      90.05
+    ]
+  },
+  "no_task_submitted": true,
+  "discovery_bbox": [
+    73.0,
+    2.5,
+    136.0,
+    54.5
+  ]
+}

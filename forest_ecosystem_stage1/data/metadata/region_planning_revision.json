@@ -1,0 +1,32 @@
+{
+  "updated_utc": "2026-12-05T11:02:20.279000+00:00",
+  "previous_envelope": [
+    73,
+    18,
+    135.5,
+    54
+  ],
+  "current_envelope": [
+    73.0,
+    2.5,
+    136.0,
+    54.5
+  ],
+  "reason": "Measured D1 native tile footprints extend south to about 3 degrees N; include all published footprint bounds in conservative full-planning envelope",
+  "observed_D1_bounds": [
+    73.4997972205456,
+    2.9997442282603184,
+    135.50026048907722,
+    54.000247011219976
+  ],
+  "prior_candidate_counts": {
+    "D7": 1983,
+    "D9": 70
+  },
+  "prior_candidate_bytes": {
+    "D7": 25535393910,
+    "D9": 1942685708
+  },
+  "national_boundary_or_forest_mask": false,
+  "pilot_raw_files_unchanged": true
+}

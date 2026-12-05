@@ -1,0 +1,11 @@
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2020.7z", "bytes": 25165824, "total": 751434693}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2020.7z", "bytes": 121634816, "total": 751434693}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2020.7z", "bytes": 211812352, "total": 751434693}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2020.7z", "bytes": 314572800, "total": 751434693}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2020.7z", "bytes": 398458880, "total": 751434693}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2020.7z", "bytes": 494927872, "total": 751434693}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2020.7z", "bytes": 572522496, "total": 751434693}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2020.7z", "bytes": 650117120, "total": 751434693}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2020.7z", "bytes": 742391808, "total": 751434693}
+DOWNLOADED {"dataset": "D1", "file": "PF_2020.7z", "bytes": 751434693}
+DATASET_STATUS {"dataset": "D1", "status": "SAMPLE_VERIFIED", "updated_utc": "2026-12-05T10:16:10.062149+00:00", "verified_years": [2020], "class_codes_status": "PENDING_AUTHORITATIVE_DOCUMENTATION"}

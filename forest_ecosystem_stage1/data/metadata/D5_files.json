@@ -1,0 +1,16 @@
+[
+  {
+    "dataset": "D5",
+    "filename": "CAFA_2019.tif",
+    "year": 2019,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_age\\CAFA_2019.tif",
+    "url": "https://ndownloader.figshare.com/files/51076517",
+    "expected_bytes": 1994703008,
+    "checksum": "md5:dbf318df52edb71d7317cb0b69afd5a7",
+    "scientific_product_version": "CAFA V2.0",
+    "figshare_record_version": 3,
+    "status": "MANIFEST_READY",
+    "required": true,
+    "product_version": "V2.0"
+  }
+]

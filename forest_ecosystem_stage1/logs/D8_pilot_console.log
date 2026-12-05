@@ -1,0 +1,9 @@
+STAC_WINDOW_VERIFIED {"dataset": "D8", "item": "MCD64A1.A2003182.h28v06.061.2021308094731", "asset": "Burn_Date", "bytes": 6248}
+STAC_WINDOW_VERIFIED {"dataset": "D8", "item": "MCD64A1.A2003182.h28v06.061.2021308094731", "asset": "QA", "bytes": 7080}
+STAC_WINDOW_VERIFIED {"dataset": "D8", "item": "MCD64A1.A2010182.h28v06.061.2021309001502", "asset": "Burn_Date", "bytes": 6244}
+STAC_WINDOW_VERIFIED {"dataset": "D8", "item": "MCD64A1.A2010182.h28v06.061.2021309001502", "asset": "QA", "bytes": 7096}
+STAC_WINDOW_VERIFIED {"dataset": "D8", "item": "MCD64A1.A2018182.h28v06.061.2021359083916", "asset": "Burn_Date", "bytes": 6246}
+STAC_WINDOW_VERIFIED {"dataset": "D8", "item": "MCD64A1.A2018182.h28v06.061.2021359083916", "asset": "QA", "bytes": 7112}
+STAC_WINDOW_VERIFIED {"dataset": "D8", "item": "MCD64A1.A2020183.h28v06.061.2021309111838", "asset": "Burn_Date", "bytes": 6246}
+STAC_WINDOW_VERIFIED {"dataset": "D8", "item": "MCD64A1.A2020183.h28v06.061.2021309111838", "asset": "QA", "bytes": 7130}
+DATASET_STATUS {"dataset": "D8", "status": "SAMPLE_VERIFIED", "updated_utc": "2026-12-05T10:17:13.838250+00:00", "verified_files": 8, "sample_years": [2003, 2010, 2018, 2020], "errors": [], "scope": "Native regional COG windows only"}

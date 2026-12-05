@@ -1,0 +1,8 @@
+DOWNLOAD_PROGRESS {"dataset": "D5", "file": "CAFA_2019.tif", "bytes": 322961408, "total": 1994703008}
+DOWNLOAD_PROGRESS {"dataset": "D5", "file": "CAFA_2019.tif", "bytes": 585105408, "total": 1994703008}
+DOWNLOAD_PROGRESS {"dataset": "D5", "file": "CAFA_2019.tif", "bytes": 824180736, "total": 1994703008}
+DOWNLOAD_PROGRESS {"dataset": "D5", "file": "CAFA_2019.tif", "bytes": 1119879168, "total": 1994703008}
+DOWNLOAD_PROGRESS {"dataset": "D5", "file": "CAFA_2019.tif", "bytes": 1434451968, "total": 1994703008}
+DOWNLOAD_PROGRESS {"dataset": "D5", "file": "CAFA_2019.tif", "bytes": 1715470336, "total": 1994703008}
+DOWNLOADED {"dataset": "D5", "file": "CAFA_2019.tif", "bytes": 1994703008}
+DATASET_STATUS {"dataset": "D5", "status": "SAMPLE_VERIFIED", "updated_utc": "2026-12-05T10:20:39.401535+00:00", "verified_years": [2019], "missing_years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2020], "product_version": "CAFA V2.0", "figshare_record_version": 3, "annual_source": "https://drive.google.com/drive/folders/1exF1KpGr0EJqZ10yqPIkzqLfh6gGj3Sa", "note": "Figshare contains only 2019; do not infer remaining years from a single static map"}

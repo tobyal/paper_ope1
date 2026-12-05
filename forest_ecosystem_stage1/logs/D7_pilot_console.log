@@ -1,0 +1,2 @@
+DOWNLOADED {"dataset": "D7", "file": "N28E118.tif", "bytes": 19259222}
+DATASET_STATUS {"dataset": "D7", "status": "SAMPLE_VERIFIED", "updated_utc": "2026-12-05T10:16:53.467061+00:00", "verified_files": 1, "envelope_candidate_tiles": 1983, "envelope_candidate_bytes": 25535393910, "scope": "One native SRTM tile within China; candidates include neighboring-country parts and are not approved full downloads"}

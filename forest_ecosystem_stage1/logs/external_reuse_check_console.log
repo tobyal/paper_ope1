@@ -1,0 +1,39 @@
+Traceback (most recent call last):
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\ee\data.py", line 361, in _execute_cloud_call
+    return call.execute(num_retries=num_retries)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\googleapiclient\_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\googleapiclient\http.py", line 1018, in execute
+    raise HttpError(resp, content, uri=self.uri)
+googleapiclient.errors.HttpError: <HttpError 400 when requesting https://earthengine.googleapis.com/v1/projects/myproject-516718/value:compute?prettyPrint=false&alt=json returned "Image.reduceRegion: Too many points in the region. Found 7, but maxPixels allows only 4.
+
+Ensure that you are not aggregating over more points than you intended. If not, then set the 'maxPixels' argument to a limit suitable for your computation.". Details: "Image.reduceRegion: Too many points in the region. Found 7, but maxPixels allows only 4.
+
+Ensure that you are not aggregating over more points than you intended. If not, then set the 'maxPixels' argument to a limit suitable for your computation.">
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\audit_reuse.py", line 35, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\audit_reuse.py", line 25, in run
+    response=ee.FeatureCollection(features).getInfo();source={x['properties']['check_id']:x['properties'] for x in response['features']}
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\ee\collection.py", line 590, in getInfo
+    return super().getInfo()
+           ^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\ee\computedobject.py", line 108, in getInfo
+    return data.computeValue(self)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\ee\data.py", line 1082, in computeValue
+    return _execute_cloud_call(
+           ^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\EcoFM-RAG-CF\.venv_round2a\Lib\site-packages\ee\data.py", line 363, in _execute_cloud_call
+    raise _translate_cloud_exception(e)  # pylint: disable=raise-missing-from
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ee.ee_exception.EEException: Image.reduceRegion: Too many points in the region. Found 7, but maxPixels allows only 4.
+
+Ensure that you are not aggregating over more points than you intended. If not, then set the 'maxPixels' argument to a limit suitable for your computation.

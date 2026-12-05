@@ -1,0 +1,30 @@
+{
+  "checked_utc": "2026-12-05T10:09:54.677555+00:00",
+  "python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "executable": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\.venv_round2a\\Scripts\\python.exe",
+  "auth": {
+    "environment_variable_presence": {
+      "PC_SDK_SUBSCRIPTION_KEY": false,
+      "EARTHDATA_PASSWORD": false,
+      "EARTHDATA_TOKEN": false,
+      "LAADS_TOKEN": false,
+      "NASA_TOKEN": false,
+      "EARTHDATA_USERNAME": false
+    },
+    "netrc_exists": false,
+    "earthengine_credentials_exist": true,
+    "secret_values_read_or_logged": false
+  },
+  "disks": {
+    "E:/": {
+      "total": 1000186310656,
+      "free": 202923069440
+    },
+    "F:/": {
+      "total": 4000768323584,
+      "free": 3842991882240
+    }
+  },
+  "raw_link_target": "F:\\codex_data\\forest_ecosystem_stage1\\data\\raw",
+  "old_project_is_read_only": true
+}

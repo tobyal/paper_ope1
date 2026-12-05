@@ -1,0 +1,2 @@
+REUSE_VERIFIED {"dataset": "D7", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N28E118.tif"}
+DATASET_STATUS {"dataset": "D7", "status": "SAMPLE_VERIFIED", "updated_utc": "2026-12-05T11:03:18.162857+00:00", "verified_files": 1, "envelope_candidate_tiles": 2462, "envelope_candidate_bytes": 29074006021, "scope": "One native SRTM tile within China; candidates include neighboring-country parts and are not approved full downloads"}

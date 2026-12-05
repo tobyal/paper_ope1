@@ -1,0 +1,14 @@
+REUSE_VERIFIED {"dataset": "D1", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2020.7z"}
+DATASET_STATUS {"dataset": "D1", "status": "SAMPLE_VERIFIED", "updated_utc": "2026-12-05T10:21:40.429973+00:00", "verified_years": [2020], "class_codes_status": "PENDING_AUTHORITATIVE_DOCUMENTATION"}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1990.7z", "bytes": 23068672, "total": 767035531}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1990.7z", "bytes": 44040192, "total": 767035531}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1990.7z", "bytes": 65011712, "total": 767035531}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1990.7z", "bytes": 153092096, "total": 767035531}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1990.7z", "bytes": 228589568, "total": 767035531}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1990.7z", "bytes": 299892736, "total": 767035531}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1990.7z", "bytes": 371195904, "total": 767035531}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1990.7z", "bytes": 442499072, "total": 767035531}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1990.7z", "bytes": 517996544, "total": 767035531}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1990.7z", "bytes": 597688320, "total": 767035531}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1990.7z", "bytes": 675282944, "total": 767035531}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1990.7z", "bytes": 763363328, "total": 767035531}

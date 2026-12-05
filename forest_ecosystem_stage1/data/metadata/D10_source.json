@@ -1,0 +1,206 @@
+{
+  "created": "2026-09-17T13:47:16.533304+00:00",
+  "modified": "2026-09-17T13:47:17.915021+00:00",
+  "id": 22766916,
+  "conceptrecid": "22766915",
+  "doi": "10.5281/zenodo.22766916",
+  "conceptdoi": "10.5281/zenodo.22766915",
+  "doi_url": "https://doi.org/10.5281/zenodo.22766916",
+  "metadata": {
+    "title": "Global 0.05° 8-day Gridded TROPOMI Solar-Induced Chlorophyll Fluorescence (dcSIF) from ANN-based Retrievals, May 2018 – July 2025",
+    "doi": "10.5281/zenodo.22766916",
+    "publication_date": "2026-09-15",
+    "description": "<p>This dataset provides global gridded solar-induced chlorophyll fluorescence (SIF) derived from TROPOMI (Sentinel-5P) observations at 0.05&deg; spatial resolution and 8-day temporal resolution, covering the period from 1 May 2018 to 31 July 2025.</p>\n<p>The input data are ungridded (Level-2) SIF soundings retrieved using the artificial neural network (ANN) approach developed by Li et al.(<a class=\"anchor anchor-secondary\" href=\"https://doi.org/10.1016/j.rse.2025.114987\" rel=\"noopener\"><span class=\"anchor-text-container\"><span class=\"anchor-text\">10.1016/j.rse.2025.114987</span></span></a>), which are publicly available on Zenodo (<a title=\"Input ANN-SIF\" href=\"https://zenodo.org/records/16537343\" rel=\"noopener\">https://zenodo.org/records/16537343</a>). These soundings were aggregated onto a regular grid following the oversampling approach of Frankenberg et al., as implemented in SatelliteGridding.jl (<a title=\"SatelliteGridding.jl\" href=\"https://github.com/cfranken/SatelliteGridding\" rel=\"noopener\">https://github.com/cfranken/SatelliteGridding</a>). The variable dcSIF denotes daily-corrected SIF, obtained by applying the day-length correction factor following K&ouml;hler et al.(<a class=\"epub-doi\" href=\"https://doi.org/10.1029/2018GL079031\">https://doi.org/10.1029/2018GL079031</a>), which scales instantaneous SIF to daily average values.</p>\n<p>Data are provided as one NetCDF file per year.</p>\n<p><strong>Citation:</strong> If you use this dataset, please cite the original SIF retrieval paper by Li et al. (2025; <a class=\"anchor anchor-secondary\" href=\"https://doi.org/10.1016/j.rse.2025.114987\" rel=\"noopener\"><span class=\"anchor-text-container\"><span class=\"anchor-text\">10.1016/j.rse.2025.114987</span></span></a>), as well as the methodological references listed above where appropriate.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Deng, Qiqi",
+        "affiliation": "Max Planck Institute for Biogeochemistry"
+      },
+      {
+        "name": "Li, Dong",
+        "affiliation": "Technical University of Munich",
+        "orcid": "0000-0002-3897-7322"
+      },
+      {
+        "name": "Duveiller, Gregory",
+        "affiliation": "Max Planck Institute for Biogeochemistry",
+        "orcid": "0000-0002-6471-8404"
+      }
+    ],
+    "version": "v1.0.0",
+    "references": [
+      "Li, D., Chen, J. M., Duveiller, G., Frankenberg, C., Köhler, P., & Yu, K. (2025). A more precise retrieval of sun-induced chlorophyll fluorescence from satellite data using artificial neural networks. Remote Sensing of Environment, 330, 114987."
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Dataset",
+      "type": "dataset"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "grants": [
+      {
+        "code": "101059548",
+        "internal_id": "10.13039/501100000780::101059548",
+        "funder": {
+          "name": "European Commission",
+          "doi": "10.13039/501100000780",
+          "acronym": "EC"
+        },
+        "title": "Open-Earth-Monitor Cyberinfrastructure",
+        "acronym": "OEMC",
+        "program": "HORIZON.2.6",
+        "url": "https://cordis.europa.eu/projects/101059548",
+        "doi": "10.3030/101059548"
+      }
+    ],
+    "communities": [
+      {
+        "id": "oemc-project"
+      }
+    ],
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "22766915"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Global 0.05° 8-day Gridded TROPOMI Solar-Induced Chlorophyll Fluorescence (dcSIF) from ANN-based Retrievals, May 2018 – July 2025",
+  "links": {
+    "self": "https://zenodo.org/api/records/22766916",
+    "self_html": "https://zenodo.org/records/22766916",
+    "preview_html": "https://zenodo.org/records/22766916",
+    "doi": "https://doi.org/10.5281/zenodo.22766916",
+    "self_doi": "https://doi.org/10.5281/zenodo.22766916",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22766916",
+    "reserve_doi": "https://zenodo.org/api/records/22766916/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/22766915",
+    "parent_html": "https://zenodo.org/records/22766915",
+    "parent_doi": "https://doi.org/10.5281/zenodo.22766915",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.22766915",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:22766916/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:22766916/sequence/default",
+    "files": "https://zenodo.org/api/records/22766916/files",
+    "media_files": "https://zenodo.org/api/records/22766916/media-files",
+    "latest": "https://zenodo.org/api/records/22766916/versions/latest",
+    "latest_html": "https://zenodo.org/records/22766916/latest",
+    "versions": "https://zenodo.org/api/records/22766916/versions",
+    "draft": "https://zenodo.org/api/records/22766916/draft",
+    "access_links": "https://zenodo.org/api/records/22766916/access/links",
+    "access_grants": "https://zenodo.org/api/records/22766916/access/grants",
+    "access_users": "https://zenodo.org/api/records/22766916/access/users",
+    "access_request": "https://zenodo.org/api/records/22766916/access/request",
+    "access": "https://zenodo.org/api/records/22766916/access",
+    "communities": "https://zenodo.org/api/records/22766916/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/22766916/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/22766916/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/22766916/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/22766916/quota-increase",
+    "requests": "https://zenodo.org/api/records/22766916/requests"
+  },
+  "updated": "2026-09-17T13:47:17.915021+00:00",
+  "recid": "22766916",
+  "revision": 4,
+  "files": [
+    {
+      "id": "b1ea4f7b-1794-4d7f-b883-ba93f5ab2b52",
+      "key": "TROPOMI_ANN_dcSIF_0d05deg_8day_2018.nc",
+      "size": 1311402796,
+      "checksum": "md5:d7e2f5ecebb35606ca9c4adbe0c7d933",
+      "links": {
+        "self": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2018.nc/content"
+      }
+    },
+    {
+      "id": "a6a548af-7b2d-4114-a36d-d9739db3fe53",
+      "key": "TROPOMI_ANN_dcSIF_0d05deg_8day_2019.nc",
+      "size": 1211680584,
+      "checksum": "md5:ee32c2453de363581c0cdf5bb15ffc98",
+      "links": {
+        "self": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2019.nc/content"
+      }
+    },
+    {
+      "id": "95a14a52-e676-446b-ba96-cbe4290ac9fb",
+      "key": "TROPOMI_ANN_dcSIF_0d05deg_8day_2020.nc",
+      "size": 1224911674,
+      "checksum": "md5:446f2b472ba0af08cc5f5508c48ecb8a",
+      "links": {
+        "self": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2020.nc/content"
+      }
+    },
+    {
+      "id": "2acbf834-0476-4cc4-9d44-1a62b2554b54",
+      "key": "TROPOMI_ANN_dcSIF_0d05deg_8day_2021.nc",
+      "size": 1224937008,
+      "checksum": "md5:a2730230230fe8841dd14ec7e6aaff31",
+      "links": {
+        "self": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2021.nc/content"
+      }
+    },
+    {
+      "id": "9341c612-fe67-415c-abfa-a77cba9e589f",
+      "key": "TROPOMI_ANN_dcSIF_0d05deg_8day_2022.nc",
+      "size": 1223754485,
+      "checksum": "md5:a1363f28adbca99ae745aa9454077dae",
+      "links": {
+        "self": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2022.nc/content"
+      }
+    },
+    {
+      "id": "81d9cea1-6a80-42dc-a882-e45900de6fe8",
+      "key": "TROPOMI_ANN_dcSIF_0d05deg_8day_2023.nc",
+      "size": 1229696051,
+      "checksum": "md5:5741de80436bbd2ad2c014b149ecedfc",
+      "links": {
+        "self": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2023.nc/content"
+      }
+    },
+    {
+      "id": "f2767a27-bfda-4f7a-9ea8-b72853e41063",
+      "key": "TROPOMI_ANN_dcSIF_0d05deg_8day_2024.nc",
+      "size": 1216415610,
+      "checksum": "md5:275962792687e3bc9586a6278719ed02",
+      "links": {
+        "self": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2024.nc/content"
+      }
+    },
+    {
+      "id": "6dd1e444-3c0b-4a1a-9dab-0e2a96440e4f",
+      "key": "TROPOMI_ANN_dcSIF_0d05deg_8day_2025.nc",
+      "size": 742897832,
+      "checksum": "md5:0b2fb62670e5c4d92599b62f77a4068e",
+      "links": {
+        "self": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2025.nc/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1704431"
+    }
+  ],
+  "status": "published",
+  "stats": {
+    "downloads": 6094,
+    "unique_downloads": 698,
+    "views": 297,
+    "unique_views": 273,
+    "version_downloads": 6094,
+    "version_unique_downloads": 698,
+    "version_unique_views": 273,
+    "version_views": 297
+  },
+  "state": "done",
+  "submitted": true
+}

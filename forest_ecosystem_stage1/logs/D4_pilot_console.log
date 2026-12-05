@@ -1,0 +1,9 @@
+STAC_WINDOW_VERIFIED {"dataset": "D4", "item": "MOD17A2HGF.A2003209.h28v06.061.2020153001022", "asset": "Gpp_500m", "bytes": 8012}
+STAC_WINDOW_VERIFIED {"dataset": "D4", "item": "MOD17A2HGF.A2003209.h28v06.061.2020153001022", "asset": "Psn_QC_500m", "bytes": 6274}
+STAC_WINDOW_VERIFIED {"dataset": "D4", "item": "MOD17A2HGF.A2010209.h28v06.061.2021183191736", "asset": "Gpp_500m", "bytes": 7988}
+STAC_WINDOW_VERIFIED {"dataset": "D4", "item": "MOD17A2HGF.A2010209.h28v06.061.2021183191736", "asset": "Psn_QC_500m", "bytes": 6336}
+STAC_WINDOW_VERIFIED {"dataset": "D4", "item": "MOD17A2HGF.A2018209.h28v06.061.2021363030000", "asset": "Gpp_500m", "bytes": 8158}
+STAC_WINDOW_VERIFIED {"dataset": "D4", "item": "MOD17A2HGF.A2018209.h28v06.061.2021363030000", "asset": "Psn_QC_500m", "bytes": 6408}
+STAC_WINDOW_VERIFIED {"dataset": "D4", "item": "MOD17A2HGF.A2020209.h28v06.061.2021013213240", "asset": "Gpp_500m", "bytes": 8102}
+STAC_WINDOW_VERIFIED {"dataset": "D4", "item": "MOD17A2HGF.A2020209.h28v06.061.2021013213240", "asset": "Psn_QC_500m", "bytes": 6414}
+DATASET_STATUS {"dataset": "D4", "status": "SAMPLE_VERIFIED", "updated_utc": "2026-12-05T10:13:50.897982+00:00", "verified_files": 8, "sample_years": [2003, 2010, 2018, 2020], "errors": [], "scope": "Native regional COG windows only"}

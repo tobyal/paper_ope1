@@ -1,0 +1,1361 @@
+{
+  "dataset": "D8",
+  "status": "SAMPLE_VERIFIED",
+  "files": [
+    {
+      "dataset": "D8",
+      "filename": "Burn_Date.tif",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2003182.h28v06.061.2021308094731\\Burn_Date.tif",
+      "status": "SAMPLE_VERIFIED",
+      "actual_bytes": 6248,
+      "sha256": "fed04f3ee39e493eb68f730b37b3f41a10686ef43bbc2a54e72d83eb52b97680",
+      "checksum_verified": false,
+      "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2003182/MCD64A1.A2003182.h28v06.061.2021308094731_Burn_Date.tif",
+      "source_item": "MCD64A1.A2003182.h28v06.061.2021308094731",
+      "source_asset": "Burn_Date",
+      "source_full_bytes": 129933,
+      "http_range_status": 206,
+      "source_etag": "\"0x8DA1504BAE6A806\"",
+      "time": {
+        "datetime": null,
+        "platform": "terra,aqua",
+        "end_datetime": "2003-07-31T23:59:59.000000Z",
+        "start_datetime": "2003-07-01T00:00:00.000000Z"
+      },
+      "asset_band_metadata": [
+        {
+          "unit": "Day",
+          "data_type": "int16",
+          "spatial_resolution": 500
+        }
+      ],
+      "native_window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "raster": {
+        "driver": "GTiff",
+        "width": 46,
+        "height": 25,
+        "bands": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "crs_wkt": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          463.3127165279165,
+          0.0,
+          11587451.040375195,
+          0.0,
+          -463.3127165279167,
+          3186201.551558483
+        ],
+        "bounds": [
+          11587451.040375195,
+          3174618.733645285,
+          11608763.42533548,
+          3186201.551558483
+        ],
+        "resolution": [
+          463.3127165279165,
+          463.3127165279167
+        ],
+        "nodata": [
+          -1.0
+        ],
+        "scales": [
+          1.0
+        ],
+        "offsets": [
+          0.0
+        ],
+        "units": [
+          null
+        ],
+        "band_descriptions": [
+          "Burn_Date"
+        ],
+        "tags": {
+          "ALGORITHMPACKAGEACCEPTANCEDATE": "2016-03-01",
+          "ALGORITHMPACKAGEMATURITYCODE": "Normal",
+          "ALGORITHMPACKAGENAME": "MOD_PR64A1",
+          "ALGORITHMPACKAGEVERSION": "6",
+          "AQUADATAUSED": "Yes",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.1": "MODIS",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.2": "MODIS",
+          "ASSOCIATEDPLATFORMSHORTNAME.1": "Terra",
+          "ASSOCIATEDPLATFORMSHORTNAME.2": "Aqua",
+          "ASSOCIATEDSENSORSHORTNAME.1": "MODIS",
+          "ASSOCIATEDSENSORSHORTNAME.2": "MODIS",
+          "AUTOMATICQUALITYFLAG.1": "Passed",
+          "AUTOMATICQUALITYFLAGEXPLANATION.1": "No automatic quality assessment is performed in the PGE",
+          "BurnedCells": "566",
+          "CHARACTERISTICBINANGULARSIZE": "15.0",
+          "CHARACTERISTICBINSIZE": "463.312716527778",
+          "CodeVersion": "4.0.1",
+          "DATACOLUMNS": "2400",
+          "DATAROWS": "2400",
+          "DAYNIGHTFLAG": "Day",
+          "DESCRREVISION": "6.1",
+          "EASTBOUNDINGCOORDINATE": "127.0266817113",
+          "EXCLUSIONGRINGFLAG.1": "N",
+          "GEOANYABNORMAL": "false",
+          "GEOESTMAXRMSERROR": "50.0",
+          "GLOBALGRIDCOLUMNS": "86400",
+          "GLOBALGRIDROWS": "43200",
+          "GRINGPOINTLATITUDE.1": "19.9402225115, 30.0550091804, 29.9991046148, 19.8863415009",
+          "GRINGPOINTLONGITUDE.1": "106.0635141574, 115.0985975326, 127.0349956633, 117.0473969365",
+          "GRINGPOINTSEQUENCENO.1": "1, 2, 3, 4",
+          "HDFEOSVersion": "HDFEOS_V2.19",
+          "HORIZONTALTILENUMBER": "28",
+          "identifier_product_doi": "10.5067/MODIS/MCD64A1.061",
+          "identifier_product_doi_authority": "https://doi.org",
+          "INPUTPOINTER": "/MODAPSops/archive/f7207/running/AMPM_C61_L26mc/156824245/MCD64A0.A2003182.h28v06.061.2021094044151.hdf, /MODAPSops/PGE/AMPM/coeff/PGE134/MOD_PR64A1/MCD12Q1.2003.051-UMD-clean-4km.hdf",
+          "LandCells": "3362969",
+          "LC_input_file": "MCD12Q1.2003.051-UMD-clean-4km.hdf",
+          "LOCALGRANULEID": "MCD64A1.A2003182.h28v06.061.2021308094731.hdf",
+          "LOCALVERSIONID": "4.0.1",
+          "LONGNAME": "MODIS/Terra+Aqua Direct Broadcast Burned Area Monthly L3 Global 500m SIN Grid",
+          "long_name": "ordinal day of burn",
+          "MCD64A0_input_file": "MCD64A0.A2003182.h28v06.061.2021094044151.hdf",
+          "MissingCells": "16958",
+          "NADIRDATARESOLUTION": "500m",
+          "native_window": "true",
+          "NORTHBOUNDINGCOORDINATE": "29.9999999973",
+          "NUMBERBURNEDPIXELS": "566",
+          "PARAMETERNAME.1": "MCD64A1",
+          "PGEVERSION": "6.1.4",
+          "PROCESSINGCENTER": "MODAPS",
+          "PROCESSINGENVIRONMENT": "Linux minion7207 3.10.0-1160.42.2.el7.x86_64 #1 SMP Tue Sep 7 14:49:57 UTC 2021 x86_64 x86_64 x86_64 GNU/Linux",
+          "ProductEndDay": "212",
+          "PRODUCTIONDATETIME": "2021-11-04T13:47:31.000Z",
+          "ProductStartDay": "182",
+          "QAPERCENTCLOUDCOVER.1": "0",
+          "QAPERCENTINTERPOLATEDDATA.1": "0",
+          "QAPERCENTMISSINGDATA.1": "1",
+          "QAPERCENTOUTOFBOUNDSDATA.1": "0",
+          "RANGEBEGINNINGDATE": "2003-07-01",
+          "RANGEBEGINNINGTIME": "00:00:00",
+          "RANGEENDINGDATE": "2003-07-31",
+          "RANGEENDINGTIME": "23:59:59",
+          "REPROCESSINGACTUAL": "reprocessed",
+          "REPROCESSINGPLANNED": "further update is anticipated",
+          "resampling": "none",
+          "SCIENCEQUALITYFLAG.1": "Not Investigated",
+          "SCIENCEQUALITYFLAGEXPLANATION.1": "See http://landweb.nascom.nasa.gov/cgi-bin/QA_WWW/qaFlagPage.cgi?sat=aqua&ver=C6 for the product Science Quality status.",
+          "SHORTNAME": "MCD64A1",
+          "source_asset": "Burn_Date",
+          "source_item": "MCD64A1.A2003182.h28v06.061.2021308094731",
+          "SOUTHBOUNDINGCOORDINATE": "19.9999999982",
+          "SPSOPARAMETERS": "2015",
+          "TERRADATAUSED": "Yes",
+          "tile": "h28v06",
+          "TileID": "51028006",
+          "ValidLandCells": "3346012",
+          "valid_range": "0, 366",
+          "VERSIONID": "61",
+          "VERTICALTILENUMBER": "06",
+          "water": "-2",
+          "WESTBOUNDINGCOORDINATE": "106.4177772368",
+          "year": "2003",
+          "_FillValue": "-1",
+          "AREA_OR_POINT": "Area"
+        },
+        "sample_unique_raw_values": [
+          0
+        ],
+        "sample_valid_pixels": 1150,
+        "no_resampling": true
+      },
+      "scale_application": "stored raw integer values; source raster and STAC scale both retained, no scaling applied",
+      "quality_bits_preserved": true
+    },
+    {
+      "dataset": "D8",
+      "filename": "QA.tif",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2003182.h28v06.061.2021308094731\\QA.tif",
+      "status": "SAMPLE_VERIFIED",
+      "actual_bytes": 7080,
+      "sha256": "bc2b8c243976bd2626b5d366616488785c7cc166fdf35ab611ded5e1c9b83c6c",
+      "checksum_verified": false,
+      "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2003182/MCD64A1.A2003182.h28v06.061.2021308094731_QA.tif",
+      "source_item": "MCD64A1.A2003182.h28v06.061.2021308094731",
+      "source_asset": "QA",
+      "source_full_bytes": 370069,
+      "http_range_status": 206,
+      "source_etag": "\"0x8DA1504BB0BB6BC\"",
+      "time": {
+        "datetime": null,
+        "platform": "terra,aqua",
+        "end_datetime": "2003-07-31T23:59:59.000000Z",
+        "start_datetime": "2003-07-01T00:00:00.000000Z"
+      },
+      "asset_band_metadata": [
+        {
+          "data_type": "uint8",
+          "spatial_resolution": 500
+        }
+      ],
+      "native_window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "raster": {
+        "driver": "GTiff",
+        "width": 46,
+        "height": 25,
+        "bands": 1,
+        "dtypes": [
+          "uint8"
+        ],
+        "crs_wkt": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          463.3127165279165,
+          0.0,
+          11587451.040375195,
+          0.0,
+          -463.3127165279167,
+          3186201.551558483
+        ],
+        "bounds": [
+          11587451.040375195,
+          3174618.733645285,
+          11608763.42533548,
+          3186201.551558483
+        ],
+        "resolution": [
+          463.3127165279165,
+          463.3127165279167
+        ],
+        "nodata": [
+          "None"
+        ],
+        "scales": [
+          1.0
+        ],
+        "offsets": [
+          0.0
+        ],
+        "units": [
+          null
+        ],
+        "band_descriptions": [
+          "QA"
+        ],
+        "tags": {
+          "ALGORITHMPACKAGEACCEPTANCEDATE": "2016-03-01",
+          "ALGORITHMPACKAGEMATURITYCODE": "Normal",
+          "ALGORITHMPACKAGENAME": "MOD_PR64A1",
+          "ALGORITHMPACKAGEVERSION": "6",
+          "AQUADATAUSED": "Yes",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.1": "MODIS",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.2": "MODIS",
+          "ASSOCIATEDPLATFORMSHORTNAME.1": "Terra",
+          "ASSOCIATEDPLATFORMSHORTNAME.2": "Aqua",
+          "ASSOCIATEDSENSORSHORTNAME.1": "MODIS",
+          "ASSOCIATEDSENSORSHORTNAME.2": "MODIS",
+          "AUTOMATICQUALITYFLAG.1": "Passed",
+          "AUTOMATICQUALITYFLAGEXPLANATION.1": "No automatic quality assessment is performed in the PGE",
+          "BurnedCells": "566",
+          "CHARACTERISTICBINANGULARSIZE": "15.0",
+          "CHARACTERISTICBINSIZE": "463.312716527778",
+          "CodeVersion": "4.0.1",
+          "DATACOLUMNS": "2400",
+          "DATAROWS": "2400",
+          "DAYNIGHTFLAG": "Day",
+          "DESCRREVISION": "6.1",
+          "EASTBOUNDINGCOORDINATE": "127.0266817113",
+          "EXCLUSIONGRINGFLAG.1": "N",
+          "GEOANYABNORMAL": "false",
+          "GEOESTMAXRMSERROR": "50.0",
+          "GLOBALGRIDCOLUMNS": "86400",
+          "GLOBALGRIDROWS": "43200",
+          "GRINGPOINTLATITUDE.1": "19.9402225115, 30.0550091804, 29.9991046148, 19.8863415009",
+          "GRINGPOINTLONGITUDE.1": "106.0635141574, 115.0985975326, 127.0349956633, 117.0473969365",
+          "GRINGPOINTSEQUENCENO.1": "1, 2, 3, 4",
+          "HDFEOSVersion": "HDFEOS_V2.19",
+          "HORIZONTALTILENUMBER": "28",
+          "identifier_product_doi": "10.5067/MODIS/MCD64A1.061",
+          "identifier_product_doi_authority": "https://doi.org",
+          "INPUTPOINTER": "/MODAPSops/archive/f7207/running/AMPM_C61_L26mc/156824245/MCD64A0.A2003182.h28v06.061.2021094044151.hdf, /MODAPSops/PGE/AMPM/coeff/PGE134/MOD_PR64A1/MCD12Q1.2003.051-UMD-clean-4km.hdf",
+          "LandCells": "3362969",
+          "LC_input_file": "MCD12Q1.2003.051-UMD-clean-4km.hdf",
+          "LOCALGRANULEID": "MCD64A1.A2003182.h28v06.061.2021308094731.hdf",
+          "LOCALVERSIONID": "4.0.1",
+          "LONGNAME": "MODIS/Terra+Aqua Direct Broadcast Burned Area Monthly L3 Global 500m SIN Grid",
+          "MCD64A0_input_file": "MCD64A0.A2003182.h28v06.061.2021094044151.hdf",
+          "MissingCells": "16958",
+          "NADIRDATARESOLUTION": "500m",
+          "native_window": "true",
+          "NORTHBOUNDINGCOORDINATE": "29.9999999973",
+          "NUMBERBURNEDPIXELS": "566",
+          "PARAMETERNAME.1": "MCD64A1",
+          "PGEVERSION": "6.1.4",
+          "PROCESSINGCENTER": "MODAPS",
+          "PROCESSINGENVIRONMENT": "Linux minion7207 3.10.0-1160.42.2.el7.x86_64 #1 SMP Tue Sep 7 14:49:57 UTC 2021 x86_64 x86_64 x86_64 GNU/Linux",
+          "ProductEndDay": "212",
+          "PRODUCTIONDATETIME": "2021-11-04T13:47:31.000Z",
+          "ProductStartDay": "182",
+          "QA Legend": "bit 0  Land/Water mask: \n            0 -- water\n            1 -- land\n        bit 1  Valid data flag:\n            0 -- false\n            1 -- true\n        bit 2  Shortened mapping period:\n            0 -- false\n            1 -- true\n        bit 3  Relabeled during the contextual relabeling phase of the algorithm:\n            0 -- false\n            1 -- true\n        bit 4  Spare bit set to 0\n        bits 5-7  Special condition code reserved for unburned grid cells:\n            0 -- None or not applicable (i.e., burned, unmapped, or water grid cell\n            1 -- Valid observations spaced too sparsely in time\n            2 -- Too few training observations or insufficient spectral separability between burned and unburned classes\n            3 -- Apparent burn date at limits of time series\n            4 -- Apparent water contamination\n            5 -- Persistent hot spot\n            6 -- Reserved for future use\n            7 -- Reserved for future use\n",
+          "QAPERCENTCLOUDCOVER.1": "0",
+          "QAPERCENTINTERPOLATEDDATA.1": "0",
+          "QAPERCENTMISSINGDATA.1": "1",
+          "QAPERCENTOUTOFBOUNDSDATA.1": "0",
+          "RANGEBEGINNINGDATE": "2003-07-01",
+          "RANGEBEGINNINGTIME": "00:00:00",
+          "RANGEENDINGDATE": "2003-07-31",
+          "RANGEENDINGTIME": "23:59:59",
+          "REPROCESSINGACTUAL": "reprocessed",
+          "REPROCESSINGPLANNED": "further update is anticipated",
+          "resampling": "none",
+          "SCIENCEQUALITYFLAG.1": "Not Investigated",
+          "SCIENCEQUALITYFLAGEXPLANATION.1": "See http://landweb.nascom.nasa.gov/cgi-bin/QA_WWW/qaFlagPage.cgi?sat=aqua&ver=C6 for the product Science Quality status.",
+          "SHORTNAME": "MCD64A1",
+          "source_asset": "QA",
+          "source_item": "MCD64A1.A2003182.h28v06.061.2021308094731",
+          "SOUTHBOUNDINGCOORDINATE": "19.9999999982",
+          "SPSOPARAMETERS": "2015",
+          "TERRADATAUSED": "Yes",
+          "tile": "h28v06",
+          "TileID": "51028006",
+          "units": "bit field",
+          "ValidLandCells": "3346012",
+          "VERSIONID": "61",
+          "VERTICALTILENUMBER": "06",
+          "WESTBOUNDINGCOORDINATE": "106.4177772368",
+          "year": "2003",
+          "AREA_OR_POINT": "Area"
+        },
+        "sample_unique_raw_values": [
+          3
+        ],
+        "sample_valid_pixels": 1150,
+        "no_resampling": true
+      },
+      "scale_application": "stored raw integer values; source raster and STAC scale both retained, no scaling applied",
+      "quality_bits_preserved": true
+    },
+    {
+      "dataset": "D8",
+      "filename": "Burn_Date.tif",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2010182.h28v06.061.2021309001502\\Burn_Date.tif",
+      "status": "SAMPLE_VERIFIED",
+      "actual_bytes": 6244,
+      "sha256": "a59f604af861eb224e5e02a2da9cfd6da4d11b851524e92169494e2aefb8b969",
+      "checksum_verified": false,
+      "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2010182/MCD64A1.A2010182.h28v06.061.2021309001502_Burn_Date.tif",
+      "source_item": "MCD64A1.A2010182.h28v06.061.2021309001502",
+      "source_asset": "Burn_Date",
+      "source_full_bytes": 168663,
+      "http_range_status": 206,
+      "source_etag": "\"0x8DA1505786B9924\"",
+      "time": {
+        "datetime": null,
+        "platform": "terra,aqua",
+        "end_datetime": "2010-07-31T23:59:59.000000Z",
+        "start_datetime": "2010-07-01T00:00:00.000000Z"
+      },
+      "asset_band_metadata": [
+        {
+          "unit": "Day",
+          "data_type": "int16",
+          "spatial_resolution": 500
+        }
+      ],
+      "native_window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "raster": {
+        "driver": "GTiff",
+        "width": 46,
+        "height": 25,
+        "bands": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "crs_wkt": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          463.3127165279165,
+          0.0,
+          11587451.040375195,
+          0.0,
+          -463.3127165279167,
+          3186201.551558483
+        ],
+        "bounds": [
+          11587451.040375195,
+          3174618.733645285,
+          11608763.42533548,
+          3186201.551558483
+        ],
+        "resolution": [
+          463.3127165279165,
+          463.3127165279167
+        ],
+        "nodata": [
+          -1.0
+        ],
+        "scales": [
+          1.0
+        ],
+        "offsets": [
+          0.0
+        ],
+        "units": [
+          null
+        ],
+        "band_descriptions": [
+          "Burn_Date"
+        ],
+        "tags": {
+          "ALGORITHMPACKAGEACCEPTANCEDATE": "2016-03-01",
+          "ALGORITHMPACKAGEMATURITYCODE": "Normal",
+          "ALGORITHMPACKAGENAME": "MOD_PR64A1",
+          "ALGORITHMPACKAGEVERSION": "6",
+          "AQUADATAUSED": "Yes",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.1": "MODIS",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.2": "MODIS",
+          "ASSOCIATEDPLATFORMSHORTNAME.1": "Terra",
+          "ASSOCIATEDPLATFORMSHORTNAME.2": "Aqua",
+          "ASSOCIATEDSENSORSHORTNAME.1": "MODIS",
+          "ASSOCIATEDSENSORSHORTNAME.2": "MODIS",
+          "AUTOMATICQUALITYFLAG.1": "Passed",
+          "AUTOMATICQUALITYFLAGEXPLANATION.1": "No automatic quality assessment is performed in the PGE",
+          "BurnedCells": "0",
+          "CHARACTERISTICBINANGULARSIZE": "15.0",
+          "CHARACTERISTICBINSIZE": "463.312716527778",
+          "CodeVersion": "4.0.1",
+          "DATACOLUMNS": "2400",
+          "DATAROWS": "2400",
+          "DAYNIGHTFLAG": "Day",
+          "DESCRREVISION": "6.1",
+          "EASTBOUNDINGCOORDINATE": "127.0266817113",
+          "EXCLUSIONGRINGFLAG.1": "N",
+          "GEOANYABNORMAL": "false",
+          "GEOESTMAXRMSERROR": "50.0",
+          "GLOBALGRIDCOLUMNS": "86400",
+          "GLOBALGRIDROWS": "43200",
+          "GRINGPOINTLATITUDE.1": "19.9402225115, 30.0550091804, 29.9991046148, 19.8863415009",
+          "GRINGPOINTLONGITUDE.1": "106.0635141574, 115.0985975326, 127.0349956633, 117.0473969365",
+          "GRINGPOINTSEQUENCENO.1": "1, 2, 3, 4",
+          "HDFEOSVersion": "HDFEOS_V2.19",
+          "HORIZONTALTILENUMBER": "28",
+          "identifier_product_doi": "10.5067/MODIS/MCD64A1.061",
+          "identifier_product_doi_authority": "https://doi.org",
+          "INPUTPOINTER": "/MODAPSops/archive/f7437/running/AMPM_C61_L26mc/156982347/MCD64A0.A2010182.h28v06.061.2021171235339.hdf, /MODAPSops/PGE/AMPM/coeff/PGE134/MOD_PR64A1/MCD12Q1.2010.051-UMD-clean-4km.hdf",
+          "LandCells": "3369274",
+          "LC_input_file": "MCD12Q1.2010.051-UMD-clean-4km.hdf",
+          "LOCALGRANULEID": "MCD64A1.A2010182.h28v06.061.2021309001502.hdf",
+          "LOCALVERSIONID": "4.0.1",
+          "LONGNAME": "MODIS/Terra+Aqua Direct Broadcast Burned Area Monthly L3 Global 500m SIN Grid",
+          "long_name": "ordinal day of burn",
+          "MCD64A0_input_file": "MCD64A0.A2010182.h28v06.061.2021171235339.hdf",
+          "MissingCells": "86081",
+          "NADIRDATARESOLUTION": "500m",
+          "native_window": "true",
+          "NORTHBOUNDINGCOORDINATE": "29.9999999973",
+          "NUMBERBURNEDPIXELS": "0",
+          "PARAMETERNAME.1": "MCD64A1",
+          "PGEVERSION": "6.1.4",
+          "PROCESSINGCENTER": "MODAPS",
+          "PROCESSINGENVIRONMENT": "Linux minion7437 3.10.0-1160.42.2.el7.x86_64 #1 SMP Tue Sep 7 14:49:57 UTC 2021 x86_64 x86_64 x86_64 GNU/Linux",
+          "ProductEndDay": "212",
+          "PRODUCTIONDATETIME": "2021-11-05T04:15:02.000Z",
+          "ProductStartDay": "182",
+          "QAPERCENTCLOUDCOVER.1": "0",
+          "QAPERCENTINTERPOLATEDDATA.1": "0",
+          "QAPERCENTMISSINGDATA.1": "3",
+          "QAPERCENTOUTOFBOUNDSDATA.1": "0",
+          "RANGEBEGINNINGDATE": "2010-07-01",
+          "RANGEBEGINNINGTIME": "00:00:00",
+          "RANGEENDINGDATE": "2010-07-31",
+          "RANGEENDINGTIME": "23:59:59",
+          "REPROCESSINGACTUAL": "reprocessed",
+          "REPROCESSINGPLANNED": "further update is anticipated",
+          "resampling": "none",
+          "SCIENCEQUALITYFLAG.1": "Not Investigated",
+          "SCIENCEQUALITYFLAGEXPLANATION.1": "See http://landweb.nascom.nasa.gov/cgi-bin/QA_WWW/qaFlagPage.cgi?sat=aqua&ver=C6 for the product Science Quality status.",
+          "SHORTNAME": "MCD64A1",
+          "source_asset": "Burn_Date",
+          "source_item": "MCD64A1.A2010182.h28v06.061.2021309001502",
+          "SOUTHBOUNDINGCOORDINATE": "19.9999999982",
+          "SPSOPARAMETERS": "2015",
+          "TERRADATAUSED": "Yes",
+          "tile": "h28v06",
+          "TileID": "51028006",
+          "ValidLandCells": "3283195",
+          "valid_range": "0, 366",
+          "VERSIONID": "61",
+          "VERTICALTILENUMBER": "06",
+          "water": "-2",
+          "WESTBOUNDINGCOORDINATE": "106.4177772368",
+          "year": "2010",
+          "_FillValue": "-1",
+          "AREA_OR_POINT": "Area"
+        },
+        "sample_unique_raw_values": [
+          0
+        ],
+        "sample_valid_pixels": 1150,
+        "no_resampling": true
+      },
+      "scale_application": "stored raw integer values; source raster and STAC scale both retained, no scaling applied",
+      "quality_bits_preserved": true
+    },
+    {
+      "dataset": "D8",
+      "filename": "QA.tif",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2010182.h28v06.061.2021309001502\\QA.tif",
+      "status": "SAMPLE_VERIFIED",
+      "actual_bytes": 7096,
+      "sha256": "7a851f66d2925369bf6512a0c1aa2592c0467993d44712f83af9be2380f921c6",
+      "checksum_verified": false,
+      "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2010182/MCD64A1.A2010182.h28v06.061.2021309001502_QA.tif",
+      "source_item": "MCD64A1.A2010182.h28v06.061.2021309001502",
+      "source_asset": "QA",
+      "source_full_bytes": 612623,
+      "http_range_status": 206,
+      "source_etag": "\"0x8DA15057891B92E\"",
+      "time": {
+        "datetime": null,
+        "platform": "terra,aqua",
+        "end_datetime": "2010-07-31T23:59:59.000000Z",
+        "start_datetime": "2010-07-01T00:00:00.000000Z"
+      },
+      "asset_band_metadata": [
+        {
+          "data_type": "uint8",
+          "spatial_resolution": 500
+        }
+      ],
+      "native_window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "raster": {
+        "driver": "GTiff",
+        "width": 46,
+        "height": 25,
+        "bands": 1,
+        "dtypes": [
+          "uint8"
+        ],
+        "crs_wkt": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          463.3127165279165,
+          0.0,
+          11587451.040375195,
+          0.0,
+          -463.3127165279167,
+          3186201.551558483
+        ],
+        "bounds": [
+          11587451.040375195,
+          3174618.733645285,
+          11608763.42533548,
+          3186201.551558483
+        ],
+        "resolution": [
+          463.3127165279165,
+          463.3127165279167
+        ],
+        "nodata": [
+          "None"
+        ],
+        "scales": [
+          1.0
+        ],
+        "offsets": [
+          0.0
+        ],
+        "units": [
+          null
+        ],
+        "band_descriptions": [
+          "QA"
+        ],
+        "tags": {
+          "ALGORITHMPACKAGEACCEPTANCEDATE": "2016-03-01",
+          "ALGORITHMPACKAGEMATURITYCODE": "Normal",
+          "ALGORITHMPACKAGENAME": "MOD_PR64A1",
+          "ALGORITHMPACKAGEVERSION": "6",
+          "AQUADATAUSED": "Yes",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.1": "MODIS",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.2": "MODIS",
+          "ASSOCIATEDPLATFORMSHORTNAME.1": "Terra",
+          "ASSOCIATEDPLATFORMSHORTNAME.2": "Aqua",
+          "ASSOCIATEDSENSORSHORTNAME.1": "MODIS",
+          "ASSOCIATEDSENSORSHORTNAME.2": "MODIS",
+          "AUTOMATICQUALITYFLAG.1": "Passed",
+          "AUTOMATICQUALITYFLAGEXPLANATION.1": "No automatic quality assessment is performed in the PGE",
+          "BurnedCells": "0",
+          "CHARACTERISTICBINANGULARSIZE": "15.0",
+          "CHARACTERISTICBINSIZE": "463.312716527778",
+          "CodeVersion": "4.0.1",
+          "DATACOLUMNS": "2400",
+          "DATAROWS": "2400",
+          "DAYNIGHTFLAG": "Day",
+          "DESCRREVISION": "6.1",
+          "EASTBOUNDINGCOORDINATE": "127.0266817113",
+          "EXCLUSIONGRINGFLAG.1": "N",
+          "GEOANYABNORMAL": "false",
+          "GEOESTMAXRMSERROR": "50.0",
+          "GLOBALGRIDCOLUMNS": "86400",
+          "GLOBALGRIDROWS": "43200",
+          "GRINGPOINTLATITUDE.1": "19.9402225115, 30.0550091804, 29.9991046148, 19.8863415009",
+          "GRINGPOINTLONGITUDE.1": "106.0635141574, 115.0985975326, 127.0349956633, 117.0473969365",
+          "GRINGPOINTSEQUENCENO.1": "1, 2, 3, 4",
+          "HDFEOSVersion": "HDFEOS_V2.19",
+          "HORIZONTALTILENUMBER": "28",
+          "identifier_product_doi": "10.5067/MODIS/MCD64A1.061",
+          "identifier_product_doi_authority": "https://doi.org",
+          "INPUTPOINTER": "/MODAPSops/archive/f7437/running/AMPM_C61_L26mc/156982347/MCD64A0.A2010182.h28v06.061.2021171235339.hdf, /MODAPSops/PGE/AMPM/coeff/PGE134/MOD_PR64A1/MCD12Q1.2010.051-UMD-clean-4km.hdf",
+          "LandCells": "3369274",
+          "LC_input_file": "MCD12Q1.2010.051-UMD-clean-4km.hdf",
+          "LOCALGRANULEID": "MCD64A1.A2010182.h28v06.061.2021309001502.hdf",
+          "LOCALVERSIONID": "4.0.1",
+          "LONGNAME": "MODIS/Terra+Aqua Direct Broadcast Burned Area Monthly L3 Global 500m SIN Grid",
+          "MCD64A0_input_file": "MCD64A0.A2010182.h28v06.061.2021171235339.hdf",
+          "MissingCells": "86081",
+          "NADIRDATARESOLUTION": "500m",
+          "native_window": "true",
+          "NORTHBOUNDINGCOORDINATE": "29.9999999973",
+          "NUMBERBURNEDPIXELS": "0",
+          "PARAMETERNAME.1": "MCD64A1",
+          "PGEVERSION": "6.1.4",
+          "PROCESSINGCENTER": "MODAPS",
+          "PROCESSINGENVIRONMENT": "Linux minion7437 3.10.0-1160.42.2.el7.x86_64 #1 SMP Tue Sep 7 14:49:57 UTC 2021 x86_64 x86_64 x86_64 GNU/Linux",
+          "ProductEndDay": "212",
+          "PRODUCTIONDATETIME": "2021-11-05T04:15:02.000Z",
+          "ProductStartDay": "182",
+          "QA Legend": "bit 0  Land/Water mask: \n            0 -- water\n            1 -- land\n        bit 1  Valid data flag:\n            0 -- false\n            1 -- true\n        bit 2  Shortened mapping period:\n            0 -- false\n            1 -- true\n        bit 3  Relabeled during the contextual relabeling phase of the algorithm:\n            0 -- false\n            1 -- true\n        bit 4  Spare bit set to 0\n        bits 5-7  Special condition code reserved for unburned grid cells:\n            0 -- None or not applicable (i.e., burned, unmapped, or water grid cell\n            1 -- Valid observations spaced too sparsely in time\n            2 -- Too few training observations or insufficient spectral separability between burned and unburned classes\n            3 -- Apparent burn date at limits of time series\n            4 -- Apparent water contamination\n            5 -- Persistent hot spot\n            6 -- Reserved for future use\n            7 -- Reserved for future use\n",
+          "QAPERCENTCLOUDCOVER.1": "0",
+          "QAPERCENTINTERPOLATEDDATA.1": "0",
+          "QAPERCENTMISSINGDATA.1": "3",
+          "QAPERCENTOUTOFBOUNDSDATA.1": "0",
+          "RANGEBEGINNINGDATE": "2010-07-01",
+          "RANGEBEGINNINGTIME": "00:00:00",
+          "RANGEENDINGDATE": "2010-07-31",
+          "RANGEENDINGTIME": "23:59:59",
+          "REPROCESSINGACTUAL": "reprocessed",
+          "REPROCESSINGPLANNED": "further update is anticipated",
+          "resampling": "none",
+          "SCIENCEQUALITYFLAG.1": "Not Investigated",
+          "SCIENCEQUALITYFLAGEXPLANATION.1": "See http://landweb.nascom.nasa.gov/cgi-bin/QA_WWW/qaFlagPage.cgi?sat=aqua&ver=C6 for the product Science Quality status.",
+          "SHORTNAME": "MCD64A1",
+          "source_asset": "QA",
+          "source_item": "MCD64A1.A2010182.h28v06.061.2021309001502",
+          "SOUTHBOUNDINGCOORDINATE": "19.9999999982",
+          "SPSOPARAMETERS": "2015",
+          "TERRADATAUSED": "Yes",
+          "tile": "h28v06",
+          "TileID": "51028006",
+          "units": "bit field",
+          "ValidLandCells": "3283195",
+          "VERSIONID": "61",
+          "VERTICALTILENUMBER": "06",
+          "WESTBOUNDINGCOORDINATE": "106.4177772368",
+          "year": "2010",
+          "AREA_OR_POINT": "Area"
+        },
+        "sample_unique_raw_values": [
+          3,
+          35,
+          67
+        ],
+        "sample_valid_pixels": 1150,
+        "no_resampling": true
+      },
+      "scale_application": "stored raw integer values; source raster and STAC scale both retained, no scaling applied",
+      "quality_bits_preserved": true
+    },
+    {
+      "dataset": "D8",
+      "filename": "Burn_Date.tif",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2018182.h28v06.061.2021359083916\\Burn_Date.tif",
+      "status": "SAMPLE_VERIFIED",
+      "actual_bytes": 6246,
+      "sha256": "b632d6da654251a5217d3b1175b5c593aa3271bb66c28457f008c493a9e70342",
+      "checksum_verified": false,
+      "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2018182/MCD64A1.A2018182.h28v06.061.2021359083916_Burn_Date.tif",
+      "source_item": "MCD64A1.A2018182.h28v06.061.2021359083916",
+      "source_asset": "Burn_Date",
+      "source_full_bytes": 160159,
+      "http_range_status": 206,
+      "source_etag": "\"0x8DA1506565A19E1\"",
+      "time": {
+        "datetime": null,
+        "platform": "terra,aqua",
+        "end_datetime": "2018-07-31T23:59:59.000000Z",
+        "start_datetime": "2018-07-01T00:00:00.000000Z"
+      },
+      "asset_band_metadata": [
+        {
+          "unit": "Day",
+          "data_type": "int16",
+          "spatial_resolution": 500
+        }
+      ],
+      "native_window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "raster": {
+        "driver": "GTiff",
+        "width": 46,
+        "height": 25,
+        "bands": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "crs_wkt": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          463.3127165279165,
+          0.0,
+          11587451.040375195,
+          0.0,
+          -463.3127165279167,
+          3186201.551558483
+        ],
+        "bounds": [
+          11587451.040375195,
+          3174618.733645285,
+          11608763.42533548,
+          3186201.551558483
+        ],
+        "resolution": [
+          463.3127165279165,
+          463.3127165279167
+        ],
+        "nodata": [
+          -1.0
+        ],
+        "scales": [
+          1.0
+        ],
+        "offsets": [
+          0.0
+        ],
+        "units": [
+          null
+        ],
+        "band_descriptions": [
+          "Burn_Date"
+        ],
+        "tags": {
+          "ALGORITHMPACKAGEACCEPTANCEDATE": "2016-03-01",
+          "ALGORITHMPACKAGEMATURITYCODE": "Normal",
+          "ALGORITHMPACKAGENAME": "MOD_PR64A1",
+          "ALGORITHMPACKAGEVERSION": "6",
+          "AQUADATAUSED": "Yes",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.1": "MODIS",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.2": "MODIS",
+          "ASSOCIATEDPLATFORMSHORTNAME.1": "Terra",
+          "ASSOCIATEDPLATFORMSHORTNAME.2": "Aqua",
+          "ASSOCIATEDSENSORSHORTNAME.1": "MODIS",
+          "ASSOCIATEDSENSORSHORTNAME.2": "MODIS",
+          "AUTOMATICQUALITYFLAG.1": "Passed",
+          "AUTOMATICQUALITYFLAGEXPLANATION.1": "No automatic quality assessment is performed in the PGE",
+          "BurnedCells": "0",
+          "CHARACTERISTICBINANGULARSIZE": "15.0",
+          "CHARACTERISTICBINSIZE": "463.312716527778",
+          "CodeVersion": "4.0.1",
+          "DATACOLUMNS": "2400",
+          "DATAROWS": "2400",
+          "DAYNIGHTFLAG": "Day",
+          "DESCRREVISION": "6.1",
+          "EASTBOUNDINGCOORDINATE": "127.0266817113",
+          "EXCLUSIONGRINGFLAG.1": "N",
+          "GEOANYABNORMAL": "false",
+          "GEOESTMAXRMSERROR": "50.0",
+          "GLOBALGRIDCOLUMNS": "86400",
+          "GLOBALGRIDROWS": "43200",
+          "GRINGPOINTLATITUDE.1": "19.9402225115, 30.0550091804, 29.9991046148, 19.8863415009",
+          "GRINGPOINTLONGITUDE.1": "106.0635141574, 115.0985975326, 127.0349956633, 117.0473969365",
+          "GRINGPOINTSEQUENCENO.1": "1, 2, 3, 4",
+          "HDFEOSVersion": "HDFEOS_V2.19",
+          "HORIZONTALTILENUMBER": "28",
+          "identifier_product_doi": "10.5067/MODIS/MCD64A1.061",
+          "identifier_product_doi_authority": "https://doi.org",
+          "INPUTPOINTER": "/MODAPSops7/archive/f7458/running/AMPM_C61_L26mc/15590290/MCD64A0.A2018182.h28v06.061.2021359083904.hdf, /MODAPSops7/PGE/AMPM/coeff/PGE134/MOD_PR64A1/MCD12Q1.2013.051-UMD-clean-4km.hdf",
+          "LandCells": "3374757",
+          "LC_input_file": "MCD12Q1.2013.051-UMD-clean-4km.hdf",
+          "LOCALGRANULEID": "MCD64A1.A2018182.h28v06.061.2021359083916.hdf",
+          "LOCALVERSIONID": "4.0.1",
+          "LONGNAME": "MODIS/Terra+Aqua Direct Broadcast Burned Area Monthly L3 Global 500m SIN Grid",
+          "long_name": "ordinal day of burn",
+          "MCD64A0_input_file": "MCD64A0.A2018182.h28v06.061.2021359083904.hdf",
+          "MissingCells": "96172",
+          "NADIRDATARESOLUTION": "500m",
+          "native_window": "true",
+          "NORTHBOUNDINGCOORDINATE": "29.9999999973",
+          "NUMBERBURNEDPIXELS": "0",
+          "PARAMETERNAME.1": "MCD64A1",
+          "PGEVERSION": "6.1.4",
+          "PROCESSINGCENTER": "MODAPS",
+          "PROCESSINGENVIRONMENT": "Linux minion7458 3.10.0-1160.49.1.el7.x86_64 #1 SMP Tue Nov 30 15:51:32 UTC 2021 x86_64 x86_64 x86_64 GNU/Linux",
+          "ProductEndDay": "212",
+          "PRODUCTIONDATETIME": "2021-12-25T13:39:16.000Z",
+          "ProductStartDay": "182",
+          "QAPERCENTCLOUDCOVER.1": "0",
+          "QAPERCENTINTERPOLATEDDATA.1": "0",
+          "QAPERCENTMISSINGDATA.1": "3",
+          "QAPERCENTOUTOFBOUNDSDATA.1": "0",
+          "RANGEBEGINNINGDATE": "2018-07-01",
+          "RANGEBEGINNINGTIME": "00:00:00",
+          "RANGEENDINGDATE": "2018-07-31",
+          "RANGEENDINGTIME": "23:59:59",
+          "REPROCESSINGACTUAL": "reprocessed",
+          "REPROCESSINGPLANNED": "further update is anticipated",
+          "resampling": "none",
+          "SCIENCEQUALITYFLAG.1": "Not Investigated",
+          "SCIENCEQUALITYFLAGEXPLANATION.1": "See http://landweb.nascom.nasa.gov/cgi-bin/QA_WWW/qaFlagPage.cgi?sat=aqua&ver=C6 for the product Science Quality status.",
+          "SHORTNAME": "MCD64A1",
+          "source_asset": "Burn_Date",
+          "source_item": "MCD64A1.A2018182.h28v06.061.2021359083916",
+          "SOUTHBOUNDINGCOORDINATE": "19.9999999982",
+          "SPSOPARAMETERS": "2015",
+          "TERRADATAUSED": "Yes",
+          "tile": "h28v06",
+          "TileID": "51028006",
+          "ValidLandCells": "3278606",
+          "valid_range": "0, 366",
+          "VERSIONID": "61",
+          "VERTICALTILENUMBER": "06",
+          "water": "-2",
+          "WESTBOUNDINGCOORDINATE": "106.4177772368",
+          "year": "2018",
+          "_FillValue": "-1",
+          "AREA_OR_POINT": "Area"
+        },
+        "sample_unique_raw_values": [
+          0
+        ],
+        "sample_valid_pixels": 1150,
+        "no_resampling": true
+      },
+      "scale_application": "stored raw integer values; source raster and STAC scale both retained, no scaling applied",
+      "quality_bits_preserved": true
+    },
+    {
+      "dataset": "D8",
+      "filename": "QA.tif",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2018182.h28v06.061.2021359083916\\QA.tif",
+      "status": "SAMPLE_VERIFIED",
+      "actual_bytes": 7112,
+      "sha256": "8b85d2270dbccbf5f09a5b45ad65962420c78598a46ea9d9adfcf7d780257c43",
+      "checksum_verified": false,
+      "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2018182/MCD64A1.A2018182.h28v06.061.2021359083916_QA.tif",
+      "source_item": "MCD64A1.A2018182.h28v06.061.2021359083916",
+      "source_asset": "QA",
+      "source_full_bytes": 719671,
+      "http_range_status": 206,
+      "source_etag": "\"0x8DA15065682D195\"",
+      "time": {
+        "datetime": null,
+        "platform": "terra,aqua",
+        "end_datetime": "2018-07-31T23:59:59.000000Z",
+        "start_datetime": "2018-07-01T00:00:00.000000Z"
+      },
+      "asset_band_metadata": [
+        {
+          "data_type": "uint8",
+          "spatial_resolution": 500
+        }
+      ],
+      "native_window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "raster": {
+        "driver": "GTiff",
+        "width": 46,
+        "height": 25,
+        "bands": 1,
+        "dtypes": [
+          "uint8"
+        ],
+        "crs_wkt": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          463.3127165279165,
+          0.0,
+          11587451.040375195,
+          0.0,
+          -463.3127165279167,
+          3186201.551558483
+        ],
+        "bounds": [
+          11587451.040375195,
+          3174618.733645285,
+          11608763.42533548,
+          3186201.551558483
+        ],
+        "resolution": [
+          463.3127165279165,
+          463.3127165279167
+        ],
+        "nodata": [
+          "None"
+        ],
+        "scales": [
+          1.0
+        ],
+        "offsets": [
+          0.0
+        ],
+        "units": [
+          null
+        ],
+        "band_descriptions": [
+          "QA"
+        ],
+        "tags": {
+          "ALGORITHMPACKAGEACCEPTANCEDATE": "2016-03-01",
+          "ALGORITHMPACKAGEMATURITYCODE": "Normal",
+          "ALGORITHMPACKAGENAME": "MOD_PR64A1",
+          "ALGORITHMPACKAGEVERSION": "6",
+          "AQUADATAUSED": "Yes",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.1": "MODIS",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.2": "MODIS",
+          "ASSOCIATEDPLATFORMSHORTNAME.1": "Terra",
+          "ASSOCIATEDPLATFORMSHORTNAME.2": "Aqua",
+          "ASSOCIATEDSENSORSHORTNAME.1": "MODIS",
+          "ASSOCIATEDSENSORSHORTNAME.2": "MODIS",
+          "AUTOMATICQUALITYFLAG.1": "Passed",
+          "AUTOMATICQUALITYFLAGEXPLANATION.1": "No automatic quality assessment is performed in the PGE",
+          "BurnedCells": "0",
+          "CHARACTERISTICBINANGULARSIZE": "15.0",
+          "CHARACTERISTICBINSIZE": "463.312716527778",
+          "CodeVersion": "4.0.1",
+          "DATACOLUMNS": "2400",
+          "DATAROWS": "2400",
+          "DAYNIGHTFLAG": "Day",
+          "DESCRREVISION": "6.1",
+          "EASTBOUNDINGCOORDINATE": "127.0266817113",
+          "EXCLUSIONGRINGFLAG.1": "N",
+          "GEOANYABNORMAL": "false",
+          "GEOESTMAXRMSERROR": "50.0",
+          "GLOBALGRIDCOLUMNS": "86400",
+          "GLOBALGRIDROWS": "43200",
+          "GRINGPOINTLATITUDE.1": "19.9402225115, 30.0550091804, 29.9991046148, 19.8863415009",
+          "GRINGPOINTLONGITUDE.1": "106.0635141574, 115.0985975326, 127.0349956633, 117.0473969365",
+          "GRINGPOINTSEQUENCENO.1": "1, 2, 3, 4",
+          "HDFEOSVersion": "HDFEOS_V2.19",
+          "HORIZONTALTILENUMBER": "28",
+          "identifier_product_doi": "10.5067/MODIS/MCD64A1.061",
+          "identifier_product_doi_authority": "https://doi.org",
+          "INPUTPOINTER": "/MODAPSops7/archive/f7458/running/AMPM_C61_L26mc/15590290/MCD64A0.A2018182.h28v06.061.2021359083904.hdf, /MODAPSops7/PGE/AMPM/coeff/PGE134/MOD_PR64A1/MCD12Q1.2013.051-UMD-clean-4km.hdf",
+          "LandCells": "3374757",
+          "LC_input_file": "MCD12Q1.2013.051-UMD-clean-4km.hdf",
+          "LOCALGRANULEID": "MCD64A1.A2018182.h28v06.061.2021359083916.hdf",
+          "LOCALVERSIONID": "4.0.1",
+          "LONGNAME": "MODIS/Terra+Aqua Direct Broadcast Burned Area Monthly L3 Global 500m SIN Grid",
+          "MCD64A0_input_file": "MCD64A0.A2018182.h28v06.061.2021359083904.hdf",
+          "MissingCells": "96172",
+          "NADIRDATARESOLUTION": "500m",
+          "native_window": "true",
+          "NORTHBOUNDINGCOORDINATE": "29.9999999973",
+          "NUMBERBURNEDPIXELS": "0",
+          "PARAMETERNAME.1": "MCD64A1",
+          "PGEVERSION": "6.1.4",
+          "PROCESSINGCENTER": "MODAPS",
+          "PROCESSINGENVIRONMENT": "Linux minion7458 3.10.0-1160.49.1.el7.x86_64 #1 SMP Tue Nov 30 15:51:32 UTC 2021 x86_64 x86_64 x86_64 GNU/Linux",
+          "ProductEndDay": "212",
+          "PRODUCTIONDATETIME": "2021-12-25T13:39:16.000Z",
+          "ProductStartDay": "182",
+          "QA Legend": "bit 0  Land/Water mask: \n            0 -- water\n            1 -- land\n        bit 1  Valid data flag:\n            0 -- false\n            1 -- true\n        bit 2  Shortened mapping period:\n            0 -- false\n            1 -- true\n        bit 3  Relabeled during the contextual relabeling phase of the algorithm:\n            0 -- false\n            1 -- true\n        bit 4  Spare bit set to 0\n        bits 5-7  Special condition code reserved for unburned grid cells:\n            0 -- None or not applicable (i.e., burned, unmapped, or water grid cell\n            1 -- Valid observations spaced too sparsely in time\n            2 -- Too few training observations or insufficient spectral separability between burned and unburned classes\n            3 -- Apparent burn date at limits of time series\n            4 -- Apparent water contamination\n            5 -- Persistent hot spot\n            6 -- Reserved for future use\n            7 -- Reserved for future use\n",
+          "QAPERCENTCLOUDCOVER.1": "0",
+          "QAPERCENTINTERPOLATEDDATA.1": "0",
+          "QAPERCENTMISSINGDATA.1": "3",
+          "QAPERCENTOUTOFBOUNDSDATA.1": "0",
+          "RANGEBEGINNINGDATE": "2018-07-01",
+          "RANGEBEGINNINGTIME": "00:00:00",
+          "RANGEENDINGDATE": "2018-07-31",
+          "RANGEENDINGTIME": "23:59:59",
+          "REPROCESSINGACTUAL": "reprocessed",
+          "REPROCESSINGPLANNED": "further update is anticipated",
+          "resampling": "none",
+          "SCIENCEQUALITYFLAG.1": "Not Investigated",
+          "SCIENCEQUALITYFLAGEXPLANATION.1": "See http://landweb.nascom.nasa.gov/cgi-bin/QA_WWW/qaFlagPage.cgi?sat=aqua&ver=C6 for the product Science Quality status.",
+          "SHORTNAME": "MCD64A1",
+          "source_asset": "QA",
+          "source_item": "MCD64A1.A2018182.h28v06.061.2021359083916",
+          "SOUTHBOUNDINGCOORDINATE": "19.9999999982",
+          "SPSOPARAMETERS": "2015",
+          "TERRADATAUSED": "Yes",
+          "tile": "h28v06",
+          "TileID": "51028006",
+          "units": "bit field",
+          "ValidLandCells": "3278606",
+          "VERSIONID": "61",
+          "VERTICALTILENUMBER": "06",
+          "WESTBOUNDINGCOORDINATE": "106.4177772368",
+          "year": "2018",
+          "AREA_OR_POINT": "Area"
+        },
+        "sample_unique_raw_values": [
+          3,
+          67
+        ],
+        "sample_valid_pixels": 1150,
+        "no_resampling": true
+      },
+      "scale_application": "stored raw integer values; source raster and STAC scale both retained, no scaling applied",
+      "quality_bits_preserved": true
+    },
+    {
+      "dataset": "D8",
+      "filename": "Burn_Date.tif",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2020183.h28v06.061.2021309111838\\Burn_Date.tif",
+      "status": "SAMPLE_VERIFIED",
+      "actual_bytes": 6246,
+      "sha256": "4b757079d8b99f4a5af9339c5b8c73c9f2396c0ea91f20e58d64f43acb880d77",
+      "checksum_verified": false,
+      "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2020183/MCD64A1.A2020183.h28v06.061.2021309111838_Burn_Date.tif",
+      "source_item": "MCD64A1.A2020183.h28v06.061.2021309111838",
+      "source_asset": "Burn_Date",
+      "source_full_bytes": 161509,
+      "http_range_status": 206,
+      "source_etag": "\"0x8DA15068EF574C3\"",
+      "time": {
+        "datetime": null,
+        "platform": "terra,aqua",
+        "end_datetime": "2020-07-31T23:59:59.000000Z",
+        "start_datetime": "2020-07-01T00:00:00.000000Z"
+      },
+      "asset_band_metadata": [
+        {
+          "unit": "Day",
+          "data_type": "int16",
+          "spatial_resolution": 500
+        }
+      ],
+      "native_window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "raster": {
+        "driver": "GTiff",
+        "width": 46,
+        "height": 25,
+        "bands": 1,
+        "dtypes": [
+          "int16"
+        ],
+        "crs_wkt": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          463.3127165279165,
+          0.0,
+          11587451.040375195,
+          0.0,
+          -463.3127165279167,
+          3186201.551558483
+        ],
+        "bounds": [
+          11587451.040375195,
+          3174618.733645285,
+          11608763.42533548,
+          3186201.551558483
+        ],
+        "resolution": [
+          463.3127165279165,
+          463.3127165279167
+        ],
+        "nodata": [
+          -1.0
+        ],
+        "scales": [
+          1.0
+        ],
+        "offsets": [
+          0.0
+        ],
+        "units": [
+          null
+        ],
+        "band_descriptions": [
+          "Burn_Date"
+        ],
+        "tags": {
+          "ALGORITHMPACKAGEACCEPTANCEDATE": "2016-03-01",
+          "ALGORITHMPACKAGEMATURITYCODE": "Normal",
+          "ALGORITHMPACKAGENAME": "MOD_PR64A1",
+          "ALGORITHMPACKAGEVERSION": "6",
+          "AQUADATAUSED": "Yes",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.1": "MODIS",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.2": "MODIS",
+          "ASSOCIATEDPLATFORMSHORTNAME.1": "Terra",
+          "ASSOCIATEDPLATFORMSHORTNAME.2": "Aqua",
+          "ASSOCIATEDSENSORSHORTNAME.1": "MODIS",
+          "ASSOCIATEDSENSORSHORTNAME.2": "MODIS",
+          "AUTOMATICQUALITYFLAG.1": "Passed",
+          "AUTOMATICQUALITYFLAGEXPLANATION.1": "No automatic quality assessment is performed in the PGE",
+          "BurnedCells": "51",
+          "CHARACTERISTICBINANGULARSIZE": "15.0",
+          "CHARACTERISTICBINSIZE": "463.312716527778",
+          "CodeVersion": "4.0.1",
+          "DATACOLUMNS": "2400",
+          "DATAROWS": "2400",
+          "DAYNIGHTFLAG": "Day",
+          "DESCRREVISION": "6.1",
+          "EASTBOUNDINGCOORDINATE": "127.0266817113",
+          "EXCLUSIONGRINGFLAG.1": "N",
+          "GEOANYABNORMAL": "false",
+          "GEOESTMAXRMSERROR": "50.0",
+          "GLOBALGRIDCOLUMNS": "86400",
+          "GLOBALGRIDROWS": "43200",
+          "GRINGPOINTLATITUDE.1": "19.9402225115, 30.0550091804, 29.9991046148, 19.8863415009",
+          "GRINGPOINTLONGITUDE.1": "106.0635141574, 115.0985975326, 127.0349956633, 117.0473969365",
+          "GRINGPOINTSEQUENCENO.1": "1, 2, 3, 4",
+          "HDFEOSVersion": "HDFEOS_V2.19",
+          "HORIZONTALTILENUMBER": "28",
+          "identifier_product_doi": "10.5067/MODIS/MCD64A1.061",
+          "identifier_product_doi_authority": "https://doi.org",
+          "INPUTPOINTER": "/MODAPSops/archive/f7269/running/AMPM_C61_L26mc/157089699/MCD64A0.A2020183.h28v06.061.2021099203927.hdf, /MODAPSops/PGE/AMPM/coeff/PGE134/MOD_PR64A1/MCD12Q1.2013.051-UMD-clean-4km.hdf",
+          "LandCells": "3374766",
+          "LC_input_file": "MCD12Q1.2013.051-UMD-clean-4km.hdf",
+          "LOCALGRANULEID": "MCD64A1.A2020183.h28v06.061.2021309111838.hdf",
+          "LOCALVERSIONID": "4.0.1",
+          "LONGNAME": "MODIS/Terra+Aqua Direct Broadcast Burned Area Monthly L3 Global 500m SIN Grid",
+          "long_name": "ordinal day of burn",
+          "MCD64A0_input_file": "MCD64A0.A2020183.h28v06.061.2021099203927.hdf",
+          "MissingCells": "89954",
+          "NADIRDATARESOLUTION": "500m",
+          "native_window": "true",
+          "NORTHBOUNDINGCOORDINATE": "29.9999999973",
+          "NUMBERBURNEDPIXELS": "51",
+          "PARAMETERNAME.1": "MCD64A1",
+          "PGEVERSION": "6.1.4",
+          "PROCESSINGCENTER": "MODAPS",
+          "PROCESSINGENVIRONMENT": "Linux minion7269 3.10.0-1160.42.2.el7.x86_64 #1 SMP Tue Sep 7 14:49:57 UTC 2021 x86_64 x86_64 x86_64 GNU/Linux",
+          "ProductEndDay": "213",
+          "PRODUCTIONDATETIME": "2021-11-05T15:18:38.000Z",
+          "ProductStartDay": "183",
+          "QAPERCENTCLOUDCOVER.1": "0",
+          "QAPERCENTINTERPOLATEDDATA.1": "0",
+          "QAPERCENTMISSINGDATA.1": "3",
+          "QAPERCENTOUTOFBOUNDSDATA.1": "0",
+          "RANGEBEGINNINGDATE": "2020-07-01",
+          "RANGEBEGINNINGTIME": "00:00:00",
+          "RANGEENDINGDATE": "2020-07-31",
+          "RANGEENDINGTIME": "23:59:59",
+          "REPROCESSINGACTUAL": "reprocessed",
+          "REPROCESSINGPLANNED": "further update is anticipated",
+          "resampling": "none",
+          "SCIENCEQUALITYFLAG.1": "Not Investigated",
+          "SCIENCEQUALITYFLAGEXPLANATION.1": "See http://landweb.nascom.nasa.gov/cgi-bin/QA_WWW/qaFlagPage.cgi?sat=aqua&ver=C6 for the product Science Quality status.",
+          "SHORTNAME": "MCD64A1",
+          "source_asset": "Burn_Date",
+          "source_item": "MCD64A1.A2020183.h28v06.061.2021309111838",
+          "SOUTHBOUNDINGCOORDINATE": "19.9999999982",
+          "SPSOPARAMETERS": "2015",
+          "TERRADATAUSED": "Yes",
+          "tile": "h28v06",
+          "TileID": "51028006",
+          "ValidLandCells": "3284824",
+          "valid_range": "0, 366",
+          "VERSIONID": "61",
+          "VERTICALTILENUMBER": "06",
+          "water": "-2",
+          "WESTBOUNDINGCOORDINATE": "106.4177772368",
+          "year": "2020",
+          "_FillValue": "-1",
+          "AREA_OR_POINT": "Area"
+        },
+        "sample_unique_raw_values": [
+          0
+        ],
+        "sample_valid_pixels": 1150,
+        "no_resampling": true
+      },
+      "scale_application": "stored raw integer values; source raster and STAC scale both retained, no scaling applied",
+      "quality_bits_preserved": true
+    },
+    {
+      "dataset": "D8",
+      "filename": "QA.tif",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2020183.h28v06.061.2021309111838\\QA.tif",
+      "status": "SAMPLE_VERIFIED",
+      "actual_bytes": 7130,
+      "sha256": "1a9d2002a7d649c7b13aae2aca1e4ac88134aba29253a972d8d6069e6b56dff6",
+      "checksum_verified": false,
+      "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2020183/MCD64A1.A2020183.h28v06.061.2021309111838_QA.tif",
+      "source_item": "MCD64A1.A2020183.h28v06.061.2021309111838",
+      "source_asset": "QA",
+      "source_full_bytes": 790169,
+      "http_range_status": 206,
+      "source_etag": "\"0x8DA15068F21FC7E\"",
+      "time": {
+        "datetime": null,
+        "platform": "terra,aqua",
+        "end_datetime": "2020-07-31T23:59:59.000000Z",
+        "start_datetime": "2020-07-01T00:00:00.000000Z"
+      },
+      "asset_band_metadata": [
+        {
+          "data_type": "uint8",
+          "spatial_resolution": 500
+        }
+      ],
+      "native_window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "raster": {
+        "driver": "GTiff",
+        "width": 46,
+        "height": 25,
+        "bands": 1,
+        "dtypes": [
+          "uint8"
+        ],
+        "crs_wkt": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "transform": [
+          463.3127165279165,
+          0.0,
+          11587451.040375195,
+          0.0,
+          -463.3127165279167,
+          3186201.551558483
+        ],
+        "bounds": [
+          11587451.040375195,
+          3174618.733645285,
+          11608763.42533548,
+          3186201.551558483
+        ],
+        "resolution": [
+          463.3127165279165,
+          463.3127165279167
+        ],
+        "nodata": [
+          "None"
+        ],
+        "scales": [
+          1.0
+        ],
+        "offsets": [
+          0.0
+        ],
+        "units": [
+          null
+        ],
+        "band_descriptions": [
+          "QA"
+        ],
+        "tags": {
+          "ALGORITHMPACKAGEACCEPTANCEDATE": "2016-03-01",
+          "ALGORITHMPACKAGEMATURITYCODE": "Normal",
+          "ALGORITHMPACKAGENAME": "MOD_PR64A1",
+          "ALGORITHMPACKAGEVERSION": "6",
+          "AQUADATAUSED": "Yes",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.1": "MODIS",
+          "ASSOCIATEDINSTRUMENTSHORTNAME.2": "MODIS",
+          "ASSOCIATEDPLATFORMSHORTNAME.1": "Terra",
+          "ASSOCIATEDPLATFORMSHORTNAME.2": "Aqua",
+          "ASSOCIATEDSENSORSHORTNAME.1": "MODIS",
+          "ASSOCIATEDSENSORSHORTNAME.2": "MODIS",
+          "AUTOMATICQUALITYFLAG.1": "Passed",
+          "AUTOMATICQUALITYFLAGEXPLANATION.1": "No automatic quality assessment is performed in the PGE",
+          "BurnedCells": "51",
+          "CHARACTERISTICBINANGULARSIZE": "15.0",
+          "CHARACTERISTICBINSIZE": "463.312716527778",
+          "CodeVersion": "4.0.1",
+          "DATACOLUMNS": "2400",
+          "DATAROWS": "2400",
+          "DAYNIGHTFLAG": "Day",
+          "DESCRREVISION": "6.1",
+          "EASTBOUNDINGCOORDINATE": "127.0266817113",
+          "EXCLUSIONGRINGFLAG.1": "N",
+          "GEOANYABNORMAL": "false",
+          "GEOESTMAXRMSERROR": "50.0",
+          "GLOBALGRIDCOLUMNS": "86400",
+          "GLOBALGRIDROWS": "43200",
+          "GRINGPOINTLATITUDE.1": "19.9402225115, 30.0550091804, 29.9991046148, 19.8863415009",
+          "GRINGPOINTLONGITUDE.1": "106.0635141574, 115.0985975326, 127.0349956633, 117.0473969365",
+          "GRINGPOINTSEQUENCENO.1": "1, 2, 3, 4",
+          "HDFEOSVersion": "HDFEOS_V2.19",
+          "HORIZONTALTILENUMBER": "28",
+          "identifier_product_doi": "10.5067/MODIS/MCD64A1.061",
+          "identifier_product_doi_authority": "https://doi.org",
+          "INPUTPOINTER": "/MODAPSops/archive/f7269/running/AMPM_C61_L26mc/157089699/MCD64A0.A2020183.h28v06.061.2021099203927.hdf, /MODAPSops/PGE/AMPM/coeff/PGE134/MOD_PR64A1/MCD12Q1.2013.051-UMD-clean-4km.hdf",
+          "LandCells": "3374766",
+          "LC_input_file": "MCD12Q1.2013.051-UMD-clean-4km.hdf",
+          "LOCALGRANULEID": "MCD64A1.A2020183.h28v06.061.2021309111838.hdf",
+          "LOCALVERSIONID": "4.0.1",
+          "LONGNAME": "MODIS/Terra+Aqua Direct Broadcast Burned Area Monthly L3 Global 500m SIN Grid",
+          "MCD64A0_input_file": "MCD64A0.A2020183.h28v06.061.2021099203927.hdf",
+          "MissingCells": "89954",
+          "NADIRDATARESOLUTION": "500m",
+          "native_window": "true",
+          "NORTHBOUNDINGCOORDINATE": "29.9999999973",
+          "NUMBERBURNEDPIXELS": "51",
+          "PARAMETERNAME.1": "MCD64A1",
+          "PGEVERSION": "6.1.4",
+          "PROCESSINGCENTER": "MODAPS",
+          "PROCESSINGENVIRONMENT": "Linux minion7269 3.10.0-1160.42.2.el7.x86_64 #1 SMP Tue Sep 7 14:49:57 UTC 2021 x86_64 x86_64 x86_64 GNU/Linux",
+          "ProductEndDay": "213",
+          "PRODUCTIONDATETIME": "2021-11-05T15:18:38.000Z",
+          "ProductStartDay": "183",
+          "QA Legend": "bit 0  Land/Water mask: \n            0 -- water\n            1 -- land\n        bit 1  Valid data flag:\n            0 -- false\n            1 -- true\n        bit 2  Shortened mapping period:\n            0 -- false\n            1 -- true\n        bit 3  Relabeled during the contextual relabeling phase of the algorithm:\n            0 -- false\n            1 -- true\n        bit 4  Spare bit set to 0\n        bits 5-7  Special condition code reserved for unburned grid cells:\n            0 -- None or not applicable (i.e., burned, unmapped, or water grid cell\n            1 -- Valid observations spaced too sparsely in time\n            2 -- Too few training observations or insufficient spectral separability between burned and unburned classes\n            3 -- Apparent burn date at limits of time series\n            4 -- Apparent water contamination\n            5 -- Persistent hot spot\n            6 -- Reserved for future use\n            7 -- Reserved for future use\n",
+          "QAPERCENTCLOUDCOVER.1": "0",
+          "QAPERCENTINTERPOLATEDDATA.1": "0",
+          "QAPERCENTMISSINGDATA.1": "3",
+          "QAPERCENTOUTOFBOUNDSDATA.1": "0",
+          "RANGEBEGINNINGDATE": "2020-07-01",
+          "RANGEBEGINNINGTIME": "00:00:00",
+          "RANGEENDINGDATE": "2020-07-31",
+          "RANGEENDINGTIME": "23:59:59",
+          "REPROCESSINGACTUAL": "reprocessed",
+          "REPROCESSINGPLANNED": "further update is anticipated",
+          "resampling": "none",
+          "SCIENCEQUALITYFLAG.1": "Not Investigated",
+          "SCIENCEQUALITYFLAGEXPLANATION.1": "See http://landweb.nascom.nasa.gov/cgi-bin/QA_WWW/qaFlagPage.cgi?sat=aqua&ver=C6 for the product Science Quality status.",
+          "SHORTNAME": "MCD64A1",
+          "source_asset": "QA",
+          "source_item": "MCD64A1.A2020183.h28v06.061.2021309111838",
+          "SOUTHBOUNDINGCOORDINATE": "19.9999999982",
+          "SPSOPARAMETERS": "2015",
+          "TERRADATAUSED": "Yes",
+          "tile": "h28v06",
+          "TileID": "51028006",
+          "units": "bit field",
+          "ValidLandCells": "3284824",
+          "VERSIONID": "61",
+          "VERTICALTILENUMBER": "06",
+          "WESTBOUNDINGCOORDINATE": "106.4177772368",
+          "year": "2020",
+          "AREA_OR_POINT": "Area"
+        },
+        "sample_unique_raw_values": [
+          3,
+          35,
+          67
+        ],
+        "sample_valid_pixels": 1150,
+        "no_resampling": true
+      },
+      "scale_application": "stored raw integer values; source raster and STAC scale both retained, no scaling applied",
+      "quality_bits_preserved": true
+    }
+  ],
+  "errors": [],
+  "scope": "Native regional windows; not full historical/national coverage"
+}

@@ -1,0 +1,19 @@
+{
+  "dataset": "D1",
+  "filename": "PF_2020.7z",
+  "year": 2020,
+  "expected_bytes": 751434693,
+  "url": "https://zenodo.org/api/records/15559086/files/PF_2020.7z/content",
+  "checksum": "md5:03be49518db7db00c877a94b785b7e4e",
+  "required": true,
+  "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2020.7z",
+  "status": "SAMPLE_VERIFIED",
+  "actual_bytes": 751434693,
+  "sha256": "6c073181faf7d2648620e8fce7ee4ee65c03e4987ce9af85173c05e711e7d256",
+  "checksum_verified": true,
+  "downloaded_utc": "2026-12-05T10:16:07.586984+00:00",
+  "archive_integrity": "PASS",
+  "archive_members": 3517,
+  "uncompressed_bytes": 773590331,
+  "content_validation": "CRC of all archive members; class definitions pending documentation"
+}

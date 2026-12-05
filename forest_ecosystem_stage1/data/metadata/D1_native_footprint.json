@@ -1,0 +1,20 @@
+{
+  "status": "METADATA_VERIFIED",
+  "tiles": 3516,
+  "bounds": [
+    73.4997972205456,
+    2.9997442282603184,
+    135.50026048907722,
+    54.000247011219976
+  ],
+  "selection_use": "publisher raster tile footprints only; code meanings unresolved",
+  "native_crs": [
+    "EPSG:4326"
+  ],
+  "native_resolutions": [
+    [
+      0.00026949458523585647,
+      0.00026949458523585647
+    ]
+  ]
+}

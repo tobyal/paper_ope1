@@ -1,0 +1,489 @@
+{
+  "type": "FeatureCollection",
+  "links": [
+    {
+      "rel": "root",
+      "type": "application/json",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+    },
+    {
+      "rel": "self",
+      "type": "application/geo+json",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/search"
+    },
+    {
+      "rel": "next",
+      "type": "application/geo+json",
+      "method": "POST",
+      "href": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
+      "body": {
+        "collections": [
+          "modis-17A2HGF-061"
+        ],
+        "bbox": [
+          118.75,
+          28.55,
+          118.85,
+          28.65
+        ],
+        "datetime": "2018-07-01T00:00:00Z/2018-07-31T23:59:59Z",
+        "query": {
+          "platform": {
+            "eq": "terra"
+          }
+        },
+        "limit": 2,
+        "token": "next:6d6f6469732d313741324847462d303631:4d4f44313741324847462e41323031383230312e6832387630362e3036312e32303231333633303231383236"
+      }
+    }
+  ],
+  "features": [
+    {
+      "id": "MOD17A2HGF.A2018209.h28v06.061.2021363030000",
+      "bbox": [
+        106.063514157369,
+        19.8863415009059,
+        127.034995663316,
+        30.0550091804317
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-17A2HGF-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-17A2HGF-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-17A2HGF-061/items/MOD17A2HGF.A2018209.h28v06.061.2021363030000"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MOD17A2HGF/28/06/2018209/MOD17A2HGF.A2018209.h28v06.061.2021363030000.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Gpp_500m": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2018209/MOD17A2HGF.A2018209.h28v06.061.2021363030000_Gpp_500m.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Gross Primary Productivity",
+          "raster:bands": [
+            {
+              "unit": "kg C/m^2",
+              "scale": 0.0001,
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MOD17A2HGF/28/06/2018209/MOD17A2HGF.A2018209.h28v06.061.2021363030000.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "PsnNet_500m": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2018209/MOD17A2HGF.A2018209.h28v06.061.2021363030000_PsnNet_500m.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Net Photosynthesis",
+          "raster:bands": [
+            {
+              "unit": "kg C/m^2",
+              "scale": 0.0001,
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "Psn_QC_500m": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2018209/MOD17A2HGF.A2018209.h28v06.061.2021363030000_Psn_QC_500m.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality control indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        }
+      },
+      "_msft:ts": "2026-10-15T10:46:45.995936Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.063514157369,
+              19.9402225115229
+            ],
+            [
+              115.098597532551,
+              30.0550091804317
+            ],
+            [
+              127.034995663316,
+              29.9991046148358
+            ],
+            [
+              117.047396936493,
+              19.8863415009059
+            ],
+            [
+              106.063514157369,
+              19.9402225115229
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "d65a9e6b-2207-48f1-94f5-8385d2841421",
+      "collection": "modis-17A2HGF-061",
+      "properties": {
+        "created": "2021-12-29T03:00:00.000000Z",
+        "updated": "2022-01-16T15:10:45.817000Z",
+        "datetime": null,
+        "platform": "terra",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2018-08-04T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716333,
+                2223901.039333
+              ],
+              [
+                12231455.716333,
+                3335851.559
+              ],
+              [
+                11119505.196667,
+                3335851.559
+              ],
+              [
+                11119505.196667,
+                2223901.039333
+              ],
+              [
+                12231455.716333,
+                2223901.039333
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "start_datetime": "2018-07-28T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "MOD17A2HGF.A2018201.h28v06.061.2021363021826",
+      "bbox": [
+        106.063514157369,
+        19.8863415009059,
+        127.034995663316,
+        30.0550091804317
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-17A2HGF-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-17A2HGF-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-17A2HGF-061/items/MOD17A2HGF.A2018201.h28v06.061.2021363021826"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MOD17A2HGF/28/06/2018201/MOD17A2HGF.A2018201.h28v06.061.2021363021826.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Gpp_500m": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2018201/MOD17A2HGF.A2018201.h28v06.061.2021363021826_Gpp_500m.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Gross Primary Productivity",
+          "raster:bands": [
+            {
+              "unit": "kg C/m^2",
+              "scale": 0.0001,
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MOD17A2HGF/28/06/2018201/MOD17A2HGF.A2018201.h28v06.061.2021363021826.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "PsnNet_500m": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2018201/MOD17A2HGF.A2018201.h28v06.061.2021363021826_PsnNet_500m.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Net Photosynthesis",
+          "raster:bands": [
+            {
+              "unit": "kg C/m^2",
+              "scale": 0.0001,
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "Psn_QC_500m": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2018201/MOD17A2HGF.A2018201.h28v06.061.2021363021826_Psn_QC_500m.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality control indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        }
+      },
+      "_msft:ts": "2026-10-15T10:46:46.124574Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.063514157369,
+              19.9402225115229
+            ],
+            [
+              115.098597532551,
+              30.0550091804317
+            ],
+            [
+              127.034995663316,
+              29.9991046148358
+            ],
+            [
+              117.047396936493,
+              19.8863415009059
+            ],
+            [
+              106.063514157369,
+              19.9402225115229
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "ce520105-c79d-4eea-88cb-caf5a0988d9f",
+      "collection": "modis-17A2HGF-061",
+      "properties": {
+        "created": "2021-12-29T02:18:26.000000Z",
+        "updated": "2022-01-16T14:55:37.542000Z",
+        "datetime": null,
+        "platform": "terra",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2018-07-27T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716333,
+                2223901.039333
+              ],
+              [
+                12231455.716333,
+                3335851.559
+              ],
+              [
+                11119505.196667,
+                3335851.559
+              ],
+              [
+                11119505.196667,
+                2223901.039333
+              ],
+              [
+                12231455.716333,
+                2223901.039333
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "start_datetime": "2018-07-20T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.1.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    }
+  ],
+  "numberReturned": 2
+}

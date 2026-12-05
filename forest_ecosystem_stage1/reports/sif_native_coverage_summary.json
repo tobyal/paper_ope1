@@ -1,0 +1,15 @@
+{
+  "status": "SAMPLE_VERIFIED",
+  "annual_files": 3,
+  "native_time_steps": 123,
+  "actual_first_interval": "2018-05-01",
+  "actual_last_interval_start": "2020-12-26",
+  "no_invented_january_to_april_2018": true,
+  "reconstruction_or_ecological_analysis": false,
+  "discovery_bbox": [
+    73.0,
+    2.5,
+    136.0,
+    54.5
+  ]
+}

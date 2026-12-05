@@ -1,0 +1,8 @@
+............                                                             [100%]
+============================== warnings summary ===============================
+tests/test_acquisition.py::test_native_window_has_no_fractional_pixel_shift
+  E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\download_stac.py:25: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    x,y=tr.transform(xs,ys);cols,rows=(~transform)*(x,y)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+12 passed, 1 warning in 2.70s

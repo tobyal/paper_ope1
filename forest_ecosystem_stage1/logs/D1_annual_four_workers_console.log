@@ -1,0 +1,274 @@
+REUSE_VERIFIED {"dataset": "D1", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2020.7z"}
+DATASET_STATUS {"dataset": "D1", "status": "SAMPLE_VERIFIED", "updated_utc": "2026-12-05T10:43:24.121664+00:00", "verified_years": [2020], "class_codes_status": "PENDING_AUTHORITATIVE_DOCUMENTATION"}
+REUSE_VERIFIED {"dataset": "D1", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1993.7z"}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:43:25.007189+00:00", "verified_years": [1993, 2020], "remaining_years": [1990, 1991, 1992, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+REUSE_VERIFIED {"dataset": "D1", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1991.7z"}
+REUSE_VERIFIED {"dataset": "D1", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1992.7z"}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:43:25.016800+00:00", "verified_years": [1991, 1993, 2020], "remaining_years": [1990, 1992, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:43:25.020137+00:00", "verified_years": [1991, 1992, 1993, 2020], "remaining_years": [1990, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+REUSE_VERIFIED {"dataset": "D1", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1990.7z"}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:43:25.023645+00:00", "verified_years": [1990, 1991, 1992, 1993, 2020], "remaining_years": [1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+REUSE_VERIFIED {"dataset": "D1", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1995.7z"}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:43:25.768312+00:00", "verified_years": [1990, 1991, 1992, 1993, 1995, 2020], "remaining_years": [1994, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+REUSE_VERIFIED {"dataset": "D1", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1996.7z"}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:43:25.771730+00:00", "verified_years": [1990, 1991, 1992, 1993, 1995, 1996, 2020], "remaining_years": [1994, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+REUSE_VERIFIED {"dataset": "D1", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1994.7z"}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:43:25.776782+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 2020], "remaining_years": [1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1997.7z", "bytes": 188743680, "total": 747620350}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1999.7z", "bytes": 50331648, "total": 742868000}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1998.7z", "bytes": 27262976, "total": 745424891}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2000.7z", "bytes": 23068672, "total": 740675342}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1997.7z", "bytes": 316669952, "total": 747620350}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1999.7z", "bytes": 150994944, "total": 742868000}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1998.7z", "bytes": 54525952, "total": 745424891}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2000.7z", "bytes": 109051904, "total": 740675342}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1997.7z", "bytes": 400556032, "total": 747620350}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1998.7z", "bytes": 94371840, "total": 745424891}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1999.7z", "bytes": 239075328, "total": 742868000}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2000.7z", "bytes": 190840832, "total": 740675342}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1997.7z", "bytes": 497025024, "total": 747620350}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1998.7z", "bytes": 180355072, "total": 745424891}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1999.7z", "bytes": 322961408, "total": 742868000}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2000.7z", "bytes": 270532608, "total": 740675342}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1997.7z", "bytes": 593494016, "total": 747620350}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1998.7z", "bytes": 255852544, "total": 745424891}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1999.7z", "bytes": 406847488, "total": 742868000}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2000.7z", "bytes": 356515840, "total": 740675342}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1997.7z", "bytes": 692060160, "total": 747620350}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1998.7z", "bytes": 335544320, "total": 745424891}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1999.7z", "bytes": 486539264, "total": 742868000}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2000.7z", "bytes": 442499072, "total": 740675342}
+DOWNLOADED {"dataset": "D1", "file": "PF_1997.7z", "bytes": 747620350}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:46:51.030797+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 2020], "remaining_years": [1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1999.7z", "bytes": 576716800, "total": 742868000}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1998.7z", "bytes": 438304768, "total": 745424891}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2000.7z", "bytes": 528482304, "total": 740675342}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2001.7z", "bytes": 27262976, "total": 739647816}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1999.7z", "bytes": 666894336, "total": 742868000}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1998.7z", "bytes": 524288000, "total": 745424891}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2000.7z", "bytes": 614465536, "total": 740675342}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2001.7z", "bytes": 58720256, "total": 739647816}
+DOWNLOADED {"dataset": "D1", "file": "PF_1999.7z", "bytes": 742868000}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1998.7z", "bytes": 614465536, "total": 745424891}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:48:02.531069+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1999, 2020], "remaining_years": [1998, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2000.7z", "bytes": 700448768, "total": 740675342}
+DOWNLOADED {"dataset": "D1", "file": "PF_2000.7z", "bytes": 740675342}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:48:21.860316+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1999, 2000, 2020], "remaining_years": [1998, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2001.7z", "bytes": 148897792, "total": 739647816}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_1998.7z", "bytes": 700448768, "total": 745424891}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2002.7z", "bytes": 62914560, "total": 737839541}
+DOWNLOADED {"dataset": "D1", "file": "PF_1998.7z", "bytes": 745424891}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2003.7z", "bytes": 106954752, "total": 736512639}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:48:53.510620+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2020], "remaining_years": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2001.7z", "bytes": 234881024, "total": 739647816}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2002.7z", "bytes": 144703488, "total": 737839541}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2003.7z", "bytes": 192937984, "total": 736512639}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2004.7z", "bytes": 88080384, "total": 735267141}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2001.7z", "bytes": 310378496, "total": 739647816}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2002.7z", "bytes": 249561088, "total": 737839541}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2003.7z", "bytes": 295698432, "total": 736512639}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2004.7z", "bytes": 190840832, "total": 735267141}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2001.7z", "bytes": 411041792, "total": 739647816}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2002.7z", "bytes": 341835776, "total": 737839541}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2003.7z", "bytes": 373293056, "total": 736512639}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2001.7z", "bytes": 499122176, "total": 739647816}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2004.7z", "bytes": 257949696, "total": 735267141}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2002.7z", "bytes": 419430400, "total": 737839541}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2003.7z", "bytes": 446693376, "total": 736512639}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2001.7z", "bytes": 601882624, "total": 739647816}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2004.7z", "bytes": 312475648, "total": 735267141}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2002.7z", "bytes": 499122176, "total": 737839541}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2003.7z", "bytes": 526385152, "total": 736512639}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2001.7z", "bytes": 683671552, "total": 739647816}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2004.7z", "bytes": 367001600, "total": 735267141}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2002.7z", "bytes": 591396864, "total": 737839541}
+DOWNLOADED {"dataset": "D1", "file": "PF_2001.7z", "bytes": 739647816}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:51:43.343219+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2020], "remaining_years": [2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2003.7z", "bytes": 612368384, "total": 736512639}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2004.7z", "bytes": 419430400, "total": 735267141}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2002.7z", "bytes": 673185792, "total": 737839541}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2005.7z", "bytes": 81788928, "total": 734951864}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2003.7z", "bytes": 692060160, "total": 736512639}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2004.7z", "bytes": 471859200, "total": 735267141}
+DOWNLOADED {"dataset": "D1", "file": "PF_2002.7z", "bytes": 737839541}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:52:34.325015+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2020], "remaining_years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOADED {"dataset": "D1", "file": "PF_2003.7z", "bytes": 736512639}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:52:45.877798+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2020], "remaining_years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2005.7z", "bytes": 174063616, "total": 734951864}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2004.7z", "bytes": 524288000, "total": 735267141}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2006.7z", "bytes": 88080384, "total": 737079417}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2005.7z", "bytes": 255852544, "total": 734951864}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2007.7z", "bytes": 81788928, "total": 737880428}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2004.7z", "bytes": 578813952, "total": 735267141}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2006.7z", "bytes": 157286400, "total": 737079417}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2005.7z", "bytes": 331350016, "total": 734951864}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2007.7z", "bytes": 174063616, "total": 737880428}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2004.7z", "bytes": 635437056, "total": 735267141}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2006.7z", "bytes": 234881024, "total": 737079417}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2005.7z", "bytes": 421527552, "total": 734951864}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2007.7z", "bytes": 255852544, "total": 737880428}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2004.7z", "bytes": 689963008, "total": 735267141}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2006.7z", "bytes": 312475648, "total": 737079417}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2005.7z", "bytes": 482344960, "total": 734951864}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2007.7z", "bytes": 329252864, "total": 737880428}
+DOWNLOADED {"dataset": "D1", "file": "PF_2004.7z", "bytes": 735267141}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:54:57.842650+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2020], "remaining_years": [2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2006.7z", "bytes": 371195904, "total": 737079417}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2005.7z", "bytes": 549453824, "total": 734951864}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2007.7z", "bytes": 415236096, "total": 737880428}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2008.7z", "bytes": 29360128, "total": 739557840}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2006.7z", "bytes": 434110464, "total": 737079417}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2005.7z", "bytes": 627048448, "total": 734951864}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2007.7z", "bytes": 501219328, "total": 737880428}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2008.7z", "bytes": 115343360, "total": 739557840}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2006.7z", "bytes": 501219328, "total": 737079417}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2005.7z", "bytes": 719323136, "total": 734951864}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2007.7z", "bytes": 593494016, "total": 737880428}
+DOWNLOADED {"dataset": "D1", "file": "PF_2005.7z", "bytes": 734951864}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:56:22.414654+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2020], "remaining_years": [2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2008.7z", "bytes": 216006656, "total": 739557840}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2006.7z", "bytes": 570425344, "total": 737079417}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2007.7z", "bytes": 673185792, "total": 737880428}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 23068672, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2008.7z", "bytes": 301989888, "total": 739557840}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2006.7z", "bytes": 631242752, "total": 737079417}
+DOWNLOADED {"dataset": "D1", "file": "PF_2007.7z", "bytes": 737880428}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:57:19.352127+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2007, 2020], "remaining_years": [2006, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 44040192, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2008.7z", "bytes": 375390208, "total": 739557840}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2006.7z", "bytes": 675282944, "total": 737079417}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2010.7z", "bytes": 27262976, "total": 739972661}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 60817408, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2008.7z", "bytes": 423624704, "total": 739557840}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2006.7z", "bytes": 719323136, "total": 737079417}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2010.7z", "bytes": 92274688, "total": 739972661}
+DOWNLOADED {"dataset": "D1", "file": "PF_2006.7z", "bytes": 737079417}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:58:26.774815+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2020], "remaining_years": [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 81788928, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2008.7z", "bytes": 499122176, "total": 739557840}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2010.7z", "bytes": 171966464, "total": 739972661}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2011.7z", "bytes": 20971520, "total": 740959767}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 102760448, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2008.7z", "bytes": 593494016, "total": 739557840}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2010.7z", "bytes": 255852544, "total": 739972661}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2011.7z", "bytes": 157286400, "total": 740959767}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 123731968, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2008.7z", "bytes": 687865856, "total": 739557840}
+DOWNLOADED {"dataset": "D1", "file": "PF_2008.7z", "bytes": 739557840}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2010.7z", "bytes": 360710144, "total": 739972661}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:59:53.103297+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2020], "remaining_years": [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2011.7z", "bytes": 249561088, "total": 740959767}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 169869312, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2010.7z", "bytes": 444596224, "total": 739972661}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2012.7z", "bytes": 83886080, "total": 742918668}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2011.7z", "bytes": 331350016, "total": 740959767}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 247463936, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2012.7z", "bytes": 163577856, "total": 742918668}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2010.7z", "bytes": 536870912, "total": 739972661}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2011.7z", "bytes": 417333248, "total": 740959767}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 325058560, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2010.7z", "bytes": 620756992, "total": 739972661}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2012.7z", "bytes": 247463936, "total": 742918668}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2011.7z", "bytes": 494927872, "total": 740959767}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 392167424, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2012.7z", "bytes": 350224384, "total": 742918668}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2010.7z", "bytes": 694157312, "total": 739972661}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 440401920, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2011.7z", "bytes": 572522496, "total": 740959767}
+DOWNLOADED {"dataset": "D1", "file": "PF_2010.7z", "bytes": 739972661}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T11:02:16.409867+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2010, 2020], "remaining_years": [2009, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2012.7z", "bytes": 423624704, "total": 742918668}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 488636416, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2011.7z", "bytes": 662700032, "total": 740959767}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2013.7z", "bytes": 75497472, "total": 747223482}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2012.7z", "bytes": 513802240, "total": 742918668}
+DOWNLOADED {"dataset": "D1", "file": "PF_2011.7z", "bytes": 740959767}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T11:02:59.542716+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2010, 2011, 2020], "remaining_years": [2009, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 538968064, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2013.7z", "bytes": 142606336, "total": 747223482}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2012.7z", "bytes": 603979776, "total": 742918668}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2014.7z", "bytes": 88080384, "total": 748964736}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 589299712, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2013.7z", "bytes": 222298112, "total": 747223482}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2012.7z", "bytes": 706740224, "total": 742918668}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2014.7z", "bytes": 182452224, "total": 748964736}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 639631360, "total": 738993189}
+DOWNLOADED {"dataset": "D1", "file": "PF_2012.7z", "bytes": 742918668}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T11:04:11.106518+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2010, 2011, 2012, 2020], "remaining_years": [2009, 2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2013.7z", "bytes": 293601280, "total": 747223482}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2014.7z", "bytes": 276824064, "total": 748964736}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2009.7z", "bytes": 692060160, "total": 738993189}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2015.7z", "bytes": 88080384, "total": 751253164}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2013.7z", "bytes": 369098752, "total": 747223482}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2014.7z", "bytes": 360710144, "total": 748964736}
+DOWNLOADED {"dataset": "D1", "file": "PF_2009.7z", "bytes": 738993189}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T11:05:07.735182+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2020], "remaining_years": [2013, 2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2015.7z", "bytes": 174063616, "total": 751253164}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2013.7z", "bytes": 446693376, "total": 747223482}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2014.7z", "bytes": 459276288, "total": 748964736}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2016.7z", "bytes": 85983232, "total": 753724384}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2015.7z", "bytes": 249561088, "total": 751253164}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2013.7z", "bytes": 517996544, "total": 747223482}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2014.7z", "bytes": 541065216, "total": 748964736}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2016.7z", "bytes": 169869312, "total": 753724384}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2015.7z", "bytes": 310378496, "total": 751253164}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2013.7z", "bytes": 597688320, "total": 747223482}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2014.7z", "bytes": 618659840, "total": 748964736}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2016.7z", "bytes": 247463936, "total": 753724384}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2015.7z", "bytes": 396361728, "total": 751253164}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2013.7z", "bytes": 666894336, "total": 747223482}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2014.7z", "bytes": 698351616, "total": 748964736}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2016.7z", "bytes": 327155712, "total": 753724384}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2015.7z", "bytes": 482344960, "total": 751253164}
+DOWNLOADED {"dataset": "D1", "file": "PF_2013.7z", "bytes": 747223482}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T11:07:23.865839+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2020], "remaining_years": [2014, 2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOADED {"dataset": "D1", "file": "PF_2014.7z", "bytes": 748964736}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T11:07:27.807381+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2020], "remaining_years": [2015, 2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2016.7z", "bytes": 396361728, "total": 753724384}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2015.7z", "bytes": 585105408, "total": 751253164}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2017.7z", "bytes": 92274688, "total": 756557109}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2018.7z", "bytes": 73400320, "total": 753511123}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2016.7z", "bytes": 457179136, "total": 753724384}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2015.7z", "bytes": 679477248, "total": 751253164}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2017.7z", "bytes": 180355072, "total": 756557109}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2018.7z", "bytes": 163577856, "total": 753511123}
+DOWNLOADED {"dataset": "D1", "file": "PF_2015.7z", "bytes": 751253164}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2016.7z", "bytes": 515899392, "total": 753724384}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T11:08:42.799629+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2020], "remaining_years": [2016, 2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2017.7z", "bytes": 243269632, "total": 756557109}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2018.7z", "bytes": 224395264, "total": 753511123}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2016.7z", "bytes": 570425344, "total": 753724384}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2019.7z", "bytes": 77594624, "total": 752762896}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2017.7z", "bytes": 293601280, "total": 756557109}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2018.7z", "bytes": 297795584, "total": 753511123}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2016.7z", "bytes": 624951296, "total": 753724384}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2019.7z", "bytes": 142606336, "total": 752762896}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2017.7z", "bytes": 341835776, "total": 756557109}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2018.7z", "bytes": 371195904, "total": 753511123}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2016.7z", "bytes": 685768704, "total": 753724384}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2019.7z", "bytes": 207618048, "total": 752762896}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2017.7z", "bytes": 419430400, "total": 756557109}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2018.7z", "bytes": 450887680, "total": 753511123}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2016.7z", "bytes": 744488960, "total": 753724384}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2019.7z", "bytes": 276824064, "total": 752762896}
+DOWNLOADED {"dataset": "D1", "file": "PF_2016.7z", "bytes": 753724384}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T11:10:52.563092+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2020], "remaining_years": [2017, 2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2017.7z", "bytes": 505413632, "total": 756557109}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2018.7z", "bytes": 528482304, "total": 753511123}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2019.7z", "bytes": 341835776, "total": 752762896}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2017.7z", "bytes": 599785472, "total": 756557109}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2018.7z", "bytes": 601882624, "total": 753511123}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2019.7z", "bytes": 411041792, "total": 752762896}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2017.7z", "bytes": 689963008, "total": 756557109}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2018.7z", "bytes": 671088640, "total": 753511123}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2019.7z", "bytes": 480247808, "total": 752762896}
+DOWNLOADED {"dataset": "D1", "file": "PF_2017.7z", "bytes": 756557109}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T11:12:24.108287+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2020], "remaining_years": [2018, 2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2018.7z", "bytes": 746586112, "total": 753511123}
+DOWNLOADED {"dataset": "D1", "file": "PF_2018.7z", "bytes": 753511123}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T11:12:38.485617+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2020], "remaining_years": [2019], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2019.7z", "bytes": 562036736, "total": 752762896}
+DOWNLOAD_PROGRESS {"dataset": "D1", "file": "PF_2019.7z", "bytes": 662700032, "total": 752762896}
+DOWNLOADED {"dataset": "D1", "file": "PF_2019.7z", "bytes": 752762896}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T11:13:48.471736+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020], "remaining_years": [], "class_codes_status": "CLASS_MAPPING_PENDING", "errors": []}
+DATASET_STATUS {"dataset": "D1", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T11:13:48.474735+00:00", "verified_years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020], "archive_download_complete": true, "class_codes_status": "CLASS_MAPPING_PENDING", "scope": "31 published compressed annual archives; semantic validation is separate"}

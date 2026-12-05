@@ -1,0 +1,35 @@
+[
+  {
+    "dataset": "D7",
+    "filename": "N28E118.tif",
+    "headers": {
+      "Content-MD5": null,
+      "x-goog-hash": null,
+      "ETag": "\"00000000000000000000000000000000-1\"",
+      "Content-Length": "19259222"
+    },
+    "checked_utc": "2026-12-05T11:14:44.939190+00:00"
+  },
+  {
+    "dataset": "D9",
+    "filename": "Hansen_GFC-2025-v1.13_datamask_30N_110E.tif",
+    "headers": {
+      "Content-MD5": null,
+      "x-goog-hash": "crc32c=3w8gvA==, md5=yrh3ZKuXWuA1ykt5+p7GxQ==",
+      "ETag": "\"cab87764ab975ae035ca4b79fa9ec6c5\"",
+      "Content-Length": "25148088"
+    },
+    "checked_utc": "2026-12-05T11:14:45.666952+00:00"
+  },
+  {
+    "dataset": "D9",
+    "filename": "Hansen_GFC-2025-v1.13_lossyear_30N_110E.tif",
+    "headers": {
+      "Content-MD5": null,
+      "x-goog-hash": "crc32c=IulFFw==, md5=d+FnflTcskX7zMUcHD82hA==",
+      "ETag": "\"77e1677e54dcb245fbccc51c1c3f3684\"",
+      "Content-Length": "100173392"
+    },
+    "checked_utc": "2026-12-05T11:14:46.358100+00:00"
+  }
+]

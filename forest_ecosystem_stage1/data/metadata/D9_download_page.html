@@ -1,0 +1,724 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<!-- saved from url=(0085)https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/download.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>Global Forest Change</title>
+<style>
+html {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+body {
+  width: 720px;
+  height: 100%;
+  margin: 0 auto;
+  padding: 0;
+}
+h1 {
+  font-family: sans-serif;
+  padding: 0;
+  margin: 0;
+}
+h2 {
+  font-family: sans-serif;
+  padding: 15px 0 0 0;
+  margin: 0;
+}
+p {
+  margin: 5px 0 10px 0;
+}
+blockquote {
+  margin: 5px 40px 10px 40px;
+}
+.tile {
+  width:18px;
+  height:18px;
+  border:1px solid #606060;
+  display:block;
+  position:absolute;
+  background-color: rgba(128,128,128,0.01);
+}
+.tile:hover {
+  border:1px solid red;
+  z-index:2;
+  opacity=0.01;
+  background-color: rgba(128,128,128,0.01);
+}
+#tilepaths a {
+  font-family: monospace;
+  font-size: 10px;
+}
+#tilepaths a:link {
+  text-decoration: none;
+}
+#tilepaths a:visited {
+  text-decoration: none;
+}
+#tilepaths a:hover {
+  text-decoration: underline;
+}
+#tilepaths a:active {
+  text-decoration: underline;
+}
+code {
+  font-weight: bold;
+}
+dt {
+  font-weight: bold;
+}
+dd {
+  margin: 0 0 10px 0;
+}
+td, th {
+  padding: 4px;
+}
+</style>
+<script async="" src="./downloadPage_files/analytics.js.download"></script><script type="text/javascript">
+var BASE_URL = 'https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_';
+var FILES = ['treecover2000', 'gain', 'lossyear', 'datamask', 'first', 'last'];
+function pad(number, digits) {
+  return Array(Math.max(digits - number.length + 1, 0)).join(0) + number;
+};
+function set_paths(x, y) {
+  var lat = Math.abs(y) + ((y < 0) ? 'S' : 'N');
+  var lon = Math.abs(x) + ((x < 0) ? 'W' : 'E');
+  var lines = ['<p>', '<div>Granule with top-left corner at ' + lat + ', ' + lon + ':</div>'];
+  for (var i = 0 ; i < FILES.length; ++i) {
+    var url = [BASE_URL, FILES[i], '_', pad(lat, 3), '_', pad(lon, 4), '.tif'].join('');
+    lines.push('<div class="url"><a href="' + url + '">' + url + '</a></div>');
+  }
+  lines.push('</p>');
+  document.getElementById("tilepaths").innerHTML = lines.join('');
+};
+</script>
+<!-- Google Analytics -->
+<script>
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+ga('create', 'UA-46152713-1', 'auto');
+ga('send', 'pageview');
+
+</script>
+<!-- End Google Analytics -->
+</head>
+<body onload="set_paths(-80,40)" data-new-gr-c-s-check-loaded="14.1041.0" data-gr-ext-installed="">
+
+<center><img src="./downloadPage_files/banner.jpg" width="720" height="85" style="margin-bottom: 10px"></center>
+<center><img src="./downloadPage_files/umd-logo.jpg" alt="University of Maryland"></center>
+
+<h1>Global Forest Change 2000-2025<br>Data Download</h1>
+
+<p>Results from time-series analysis of Landsat images in characterizing global forest extent and change from 2000 through 2025.  For additional information about these results, please see the <a href="http://www.sciencemag.org/content/342/6160/850">associated journal article</a> (Hansen et al., <i>Science</i> 2013).</p>
+<p>Web-based visualizations of these results are also available at our main site:</p><p>
+</p><blockquote><b><a href="https://glad.earthengine.app/view/global-forest-change">https://glad.earthengine.app/view/global-forest-change</a></b></blockquote>
+<p>Please use that URL when linking to this dataset.</p>
+<p>We anticipate releasing updated versions of this dataset. To keep up to date with the latest updates, and to help us better understand how these data are used, please <b><a href="https://docs.google.com/a/google.com/forms/d/1AkAUb4kfF7pUTOADPGEW7Do2oRhdDUPYb2mzIr8OIx4/viewform">register as a user</a></b>. Thanks!</p>
+
+<h2>Usage Notes</h2>
+
+<p>The <a href="https://glad.umd.edu/">Global Land Analysis and Discovery (GLAD)</a> laboratory at the University of Maryland, in partnership with <a href="https://www.globalforestwatch.org/">Global Forest Watch (GFW)</a>, provides annually updated global-scale forest loss data, derived using Landsat time-series imagery. These data, available here, are a relative indicator of spatiotemporal trends in forest loss dynamics globally.  However, inconsistencies exist due to the following factors:</p>
+
+<ol>
+  <li>Differences in Landsat sensor technology, whether Thematic Mapper, Enhanced Thematic Mapper Plus, or Operational Land Image data.  For example, the Operational Land Imager (2013-onward) onboard the Landsat 8 spacecraft employs a pushbroom sensor technology that increases per observation dwell time compared to past whiskbroom systems.  The result is a signal to noise ratio that is a magnitude greater than that of Landsat 7's Enhanced Thematic Mapper Plus sensor. The increased signal enables better detection capabilities in mapping land change.</li>
+  <li>Data richness, or the number of viable land observations available as inputs to analysis.  The global acquisition strategy has improved over time, with acquisitions increasing from under 150k per year in the early 2000s to over 250k per year in recent years.  Additionally, Landsat 7 was the only input for the 2001-2012 initial product, and is affected by the scan-line corrector malfunction of the Enhanced Thematic Mapper from 2002 onward, where nearly a quarter of the footprint of each scene is not collected. Also, the gap between the decommissioning of Landsat 5 in 2011 and the launch of Landsat 8 in 2013 resulted in a total 2012 global collection of less than 100k Landsat 7 images.</li>
+  <li>Algorithm adjustments, including modifications of training data and input image feature space.   For example, the original 2001-2012 forest loss map was made using a single algorithm run, compared to subsequent years that have been added individually.  Additionally, models have been iterated to improve performance in the 2012-forward period. Such changes in the mapping method can result in year to year inconsistencies.</li>
+</ol>
+
+<p>While the resulting map data are a largely viable relative indicator of trends, care must be taken when comparing change across any interval.  Applying a temporal filter, for example a 3-year moving average, is often useful in discerning trends.  However, definitive area estimation should not be made using pixels counts from the forest loss layers.</p>
+
+<p>The Intergovernmental Panel on Climate Change (IPCC) provides guidance on reporting areal extent and change of land cover and land use, requiring the use of estimators that neither over or underestimate dynamics to the degree possible, and that have known uncertainties.  The maps provided by GLAD do not have these properties.  However, the maps can be leveraged to facilitate appropriate probability-based statistical methods in deriving statistically valid areas of forest extent and change.  Specifically, the maps may be used as a stratifier in targeting forest extent and/or change by a probability sample.  The team at GLAD has demonstrated such approaches using the GLAD forest loss data in sample-based area estimation (Tyukavina et al., ERL, 2018, Turubanova et al., ERL, 2019, and Potapov et al., RSE, 2019, among others).</p>
+
+<h2>User Notes for Version 1.13 Update</h2>
+<p>This update of gross forest cover loss includes new 2025 loss-year and multispectral imagery layers.  Relative to the version 1.0 product our method has been modified in numerous ways, and the new update should be seen as part of a transition to a future version 2.0 that is more consistent over the entire 2000-onward period.  Key changes include:</p>
+<ol>
+<li>The use of Landsat 8 OLI data for 2013 onward and Landsat 9 OLI for 2022 onward,</li>
+<li>The reprocessing of data from 2011 onward in measuring loss,</li>
+<li>Improved training data for calibrating the loss model,</li>
+<li>Improved per sensor quality assessment models to filter input data, and</li>
+<li>Improved input spectral features for building and applying the loss model.</li>
+</ol>
+<p>These changes lead to a different and improved detection of global forest loss.  However, the years preceding 2011 have not yet been reprocessed in this manner, and users will notice inconsistencies as a result. It must also be noted that a full validation of the results incorporating Landsat 8 has not been undertaken.  Such an analysis may reveal a more sensitive ability to detect and map forest disturbance with Landsat 8 data.  If this is the case then there will be a more fundamental limitation to the consistency of the mapped interannual loss before and after the inclusion of Landsat 8 data, and a validation of Landsat 8-incorporated loss detection is planned.  The integrated use of version 1.0 2000-2012 data and updated version 1.13 2011-2025 data should be performed with caution.</p>
+<p>Some examples of improved change detection in the 2011-2025 update include the following:</p>
+<ol>
+<li>Improved detection of boreal forest loss due to fire.</li>
+<li>Improved detection of smallholder rotation agricultural clearing in dry and humid tropical forests.</li>
+<li>Improved detection of selective logging.</li>
+<li>Improved detection of the clearing of short cycle plantations in sub-tropical and tropical ecozones.</li>
+</ol>
+<p>These are examples of dynamics that may be differentially mapped over the 2001-2025 period in Version 1.13.  A version 2.0 reprocessing of the 2000-onward record is planned, but no delivery date is yet confirmed.</p>
+<p>The original version 1.0 data is also still available for download <a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/download_v1.0.html">here</a>.</p>
+<p>In addition, to reduce confusion, beginning with version 1.4 we are no longer releasing <code>loss</code> as a separate layer from <code>lossyear</code>. Loss as previously releaed corresponds to nonzero values of loss year.</p>
+
+<h2>License and Attribution</h2>
+<p><a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img style="float:left; margin: 2px 8px 2px 0" alt="Creative Commons License" src="./downloadPage_files/88x31.png"></a>This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License</a>.  You are free to copy and redistribute the material in any medium or format, and to transform and build upon the material for any purpose, even commercially.  You must give appropriate credit, provide a link to the license, and indicate if changes were made.</p>
+<p>Use the following credit when these data are displayed:</p>
+<blockquote><b>Source: Hansen/UMD/Google/USGS/NASA</b></blockquote>
+<p>Use the following credit when these data are cited:</p>
+<blockquote>Hansen, M. C., P. V. Potapov, R. Moore, M. Hancher, S. A. Turubanova, A. 
+Tyukavina, D. Thau, S. V. Stehman, S. J. Goetz, T. R. Loveland, A. Kommareddy, A. 
+Egorov, L. Chini, C. O. Justice, and J. R. G. Townshend. 2013. High-Resolution 
+Global Maps of 21st-Century Forest Cover Change. Science 342 (15 November): 
+850-53. Data available on-line from:
+<a href="https://glad.earthengine.app/view/global-forest-change">https://glad.earthengine.app/view/global-forest-change</a>.
+</blockquote>
+
+<h2>Dataset Details</h2>
+<p>This global dataset is divided into 10x10 degree tiles, consisting of seven files per tile.  All files contain unsigned 8-bit values and have a spatial resolution of 1 arc-second per pixel, or approximately 30 meters per pixel at the equator. Only <code>lossyear</code> and <code>last</code> are updated annualy.</p><p>
+</p><dl>
+<dt>Tree canopy cover for year 2000 (<code>treecover2000</code>)</dt>
+<dd>Tree cover in the year 2000, defined as canopy closure for all vegetation taller than 5m in height.  Encoded as a percentage per output grid cell, in the range 0-100.</dd>
+<dt>Global forest cover gain 2000-2012 (<code>gain</code>)</dt>
+<dd>Forest gain during the period 2000-2012, defined as the inverse of loss, or a non-forest to forest change entirely within the study period. Encoded as either 1 (gain) or 0 (no gain).</dd>
+<dt>Year of gross forest cover loss event (<code>lossyear</code>)</dt>
+<dd>Forest loss during the period 2000-2025, defined as a stand-replacement disturbance, or a change from a forest to non-forest state.  Encoded as either 0 (no loss) or else a value in the range 1-20, representing loss detected primarily in the year 2001-2025, respectively.</dd>
+<dt>Data mask (<code>datamask</code>)</dt>
+<dd>Three values representing areas of no data (0), mapped land surface (1), and persistent water bodies (2) based on 2000-2012.</dd>
+<dt>Circa year 2000 Landsat 7 cloud-free image composite (<code>first</code>)</dt>
+<dd>Reference multispectral imagery from the first available year, typically 2000. If no cloud-free observations were available for year 2000, imagery was taken from the closest year with cloud-free data, within the range 1999-2012.</dd>
+<dt>Circa year 2025 Landsat cloud-free image composite (<code>last</code>)</dt>
+<dd>Reference multispectral imagery from the last available year, typically 2025. If no cloud-free observations were available for year 2025, imagery was taken from the closest year with cloud-free data.</dd>
+</dl>
+
+<p>Reference composite imagery are median observations from a set of quality assessed growing season observations in four spectral bands, specifically Landsat bands corresponding to red, NIR, SWIR1, and SWIR2 (Landsat 5/7 bands 3, 4, 5, and 7; Landsat 8/9 bands 4, 5, 6, and 7).  Normalized top-of-atmosphere (TOA) reflectance values (<i>&#961;</i>) have been scaled to an 8-bit data range using a scale factor (<i>g</i>):</p><p>
+</p><center>DN = &#961; &middot; <i>g</i> + 1</center>
+<p>The <i>g</i> factor was chosen independently for each band to preserve the band-specific dynamic range, as shown in the following table:</p>
+<center><table border="1">
+<tbody><tr><th>Landsat Band</th><th><i>g</i></th></tr>
+<tr><td>Red (0.66 micrometers)</td><td>508</td></tr>
+<tr><td>NIR (0.86 micrometers)</td><td>254</td></tr>
+<tr><td>SWIR1 (1.6 micrometers)</td><td>363</td></tr>
+<tr><td>SWIR2 (2.2  micrometers)</td><td>423</td></tr>
+</tbody></table></center>
+
+<h2>Download Instructions</h2>
+<p>To download individual 10x10 degree granules, click on a region on the map below and then click on the URLs underneath it.</p>
+<div style="width:685px; height:267px; margin: 20px auto; display:block; position: relative">
+<div style="position: absolute; left:0; right:0"><img width="685" height="267" src="downloadPage_files/loss_tree_gain.jpg"></div>
+<div class="tile" style="left:0px;top:0px" title="70-80N, 170-180W" onclick="set_paths(-180,80)"></div>
+<div class="tile" style="left:19px;top:0px" title="70-80N, 160-170W" onclick="set_paths(-170,80)"></div>
+<div class="tile" style="left:38px;top:0px" title="70-80N, 150-160W" onclick="set_paths(-160,80)"></div>
+<div class="tile" style="left:57px;top:0px" title="70-80N, 140-150W" onclick="set_paths(-150,80)"></div>
+<div class="tile" style="left:76px;top:0px" title="70-80N, 130-140W" onclick="set_paths(-140,80)"></div>
+<div class="tile" style="left:95px;top:0px" title="70-80N, 120-130W" onclick="set_paths(-130,80)"></div>
+<div class="tile" style="left:114px;top:0px" title="70-80N, 110-120W" onclick="set_paths(-120,80)"></div>
+<div class="tile" style="left:133px;top:0px" title="70-80N, 100-110W" onclick="set_paths(-110,80)"></div>
+<div class="tile" style="left:152px;top:0px" title="70-80N, 90-100W" onclick="set_paths(-100,80)"></div>
+<div class="tile" style="left:171px;top:0px" title="70-80N, 80-90W" onclick="set_paths(-90,80)"></div>
+<div class="tile" style="left:190px;top:0px" title="70-80N, 70-80W" onclick="set_paths(-80,80)"></div>
+<div class="tile" style="left:209px;top:0px" title="70-80N, 60-70W" onclick="set_paths(-70,80)"></div>
+<div class="tile" style="left:228px;top:0px" title="70-80N, 50-60W" onclick="set_paths(-60,80)"></div>
+<div class="tile" style="left:247px;top:0px" title="70-80N, 40-50W" onclick="set_paths(-50,80)"></div>
+<div class="tile" style="left:266px;top:0px" title="70-80N, 30-40W" onclick="set_paths(-40,80)"></div>
+<div class="tile" style="left:285px;top:0px" title="70-80N, 20-30W" onclick="set_paths(-30,80)"></div>
+<div class="tile" style="left:304px;top:0px" title="70-80N, 10-20W" onclick="set_paths(-20,80)"></div>
+<div class="tile" style="left:323px;top:0px" title="70-80N, 0-10W" onclick="set_paths(-10,80)"></div>
+<div class="tile" style="left:342px;top:0px" title="70-80N, 0-10E" onclick="set_paths(0,80)"></div>
+<div class="tile" style="left:361px;top:0px" title="70-80N, 10-20E" onclick="set_paths(10,80)"></div>
+<div class="tile" style="left:380px;top:0px" title="70-80N, 20-30E" onclick="set_paths(20,80)"></div>
+<div class="tile" style="left:399px;top:0px" title="70-80N, 30-40E" onclick="set_paths(30,80)"></div>
+<div class="tile" style="left:418px;top:0px" title="70-80N, 40-50E" onclick="set_paths(40,80)"></div>
+<div class="tile" style="left:437px;top:0px" title="70-80N, 50-60E" onclick="set_paths(50,80)"></div>
+<div class="tile" style="left:456px;top:0px" title="70-80N, 60-70E" onclick="set_paths(60,80)"></div>
+<div class="tile" style="left:475px;top:0px" title="70-80N, 70-80E" onclick="set_paths(70,80)"></div>
+<div class="tile" style="left:494px;top:0px" title="70-80N, 80-90E" onclick="set_paths(80,80)"></div>
+<div class="tile" style="left:513px;top:0px" title="70-80N, 90-100E" onclick="set_paths(90,80)"></div>
+<div class="tile" style="left:532px;top:0px" title="70-80N, 100-110E" onclick="set_paths(100,80)"></div>
+<div class="tile" style="left:551px;top:0px" title="70-80N, 110-120E" onclick="set_paths(110,80)"></div>
+<div class="tile" style="left:570px;top:0px" title="70-80N, 120-130E" onclick="set_paths(120,80)"></div>
+<div class="tile" style="left:589px;top:0px" title="70-80N, 130-140E" onclick="set_paths(130,80)"></div>
+<div class="tile" style="left:608px;top:0px" title="70-80N, 140-150E" onclick="set_paths(140,80)"></div>
+<div class="tile" style="left:627px;top:0px" title="70-80N, 150-160E" onclick="set_paths(150,80)"></div>
+<div class="tile" style="left:646px;top:0px" title="70-80N, 160-170E" onclick="set_paths(160,80)"></div>
+<div class="tile" style="left:665px;top:0px" title="70-80N, 170-180E" onclick="set_paths(170,80)"></div>
+<div class="tile" style="left:0px;top:19px" title="60-70N, 170-180W" onclick="set_paths(-180,70)"></div>
+<div class="tile" style="left:19px;top:19px" title="60-70N, 160-170W" onclick="set_paths(-170,70)"></div>
+<div class="tile" style="left:38px;top:19px" title="60-70N, 150-160W" onclick="set_paths(-160,70)"></div>
+<div class="tile" style="left:57px;top:19px" title="60-70N, 140-150W" onclick="set_paths(-150,70)"></div>
+<div class="tile" style="left:76px;top:19px" title="60-70N, 130-140W" onclick="set_paths(-140,70)"></div>
+<div class="tile" style="left:95px;top:19px" title="60-70N, 120-130W" onclick="set_paths(-130,70)"></div>
+<div class="tile" style="left:114px;top:19px" title="60-70N, 110-120W" onclick="set_paths(-120,70)"></div>
+<div class="tile" style="left:133px;top:19px" title="60-70N, 100-110W" onclick="set_paths(-110,70)"></div>
+<div class="tile" style="left:152px;top:19px" title="60-70N, 90-100W" onclick="set_paths(-100,70)"></div>
+<div class="tile" style="left:171px;top:19px" title="60-70N, 80-90W" onclick="set_paths(-90,70)"></div>
+<div class="tile" style="left:190px;top:19px" title="60-70N, 70-80W" onclick="set_paths(-80,70)"></div>
+<div class="tile" style="left:209px;top:19px" title="60-70N, 60-70W" onclick="set_paths(-70,70)"></div>
+<div class="tile" style="left:228px;top:19px" title="60-70N, 50-60W" onclick="set_paths(-60,70)"></div>
+<div class="tile" style="left:247px;top:19px" title="60-70N, 40-50W" onclick="set_paths(-50,70)"></div>
+<div class="tile" style="left:266px;top:19px" title="60-70N, 30-40W" onclick="set_paths(-40,70)"></div>
+<div class="tile" style="left:285px;top:19px" title="60-70N, 20-30W" onclick="set_paths(-30,70)"></div>
+<div class="tile" style="left:304px;top:19px" title="60-70N, 10-20W" onclick="set_paths(-20,70)"></div>
+<div class="tile" style="left:323px;top:19px" title="60-70N, 0-10W" onclick="set_paths(-10,70)"></div>
+<div class="tile" style="left:342px;top:19px" title="60-70N, 0-10E" onclick="set_paths(0,70)"></div>
+<div class="tile" style="left:361px;top:19px" title="60-70N, 10-20E" onclick="set_paths(10,70)"></div>
+<div class="tile" style="left:380px;top:19px" title="60-70N, 20-30E" onclick="set_paths(20,70)"></div>
+<div class="tile" style="left:399px;top:19px" title="60-70N, 30-40E" onclick="set_paths(30,70)"></div>
+<div class="tile" style="left:418px;top:19px" title="60-70N, 40-50E" onclick="set_paths(40,70)"></div>
+<div class="tile" style="left:437px;top:19px" title="60-70N, 50-60E" onclick="set_paths(50,70)"></div>
+<div class="tile" style="left:456px;top:19px" title="60-70N, 60-70E" onclick="set_paths(60,70)"></div>
+<div class="tile" style="left:475px;top:19px" title="60-70N, 70-80E" onclick="set_paths(70,70)"></div>
+<div class="tile" style="left:494px;top:19px" title="60-70N, 80-90E" onclick="set_paths(80,70)"></div>
+<div class="tile" style="left:513px;top:19px" title="60-70N, 90-100E" onclick="set_paths(90,70)"></div>
+<div class="tile" style="left:532px;top:19px" title="60-70N, 100-110E" onclick="set_paths(100,70)"></div>
+<div class="tile" style="left:551px;top:19px" title="60-70N, 110-120E" onclick="set_paths(110,70)"></div>
+<div class="tile" style="left:570px;top:19px" title="60-70N, 120-130E" onclick="set_paths(120,70)"></div>
+<div class="tile" style="left:589px;top:19px" title="60-70N, 130-140E" onclick="set_paths(130,70)"></div>
+<div class="tile" style="left:608px;top:19px" title="60-70N, 140-150E" onclick="set_paths(140,70)"></div>
+<div class="tile" style="left:627px;top:19px" title="60-70N, 150-160E" onclick="set_paths(150,70)"></div>
+<div class="tile" style="left:646px;top:19px" title="60-70N, 160-170E" onclick="set_paths(160,70)"></div>
+<div class="tile" style="left:665px;top:19px" title="60-70N, 170-180E" onclick="set_paths(170,70)"></div>
+<div class="tile" style="left:0px;top:38px" title="50-60N, 170-180W" onclick="set_paths(-180,60)"></div>
+<div class="tile" style="left:19px;top:38px" title="50-60N, 160-170W" onclick="set_paths(-170,60)"></div>
+<div class="tile" style="left:38px;top:38px" title="50-60N, 150-160W" onclick="set_paths(-160,60)"></div>
+<div class="tile" style="left:57px;top:38px" title="50-60N, 140-150W" onclick="set_paths(-150,60)"></div>
+<div class="tile" style="left:76px;top:38px" title="50-60N, 130-140W" onclick="set_paths(-140,60)"></div>
+<div class="tile" style="left:95px;top:38px" title="50-60N, 120-130W" onclick="set_paths(-130,60)"></div>
+<div class="tile" style="left:114px;top:38px" title="50-60N, 110-120W" onclick="set_paths(-120,60)"></div>
+<div class="tile" style="left:133px;top:38px" title="50-60N, 100-110W" onclick="set_paths(-110,60)"></div>
+<div class="tile" style="left:152px;top:38px" title="50-60N, 90-100W" onclick="set_paths(-100,60)"></div>
+<div class="tile" style="left:171px;top:38px" title="50-60N, 80-90W" onclick="set_paths(-90,60)"></div>
+<div class="tile" style="left:190px;top:38px" title="50-60N, 70-80W" onclick="set_paths(-80,60)"></div>
+<div class="tile" style="left:209px;top:38px" title="50-60N, 60-70W" onclick="set_paths(-70,60)"></div>
+<div class="tile" style="left:228px;top:38px" title="50-60N, 50-60W" onclick="set_paths(-60,60)"></div>
+<div class="tile" style="left:247px;top:38px" title="50-60N, 40-50W" onclick="set_paths(-50,60)"></div>
+<div class="tile" style="left:266px;top:38px" title="50-60N, 30-40W" onclick="set_paths(-40,60)"></div>
+<div class="tile" style="left:285px;top:38px" title="50-60N, 20-30W" onclick="set_paths(-30,60)"></div>
+<div class="tile" style="left:304px;top:38px" title="50-60N, 10-20W" onclick="set_paths(-20,60)"></div>
+<div class="tile" style="left:323px;top:38px" title="50-60N, 0-10W" onclick="set_paths(-10,60)"></div>
+<div class="tile" style="left:342px;top:38px" title="50-60N, 0-10E" onclick="set_paths(0,60)"></div>
+<div class="tile" style="left:361px;top:38px" title="50-60N, 10-20E" onclick="set_paths(10,60)"></div>
+<div class="tile" style="left:380px;top:38px" title="50-60N, 20-30E" onclick="set_paths(20,60)"></div>
+<div class="tile" style="left:399px;top:38px" title="50-60N, 30-40E" onclick="set_paths(30,60)"></div>
+<div class="tile" style="left:418px;top:38px" title="50-60N, 40-50E" onclick="set_paths(40,60)"></div>
+<div class="tile" style="left:437px;top:38px" title="50-60N, 50-60E" onclick="set_paths(50,60)"></div>
+<div class="tile" style="left:456px;top:38px" title="50-60N, 60-70E" onclick="set_paths(60,60)"></div>
+<div class="tile" style="left:475px;top:38px" title="50-60N, 70-80E" onclick="set_paths(70,60)"></div>
+<div class="tile" style="left:494px;top:38px" title="50-60N, 80-90E" onclick="set_paths(80,60)"></div>
+<div class="tile" style="left:513px;top:38px" title="50-60N, 90-100E" onclick="set_paths(90,60)"></div>
+<div class="tile" style="left:532px;top:38px" title="50-60N, 100-110E" onclick="set_paths(100,60)"></div>
+<div class="tile" style="left:551px;top:38px" title="50-60N, 110-120E" onclick="set_paths(110,60)"></div>
+<div class="tile" style="left:570px;top:38px" title="50-60N, 120-130E" onclick="set_paths(120,60)"></div>
+<div class="tile" style="left:589px;top:38px" title="50-60N, 130-140E" onclick="set_paths(130,60)"></div>
+<div class="tile" style="left:608px;top:38px" title="50-60N, 140-150E" onclick="set_paths(140,60)"></div>
+<div class="tile" style="left:627px;top:38px" title="50-60N, 150-160E" onclick="set_paths(150,60)"></div>
+<div class="tile" style="left:646px;top:38px" title="50-60N, 160-170E" onclick="set_paths(160,60)"></div>
+<div class="tile" style="left:665px;top:38px" title="50-60N, 170-180E" onclick="set_paths(170,60)"></div>
+<div class="tile" style="left:0px;top:57px" title="40-50N, 170-180W" onclick="set_paths(-180,50)"></div>
+<div class="tile" style="left:19px;top:57px" title="40-50N, 160-170W" onclick="set_paths(-170,50)"></div>
+<div class="tile" style="left:38px;top:57px" title="40-50N, 150-160W" onclick="set_paths(-160,50)"></div>
+<div class="tile" style="left:57px;top:57px" title="40-50N, 140-150W" onclick="set_paths(-150,50)"></div>
+<div class="tile" style="left:76px;top:57px" title="40-50N, 130-140W" onclick="set_paths(-140,50)"></div>
+<div class="tile" style="left:95px;top:57px" title="40-50N, 120-130W" onclick="set_paths(-130,50)"></div>
+<div class="tile" style="left:114px;top:57px" title="40-50N, 110-120W" onclick="set_paths(-120,50)"></div>
+<div class="tile" style="left:133px;top:57px" title="40-50N, 100-110W" onclick="set_paths(-110,50)"></div>
+<div class="tile" style="left:152px;top:57px" title="40-50N, 90-100W" onclick="set_paths(-100,50)"></div>
+<div class="tile" style="left:171px;top:57px" title="40-50N, 80-90W" onclick="set_paths(-90,50)"></div>
+<div class="tile" style="left:190px;top:57px" title="40-50N, 70-80W" onclick="set_paths(-80,50)"></div>
+<div class="tile" style="left:209px;top:57px" title="40-50N, 60-70W" onclick="set_paths(-70,50)"></div>
+<div class="tile" style="left:228px;top:57px" title="40-50N, 50-60W" onclick="set_paths(-60,50)"></div>
+<div class="tile" style="left:247px;top:57px" title="40-50N, 40-50W" onclick="set_paths(-50,50)"></div>
+<div class="tile" style="left:266px;top:57px" title="40-50N, 30-40W" onclick="set_paths(-40,50)"></div>
+<div class="tile" style="left:285px;top:57px" title="40-50N, 20-30W" onclick="set_paths(-30,50)"></div>
+<div class="tile" style="left:304px;top:57px" title="40-50N, 10-20W" onclick="set_paths(-20,50)"></div>
+<div class="tile" style="left:323px;top:57px" title="40-50N, 0-10W" onclick="set_paths(-10,50)"></div>
+<div class="tile" style="left:342px;top:57px" title="40-50N, 0-10E" onclick="set_paths(0,50)"></div>
+<div class="tile" style="left:361px;top:57px" title="40-50N, 10-20E" onclick="set_paths(10,50)"></div>
+<div class="tile" style="left:380px;top:57px" title="40-50N, 20-30E" onclick="set_paths(20,50)"></div>
+<div class="tile" style="left:399px;top:57px" title="40-50N, 30-40E" onclick="set_paths(30,50)"></div>
+<div class="tile" style="left:418px;top:57px" title="40-50N, 40-50E" onclick="set_paths(40,50)"></div>
+<div class="tile" style="left:437px;top:57px" title="40-50N, 50-60E" onclick="set_paths(50,50)"></div>
+<div class="tile" style="left:456px;top:57px" title="40-50N, 60-70E" onclick="set_paths(60,50)"></div>
+<div class="tile" style="left:475px;top:57px" title="40-50N, 70-80E" onclick="set_paths(70,50)"></div>
+<div class="tile" style="left:494px;top:57px" title="40-50N, 80-90E" onclick="set_paths(80,50)"></div>
+<div class="tile" style="left:513px;top:57px" title="40-50N, 90-100E" onclick="set_paths(90,50)"></div>
+<div class="tile" style="left:532px;top:57px" title="40-50N, 100-110E" onclick="set_paths(100,50)"></div>
+<div class="tile" style="left:551px;top:57px" title="40-50N, 110-120E" onclick="set_paths(110,50)"></div>
+<div class="tile" style="left:570px;top:57px" title="40-50N, 120-130E" onclick="set_paths(120,50)"></div>
+<div class="tile" style="left:589px;top:57px" title="40-50N, 130-140E" onclick="set_paths(130,50)"></div>
+<div class="tile" style="left:608px;top:57px" title="40-50N, 140-150E" onclick="set_paths(140,50)"></div>
+<div class="tile" style="left:627px;top:57px" title="40-50N, 150-160E" onclick="set_paths(150,50)"></div>
+<div class="tile" style="left:646px;top:57px" title="40-50N, 160-170E" onclick="set_paths(160,50)"></div>
+<div class="tile" style="left:665px;top:57px" title="40-50N, 170-180E" onclick="set_paths(170,50)"></div>
+<div class="tile" style="left:0px;top:76px" title="30-40N, 170-180W" onclick="set_paths(-180,40)"></div>
+<div class="tile" style="left:19px;top:76px" title="30-40N, 160-170W" onclick="set_paths(-170,40)"></div>
+<div class="tile" style="left:38px;top:76px" title="30-40N, 150-160W" onclick="set_paths(-160,40)"></div>
+<div class="tile" style="left:57px;top:76px" title="30-40N, 140-150W" onclick="set_paths(-150,40)"></div>
+<div class="tile" style="left:76px;top:76px" title="30-40N, 130-140W" onclick="set_paths(-140,40)"></div>
+<div class="tile" style="left:95px;top:76px" title="30-40N, 120-130W" onclick="set_paths(-130,40)"></div>
+<div class="tile" style="left:114px;top:76px" title="30-40N, 110-120W" onclick="set_paths(-120,40)"></div>
+<div class="tile" style="left:133px;top:76px" title="30-40N, 100-110W" onclick="set_paths(-110,40)"></div>
+<div class="tile" style="left:152px;top:76px" title="30-40N, 90-100W" onclick="set_paths(-100,40)"></div>
+<div class="tile" style="left:171px;top:76px" title="30-40N, 80-90W" onclick="set_paths(-90,40)"></div>
+<div class="tile" style="left:190px;top:76px" title="30-40N, 70-80W" onclick="set_paths(-80,40)"></div>
+<div class="tile" style="left:209px;top:76px" title="30-40N, 60-70W" onclick="set_paths(-70,40)"></div>
+<div class="tile" style="left:228px;top:76px" title="30-40N, 50-60W" onclick="set_paths(-60,40)"></div>
+<div class="tile" style="left:247px;top:76px" title="30-40N, 40-50W" onclick="set_paths(-50,40)"></div>
+<div class="tile" style="left:266px;top:76px" title="30-40N, 30-40W" onclick="set_paths(-40,40)"></div>
+<div class="tile" style="left:285px;top:76px" title="30-40N, 20-30W" onclick="set_paths(-30,40)"></div>
+<div class="tile" style="left:304px;top:76px" title="30-40N, 10-20W" onclick="set_paths(-20,40)"></div>
+<div class="tile" style="left:323px;top:76px" title="30-40N, 0-10W" onclick="set_paths(-10,40)"></div>
+<div class="tile" style="left:342px;top:76px" title="30-40N, 0-10E" onclick="set_paths(0,40)"></div>
+<div class="tile" style="left:361px;top:76px" title="30-40N, 10-20E" onclick="set_paths(10,40)"></div>
+<div class="tile" style="left:380px;top:76px" title="30-40N, 20-30E" onclick="set_paths(20,40)"></div>
+<div class="tile" style="left:399px;top:76px" title="30-40N, 30-40E" onclick="set_paths(30,40)"></div>
+<div class="tile" style="left:418px;top:76px" title="30-40N, 40-50E" onclick="set_paths(40,40)"></div>
+<div class="tile" style="left:437px;top:76px" title="30-40N, 50-60E" onclick="set_paths(50,40)"></div>
+<div class="tile" style="left:456px;top:76px" title="30-40N, 60-70E" onclick="set_paths(60,40)"></div>
+<div class="tile" style="left:475px;top:76px" title="30-40N, 70-80E" onclick="set_paths(70,40)"></div>
+<div class="tile" style="left:494px;top:76px" title="30-40N, 80-90E" onclick="set_paths(80,40)"></div>
+<div class="tile" style="left:513px;top:76px" title="30-40N, 90-100E" onclick="set_paths(90,40)"></div>
+<div class="tile" style="left:532px;top:76px" title="30-40N, 100-110E" onclick="set_paths(100,40)"></div>
+<div class="tile" style="left:551px;top:76px" title="30-40N, 110-120E" onclick="set_paths(110,40)"></div>
+<div class="tile" style="left:570px;top:76px" title="30-40N, 120-130E" onclick="set_paths(120,40)"></div>
+<div class="tile" style="left:589px;top:76px" title="30-40N, 130-140E" onclick="set_paths(130,40)"></div>
+<div class="tile" style="left:608px;top:76px" title="30-40N, 140-150E" onclick="set_paths(140,40)"></div>
+<div class="tile" style="left:627px;top:76px" title="30-40N, 150-160E" onclick="set_paths(150,40)"></div>
+<div class="tile" style="left:646px;top:76px" title="30-40N, 160-170E" onclick="set_paths(160,40)"></div>
+<div class="tile" style="left:665px;top:76px" title="30-40N, 170-180E" onclick="set_paths(170,40)"></div>
+<div class="tile" style="left:0px;top:95px" title="20-30N, 170-180W" onclick="set_paths(-180,30)"></div>
+<div class="tile" style="left:19px;top:95px" title="20-30N, 160-170W" onclick="set_paths(-170,30)"></div>
+<div class="tile" style="left:38px;top:95px" title="20-30N, 150-160W" onclick="set_paths(-160,30)"></div>
+<div class="tile" style="left:57px;top:95px" title="20-30N, 140-150W" onclick="set_paths(-150,30)"></div>
+<div class="tile" style="left:76px;top:95px" title="20-30N, 130-140W" onclick="set_paths(-140,30)"></div>
+<div class="tile" style="left:95px;top:95px" title="20-30N, 120-130W" onclick="set_paths(-130,30)"></div>
+<div class="tile" style="left:114px;top:95px" title="20-30N, 110-120W" onclick="set_paths(-120,30)"></div>
+<div class="tile" style="left:133px;top:95px" title="20-30N, 100-110W" onclick="set_paths(-110,30)"></div>
+<div class="tile" style="left:152px;top:95px" title="20-30N, 90-100W" onclick="set_paths(-100,30)"></div>
+<div class="tile" style="left:171px;top:95px" title="20-30N, 80-90W" onclick="set_paths(-90,30)"></div>
+<div class="tile" style="left:190px;top:95px" title="20-30N, 70-80W" onclick="set_paths(-80,30)"></div>
+<div class="tile" style="left:209px;top:95px" title="20-30N, 60-70W" onclick="set_paths(-70,30)"></div>
+<div class="tile" style="left:228px;top:95px" title="20-30N, 50-60W" onclick="set_paths(-60,30)"></div>
+<div class="tile" style="left:247px;top:95px" title="20-30N, 40-50W" onclick="set_paths(-50,30)"></div>
+<div class="tile" style="left:266px;top:95px" title="20-30N, 30-40W" onclick="set_paths(-40,30)"></div>
+<div class="tile" style="left:285px;top:95px" title="20-30N, 20-30W" onclick="set_paths(-30,30)"></div>
+<div class="tile" style="left:304px;top:95px" title="20-30N, 10-20W" onclick="set_paths(-20,30)"></div>
+<div class="tile" style="left:323px;top:95px" title="20-30N, 0-10W" onclick="set_paths(-10,30)"></div>
+<div class="tile" style="left:342px;top:95px" title="20-30N, 0-10E" onclick="set_paths(0,30)"></div>
+<div class="tile" style="left:361px;top:95px" title="20-30N, 10-20E" onclick="set_paths(10,30)"></div>
+<div class="tile" style="left:380px;top:95px" title="20-30N, 20-30E" onclick="set_paths(20,30)"></div>
+<div class="tile" style="left:399px;top:95px" title="20-30N, 30-40E" onclick="set_paths(30,30)"></div>
+<div class="tile" style="left:418px;top:95px" title="20-30N, 40-50E" onclick="set_paths(40,30)"></div>
+<div class="tile" style="left:437px;top:95px" title="20-30N, 50-60E" onclick="set_paths(50,30)"></div>
+<div class="tile" style="left:456px;top:95px" title="20-30N, 60-70E" onclick="set_paths(60,30)"></div>
+<div class="tile" style="left:475px;top:95px" title="20-30N, 70-80E" onclick="set_paths(70,30)"></div>
+<div class="tile" style="left:494px;top:95px" title="20-30N, 80-90E" onclick="set_paths(80,30)"></div>
+<div class="tile" style="left:513px;top:95px" title="20-30N, 90-100E" onclick="set_paths(90,30)"></div>
+<div class="tile" style="left:532px;top:95px" title="20-30N, 100-110E" onclick="set_paths(100,30)"></div>
+<div class="tile" style="left:551px;top:95px" title="20-30N, 110-120E" onclick="set_paths(110,30)"></div>
+<div class="tile" style="left:570px;top:95px" title="20-30N, 120-130E" onclick="set_paths(120,30)"></div>
+<div class="tile" style="left:589px;top:95px" title="20-30N, 130-140E" onclick="set_paths(130,30)"></div>
+<div class="tile" style="left:608px;top:95px" title="20-30N, 140-150E" onclick="set_paths(140,30)"></div>
+<div class="tile" style="left:627px;top:95px" title="20-30N, 150-160E" onclick="set_paths(150,30)"></div>
+<div class="tile" style="left:646px;top:95px" title="20-30N, 160-170E" onclick="set_paths(160,30)"></div>
+<div class="tile" style="left:665px;top:95px" title="20-30N, 170-180E" onclick="set_paths(170,30)"></div>
+<div class="tile" style="left:0px;top:114px" title="10-20N, 170-180W" onclick="set_paths(-180,20)"></div>
+<div class="tile" style="left:19px;top:114px" title="10-20N, 160-170W" onclick="set_paths(-170,20)"></div>
+<div class="tile" style="left:38px;top:114px" title="10-20N, 150-160W" onclick="set_paths(-160,20)"></div>
+<div class="tile" style="left:57px;top:114px" title="10-20N, 140-150W" onclick="set_paths(-150,20)"></div>
+<div class="tile" style="left:76px;top:114px" title="10-20N, 130-140W" onclick="set_paths(-140,20)"></div>
+<div class="tile" style="left:95px;top:114px" title="10-20N, 120-130W" onclick="set_paths(-130,20)"></div>
+<div class="tile" style="left:114px;top:114px" title="10-20N, 110-120W" onclick="set_paths(-120,20)"></div>
+<div class="tile" style="left:133px;top:114px" title="10-20N, 100-110W" onclick="set_paths(-110,20)"></div>
+<div class="tile" style="left:152px;top:114px" title="10-20N, 90-100W" onclick="set_paths(-100,20)"></div>
+<div class="tile" style="left:171px;top:114px" title="10-20N, 80-90W" onclick="set_paths(-90,20)"></div>
+<div class="tile" style="left:190px;top:114px" title="10-20N, 70-80W" onclick="set_paths(-80,20)"></div>
+<div class="tile" style="left:209px;top:114px" title="10-20N, 60-70W" onclick="set_paths(-70,20)"></div>
+<div class="tile" style="left:228px;top:114px" title="10-20N, 50-60W" onclick="set_paths(-60,20)"></div>
+<div class="tile" style="left:247px;top:114px" title="10-20N, 40-50W" onclick="set_paths(-50,20)"></div>
+<div class="tile" style="left:266px;top:114px" title="10-20N, 30-40W" onclick="set_paths(-40,20)"></div>
+<div class="tile" style="left:285px;top:114px" title="10-20N, 20-30W" onclick="set_paths(-30,20)"></div>
+<div class="tile" style="left:304px;top:114px" title="10-20N, 10-20W" onclick="set_paths(-20,20)"></div>
+<div class="tile" style="left:323px;top:114px" title="10-20N, 0-10W" onclick="set_paths(-10,20)"></div>
+<div class="tile" style="left:342px;top:114px" title="10-20N, 0-10E" onclick="set_paths(0,20)"></div>
+<div class="tile" style="left:361px;top:114px" title="10-20N, 10-20E" onclick="set_paths(10,20)"></div>
+<div class="tile" style="left:380px;top:114px" title="10-20N, 20-30E" onclick="set_paths(20,20)"></div>
+<div class="tile" style="left:399px;top:114px" title="10-20N, 30-40E" onclick="set_paths(30,20)"></div>
+<div class="tile" style="left:418px;top:114px" title="10-20N, 40-50E" onclick="set_paths(40,20)"></div>
+<div class="tile" style="left:437px;top:114px" title="10-20N, 50-60E" onclick="set_paths(50,20)"></div>
+<div class="tile" style="left:456px;top:114px" title="10-20N, 60-70E" onclick="set_paths(60,20)"></div>
+<div class="tile" style="left:475px;top:114px" title="10-20N, 70-80E" onclick="set_paths(70,20)"></div>
+<div class="tile" style="left:494px;top:114px" title="10-20N, 80-90E" onclick="set_paths(80,20)"></div>
+<div class="tile" style="left:513px;top:114px" title="10-20N, 90-100E" onclick="set_paths(90,20)"></div>
+<div class="tile" style="left:532px;top:114px" title="10-20N, 100-110E" onclick="set_paths(100,20)"></div>
+<div class="tile" style="left:551px;top:114px" title="10-20N, 110-120E" onclick="set_paths(110,20)"></div>
+<div class="tile" style="left:570px;top:114px" title="10-20N, 120-130E" onclick="set_paths(120,20)"></div>
+<div class="tile" style="left:589px;top:114px" title="10-20N, 130-140E" onclick="set_paths(130,20)"></div>
+<div class="tile" style="left:608px;top:114px" title="10-20N, 140-150E" onclick="set_paths(140,20)"></div>
+<div class="tile" style="left:627px;top:114px" title="10-20N, 150-160E" onclick="set_paths(150,20)"></div>
+<div class="tile" style="left:646px;top:114px" title="10-20N, 160-170E" onclick="set_paths(160,20)"></div>
+<div class="tile" style="left:665px;top:114px" title="10-20N, 170-180E" onclick="set_paths(170,20)"></div>
+<div class="tile" style="left:0px;top:133px" title="0-10N, 170-180W" onclick="set_paths(-180,10)"></div>
+<div class="tile" style="left:19px;top:133px" title="0-10N, 160-170W" onclick="set_paths(-170,10)"></div>
+<div class="tile" style="left:38px;top:133px" title="0-10N, 150-160W" onclick="set_paths(-160,10)"></div>
+<div class="tile" style="left:57px;top:133px" title="0-10N, 140-150W" onclick="set_paths(-150,10)"></div>
+<div class="tile" style="left:76px;top:133px" title="0-10N, 130-140W" onclick="set_paths(-140,10)"></div>
+<div class="tile" style="left:95px;top:133px" title="0-10N, 120-130W" onclick="set_paths(-130,10)"></div>
+<div class="tile" style="left:114px;top:133px" title="0-10N, 110-120W" onclick="set_paths(-120,10)"></div>
+<div class="tile" style="left:133px;top:133px" title="0-10N, 100-110W" onclick="set_paths(-110,10)"></div>
+<div class="tile" style="left:152px;top:133px" title="0-10N, 90-100W" onclick="set_paths(-100,10)"></div>
+<div class="tile" style="left:171px;top:133px" title="0-10N, 80-90W" onclick="set_paths(-90,10)"></div>
+<div class="tile" style="left:190px;top:133px" title="0-10N, 70-80W" onclick="set_paths(-80,10)"></div>
+<div class="tile" style="left:209px;top:133px" title="0-10N, 60-70W" onclick="set_paths(-70,10)"></div>
+<div class="tile" style="left:228px;top:133px" title="0-10N, 50-60W" onclick="set_paths(-60,10)"></div>
+<div class="tile" style="left:247px;top:133px" title="0-10N, 40-50W" onclick="set_paths(-50,10)"></div>
+<div class="tile" style="left:266px;top:133px" title="0-10N, 30-40W" onclick="set_paths(-40,10)"></div>
+<div class="tile" style="left:285px;top:133px" title="0-10N, 20-30W" onclick="set_paths(-30,10)"></div>
+<div class="tile" style="left:304px;top:133px" title="0-10N, 10-20W" onclick="set_paths(-20,10)"></div>
+<div class="tile" style="left:323px;top:133px" title="0-10N, 0-10W" onclick="set_paths(-10,10)"></div>
+<div class="tile" style="left:342px;top:133px" title="0-10N, 0-10E" onclick="set_paths(0,10)"></div>
+<div class="tile" style="left:361px;top:133px" title="0-10N, 10-20E" onclick="set_paths(10,10)"></div>
+<div class="tile" style="left:380px;top:133px" title="0-10N, 20-30E" onclick="set_paths(20,10)"></div>
+<div class="tile" style="left:399px;top:133px" title="0-10N, 30-40E" onclick="set_paths(30,10)"></div>
+<div class="tile" style="left:418px;top:133px" title="0-10N, 40-50E" onclick="set_paths(40,10)"></div>
+<div class="tile" style="left:437px;top:133px" title="0-10N, 50-60E" onclick="set_paths(50,10)"></div>
+<div class="tile" style="left:456px;top:133px" title="0-10N, 60-70E" onclick="set_paths(60,10)"></div>
+<div class="tile" style="left:475px;top:133px" title="0-10N, 70-80E" onclick="set_paths(70,10)"></div>
+<div class="tile" style="left:494px;top:133px" title="0-10N, 80-90E" onclick="set_paths(80,10)"></div>
+<div class="tile" style="left:513px;top:133px" title="0-10N, 90-100E" onclick="set_paths(90,10)"></div>
+<div class="tile" style="left:532px;top:133px" title="0-10N, 100-110E" onclick="set_paths(100,10)"></div>
+<div class="tile" style="left:551px;top:133px" title="0-10N, 110-120E" onclick="set_paths(110,10)"></div>
+<div class="tile" style="left:570px;top:133px" title="0-10N, 120-130E" onclick="set_paths(120,10)"></div>
+<div class="tile" style="left:589px;top:133px" title="0-10N, 130-140E" onclick="set_paths(130,10)"></div>
+<div class="tile" style="left:608px;top:133px" title="0-10N, 140-150E" onclick="set_paths(140,10)"></div>
+<div class="tile" style="left:627px;top:133px" title="0-10N, 150-160E" onclick="set_paths(150,10)"></div>
+<div class="tile" style="left:646px;top:133px" title="0-10N, 160-170E" onclick="set_paths(160,10)"></div>
+<div class="tile" style="left:665px;top:133px" title="0-10N, 170-180E" onclick="set_paths(170,10)"></div>
+<div class="tile" style="left:0px;top:152px" title="0-10S, 170-180W" onclick="set_paths(-180,0)"></div>
+<div class="tile" style="left:19px;top:152px" title="0-10S, 160-170W" onclick="set_paths(-170,0)"></div>
+<div class="tile" style="left:38px;top:152px" title="0-10S, 150-160W" onclick="set_paths(-160,0)"></div>
+<div class="tile" style="left:57px;top:152px" title="0-10S, 140-150W" onclick="set_paths(-150,0)"></div>
+<div class="tile" style="left:76px;top:152px" title="0-10S, 130-140W" onclick="set_paths(-140,0)"></div>
+<div class="tile" style="left:95px;top:152px" title="0-10S, 120-130W" onclick="set_paths(-130,0)"></div>
+<div class="tile" style="left:114px;top:152px" title="0-10S, 110-120W" onclick="set_paths(-120,0)"></div>
+<div class="tile" style="left:133px;top:152px" title="0-10S, 100-110W" onclick="set_paths(-110,0)"></div>
+<div class="tile" style="left:152px;top:152px" title="0-10S, 90-100W" onclick="set_paths(-100,0)"></div>
+<div class="tile" style="left:171px;top:152px" title="0-10S, 80-90W" onclick="set_paths(-90,0)"></div>
+<div class="tile" style="left:190px;top:152px" title="0-10S, 70-80W" onclick="set_paths(-80,0)"></div>
+<div class="tile" style="left:209px;top:152px" title="0-10S, 60-70W" onclick="set_paths(-70,0)"></div>
+<div class="tile" style="left:228px;top:152px" title="0-10S, 50-60W" onclick="set_paths(-60,0)"></div>
+<div class="tile" style="left:247px;top:152px" title="0-10S, 40-50W" onclick="set_paths(-50,0)"></div>
+<div class="tile" style="left:266px;top:152px" title="0-10S, 30-40W" onclick="set_paths(-40,0)"></div>
+<div class="tile" style="left:285px;top:152px" title="0-10S, 20-30W" onclick="set_paths(-30,0)"></div>
+<div class="tile" style="left:304px;top:152px" title="0-10S, 10-20W" onclick="set_paths(-20,0)"></div>
+<div class="tile" style="left:323px;top:152px" title="0-10S, 0-10W" onclick="set_paths(-10,0)"></div>
+<div class="tile" style="left:342px;top:152px" title="0-10S, 0-10E" onclick="set_paths(0,0)"></div>
+<div class="tile" style="left:361px;top:152px" title="0-10S, 10-20E" onclick="set_paths(10,0)"></div>
+<div class="tile" style="left:380px;top:152px" title="0-10S, 20-30E" onclick="set_paths(20,0)"></div>
+<div class="tile" style="left:399px;top:152px" title="0-10S, 30-40E" onclick="set_paths(30,0)"></div>
+<div class="tile" style="left:418px;top:152px" title="0-10S, 40-50E" onclick="set_paths(40,0)"></div>
+<div class="tile" style="left:437px;top:152px" title="0-10S, 50-60E" onclick="set_paths(50,0)"></div>
+<div class="tile" style="left:456px;top:152px" title="0-10S, 60-70E" onclick="set_paths(60,0)"></div>
+<div class="tile" style="left:475px;top:152px" title="0-10S, 70-80E" onclick="set_paths(70,0)"></div>
+<div class="tile" style="left:494px;top:152px" title="0-10S, 80-90E" onclick="set_paths(80,0)"></div>
+<div class="tile" style="left:513px;top:152px" title="0-10S, 90-100E" onclick="set_paths(90,0)"></div>
+<div class="tile" style="left:532px;top:152px" title="0-10S, 100-110E" onclick="set_paths(100,0)"></div>
+<div class="tile" style="left:551px;top:152px" title="0-10S, 110-120E" onclick="set_paths(110,0)"></div>
+<div class="tile" style="left:570px;top:152px" title="0-10S, 120-130E" onclick="set_paths(120,0)"></div>
+<div class="tile" style="left:589px;top:152px" title="0-10S, 130-140E" onclick="set_paths(130,0)"></div>
+<div class="tile" style="left:608px;top:152px" title="0-10S, 140-150E" onclick="set_paths(140,0)"></div>
+<div class="tile" style="left:627px;top:152px" title="0-10S, 150-160E" onclick="set_paths(150,0)"></div>
+<div class="tile" style="left:646px;top:152px" title="0-10S, 160-170E" onclick="set_paths(160,0)"></div>
+<div class="tile" style="left:665px;top:152px" title="0-10S, 170-180E" onclick="set_paths(170,0)"></div>
+<div class="tile" style="left:0px;top:171px" title="10-20S, 170-180W" onclick="set_paths(-180,-10)"></div>
+<div class="tile" style="left:19px;top:171px" title="10-20S, 160-170W" onclick="set_paths(-170,-10)"></div>
+<div class="tile" style="left:38px;top:171px" title="10-20S, 150-160W" onclick="set_paths(-160,-10)"></div>
+<div class="tile" style="left:57px;top:171px" title="10-20S, 140-150W" onclick="set_paths(-150,-10)"></div>
+<div class="tile" style="left:76px;top:171px" title="10-20S, 130-140W" onclick="set_paths(-140,-10)"></div>
+<div class="tile" style="left:95px;top:171px" title="10-20S, 120-130W" onclick="set_paths(-130,-10)"></div>
+<div class="tile" style="left:114px;top:171px" title="10-20S, 110-120W" onclick="set_paths(-120,-10)"></div>
+<div class="tile" style="left:133px;top:171px" title="10-20S, 100-110W" onclick="set_paths(-110,-10)"></div>
+<div class="tile" style="left:152px;top:171px" title="10-20S, 90-100W" onclick="set_paths(-100,-10)"></div>
+<div class="tile" style="left:171px;top:171px" title="10-20S, 80-90W" onclick="set_paths(-90,-10)"></div>
+<div class="tile" style="left:190px;top:171px" title="10-20S, 70-80W" onclick="set_paths(-80,-10)"></div>
+<div class="tile" style="left:209px;top:171px" title="10-20S, 60-70W" onclick="set_paths(-70,-10)"></div>
+<div class="tile" style="left:228px;top:171px" title="10-20S, 50-60W" onclick="set_paths(-60,-10)"></div>
+<div class="tile" style="left:247px;top:171px" title="10-20S, 40-50W" onclick="set_paths(-50,-10)"></div>
+<div class="tile" style="left:266px;top:171px" title="10-20S, 30-40W" onclick="set_paths(-40,-10)"></div>
+<div class="tile" style="left:285px;top:171px" title="10-20S, 20-30W" onclick="set_paths(-30,-10)"></div>
+<div class="tile" style="left:304px;top:171px" title="10-20S, 10-20W" onclick="set_paths(-20,-10)"></div>
+<div class="tile" style="left:323px;top:171px" title="10-20S, 0-10W" onclick="set_paths(-10,-10)"></div>
+<div class="tile" style="left:342px;top:171px" title="10-20S, 0-10E" onclick="set_paths(0,-10)"></div>
+<div class="tile" style="left:361px;top:171px" title="10-20S, 10-20E" onclick="set_paths(10,-10)"></div>
+<div class="tile" style="left:380px;top:171px" title="10-20S, 20-30E" onclick="set_paths(20,-10)"></div>
+<div class="tile" style="left:399px;top:171px" title="10-20S, 30-40E" onclick="set_paths(30,-10)"></div>
+<div class="tile" style="left:418px;top:171px" title="10-20S, 40-50E" onclick="set_paths(40,-10)"></div>
+<div class="tile" style="left:437px;top:171px" title="10-20S, 50-60E" onclick="set_paths(50,-10)"></div>
+<div class="tile" style="left:456px;top:171px" title="10-20S, 60-70E" onclick="set_paths(60,-10)"></div>
+<div class="tile" style="left:475px;top:171px" title="10-20S, 70-80E" onclick="set_paths(70,-10)"></div>
+<div class="tile" style="left:494px;top:171px" title="10-20S, 80-90E" onclick="set_paths(80,-10)"></div>
+<div class="tile" style="left:513px;top:171px" title="10-20S, 90-100E" onclick="set_paths(90,-10)"></div>
+<div class="tile" style="left:532px;top:171px" title="10-20S, 100-110E" onclick="set_paths(100,-10)"></div>
+<div class="tile" style="left:551px;top:171px" title="10-20S, 110-120E" onclick="set_paths(110,-10)"></div>
+<div class="tile" style="left:570px;top:171px" title="10-20S, 120-130E" onclick="set_paths(120,-10)"></div>
+<div class="tile" style="left:589px;top:171px" title="10-20S, 130-140E" onclick="set_paths(130,-10)"></div>
+<div class="tile" style="left:608px;top:171px" title="10-20S, 140-150E" onclick="set_paths(140,-10)"></div>
+<div class="tile" style="left:627px;top:171px" title="10-20S, 150-160E" onclick="set_paths(150,-10)"></div>
+<div class="tile" style="left:646px;top:171px" title="10-20S, 160-170E" onclick="set_paths(160,-10)"></div>
+<div class="tile" style="left:665px;top:171px" title="10-20S, 170-180E" onclick="set_paths(170,-10)"></div>
+<div class="tile" style="left:0px;top:190px" title="20-30S, 170-180W" onclick="set_paths(-180,-20)"></div>
+<div class="tile" style="left:19px;top:190px" title="20-30S, 160-170W" onclick="set_paths(-170,-20)"></div>
+<div class="tile" style="left:38px;top:190px" title="20-30S, 150-160W" onclick="set_paths(-160,-20)"></div>
+<div class="tile" style="left:57px;top:190px" title="20-30S, 140-150W" onclick="set_paths(-150,-20)"></div>
+<div class="tile" style="left:76px;top:190px" title="20-30S, 130-140W" onclick="set_paths(-140,-20)"></div>
+<div class="tile" style="left:95px;top:190px" title="20-30S, 120-130W" onclick="set_paths(-130,-20)"></div>
+<div class="tile" style="left:114px;top:190px" title="20-30S, 110-120W" onclick="set_paths(-120,-20)"></div>
+<div class="tile" style="left:133px;top:190px" title="20-30S, 100-110W" onclick="set_paths(-110,-20)"></div>
+<div class="tile" style="left:152px;top:190px" title="20-30S, 90-100W" onclick="set_paths(-100,-20)"></div>
+<div class="tile" style="left:171px;top:190px" title="20-30S, 80-90W" onclick="set_paths(-90,-20)"></div>
+<div class="tile" style="left:190px;top:190px" title="20-30S, 70-80W" onclick="set_paths(-80,-20)"></div>
+<div class="tile" style="left:209px;top:190px" title="20-30S, 60-70W" onclick="set_paths(-70,-20)"></div>
+<div class="tile" style="left:228px;top:190px" title="20-30S, 50-60W" onclick="set_paths(-60,-20)"></div>
+<div class="tile" style="left:247px;top:190px" title="20-30S, 40-50W" onclick="set_paths(-50,-20)"></div>
+<div class="tile" style="left:266px;top:190px" title="20-30S, 30-40W" onclick="set_paths(-40,-20)"></div>
+<div class="tile" style="left:285px;top:190px" title="20-30S, 20-30W" onclick="set_paths(-30,-20)"></div>
+<div class="tile" style="left:304px;top:190px" title="20-30S, 10-20W" onclick="set_paths(-20,-20)"></div>
+<div class="tile" style="left:323px;top:190px" title="20-30S, 0-10W" onclick="set_paths(-10,-20)"></div>
+<div class="tile" style="left:342px;top:190px" title="20-30S, 0-10E" onclick="set_paths(0,-20)"></div>
+<div class="tile" style="left:361px;top:190px" title="20-30S, 10-20E" onclick="set_paths(10,-20)"></div>
+<div class="tile" style="left:380px;top:190px" title="20-30S, 20-30E" onclick="set_paths(20,-20)"></div>
+<div class="tile" style="left:399px;top:190px" title="20-30S, 30-40E" onclick="set_paths(30,-20)"></div>
+<div class="tile" style="left:418px;top:190px" title="20-30S, 40-50E" onclick="set_paths(40,-20)"></div>
+<div class="tile" style="left:437px;top:190px" title="20-30S, 50-60E" onclick="set_paths(50,-20)"></div>
+<div class="tile" style="left:456px;top:190px" title="20-30S, 60-70E" onclick="set_paths(60,-20)"></div>
+<div class="tile" style="left:475px;top:190px" title="20-30S, 70-80E" onclick="set_paths(70,-20)"></div>
+<div class="tile" style="left:494px;top:190px" title="20-30S, 80-90E" onclick="set_paths(80,-20)"></div>
+<div class="tile" style="left:513px;top:190px" title="20-30S, 90-100E" onclick="set_paths(90,-20)"></div>
+<div class="tile" style="left:532px;top:190px" title="20-30S, 100-110E" onclick="set_paths(100,-20)"></div>
+<div class="tile" style="left:551px;top:190px" title="20-30S, 110-120E" onclick="set_paths(110,-20)"></div>
+<div class="tile" style="left:570px;top:190px" title="20-30S, 120-130E" onclick="set_paths(120,-20)"></div>
+<div class="tile" style="left:589px;top:190px" title="20-30S, 130-140E" onclick="set_paths(130,-20)"></div>
+<div class="tile" style="left:608px;top:190px" title="20-30S, 140-150E" onclick="set_paths(140,-20)"></div>
+<div class="tile" style="left:627px;top:190px" title="20-30S, 150-160E" onclick="set_paths(150,-20)"></div>
+<div class="tile" style="left:646px;top:190px" title="20-30S, 160-170E" onclick="set_paths(160,-20)"></div>
+<div class="tile" style="left:665px;top:190px" title="20-30S, 170-180E" onclick="set_paths(170,-20)"></div>
+<div class="tile" style="left:0px;top:209px" title="30-40S, 170-180W" onclick="set_paths(-180,-30)"></div>
+<div class="tile" style="left:19px;top:209px" title="30-40S, 160-170W" onclick="set_paths(-170,-30)"></div>
+<div class="tile" style="left:38px;top:209px" title="30-40S, 150-160W" onclick="set_paths(-160,-30)"></div>
+<div class="tile" style="left:57px;top:209px" title="30-40S, 140-150W" onclick="set_paths(-150,-30)"></div>
+<div class="tile" style="left:76px;top:209px" title="30-40S, 130-140W" onclick="set_paths(-140,-30)"></div>
+<div class="tile" style="left:95px;top:209px" title="30-40S, 120-130W" onclick="set_paths(-130,-30)"></div>
+<div class="tile" style="left:114px;top:209px" title="30-40S, 110-120W" onclick="set_paths(-120,-30)"></div>
+<div class="tile" style="left:133px;top:209px" title="30-40S, 100-110W" onclick="set_paths(-110,-30)"></div>
+<div class="tile" style="left:152px;top:209px" title="30-40S, 90-100W" onclick="set_paths(-100,-30)"></div>
+<div class="tile" style="left:171px;top:209px" title="30-40S, 80-90W" onclick="set_paths(-90,-30)"></div>
+<div class="tile" style="left:190px;top:209px" title="30-40S, 70-80W" onclick="set_paths(-80,-30)"></div>
+<div class="tile" style="left:209px;top:209px" title="30-40S, 60-70W" onclick="set_paths(-70,-30)"></div>
+<div class="tile" style="left:228px;top:209px" title="30-40S, 50-60W" onclick="set_paths(-60,-30)"></div>
+<div class="tile" style="left:247px;top:209px" title="30-40S, 40-50W" onclick="set_paths(-50,-30)"></div>
+<div class="tile" style="left:266px;top:209px" title="30-40S, 30-40W" onclick="set_paths(-40,-30)"></div>
+<div class="tile" style="left:285px;top:209px" title="30-40S, 20-30W" onclick="set_paths(-30,-30)"></div>
+<div class="tile" style="left:304px;top:209px" title="30-40S, 10-20W" onclick="set_paths(-20,-30)"></div>
+<div class="tile" style="left:323px;top:209px" title="30-40S, 0-10W" onclick="set_paths(-10,-30)"></div>
+<div class="tile" style="left:342px;top:209px" title="30-40S, 0-10E" onclick="set_paths(0,-30)"></div>
+<div class="tile" style="left:361px;top:209px" title="30-40S, 10-20E" onclick="set_paths(10,-30)"></div>
+<div class="tile" style="left:380px;top:209px" title="30-40S, 20-30E" onclick="set_paths(20,-30)"></div>
+<div class="tile" style="left:399px;top:209px" title="30-40S, 30-40E" onclick="set_paths(30,-30)"></div>
+<div class="tile" style="left:418px;top:209px" title="30-40S, 40-50E" onclick="set_paths(40,-30)"></div>
+<div class="tile" style="left:437px;top:209px" title="30-40S, 50-60E" onclick="set_paths(50,-30)"></div>
+<div class="tile" style="left:456px;top:209px" title="30-40S, 60-70E" onclick="set_paths(60,-30)"></div>
+<div class="tile" style="left:475px;top:209px" title="30-40S, 70-80E" onclick="set_paths(70,-30)"></div>
+<div class="tile" style="left:494px;top:209px" title="30-40S, 80-90E" onclick="set_paths(80,-30)"></div>
+<div class="tile" style="left:513px;top:209px" title="30-40S, 90-100E" onclick="set_paths(90,-30)"></div>
+<div class="tile" style="left:532px;top:209px" title="30-40S, 100-110E" onclick="set_paths(100,-30)"></div>
+<div class="tile" style="left:551px;top:209px" title="30-40S, 110-120E" onclick="set_paths(110,-30)"></div>
+<div class="tile" style="left:570px;top:209px" title="30-40S, 120-130E" onclick="set_paths(120,-30)"></div>
+<div class="tile" style="left:589px;top:209px" title="30-40S, 130-140E" onclick="set_paths(130,-30)"></div>
+<div class="tile" style="left:608px;top:209px" title="30-40S, 140-150E" onclick="set_paths(140,-30)"></div>
+<div class="tile" style="left:627px;top:209px" title="30-40S, 150-160E" onclick="set_paths(150,-30)"></div>
+<div class="tile" style="left:646px;top:209px" title="30-40S, 160-170E" onclick="set_paths(160,-30)"></div>
+<div class="tile" style="left:665px;top:209px" title="30-40S, 170-180E" onclick="set_paths(170,-30)"></div>
+<div class="tile" style="left:0px;top:228px" title="40-50S, 170-180W" onclick="set_paths(-180,-40)"></div>
+<div class="tile" style="left:19px;top:228px" title="40-50S, 160-170W" onclick="set_paths(-170,-40)"></div>
+<div class="tile" style="left:38px;top:228px" title="40-50S, 150-160W" onclick="set_paths(-160,-40)"></div>
+<div class="tile" style="left:57px;top:228px" title="40-50S, 140-150W" onclick="set_paths(-150,-40)"></div>
+<div class="tile" style="left:76px;top:228px" title="40-50S, 130-140W" onclick="set_paths(-140,-40)"></div>
+<div class="tile" style="left:95px;top:228px" title="40-50S, 120-130W" onclick="set_paths(-130,-40)"></div>
+<div class="tile" style="left:114px;top:228px" title="40-50S, 110-120W" onclick="set_paths(-120,-40)"></div>
+<div class="tile" style="left:133px;top:228px" title="40-50S, 100-110W" onclick="set_paths(-110,-40)"></div>
+<div class="tile" style="left:152px;top:228px" title="40-50S, 90-100W" onclick="set_paths(-100,-40)"></div>
+<div class="tile" style="left:171px;top:228px" title="40-50S, 80-90W" onclick="set_paths(-90,-40)"></div>
+<div class="tile" style="left:190px;top:228px" title="40-50S, 70-80W" onclick="set_paths(-80,-40)"></div>
+<div class="tile" style="left:209px;top:228px" title="40-50S, 60-70W" onclick="set_paths(-70,-40)"></div>
+<div class="tile" style="left:228px;top:228px" title="40-50S, 50-60W" onclick="set_paths(-60,-40)"></div>
+<div class="tile" style="left:247px;top:228px" title="40-50S, 40-50W" onclick="set_paths(-50,-40)"></div>
+<div class="tile" style="left:266px;top:228px" title="40-50S, 30-40W" onclick="set_paths(-40,-40)"></div>
+<div class="tile" style="left:285px;top:228px" title="40-50S, 20-30W" onclick="set_paths(-30,-40)"></div>
+<div class="tile" style="left:304px;top:228px" title="40-50S, 10-20W" onclick="set_paths(-20,-40)"></div>
+<div class="tile" style="left:323px;top:228px" title="40-50S, 0-10W" onclick="set_paths(-10,-40)"></div>
+<div class="tile" style="left:342px;top:228px" title="40-50S, 0-10E" onclick="set_paths(0,-40)"></div>
+<div class="tile" style="left:361px;top:228px" title="40-50S, 10-20E" onclick="set_paths(10,-40)"></div>
+<div class="tile" style="left:380px;top:228px" title="40-50S, 20-30E" onclick="set_paths(20,-40)"></div>
+<div class="tile" style="left:399px;top:228px" title="40-50S, 30-40E" onclick="set_paths(30,-40)"></div>
+<div class="tile" style="left:418px;top:228px" title="40-50S, 40-50E" onclick="set_paths(40,-40)"></div>
+<div class="tile" style="left:437px;top:228px" title="40-50S, 50-60E" onclick="set_paths(50,-40)"></div>
+<div class="tile" style="left:456px;top:228px" title="40-50S, 60-70E" onclick="set_paths(60,-40)"></div>
+<div class="tile" style="left:475px;top:228px" title="40-50S, 70-80E" onclick="set_paths(70,-40)"></div>
+<div class="tile" style="left:494px;top:228px" title="40-50S, 80-90E" onclick="set_paths(80,-40)"></div>
+<div class="tile" style="left:513px;top:228px" title="40-50S, 90-100E" onclick="set_paths(90,-40)"></div>
+<div class="tile" style="left:532px;top:228px" title="40-50S, 100-110E" onclick="set_paths(100,-40)"></div>
+<div class="tile" style="left:551px;top:228px" title="40-50S, 110-120E" onclick="set_paths(110,-40)"></div>
+<div class="tile" style="left:570px;top:228px" title="40-50S, 120-130E" onclick="set_paths(120,-40)"></div>
+<div class="tile" style="left:589px;top:228px" title="40-50S, 130-140E" onclick="set_paths(130,-40)"></div>
+<div class="tile" style="left:608px;top:228px" title="40-50S, 140-150E" onclick="set_paths(140,-40)"></div>
+<div class="tile" style="left:627px;top:228px" title="40-50S, 150-160E" onclick="set_paths(150,-40)"></div>
+<div class="tile" style="left:646px;top:228px" title="40-50S, 160-170E" onclick="set_paths(160,-40)"></div>
+<div class="tile" style="left:665px;top:228px" title="40-50S, 170-180E" onclick="set_paths(170,-40)"></div>
+<div class="tile" style="left:0px;top:247px" title="50-60S, 170-180W" onclick="set_paths(-180,-50)"></div>
+<div class="tile" style="left:19px;top:247px" title="50-60S, 160-170W" onclick="set_paths(-170,-50)"></div>
+<div class="tile" style="left:38px;top:247px" title="50-60S, 150-160W" onclick="set_paths(-160,-50)"></div>
+<div class="tile" style="left:57px;top:247px" title="50-60S, 140-150W" onclick="set_paths(-150,-50)"></div>
+<div class="tile" style="left:76px;top:247px" title="50-60S, 130-140W" onclick="set_paths(-140,-50)"></div>
+<div class="tile" style="left:95px;top:247px" title="50-60S, 120-130W" onclick="set_paths(-130,-50)"></div>
+<div class="tile" style="left:114px;top:247px" title="50-60S, 110-120W" onclick="set_paths(-120,-50)"></div>
+<div class="tile" style="left:133px;top:247px" title="50-60S, 100-110W" onclick="set_paths(-110,-50)"></div>
+<div class="tile" style="left:152px;top:247px" title="50-60S, 90-100W" onclick="set_paths(-100,-50)"></div>
+<div class="tile" style="left:171px;top:247px" title="50-60S, 80-90W" onclick="set_paths(-90,-50)"></div>
+<div class="tile" style="left:190px;top:247px" title="50-60S, 70-80W" onclick="set_paths(-80,-50)"></div>
+<div class="tile" style="left:209px;top:247px" title="50-60S, 60-70W" onclick="set_paths(-70,-50)"></div>
+<div class="tile" style="left:228px;top:247px" title="50-60S, 50-60W" onclick="set_paths(-60,-50)"></div>
+<div class="tile" style="left:247px;top:247px" title="50-60S, 40-50W" onclick="set_paths(-50,-50)"></div>
+<div class="tile" style="left:266px;top:247px" title="50-60S, 30-40W" onclick="set_paths(-40,-50)"></div>
+<div class="tile" style="left:285px;top:247px" title="50-60S, 20-30W" onclick="set_paths(-30,-50)"></div>
+<div class="tile" style="left:304px;top:247px" title="50-60S, 10-20W" onclick="set_paths(-20,-50)"></div>
+<div class="tile" style="left:323px;top:247px" title="50-60S, 0-10W" onclick="set_paths(-10,-50)"></div>
+<div class="tile" style="left:342px;top:247px" title="50-60S, 0-10E" onclick="set_paths(0,-50)"></div>
+<div class="tile" style="left:361px;top:247px" title="50-60S, 10-20E" onclick="set_paths(10,-50)"></div>
+<div class="tile" style="left:380px;top:247px" title="50-60S, 20-30E" onclick="set_paths(20,-50)"></div>
+<div class="tile" style="left:399px;top:247px" title="50-60S, 30-40E" onclick="set_paths(30,-50)"></div>
+<div class="tile" style="left:418px;top:247px" title="50-60S, 40-50E" onclick="set_paths(40,-50)"></div>
+<div class="tile" style="left:437px;top:247px" title="50-60S, 50-60E" onclick="set_paths(50,-50)"></div>
+<div class="tile" style="left:456px;top:247px" title="50-60S, 60-70E" onclick="set_paths(60,-50)"></div>
+<div class="tile" style="left:475px;top:247px" title="50-60S, 70-80E" onclick="set_paths(70,-50)"></div>
+<div class="tile" style="left:494px;top:247px" title="50-60S, 80-90E" onclick="set_paths(80,-50)"></div>
+<div class="tile" style="left:513px;top:247px" title="50-60S, 90-100E" onclick="set_paths(90,-50)"></div>
+<div class="tile" style="left:532px;top:247px" title="50-60S, 100-110E" onclick="set_paths(100,-50)"></div>
+<div class="tile" style="left:551px;top:247px" title="50-60S, 110-120E" onclick="set_paths(110,-50)"></div>
+<div class="tile" style="left:570px;top:247px" title="50-60S, 120-130E" onclick="set_paths(120,-50)"></div>
+<div class="tile" style="left:589px;top:247px" title="50-60S, 130-140E" onclick="set_paths(130,-50)"></div>
+<div class="tile" style="left:608px;top:247px" title="50-60S, 140-150E" onclick="set_paths(140,-50)"></div>
+<div class="tile" style="left:627px;top:247px" title="50-60S, 150-160E" onclick="set_paths(150,-50)"></div>
+<div class="tile" style="left:646px;top:247px" title="50-60S, 160-170E" onclick="set_paths(160,-50)"></div>
+<div class="tile" style="left:665px;top:247px" title="50-60S, 170-180E" onclick="set_paths(170,-50)"></div>
+</div>
+<div id="tilepaths"><p></p><div>Granule with top-left corner at 40N, 80W:</div><div class="url"><a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_treecover2000_40N_080W.tif">https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_treecover2000_40N_080W.tif</a></div><div class="url"><a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_gain_40N_080W.tif">https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_gain_40N_080W.tif</a></div><div class="url"><a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_lossyear_40N_080W.tif">https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_lossyear_40N_080W.tif</a></div><div class="url"><a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_datamask_40N_080W.tif">https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_datamask_40N_080W.tif</a></div><div class="url"><a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_first_40N_080W.tif">https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_first_40N_080W.tif</a></div><div class="url"><a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_last_40N_080W.tif">https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_last_40N_080W.tif</a></div><p></p></div>
+
+<p>We have provided a complete set of granules spanning the range 180W-180E and 80N-60S, but the granules over the ocean are provided for completeness only and do not contain any meaningful data.  Should you wish to download a complete layer, you may download a text file containing the complete list of URLs for each layer:
+<a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/treecover2000.txt"><code>treecover2000</code></a>,
+<a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/gain.txt"><code>gain</code></a>,
+<a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/lossyear.txt"><code>lossyear</code></a>,
+<a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/datamask.txt"><code>datamask</code></a>,
+<a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/first.txt"><code>first</code></a>, or
+<a href="https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/last.txt"><code>last</code></a>.</p>
+
+<p>Note that the <code>loss</code>, <code>gain</code>, <code>lossyear</code>, and <code>datamask</code> layers compress extremely well (totalling less than 10GB each globally), and the <code>treecover2000</code> layer compresses fairly well (less than 50GB), but the <code>first</code> and <code>last</code> multispectral layers are much larger (totalling over 600GB each).  You may wish to take this into account when selecting which layers to download in their entirety.</p>
+
+<h2>Analyzing the Results in Earth Engine</h2>
+<p>You can also analyze these results directly in <a href="http://earthengine.google.com/">Google Earth Engine</a> using the asset ID <code>UMD/hansen/global_forest_change_2025_v1_13</code>.  If you are not yet an Earth Engine user, you may <a href="http://signup.earthengine.google.org/">sign up here</a>. To help you get started we have made an <a href="https://developers.google.com/earth-engine/tutorials/tutorial_forest_01">introductory tutorial</a> showing examples of how to use this data to do a variety of things, including generating indices from annual Landsat composites and computing tree loss per year for regions of interest.</p>
+
+<p></p>
+<p></p>
+
+</body></html>

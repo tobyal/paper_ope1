@@ -1,0 +1,2 @@
+DOWNLOADED {"dataset": "D2", "file": "D2_2003_native_pilot.tif", "bytes": 31158}
+DATASET_STATUS {"dataset": "D2", "status": "SAMPLE_VERIFIED", "updated_utc": "2026-12-05T10:14:36.458249+00:00", "verified_files": 1, "actual_eecu": "UNKNOWN", "scope": "Native pilot only; full period pending"}

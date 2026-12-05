@@ -1,0 +1,2 @@
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2020209.h28v06.061.2020341061645", "asset": "sur_refl_state_500m", "bytes": 13884}
+DATASET_STATUS {"dataset": "D3", "status": "SAMPLE_VERIFIED", "updated_utc": "2026-12-05T10:21:37.257152+00:00", "verified_files": 24, "sample_years": [2003, 2010, 2018, 2020], "errors": [], "scope": "Native regional COG windows only"}

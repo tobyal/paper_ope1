@@ -1,0 +1,10 @@
+{
+  "dataset": "D9",
+  "status": "SAMPLE_VERIFIED",
+  "updated_utc": "2026-12-05T11:03:29.784270+00:00",
+  "verified_files": 2,
+  "scope": "One native 10-degree pilot tile pair; values 0-25 retained, post-2020 loss not removed at acquisition",
+  "envelope_available_bytes": 2373601197,
+  "candidate_files": 84,
+  "missing_candidate_files": 1
+}

@@ -1,0 +1,5 @@
+DOWNLOADED {"dataset": "D6", "file": "D6_2003_native_pilot.tif", "bytes": 1894}
+DOWNLOADED {"dataset": "D6", "file": "D6_2010_native_pilot.tif", "bytes": 1811}
+DOWNLOADED {"dataset": "D6", "file": "D6_2018_native_pilot.tif", "bytes": 1921}
+DOWNLOADED {"dataset": "D6", "file": "D6_2020_native_pilot.tif", "bytes": 1904}
+DATASET_STATUS {"dataset": "D6", "status": "SAMPLE_VERIFIED", "updated_utc": "2026-12-05T10:14:50.068116+00:00", "verified_files": 4, "actual_eecu": "UNKNOWN", "scope": "Native pilot only; full period pending"}

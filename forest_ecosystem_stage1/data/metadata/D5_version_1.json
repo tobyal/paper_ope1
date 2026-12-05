@@ -1,0 +1,130 @@
+{
+  "url_public_html": "https://figshare.com/articles/dataset/China_s_annual_forest_age_dataset_at_30-m_spatial_resolution_from_1986_to_2022/24464170/1",
+  "files": [
+    {
+      "id": 43616109,
+      "name": "Age2019.png",
+      "size": 1452581,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/43616109",
+      "supplied_md5": "031d99cec341251785ab30cd4aae5f04",
+      "computed_md5": "031d99cec341251785ab30cd4aae5f04",
+      "mimetype": "image/png"
+    },
+    {
+      "id": 43616130,
+      "name": "Age2019.tif",
+      "size": 1887349731,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/43616130",
+      "supplied_md5": "aff8b848f09edf16a37c17dbb8a9f4ac",
+      "computed_md5": "aff8b848f09edf16a37c17dbb8a9f4ac",
+      "mimetype": "image/tiff"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 17306089,
+      "full_name": "Rong Shang",
+      "first_name": "Rong",
+      "last_name": "Shang",
+      "is_active": true,
+      "url_name": "Rong_Shang",
+      "orcid_id": "0000-0001-6448-4428"
+    },
+    {
+      "id": 88866,
+      "full_name": "Xudong Lin",
+      "first_name": "Xudong",
+      "last_name": "Lin",
+      "is_active": false,
+      "url_name": "Xudong_Lin",
+      "orcid_id": ""
+    },
+    {
+      "id": 8797975,
+      "full_name": "Jingming Chen",
+      "first_name": "Jingming",
+      "last_name": "Chen",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 4239415,
+      "full_name": "Mingzhu Xu",
+      "first_name": "Mingzhu",
+      "last_name": "Xu",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/China_s_annual_forest_age_dataset_at_30-m_spatial_resolution_from_1986_to_2022/24464170",
+  "download_disabled": false,
+  "description": "<p dir=\"ltr\">This dataset presents China’s annual 30-m forest age from 1986 to 2022 (Version 2.0). It was derived by merging forest disturbance detection using Landsat data and age mapping of undisturbed forests in 2019 using machine learning methods based on forest height, climate, terrain, and Landsat data (Shang et al., 2024; Shang et al., 2023; Lin et al., 2023). The forest extent was determined by the CLCD forest cover dataset (Yang et al. 2021). Currently, the forest age before the first forest disturbance was set as -99 due to the lack of forest height data, and we are working to update these pixels shortly. We welcome any feedback on our data for future updates!</p><p dir=\"ltr\"><b>Update History</b></p><ul><li>Version 1.0: Initial release of China's forest age in 2019, as reported by Shang et al., 2023.</li><li>Version 1.1: Update the forest mask using the CLCD forest cover dataset.</li><li>Version 1.2: Improved forest age retrieval of undisturbed forests using machine learning methods with optimized model inputs, especially for the northeast and southwest of China.</li><li>Version 1.3: Improved forest disturbance detection by integrating spatial information.</li><li>Version 2.0: Expansion to include annual forest age covering the period from 1986 to 2022 based on enhanced forest disturbance detection.</li></ul><p dir=\"ltr\"><b>Notice</b></p><ul><li>Due to storage limitations, only the forest age data in 2019 is uploaded here. For access to the data from other years, please click <a href=\"https://drive.google.com/drive/folders/1exF1KpGr0EJqZ10yqPIkzqLfh6gGj3Sa?usp=sharing\" rel=\"noreferrer\" target=\"_blank\">Google Drive</a> for downloading.</li></ul><p dir=\"ltr\"><b>Emails: </b>Rong Shang (rongshang90@gmail.com, <a href=\"https://www.researchgate.net/profile/Rong-Shang\" rel=\"noreferrer\" target=\"_blank\">https://www.researchgate.net/profile/Rong-Shang</a>), Jing M. Chen (jing.chen@utoronto.ca).</p><p dir=\"ltr\"><b>Citations</b></p><ol><li>Shang R., Lin, X. Chen J.M., et al.,(2024), China’s annual forest age mapping at 30m spatial resolution from 1986 to 2022. <i>In preparation</i>. https://doi.org/10.6084/m9.figshare.24464170.</li><li>Shang R., Chen J.M., Xu M., et al.,(2023), China's current forest age structure will lead to weakened carbon sinks in the near future. <i>The Innovation</i> 4(6),100515. <a href=\"http://10.1016/j.xinn.2023.100515\" rel=\"noreferrer\" target=\"_blank\">[Link]</a></li><li>Lin, X., Shang, R., Chen, J.M., et al.,(2023), High-resolution forest age mapping based on forest height maps derived from GEDI and ICESat-2 space-borne lidar data. <i>Agricultural and Forest Meteorology</i> 339, 109592. <a href=\"http://10.1016/j.agrformet.2023.109592\" rel=\"noreferrer\" target=\"_blank\">[Link]</a></li></ol><p></p>",
+  "funding": null,
+  "funding_list": [],
+  "version": 1,
+  "status": "public",
+  "size": 1888802312,
+  "created_date": "2023-12-13T09:22:54Z",
+  "modified_date": "2026-06-15T11:44:49Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "tags": [
+    "forest age composition",
+    "Dynamic Mapping",
+    "Change detection (CD)",
+    "forest disturbance data",
+    "machine learning and deep learning algorithms",
+    "Landsat data",
+    "GEDI"
+  ],
+  "keywords": [
+    "forest age composition",
+    "Dynamic Mapping",
+    "Change detection (CD)",
+    "forest disturbance data",
+    "machine learning and deep learning algorithms",
+    "Landsat data",
+    "GEDI"
+  ],
+  "categories": [],
+  "references": [],
+  "has_linked_file": false,
+  "citation": "Shang, Rong; Lin, Xudong; Chen, Jingming; Xu, Mingzhu (2023). China’s annual forest age dataset at 30-m spatial resolution from 1986 to 2022. figshare. Dataset. https://doi.org/10.6084/m9.figshare.24464170.v1",
+  "related_materials": [],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 24464170,
+  "title": "China’s annual forest age dataset at 30-m spatial resolution from 1986 to 2022",
+  "doi": "10.6084/m9.figshare.24464170.v1",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/24464170",
+  "published_date": "2023-12-13T09:22:54Z",
+  "thumb": "https://s3-eu-west-1.amazonaws.com/pfigshare-u-previews/43616109/thumb.png",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/24464170",
+  "url_public_api": "https://api.figshare.com/v2/articles/24464170",
+  "url_private_html": "https://figshare.com/account/articles/24464170",
+  "timeline": {},
+  "resource_title": null,
+  "resource_doi": null
+}

@@ -1,0 +1,25 @@
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2003209.h28v06.061.2020106013546", "asset": "sur_refl_b01", "bytes": 14390}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2003209.h28v06.061.2020106013546", "asset": "sur_refl_b02", "bytes": 14600}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2003209.h28v06.061.2020106013546", "asset": "sur_refl_b03", "bytes": 14338}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2003209.h28v06.061.2020106013546", "asset": "sur_refl_qc_500m", "bytes": 14256}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2003209.h28v06.061.2020106013546", "asset": "sur_refl_state_500m", "bytes": 13790}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2003209.h28v06.061.2020106013546", "asset": "sur_refl_day_of_year", "bytes": 12604}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2010209.h28v06.061.2021168000736", "asset": "sur_refl_b01", "bytes": 14130}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2010209.h28v06.061.2021168000736", "asset": "sur_refl_b02", "bytes": 14414}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2010209.h28v06.061.2021168000736", "asset": "sur_refl_b03", "bytes": 14060}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2010209.h28v06.061.2021168000736", "asset": "sur_refl_qc_500m", "bytes": 14040}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2010209.h28v06.061.2021168000736", "asset": "sur_refl_state_500m", "bytes": 13710}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2010209.h28v06.061.2021168000736", "asset": "sur_refl_day_of_year", "bytes": 12380}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2018209.h28v06.061.2021339012823", "asset": "sur_refl_b01", "bytes": 14034}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2018209.h28v06.061.2021339012823", "asset": "sur_refl_b02", "bytes": 14250}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2018209.h28v06.061.2021339012823", "asset": "sur_refl_b03", "bytes": 13990}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2018209.h28v06.061.2021339012823", "asset": "sur_refl_qc_500m", "bytes": 14042}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2018209.h28v06.061.2021339012823", "asset": "sur_refl_state_500m", "bytes": 13842}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2018209.h28v06.061.2021339012823", "asset": "sur_refl_day_of_year", "bytes": 12552}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2020209.h28v06.061.2020341061645", "asset": "sur_refl_b01", "bytes": 14198}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2020209.h28v06.061.2020341061645", "asset": "sur_refl_b02", "bytes": 14442}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2020209.h28v06.061.2020341061645", "asset": "sur_refl_b03", "bytes": 14134}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2020209.h28v06.061.2020341061645", "asset": "sur_refl_qc_500m", "bytes": 14242}
+STAC_ASSET_FAILED {"dataset": "D3", "year": 2020, "asset": "sur_refl_state_500m", "error": "429 Client Error: Too Many Requests for url: [URL omitted]"}
+STAC_WINDOW_VERIFIED {"dataset": "D3", "item": "MOD09A1.A2020209.h28v06.061.2020341061645", "asset": "sur_refl_day_of_year", "bytes": 12624}
+DATASET_STATUS {"dataset": "D3", "status": "PARTIAL_DOWNLOADED", "updated_utc": "2026-12-05T10:16:20.801371+00:00", "verified_files": 23, "sample_years": [2003, 2010, 2018, 2020], "errors": [{"year": 2020, "asset": "sur_refl_state_500m", "error": "429 Client Error: Too Many Requests for url: [URL omitted]"}], "scope": "Native regional COG windows only"}
