@@ -1,0 +1,29 @@
+......................................                                   [100%]
+============================== warnings summary ===============================
+tests/test_acquisition.py::test_native_window_has_no_fractional_pixel_shift
+tests/test_stage1b_acceptance.py::test_real_checkpoint_partition_provenance_identity
+tests/test_stage1b_acceptance.py::test_real_checkpoint_partition_provenance_identity
+tests/test_stage1b_acceptance.py::test_real_checkpoint_partition_provenance_identity
+  E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\download_stac.py:25: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    x,y=tr.transform(xs,ys);cols,rows=(~transform)*(x,y)
+
+tests/test_streaming.py::test_08_forest_group_area_geographic
+  E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\forest_spatial_index.py:39: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    lon,lat=ERA*(c+.5,r+.5)
+
+tests/test_streaming.py::test_08_forest_group_area_geographic
+tests/test_streaming.py::test_08_forest_group_area_geographic
+  E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\forest_spatial_index.py:32: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    x,y=af*(cc,rr)
+
+tests/test_streaming.py::test_08_forest_group_area_geographic
+tests/test_streaming.py::test_08_forest_group_area_geographic
+  E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\forest_spatial_index.py:51: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    c0,r0=(~ds.transform)*(left,top);c1,r1=(~ds.transform)*(right,bottom)
+
+tests/test_streaming.py: 298 warnings
+  E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\forest_spatial_index.py:58: PendingDeprecationWarning: Use `@` matmul instead of `*` mul operator for matrix multiplication
+    x0,y0=ds.transform*(c+c0,r+r0);x1,y1=ds.transform*(c+c0+1,r+r0+1)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+38 passed, 307 warnings in 24.37s

@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "datasets": [
+    "D3",
+    "D4"
+  ],
+  "years": [
+    2003,
+    2010,
+    2018,
+    2020
+  ],
+  "pairs": 8,
+  "absolute_tolerance": 1e-10,
+  "raw_values_equal": true,
+  "qa_equal": true,
+  "aggregates_equal": true,
+  "paired_support_validated": true,
+  "continuous_coverage_claim": false,
+  "qa_sha256": "ab3fb2d5d404cde518a5afada17f1140335e38fac0e25e852f29a978be9ff74b"
+}

@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-05T15:51:14.217960+00:00",
+  "measured_payload_bytes": 8477368185,
+  "measured_payload_gib": 7.895164364017546,
+  "is_lower_bound": true,
+  "scope": "recorded source-response bodies for structured processing, validation, representative windows, DOY probes and header planning; migrated records deduplicated",
+  "excluded": [
+    "failed or unrecorded responses",
+    "HTTP/TLS/proxy overhead",
+    "discovery/signing/auth/control calls",
+    "historical downloads",
+    "D5 bulk archive and static-tile downloads outside the streaming counter"
+  ],
+  "events": 5987
+}

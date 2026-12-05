@@ -1,0 +1,10 @@
+DOWNLOADED {"dataset": "D7", "file": "N27E117.tif", "bytes": 20766712}
+DOWNLOADED {"dataset": "D7", "file": "N27E118.tif", "bytes": 20012994}
+DOWNLOADED {"dataset": "D7", "file": "N28E117.tif", "bytes": 16481514}
+REUSE_VERIFIED {"dataset": "D7", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N28E118.tif"}
+DOWNLOADED {"dataset": "D7", "file": "N44E127.tif", "bytes": 12722266}
+DOWNLOADED {"dataset": "D7", "file": "N44E128.tif", "bytes": 16165972}
+REUSE_VERIFIED {"dataset": "D9", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\hansen\\Hansen_GFC-2025-v1.13_lossyear_30N_110E.tif"}
+REUSE_VERIFIED {"dataset": "D9", "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\hansen\\Hansen_GFC-2025-v1.13_datamask_30N_110E.tif"}
+DOWNLOADED {"dataset": "D9", "file": "Hansen_GFC-2025-v1.13_lossyear_50N_120E.tif", "bytes": 29384534}
+DOWNLOADED {"dataset": "D9", "file": "Hansen_GFC-2025-v1.13_datamask_50N_120E.tif", "bytes": 16738277}

@@ -1,0 +1,48 @@
+version: stage1b-strict-qa-v1
+grid: era5-native-0.1-origin--180.05-90.05-v1
+forest_map_selection: latest_strictly_before_observation_year
+forest_identity_resolution_m: 1000
+area_method: cvp-equalarea-intersection-densified-v1
+minimum_valid_forest_area_fraction: 0.5
+minimum_fraction_note: reporting threshold only; low-coverage rows remain stored
+evi_denominator_absolute_tolerance: 1.0e-8
+numerical_comparison_absolute_tolerance: 1.0e-10
+max_parallel_source_assets: 4
+max_parallel_gee_requests: 1
+pilot_storage_budget_gib: 80
+national_execution_enabled: false
+D3:
+  product: MOD09A1.061
+  qa_source: https://modis-land.gsfc.nasa.gov/pdf/MOD09__C61_UserGuide_v1.6.pdf
+  qa_tables: [6, 10, 13]
+  scale: 0.0001
+  raw_valid_range: [-100, 16000]
+  reflectance_fill: -28672
+  modland_quality: [0]
+  bands_1_2_3_quality: [0]
+  atmospheric_correction_required: true
+  adjacency_correction_required: true
+  cloud_state: [0]
+  land_water: [1]
+  cloud_shadow: [0]
+  aerosol_uncertainty: [0, 1, 2]
+  cirrus: [0]
+  internal_cloud: [0]
+  mod35_snow: [0]
+  adjacent_cloud: [0]
+  internal_snow: [0]
+  observation_doy_must_be_within_composite: true
+  clipping: none
+D4:
+  product: MOD17A2HGF.061
+  qa_source: https://ladsweb.modaps.eosdis.nasa.gov/filespec/MODIS/61/MOD17A2H
+  scale: 0.0001
+  raw_valid_range: [0, 30000]
+  fill_range: [32761, 32767]
+  modland_quality: [0]
+  sensor: [0]
+  dead_detector: [0]
+  cloud_state: [0]
+  scf_quality: [0, 1]
+  units: kg C / m2 / composite period
+  interpretation: model-derived cumulative GPP with gap-filled LAI/FPAR inputs, not direct photosynthesis measurements

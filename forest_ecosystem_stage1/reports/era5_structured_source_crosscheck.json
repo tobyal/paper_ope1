@@ -1,0 +1,229 @@
+{
+  "checks": [
+    {
+      "region": "southeast",
+      "date": "1981-01-01",
+      "band": "temperature_2m",
+      "source": 279.36185391743976,
+      "stored": 279.36185391743976,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-01-01",
+      "band": "dewpoint_temperature_2m",
+      "source": 271.06892013549805,
+      "stored": 271.06892013549805,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-01-01",
+      "band": "total_precipitation_sum",
+      "source": 1.7106531231547706e-06,
+      "stored": 1.7106531231547706e-06,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-01-01",
+      "band": "surface_solar_radiation_downwards_sum",
+      "source": 14166720,
+      "stored": 14166720.0,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-01-01",
+      "band": "volumetric_soil_water_layer_1",
+      "source": 0.36089515686035156,
+      "stored": 0.36089515686035156,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-01-01",
+      "band": "volumetric_soil_water_layer_2",
+      "source": 0.3949286142985026,
+      "stored": 0.3949286142985026,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-01-01",
+      "band": "volumetric_soil_water_layer_3",
+      "source": 0.4123217264811198,
+      "stored": 0.4123217264811198,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-05-09",
+      "band": "temperature_2m",
+      "source": 299.62693723042804,
+      "stored": 299.62693723042804,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-05-09",
+      "band": "dewpoint_temperature_2m",
+      "source": 293.93493970235187,
+      "stored": 293.93493970235187,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-05-09",
+      "band": "total_precipitation_sum",
+      "source": 0.0003718435764312744,
+      "stored": 0.0003718435764312744,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-05-09",
+      "band": "surface_solar_radiation_downwards_sum",
+      "source": 24640548,
+      "stored": 24640548.0,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-05-09",
+      "band": "volumetric_soil_water_layer_1",
+      "source": 0.3530693054199219,
+      "stored": 0.3530693054199219,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-05-09",
+      "band": "volumetric_soil_water_layer_2",
+      "source": 0.4076213836669922,
+      "stored": 0.4076213836669922,
+      "match": true
+    },
+    {
+      "region": "southeast",
+      "date": "1981-05-09",
+      "band": "volumetric_soil_water_layer_3",
+      "source": 0.4265460968017578,
+      "stored": 0.4265460968017578,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-01-01",
+      "band": "temperature_2m",
+      "source": 252.47310066223145,
+      "stored": 252.47310066223145,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-01-01",
+      "band": "dewpoint_temperature_2m",
+      "source": 248.6389071146647,
+      "stored": 248.6389071146647,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-01-01",
+      "band": "total_precipitation_sum",
+      "source": 0.0002486377952664043,
+      "stored": 0.0002486377952664043,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-01-01",
+      "band": "surface_solar_radiation_downwards_sum",
+      "source": 7268304,
+      "stored": 7268304.0,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-01-01",
+      "band": "volumetric_soil_water_layer_1",
+      "source": 0.3358542124430339,
+      "stored": 0.3358542124430339,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-01-01",
+      "band": "volumetric_soil_water_layer_2",
+      "source": 0.34059715270996094,
+      "stored": 0.34059715270996094,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-01-01",
+      "band": "volumetric_soil_water_layer_3",
+      "source": 0.35356394449869794,
+      "stored": 0.35356394449869794,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-05-09",
+      "band": "temperature_2m",
+      "source": 282.14402707417804,
+      "stored": 282.14402707417804,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-05-09",
+      "band": "dewpoint_temperature_2m",
+      "source": 273.57532056172687,
+      "stored": 273.57532056172687,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-05-09",
+      "band": "total_precipitation_sum",
+      "source": 0,
+      "stored": 0.0,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-05-09",
+      "band": "surface_solar_radiation_downwards_sum",
+      "source": 26249306,
+      "stored": 26249306.0,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-05-09",
+      "band": "volumetric_soil_water_layer_1",
+      "source": 0.3885091145833333,
+      "stored": 0.3885091145833333,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-05-09",
+      "band": "volumetric_soil_water_layer_2",
+      "source": 0.40414683024088544,
+      "stored": 0.40414683024088544,
+      "match": true
+    },
+    {
+      "region": "northeast",
+      "date": "1981-05-09",
+      "band": "volumetric_soil_water_layer_3",
+      "source": 0.3887468973795573,
+      "stored": 0.3887468973795573,
+      "match": true
+    }
+  ],
+  "all_equal": true
+}

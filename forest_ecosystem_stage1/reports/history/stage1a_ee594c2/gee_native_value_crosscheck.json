@@ -1,0 +1,210 @@
+{
+  "status": "SAMPLE_VERIFIED",
+  "checks": [
+    {
+      "id": "D2_2003_0",
+      "band": "temperature_2m",
+      "local_raw": 300.2685852050781,
+      "live_source": 300.26859283447266,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_0",
+      "band": "dewpoint_temperature_2m",
+      "local_raw": 294.8349304199219,
+      "live_source": 294.83494059244794,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_0",
+      "band": "total_precipitation_sum",
+      "local_raw": 0.0002620816230773926,
+      "live_source": 0.0002620816230773926,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_0",
+      "band": "surface_solar_radiation_downwards_sum",
+      "local_raw": 25351636.0,
+      "live_source": 25351636,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_0",
+      "band": "volumetric_soil_water_layer_1",
+      "local_raw": 0.42459550499916077,
+      "live_source": 0.42459551493326825,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_0",
+      "band": "volumetric_soil_water_layer_2",
+      "local_raw": 0.44644227623939514,
+      "live_source": 0.4464422861735026,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_0",
+      "band": "volumetric_soil_water_layer_3",
+      "local_raw": 0.49208641052246094,
+      "live_source": 0.49208641052246094,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_3",
+      "band": "temperature_2m",
+      "local_raw": 300.82379150390625,
+      "live_source": 300.82378069559735,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_3",
+      "band": "dewpoint_temperature_2m",
+      "local_raw": 294.4224853515625,
+      "live_source": 294.4224936167399,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_3",
+      "band": "total_precipitation_sum",
+      "local_raw": 1.716613724056515e-06,
+      "live_source": 1.716613724056515e-06,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_3",
+      "band": "surface_solar_radiation_downwards_sum",
+      "local_raw": 25643576.0,
+      "live_source": 25643576,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_3",
+      "band": "volumetric_soil_water_layer_1",
+      "local_raw": 0.3818092346191406,
+      "live_source": 0.3818092346191406,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_3",
+      "band": "volumetric_soil_water_layer_2",
+      "local_raw": 0.4204559326171875,
+      "live_source": 0.4204559326171875,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_3",
+      "band": "volumetric_soil_water_layer_3",
+      "local_raw": 0.46853509545326233,
+      "live_source": 0.4685351053873698,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_6",
+      "band": "temperature_2m",
+      "local_raw": 299.24127197265625,
+      "live_source": 299.2412865956624,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_6",
+      "band": "dewpoint_temperature_2m",
+      "local_raw": 295.4417724609375,
+      "live_source": 295.44175974527997,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_6",
+      "band": "total_precipitation_sum",
+      "local_raw": 0.0028507946990430355,
+      "live_source": 0.002850794792095712,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_6",
+      "band": "surface_solar_radiation_downwards_sum",
+      "local_raw": 22655784.0,
+      "live_source": 22655784,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_6",
+      "band": "volumetric_soil_water_layer_1",
+      "local_raw": 0.3761533200740814,
+      "live_source": 0.37615331013997394,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_6",
+      "band": "volumetric_soil_water_layer_2",
+      "local_raw": 0.4008534848690033,
+      "live_source": 0.4008534749348958,
+      "matches_float32": true
+    },
+    {
+      "id": "D2_2003_6",
+      "band": "volumetric_soil_water_layer_3",
+      "local_raw": 0.4497744143009186,
+      "live_source": 0.44977442423502606,
+      "matches_float32": true
+    },
+    {
+      "id": "D6_2003_0",
+      "band": "LC_Type1",
+      "local_raw": 5,
+      "live_source": 5,
+      "matches_float32": true
+    },
+    {
+      "id": "D6_2003_0",
+      "band": "QC",
+      "local_raw": 0,
+      "live_source": 0,
+      "matches_float32": true
+    },
+    {
+      "id": "D6_2010_0",
+      "band": "LC_Type1",
+      "local_raw": 5,
+      "live_source": 5,
+      "matches_float32": true
+    },
+    {
+      "id": "D6_2010_0",
+      "band": "QC",
+      "local_raw": 0,
+      "live_source": 0,
+      "matches_float32": true
+    },
+    {
+      "id": "D6_2018_0",
+      "band": "LC_Type1",
+      "local_raw": 5,
+      "live_source": 5,
+      "matches_float32": true
+    },
+    {
+      "id": "D6_2018_0",
+      "band": "QC",
+      "local_raw": 0,
+      "live_source": 0,
+      "matches_float32": true
+    },
+    {
+      "id": "D6_2020_0",
+      "band": "LC_Type1",
+      "local_raw": 5,
+      "live_source": 5,
+      "matches_float32": true
+    },
+    {
+      "id": "D6_2020_0",
+      "band": "QC",
+      "local_raw": 0,
+      "live_source": 0,
+      "matches_float32": true
+    }
+  ],
+  "method": "one batched live request for source/native export equality; no per-day or per-pixel loop getInfo",
+  "n_values": 29
+}

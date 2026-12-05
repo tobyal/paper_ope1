@@ -1,0 +1,44 @@
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2003}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2004}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2005}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2006}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2007}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2008}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2009}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2010}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2011}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2012}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2013}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2014}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2015}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2016}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2017}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2018}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2019}
+LANDCOVER_STRUCTURED_YEAR {"region": "southeast", "year": 2020}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2003}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2004}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2005}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2006}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2007}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2008}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2009}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2010}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2011}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2012}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2013}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2014}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2015}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2016}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2017}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2018}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2019}
+LANDCOVER_STRUCTURED_YEAR {"region": "northeast", "year": 2020}

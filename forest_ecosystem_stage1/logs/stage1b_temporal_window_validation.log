@@ -1,0 +1,4 @@
+TEMPORAL_WINDOW_VALIDATED {"region": "southeast", "date": "2003-12-27", "next_year_valid": 4579}
+TEMPORAL_WINDOW_VALIDATED {"region": "southeast", "date": "2008-12-26", "next_year_valid": 26187}
+TEMPORAL_WINDOW_VALIDATED {"region": "southeast", "date": "2012-06-25", "next_year_valid": 0}
+TEMPORAL_WINDOW_VALIDATED {"region": "northeast", "date": "2003-12-27", "next_year_valid": 8}

@@ -1,0 +1,90 @@
+[
+  {
+    "dataset": "D10",
+    "filename": "TROPOMI_ANN_dcSIF_0d05deg_8day_2018.nc",
+    "year": 2018,
+    "expected_bytes": 1311402796,
+    "url": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2018.nc/content",
+    "checksum": "md5:d7e2f5ecebb35606ca9c4adbe0c7d933",
+    "required": true,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2018.nc",
+    "status": "MANIFEST_READY"
+  },
+  {
+    "dataset": "D10",
+    "filename": "TROPOMI_ANN_dcSIF_0d05deg_8day_2019.nc",
+    "year": 2019,
+    "expected_bytes": 1211680584,
+    "url": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2019.nc/content",
+    "checksum": "md5:ee32c2453de363581c0cdf5bb15ffc98",
+    "required": true,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2019.nc",
+    "status": "MANIFEST_READY"
+  },
+  {
+    "dataset": "D10",
+    "filename": "TROPOMI_ANN_dcSIF_0d05deg_8day_2020.nc",
+    "year": 2020,
+    "expected_bytes": 1224911674,
+    "url": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2020.nc/content",
+    "checksum": "md5:446f2b472ba0af08cc5f5508c48ecb8a",
+    "required": true,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2020.nc",
+    "status": "MANIFEST_READY"
+  },
+  {
+    "dataset": "D10",
+    "filename": "TROPOMI_ANN_dcSIF_0d05deg_8day_2021.nc",
+    "year": 2021,
+    "expected_bytes": 1224937008,
+    "url": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2021.nc/content",
+    "checksum": "md5:a2730230230fe8841dd14ec7e6aaff31",
+    "required": false,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2021.nc",
+    "status": "MANIFEST_READY"
+  },
+  {
+    "dataset": "D10",
+    "filename": "TROPOMI_ANN_dcSIF_0d05deg_8day_2022.nc",
+    "year": 2022,
+    "expected_bytes": 1223754485,
+    "url": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2022.nc/content",
+    "checksum": "md5:a1363f28adbca99ae745aa9454077dae",
+    "required": false,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2022.nc",
+    "status": "MANIFEST_READY"
+  },
+  {
+    "dataset": "D10",
+    "filename": "TROPOMI_ANN_dcSIF_0d05deg_8day_2023.nc",
+    "year": 2023,
+    "expected_bytes": 1229696051,
+    "url": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2023.nc/content",
+    "checksum": "md5:5741de80436bbd2ad2c014b149ecedfc",
+    "required": false,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2023.nc",
+    "status": "MANIFEST_READY"
+  },
+  {
+    "dataset": "D10",
+    "filename": "TROPOMI_ANN_dcSIF_0d05deg_8day_2024.nc",
+    "year": 2024,
+    "expected_bytes": 1216415610,
+    "url": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2024.nc/content",
+    "checksum": "md5:275962792687e3bc9586a6278719ed02",
+    "required": false,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2024.nc",
+    "status": "MANIFEST_READY"
+  },
+  {
+    "dataset": "D10",
+    "filename": "TROPOMI_ANN_dcSIF_0d05deg_8day_2025.nc",
+    "year": 2025,
+    "expected_bytes": 742897832,
+    "url": "https://zenodo.org/api/records/22766916/files/TROPOMI_ANN_dcSIF_0d05deg_8day_2025.nc/content",
+    "checksum": "md5:0b2fb62670e5c4d92599b62f77a4068e",
+    "required": false,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2025.nc",
+    "status": "MANIFEST_READY"
+  }
+]

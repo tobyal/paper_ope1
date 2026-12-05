@@ -1,0 +1,3093 @@
+{
+  "features": [
+    {
+      "id": "MCD64A1.A2013001.h28v06.061.2021309010649",
+      "bbox": [
+        106.06351416,
+        19.8863415,
+        127.03499566,
+        30.05500918
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061/items/MCD64A1.A2013001.h28v06.061.2021309010649"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "QA": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013001/MCD64A1.A2013001.h28v06.061.2021309010649_QA.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality Assurance Indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013001/MCD64A1.A2013001.h28v06.061.2021309010649.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Last_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013001/MCD64A1.A2013001.h28v06.061.2021309010649_Last_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Last day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013001/MCD64A1.A2013001.h28v06.061.2021309010649.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "Burn_Date": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013001/MCD64A1.A2013001.h28v06.061.2021309010649_Burn_Date.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Burn day of year",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "First_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013001/MCD64A1.A2013001.h28v06.061.2021309010649_First_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "First day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        },
+        "Burn_Date_Uncertainty": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013001/MCD64A1.A2013001.h28v06.061.2021309010649_Burn_Date_Uncertainty.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Estimated uncertainty in burn day",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        }
+      },
+      "_msft:ts": "2026-10-23T04:17:42.016797Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.0635142,
+              19.9402225
+            ],
+            [
+              115.0985975,
+              30.0550092
+            ],
+            [
+              127.0349957,
+              29.9991046
+            ],
+            [
+              117.0473969,
+              19.8863415
+            ],
+            [
+              106.0635142,
+              19.9402225
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "ce67cf20-ca38-42ce-bdd4-5be80986a453",
+      "collection": "modis-64A1-061",
+      "properties": {
+        "created": "2021-11-05T05:06:49.000000Z",
+        "updated": "2021-11-05T18:57:10.465000Z",
+        "datetime": null,
+        "platform": "terra,aqua",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2013-01-31T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716349,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                2223901.03933
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.3127165279165,
+          0.0,
+          11119505.196682,
+          0.0,
+          -463.3127165279167,
+          3335851.558997
+        ],
+        "start_datetime": "2013-01-01T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "MCD64A1.A2013032.h28v06.061.2021309010819",
+      "bbox": [
+        106.06351416,
+        19.8863415,
+        127.03499566,
+        30.05500918
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061/items/MCD64A1.A2013032.h28v06.061.2021309010819"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "QA": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013032/MCD64A1.A2013032.h28v06.061.2021309010819_QA.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality Assurance Indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013032/MCD64A1.A2013032.h28v06.061.2021309010819.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Last_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013032/MCD64A1.A2013032.h28v06.061.2021309010819_Last_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Last day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013032/MCD64A1.A2013032.h28v06.061.2021309010819.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "Burn_Date": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013032/MCD64A1.A2013032.h28v06.061.2021309010819_Burn_Date.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Burn day of year",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "First_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013032/MCD64A1.A2013032.h28v06.061.2021309010819_First_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "First day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        },
+        "Burn_Date_Uncertainty": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013032/MCD64A1.A2013032.h28v06.061.2021309010819_Burn_Date_Uncertainty.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Estimated uncertainty in burn day",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        }
+      },
+      "_msft:ts": "2026-10-23T04:17:19.617935Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.0635142,
+              19.9402225
+            ],
+            [
+              115.0985975,
+              30.0550092
+            ],
+            [
+              127.0349957,
+              29.9991046
+            ],
+            [
+              117.0473969,
+              19.8863415
+            ],
+            [
+              106.0635142,
+              19.9402225
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "61aa484a-e285-4c3f-a25a-e95c0ed53018",
+      "collection": "modis-64A1-061",
+      "properties": {
+        "created": "2021-11-05T05:08:19.000000Z",
+        "updated": "2021-11-05T08:54:42.947000Z",
+        "datetime": null,
+        "platform": "terra,aqua",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2013-02-28T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716349,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                2223901.03933
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.3127165279165,
+          0.0,
+          11119505.196682,
+          0.0,
+          -463.3127165279167,
+          3335851.558997
+        ],
+        "start_datetime": "2013-02-01T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "MCD64A1.A2013060.h28v06.061.2021309011004",
+      "bbox": [
+        106.06351416,
+        19.8863415,
+        127.03499566,
+        30.05500918
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061/items/MCD64A1.A2013060.h28v06.061.2021309011004"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "QA": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013060/MCD64A1.A2013060.h28v06.061.2021309011004_QA.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality Assurance Indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013060/MCD64A1.A2013060.h28v06.061.2021309011004.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Last_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013060/MCD64A1.A2013060.h28v06.061.2021309011004_Last_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Last day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013060/MCD64A1.A2013060.h28v06.061.2021309011004.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "Burn_Date": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013060/MCD64A1.A2013060.h28v06.061.2021309011004_Burn_Date.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Burn day of year",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "First_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013060/MCD64A1.A2013060.h28v06.061.2021309011004_First_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "First day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        },
+        "Burn_Date_Uncertainty": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013060/MCD64A1.A2013060.h28v06.061.2021309011004_Burn_Date_Uncertainty.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Estimated uncertainty in burn day",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        }
+      },
+      "_msft:ts": "2026-10-23T04:17:20.347305Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.0635142,
+              19.9402225
+            ],
+            [
+              115.0985975,
+              30.0550092
+            ],
+            [
+              127.0349957,
+              29.9991046
+            ],
+            [
+              117.0473969,
+              19.8863415
+            ],
+            [
+              106.0635142,
+              19.9402225
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "f5576e28-13d8-4ff7-b46e-61f44ae654d6",
+      "collection": "modis-64A1-061",
+      "properties": {
+        "created": "2021-11-05T05:10:04.000000Z",
+        "updated": "2021-11-05T17:06:27.690000Z",
+        "datetime": null,
+        "platform": "terra,aqua",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2013-03-31T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716349,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                2223901.03933
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.3127165279165,
+          0.0,
+          11119505.196682,
+          0.0,
+          -463.3127165279167,
+          3335851.558997
+        ],
+        "start_datetime": "2013-03-01T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "MCD64A1.A2013091.h28v06.061.2021309011143",
+      "bbox": [
+        106.06351416,
+        19.8863415,
+        127.03499566,
+        30.05500918
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061/items/MCD64A1.A2013091.h28v06.061.2021309011143"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "QA": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013091/MCD64A1.A2013091.h28v06.061.2021309011143_QA.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality Assurance Indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013091/MCD64A1.A2013091.h28v06.061.2021309011143.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Last_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013091/MCD64A1.A2013091.h28v06.061.2021309011143_Last_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Last day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013091/MCD64A1.A2013091.h28v06.061.2021309011143.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "Burn_Date": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013091/MCD64A1.A2013091.h28v06.061.2021309011143_Burn_Date.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Burn day of year",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "First_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013091/MCD64A1.A2013091.h28v06.061.2021309011143_First_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "First day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        },
+        "Burn_Date_Uncertainty": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013091/MCD64A1.A2013091.h28v06.061.2021309011143_Burn_Date_Uncertainty.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Estimated uncertainty in burn day",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        }
+      },
+      "_msft:ts": "2026-10-23T04:17:20.071891Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.0635142,
+              19.9402225
+            ],
+            [
+              115.0985975,
+              30.0550092
+            ],
+            [
+              127.0349957,
+              29.9991046
+            ],
+            [
+              117.0473969,
+              19.8863415
+            ],
+            [
+              106.0635142,
+              19.9402225
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "a099e1a1-122a-429a-bf6b-e7a92ad6ea70",
+      "collection": "modis-64A1-061",
+      "properties": {
+        "created": "2021-11-05T05:11:43.000000Z",
+        "updated": "2021-11-05T07:28:55.889000Z",
+        "datetime": null,
+        "platform": "terra,aqua",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2013-04-30T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716349,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                2223901.03933
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.3127165279165,
+          0.0,
+          11119505.196682,
+          0.0,
+          -463.3127165279167,
+          3335851.558997
+        ],
+        "start_datetime": "2013-04-01T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "MCD64A1.A2013121.h28v06.061.2021309011335",
+      "bbox": [
+        106.06351416,
+        19.8863415,
+        127.03499566,
+        30.05500918
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061/items/MCD64A1.A2013121.h28v06.061.2021309011335"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "QA": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013121/MCD64A1.A2013121.h28v06.061.2021309011335_QA.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality Assurance Indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013121/MCD64A1.A2013121.h28v06.061.2021309011335.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Last_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013121/MCD64A1.A2013121.h28v06.061.2021309011335_Last_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Last day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013121/MCD64A1.A2013121.h28v06.061.2021309011335.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "Burn_Date": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013121/MCD64A1.A2013121.h28v06.061.2021309011335_Burn_Date.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Burn day of year",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "First_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013121/MCD64A1.A2013121.h28v06.061.2021309011335_First_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "First day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        },
+        "Burn_Date_Uncertainty": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013121/MCD64A1.A2013121.h28v06.061.2021309011335_Burn_Date_Uncertainty.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Estimated uncertainty in burn day",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        }
+      },
+      "_msft:ts": "2026-10-23T04:17:20.300852Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.0635142,
+              19.9402225
+            ],
+            [
+              115.0985975,
+              30.0550092
+            ],
+            [
+              127.0349957,
+              29.9991046
+            ],
+            [
+              117.0473969,
+              19.8863415
+            ],
+            [
+              106.0635142,
+              19.9402225
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "a403f974-959d-48a3-ba22-ab831f9b325d",
+      "collection": "modis-64A1-061",
+      "properties": {
+        "created": "2021-11-05T05:13:35.000000Z",
+        "updated": "2021-11-05T06:59:56.407000Z",
+        "datetime": null,
+        "platform": "terra,aqua",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2013-05-31T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716349,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                2223901.03933
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.3127165279165,
+          0.0,
+          11119505.196682,
+          0.0,
+          -463.3127165279167,
+          3335851.558997
+        ],
+        "start_datetime": "2013-05-01T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "MCD64A1.A2013152.h28v06.061.2021309011522",
+      "bbox": [
+        106.06351416,
+        19.8863415,
+        127.03499566,
+        30.05500918
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061/items/MCD64A1.A2013152.h28v06.061.2021309011522"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "QA": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013152/MCD64A1.A2013152.h28v06.061.2021309011522_QA.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality Assurance Indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013152/MCD64A1.A2013152.h28v06.061.2021309011522.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Last_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013152/MCD64A1.A2013152.h28v06.061.2021309011522_Last_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Last day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013152/MCD64A1.A2013152.h28v06.061.2021309011522.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "Burn_Date": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013152/MCD64A1.A2013152.h28v06.061.2021309011522_Burn_Date.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Burn day of year",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "First_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013152/MCD64A1.A2013152.h28v06.061.2021309011522_First_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "First day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        },
+        "Burn_Date_Uncertainty": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013152/MCD64A1.A2013152.h28v06.061.2021309011522_Burn_Date_Uncertainty.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Estimated uncertainty in burn day",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        }
+      },
+      "_msft:ts": "2026-10-23T04:17:19.751361Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.0635142,
+              19.9402225
+            ],
+            [
+              115.0985975,
+              30.0550092
+            ],
+            [
+              127.0349957,
+              29.9991046
+            ],
+            [
+              117.0473969,
+              19.8863415
+            ],
+            [
+              106.0635142,
+              19.9402225
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "94c1c46c-4ed0-4d23-ad05-f4a2908ef5e1",
+      "collection": "modis-64A1-061",
+      "properties": {
+        "created": "2021-11-05T05:15:22.000000Z",
+        "updated": "2021-11-05T07:08:07.838000Z",
+        "datetime": null,
+        "platform": "terra,aqua",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2013-06-30T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716349,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                2223901.03933
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.3127165279165,
+          0.0,
+          11119505.196682,
+          0.0,
+          -463.3127165279167,
+          3335851.558997
+        ],
+        "start_datetime": "2013-06-01T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "MCD64A1.A2013182.h28v06.061.2021309011725",
+      "bbox": [
+        106.06351416,
+        19.8863415,
+        127.03499566,
+        30.05500918
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061/items/MCD64A1.A2013182.h28v06.061.2021309011725"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "QA": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013182/MCD64A1.A2013182.h28v06.061.2021309011725_QA.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality Assurance Indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013182/MCD64A1.A2013182.h28v06.061.2021309011725.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Last_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013182/MCD64A1.A2013182.h28v06.061.2021309011725_Last_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Last day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013182/MCD64A1.A2013182.h28v06.061.2021309011725.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "Burn_Date": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013182/MCD64A1.A2013182.h28v06.061.2021309011725_Burn_Date.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Burn day of year",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "First_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013182/MCD64A1.A2013182.h28v06.061.2021309011725_First_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "First day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        },
+        "Burn_Date_Uncertainty": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013182/MCD64A1.A2013182.h28v06.061.2021309011725_Burn_Date_Uncertainty.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Estimated uncertainty in burn day",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        }
+      },
+      "_msft:ts": "2026-10-23T04:17:20.267587Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.0635142,
+              19.9402225
+            ],
+            [
+              115.0985975,
+              30.0550092
+            ],
+            [
+              127.0349957,
+              29.9991046
+            ],
+            [
+              117.0473969,
+              19.8863415
+            ],
+            [
+              106.0635142,
+              19.9402225
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "affb3eb4-d3f8-4763-8005-9b10cac77cca",
+      "collection": "modis-64A1-061",
+      "properties": {
+        "created": "2021-11-05T05:17:25.000000Z",
+        "updated": "2021-11-05T06:38:12.497000Z",
+        "datetime": null,
+        "platform": "terra,aqua",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2013-07-31T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716349,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                2223901.03933
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.3127165279165,
+          0.0,
+          11119505.196682,
+          0.0,
+          -463.3127165279167,
+          3335851.558997
+        ],
+        "start_datetime": "2013-07-01T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "MCD64A1.A2013213.h28v06.061.2021309011948",
+      "bbox": [
+        106.06351416,
+        19.8863415,
+        127.03499566,
+        30.05500918
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061/items/MCD64A1.A2013213.h28v06.061.2021309011948"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "QA": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013213/MCD64A1.A2013213.h28v06.061.2021309011948_QA.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality Assurance Indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013213/MCD64A1.A2013213.h28v06.061.2021309011948.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Last_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013213/MCD64A1.A2013213.h28v06.061.2021309011948_Last_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Last day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013213/MCD64A1.A2013213.h28v06.061.2021309011948.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "Burn_Date": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013213/MCD64A1.A2013213.h28v06.061.2021309011948_Burn_Date.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Burn day of year",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "First_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013213/MCD64A1.A2013213.h28v06.061.2021309011948_First_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "First day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        },
+        "Burn_Date_Uncertainty": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013213/MCD64A1.A2013213.h28v06.061.2021309011948_Burn_Date_Uncertainty.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Estimated uncertainty in burn day",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        }
+      },
+      "_msft:ts": "2026-10-23T04:17:20.025474Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.0635142,
+              19.9402225
+            ],
+            [
+              115.0985975,
+              30.0550092
+            ],
+            [
+              127.0349957,
+              29.9991046
+            ],
+            [
+              117.0473969,
+              19.8863415
+            ],
+            [
+              106.0635142,
+              19.9402225
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "ac049447-44f3-4102-9c7f-a60546b0604c",
+      "collection": "modis-64A1-061",
+      "properties": {
+        "created": "2021-11-05T05:19:48.000000Z",
+        "updated": "2021-11-05T07:00:01.151000Z",
+        "datetime": null,
+        "platform": "terra,aqua",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2013-08-31T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716349,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                2223901.03933
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.3127165279165,
+          0.0,
+          11119505.196682,
+          0.0,
+          -463.3127165279167,
+          3335851.558997
+        ],
+        "start_datetime": "2013-08-01T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "MCD64A1.A2013244.h28v06.061.2021309012210",
+      "bbox": [
+        106.06351416,
+        19.8863415,
+        127.03499566,
+        30.05500918
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061/items/MCD64A1.A2013244.h28v06.061.2021309012210"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "QA": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013244/MCD64A1.A2013244.h28v06.061.2021309012210_QA.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality Assurance Indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013244/MCD64A1.A2013244.h28v06.061.2021309012210.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Last_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013244/MCD64A1.A2013244.h28v06.061.2021309012210_Last_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Last day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013244/MCD64A1.A2013244.h28v06.061.2021309012210.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "Burn_Date": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013244/MCD64A1.A2013244.h28v06.061.2021309012210_Burn_Date.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Burn day of year",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "First_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013244/MCD64A1.A2013244.h28v06.061.2021309012210_First_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "First day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        },
+        "Burn_Date_Uncertainty": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013244/MCD64A1.A2013244.h28v06.061.2021309012210_Burn_Date_Uncertainty.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Estimated uncertainty in burn day",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        }
+      },
+      "_msft:ts": "2026-10-23T04:17:19.763973Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.0635142,
+              19.9402225
+            ],
+            [
+              115.0985975,
+              30.0550092
+            ],
+            [
+              127.0349957,
+              29.9991046
+            ],
+            [
+              117.0473969,
+              19.8863415
+            ],
+            [
+              106.0635142,
+              19.9402225
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "d402e4c5-f352-4d95-8c20-322ce98b37a5",
+      "collection": "modis-64A1-061",
+      "properties": {
+        "created": "2021-11-05T05:22:10.000000Z",
+        "updated": "2021-11-05T13:32:27.317000Z",
+        "datetime": null,
+        "platform": "terra,aqua",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2013-09-30T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716349,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                2223901.03933
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.3127165279165,
+          0.0,
+          11119505.196682,
+          0.0,
+          -463.3127165279167,
+          3335851.558997
+        ],
+        "start_datetime": "2013-09-01T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "MCD64A1.A2013274.h28v06.061.2021309012503",
+      "bbox": [
+        106.06351416,
+        19.8863415,
+        127.03499566,
+        30.05500918
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061/items/MCD64A1.A2013274.h28v06.061.2021309012503"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "QA": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013274/MCD64A1.A2013274.h28v06.061.2021309012503_QA.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality Assurance Indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013274/MCD64A1.A2013274.h28v06.061.2021309012503.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Last_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013274/MCD64A1.A2013274.h28v06.061.2021309012503_Last_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Last day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013274/MCD64A1.A2013274.h28v06.061.2021309012503.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "Burn_Date": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013274/MCD64A1.A2013274.h28v06.061.2021309012503_Burn_Date.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Burn day of year",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "First_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013274/MCD64A1.A2013274.h28v06.061.2021309012503_First_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "First day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        },
+        "Burn_Date_Uncertainty": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013274/MCD64A1.A2013274.h28v06.061.2021309012503_Burn_Date_Uncertainty.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Estimated uncertainty in burn day",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        }
+      },
+      "_msft:ts": "2026-10-23T04:17:19.882637Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.0635142,
+              19.9402225
+            ],
+            [
+              115.0985975,
+              30.0550092
+            ],
+            [
+              127.0349957,
+              29.9991046
+            ],
+            [
+              117.0473969,
+              19.8863415
+            ],
+            [
+              106.0635142,
+              19.9402225
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "4fb09a27-ca0c-45ff-b9f6-8519b47956ee",
+      "collection": "modis-64A1-061",
+      "properties": {
+        "created": "2021-11-05T05:25:03.000000Z",
+        "updated": "2021-11-05T19:05:57.269000Z",
+        "datetime": null,
+        "platform": "terra,aqua",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2013-10-31T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716349,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                2223901.03933
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.3127165279165,
+          0.0,
+          11119505.196682,
+          0.0,
+          -463.3127165279167,
+          3335851.558997
+        ],
+        "start_datetime": "2013-10-01T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "MCD64A1.A2013305.h28v06.061.2021309012752",
+      "bbox": [
+        106.06351416,
+        19.8863415,
+        127.03499566,
+        30.05500918
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061/items/MCD64A1.A2013305.h28v06.061.2021309012752"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "QA": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013305/MCD64A1.A2013305.h28v06.061.2021309012752_QA.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality Assurance Indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013305/MCD64A1.A2013305.h28v06.061.2021309012752.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Last_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013305/MCD64A1.A2013305.h28v06.061.2021309012752_Last_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Last day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013305/MCD64A1.A2013305.h28v06.061.2021309012752.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "Burn_Date": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013305/MCD64A1.A2013305.h28v06.061.2021309012752_Burn_Date.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Burn day of year",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "First_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013305/MCD64A1.A2013305.h28v06.061.2021309012752_First_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "First day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        },
+        "Burn_Date_Uncertainty": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013305/MCD64A1.A2013305.h28v06.061.2021309012752_Burn_Date_Uncertainty.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Estimated uncertainty in burn day",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        }
+      },
+      "_msft:ts": "2026-10-23T04:17:20.127661Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.0635142,
+              19.9402225
+            ],
+            [
+              115.0985975,
+              30.0550092
+            ],
+            [
+              127.0349957,
+              29.9991046
+            ],
+            [
+              117.0473969,
+              19.8863415
+            ],
+            [
+              106.0635142,
+              19.9402225
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "8b9aa0b7-7b36-4354-8ca1-8e54070b3b09",
+      "collection": "modis-64A1-061",
+      "properties": {
+        "created": "2021-11-05T05:27:52.000000Z",
+        "updated": "2021-11-05T07:35:38.911000Z",
+        "datetime": null,
+        "platform": "terra,aqua",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2013-11-30T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716349,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                2223901.03933
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.3127165279165,
+          0.0,
+          11119505.196682,
+          0.0,
+          -463.3127165279167,
+          3335851.558997
+        ],
+        "start_datetime": "2013-11-01T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    },
+    {
+      "id": "MCD64A1.A2013335.h28v06.061.2021309013011",
+      "bbox": [
+        106.06351416,
+        19.8863415,
+        127.03499566,
+        30.05500918
+      ],
+      "type": "Feature",
+      "links": [
+        {
+          "rel": "collection",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "parent",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061"
+        },
+        {
+          "rel": "root",
+          "type": "application/json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/"
+        },
+        {
+          "rel": "self",
+          "type": "application/geo+json",
+          "href": "https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061/items/MCD64A1.A2013335.h28v06.061.2021309013011"
+        },
+        {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/map",
+          "type": "text/html",
+          "title": "Map of item"
+        }
+      ],
+      "assets": {
+        "QA": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013335/MCD64A1.A2013335.h28v06.061.2021309013011_QA.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Quality Assurance Indicators",
+          "raster:bands": [
+            {
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "hdf": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013335/MCD64A1.A2013335.h28v06.061.2021309013011.hdf",
+          "type": "application/x-hdf",
+          "roles": [
+            "data"
+          ],
+          "title": "Source data containing all bands",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "Last_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013335/MCD64A1.A2013335.h28v06.061.2021309013011_Last_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Last day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "metadata": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061/MCD64A1/28/06/2013335/MCD64A1.A2013335.h28v06.061.2021309013011.hdf.xml",
+          "type": "application/xml",
+          "roles": [
+            "metadata"
+          ],
+          "title": "Federal Geographic Data Committee (FGDC) Metadata",
+          "storage:refs": [
+            "azure"
+          ]
+        },
+        "tilejson": {
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/tilejson.json",
+          "type": "application/json",
+          "roles": [
+            "tiles"
+          ],
+          "title": "TileJSON with default rendering"
+        },
+        "Burn_Date": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013335/MCD64A1.A2013335.h28v06.061.2021309013011_Burn_Date.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Burn day of year",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "First_Day": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013335/MCD64A1.A2013335.h28v06.061.2021309013011_First_Day.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "First day of the year of reliable change detection",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "int16",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        },
+        "rendered_preview": {
+          "rel": "preview",
+          "href": "https://planetarycomputer.microsoft.com/api/data/v1/item/preview.png",
+          "type": "image/png",
+          "roles": [
+            "overview"
+          ],
+          "title": "Rendered preview"
+        },
+        "Burn_Date_Uncertainty": {
+          "href": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MCD64A1/28/06/2013335/MCD64A1.A2013335.h28v06.061.2021309013011_Burn_Date_Uncertainty.tif",
+          "type": "image/tiff; application=geotiff; profile=cloud-optimized",
+          "roles": [
+            "data"
+          ],
+          "title": "Estimated uncertainty in burn day",
+          "raster:bands": [
+            {
+              "unit": "Day",
+              "data_type": "uint8",
+              "spatial_resolution": 500
+            }
+          ],
+          "storage:refs": [
+            "azure-modiseuwest-modis-061-cogs"
+          ]
+        }
+      },
+      "_msft:ts": "2026-10-23T04:17:20.462734Z",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              106.0635142,
+              19.9402225
+            ],
+            [
+              115.0985975,
+              30.0550092
+            ],
+            [
+              127.0349957,
+              29.9991046
+            ],
+            [
+              117.0473969,
+              19.8863415
+            ],
+            [
+              106.0635142,
+              19.9402225
+            ]
+          ]
+        ]
+      },
+      "_msft:etag": "4e9e5275-090f-4b9f-85da-1b1fb08f2815",
+      "collection": "modis-64A1-061",
+      "properties": {
+        "created": "2021-11-05T05:30:11.000000Z",
+        "updated": "2021-11-05T07:15:17.758000Z",
+        "datetime": null,
+        "platform": "terra,aqua",
+        "proj:wkt2": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"Meter\",1],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "proj:shape": [
+          2400,
+          2400
+        ],
+        "instruments": [
+          "modis"
+        ],
+        "end_datetime": "2013-12-31T23:59:59.000000Z",
+        "modis:tile-id": "51028006",
+        "proj:geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                12231455.716349,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                3335851.558997
+              ],
+              [
+                11119505.196682,
+                2223901.03933
+              ],
+              [
+                12231455.716349,
+                2223901.03933
+              ]
+            ]
+          ]
+        },
+        "proj:transform": [
+          463.3127165279165,
+          0.0,
+          11119505.196682,
+          0.0,
+          -463.3127165279167,
+          3335851.558997
+        ],
+        "start_datetime": "2013-12-01T00:00:00.000000Z",
+        "modis:vertical-tile": 6,
+        "modis:horizontal-tile": 28
+      },
+      "stac_extensions": [
+        "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+        "https://stac-extensions.github.io/raster/v1.0.0/schema.json"
+      ],
+      "stac_version": "1.0.0"
+    }
+  ],
+  "discovered_utc": "2026-12-05T13:25:14.222177+00:00",
+  "pagination_complete": true,
+  "region": "southeast",
+  "year": 2013,
+  "dataset": "D8"
+}

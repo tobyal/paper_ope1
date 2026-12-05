@@ -28,8 +28,14 @@ def window_for_bbox(transform,crs,bbox,width,height):
     return Window(c0,r0,c1-c0,r1-r0)
 
 def fetch_window(dataset,item,key,bbox=None):
-    asset=item['assets'][key];path=RAW/REGISTRY[dataset]['output']/item['id']/(key+'.tif');old=verified(path)
-    if old:return old
+    asset=item['assets'][key];native=Affine(*item['properties']['proj:transform'][:6]);height,width=item['properties']['proj:shape']
+    requested=window_for_bbox(native,item['properties']['proj:wkt2'],bbox or CFG['pilot_bbox'],width,height)
+    base=RAW/REGISTRY[dataset]['output']/item['id'];path=base/(key+'.tif');old=verified(path)
+    if old and old.get('source_item')==item['id'] and old.get('source_asset')==key and old.get('native_window')==list(requested.flatten()):return old
+    if path.exists():
+        ident=hashlib.sha256(json.dumps({'item':item['id'],'asset':key,'window':list(requested.flatten()),'transform':list(native)[:6],'collection':item['collection']},sort_keys=True).encode()).hexdigest()[:24]
+        path=base/('window_'+ident)/(key+'.tif');old=verified(path)
+        if old and old.get('native_window')==list(requested.flatten()):return old
     href=asset['href'];url=signed_url(href);response=request('GET',url,headers={'Range':'bytes=0-16383'});response.raise_for_status()
     if response.status_code!=206:raise ValueError('COG server did not honor HTTP Range')
     full_bytes=int(response.headers['Content-Range'].split('/')[-1]);ensure_space(path,1024**2)

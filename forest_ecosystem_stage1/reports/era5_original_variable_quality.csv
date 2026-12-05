@@ -1,0 +1,15 @@
+region,variable,units,rows,missing,nonfinite_nonnull,minimum,maximum,negative_values,values_modified
+southeast,temperature_2m,K,365250,0,0,260.8742307027181,306.56921068827313,0,False
+southeast,dewpoint_temperature_2m,K,365250,0,0,254.87639935811362,299.6332772572835,0,False
+southeast,total_precipitation_sum,m,365250,0,0,0.0,0.20762459337703376,0,False
+southeast,surface_solar_radiation_downwards_sum,J/m2,365250,0,0,631324.0,30080224.0,0,False
+southeast,volumetric_soil_water_layer_1,m3/m3,365250,0,0,0.15793418884277344,0.5138619740804037,0,False
+southeast,volumetric_soil_water_layer_2,m3/m3,365250,0,0,0.20712788899739584,0.5130914052327474,0,False
+southeast,volumetric_soil_water_layer_3,m3/m3,365250,0,0,0.2605660756429036,0.5167700449625651,0,False
+northeast,temperature_2m,K,365250,0,0,236.24844805399576,300.59715843200684,0,False
+northeast,dewpoint_temperature_2m,K,365250,0,0,232.6074422200521,296.13842074076337,0,False
+northeast,total_precipitation_sum,m,365250,0,0,0.0,0.1069346915077034,0,False
+northeast,surface_solar_radiation_downwards_sum,J/m2,365250,0,0,744180.0,29893940.0,0,False
+northeast,volumetric_soil_water_layer_1,m3/m3,365250,0,0,0.1876837412516276,0.438995361328125,0,False
+northeast,volumetric_soil_water_layer_2,m3/m3,365250,0,0,0.22596422831217447,0.4386005401611328,0,False
+northeast,volumetric_soil_water_layer_3,m3/m3,365250,0,0,0.25968488057454425,0.43720563252766925,0,False

@@ -1,0 +1,8 @@
+CVP_CANDIDATE_YEAR {"year": 1990, "center_cells": 44281, "candidate_union": 56033}
+CVP_CANDIDATE_YEAR {"year": 1995, "center_cells": 44413, "candidate_union": 57182}
+CVP_CANDIDATE_YEAR {"year": 2000, "center_cells": 44540, "candidate_union": 57804}
+CVP_CANDIDATE_YEAR {"year": 2005, "center_cells": 44730, "candidate_union": 58234}
+CVP_CANDIDATE_YEAR {"year": 2010, "center_cells": 45212, "candidate_union": 58957}
+CVP_CANDIDATE_YEAR {"year": 2015, "center_cells": 45684, "candidate_union": 60601}
+CVP_CANDIDATE_YEAR {"year": 2020, "center_cells": 47333, "candidate_union": 63131}
+FOREST_REGIONS_SELECTED {"regions": [{"region_id": "southeast", "bbox": [117.85000000000002, 27.749999999999993, 118.35000000000002, 28.249999999999993], "grid_ids": ["era5_r0618_c2979", "era5_r0618_c2980", "era5_r0618_c2981", "era5_r0618_c2982", "era5_r0618_c2983", "era5_r0619_c2979", "era5_r0619_c2980", "era5_r0619_c2981", "era5_r0619_c2982", "era5_r0619_c2983", "era5_r0620_c2979", "era5_r0620_c2980", "era5_r0620_c2981", "era5_r0620_c2982", "era5_r0620_c2983", "era5_r0621_c2979", "era5_r0621_c2980", "era5_r0621_c2981

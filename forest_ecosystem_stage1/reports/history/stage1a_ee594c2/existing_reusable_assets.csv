@@ -1,0 +1,5 @@
+path,role,eligible_for_stage1_raw_reuse,reason
+E:\codex_projects\paper_ope1\EcoFM-RAG-CF\reports\round2a_full\national_forest_grid_inventory.parquet,prior CVP 1 km derived grid inventory,False,New D1 is a different annual 30 m dataset; no final resampling in Stage 1
+E:\codex_projects\paper_ope1\EcoFM-RAG-CF\data\raw\round2a,old ERA5/MOD13Q1/CVP files,False,MOD13Q1 is not MOD09A1; no replacement. ERA5 may be reused only after source-variable/time/native-affine/hash checks
+F:/codex_data/paper_ope1/round2a_full/raw/era5,earlier verified ERA5 quarterly windows,True,1981 windows may serve D2; 2024 data are outside this stage period; files remain in their old location
+E:/codex_projects/paper_ope1/EcoFM-RAG-CF/.venv_round2a/Scripts/python.exe,existing Python 3.12 runtime with GEE/raster/NetCDF libraries,True,Runtime reused without changing old project code or data

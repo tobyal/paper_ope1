@@ -1,0 +1,14 @@
+{
+  "dataset": "D3",
+  "status": "SAMPLE_VERIFIED",
+  "updated_utc": "2026-12-05T10:21:37.257152+00:00",
+  "verified_files": 24,
+  "sample_years": [
+    2003,
+    2010,
+    2018,
+    2020
+  ],
+  "errors": [],
+  "scope": "Native regional COG windows only"
+}

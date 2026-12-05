@@ -1,0 +1,2 @@
+ERA5_STRUCTURED_FAILED {"region": "southeast", "year": 1981, "error": "Number of bands (2555) must be less than or equal to 1024."}
+ERA5_STRUCTURED_FAILED {"region": "northeast", "year": 1981, "error": "Number of bands (2555) must be less than or equal to 1024."}

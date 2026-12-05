@@ -1,0 +1,14 @@
+# Versions actually used for Stage 1B Revised acquisition and tests.
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==18.1.0
+rasterio==1.4.3
+pyproj==3.8.0
+shapely==2.0.6
+scipy==1.14.1
+requests==2.34.2
+psutil==7.2.2
+pytest==9.2.0
+netCDF4==1.7.2
+PyYAML==6.0.4
+earthengine-api==1.7.55

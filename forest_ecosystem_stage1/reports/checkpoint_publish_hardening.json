@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-05T15:32:50.822586+00:00",
+  "old_source_sha256": "7fc91620c0b5b67a8386b0149776811d3ffe922adeb1fcd8629b549d4fdbc763",
+  "new_source_sha256": "7d9a4440c64b5a3c385a0e3df95b694f3a73be59107fcaa1b474c6831baf9df1",
+  "reason": "Observed Windows PermissionError while an independent reader held a Parquet file; a valid payload must not be lost because publication temporarily fails",
+  "scientific_algorithms_changed": false
+}

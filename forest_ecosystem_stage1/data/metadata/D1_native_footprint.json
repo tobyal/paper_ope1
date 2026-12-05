@@ -1,20 +1,9 @@
 {
-  "status": "METADATA_VERIFIED",
-  "tiles": 3516,
-  "bounds": [
-    73.4997972205456,
-    2.9997442282603184,
-    135.50026048907722,
-    54.000247011219976
-  ],
-  "selection_use": "publisher raster tile footprints only; code meanings unresolved",
-  "native_crs": [
-    "EPSG:4326"
-  ],
-  "native_resolutions": [
-    [
-      0.00026949458523585647,
-      0.00026949458523585647
-    ]
-  ]
+  "dataset": "D1",
+  "native_resolution_m": 1000,
+  "source_inventory": "D1_cvp_inventory.csv",
+  "candidate_grid": "forest_candidate_grid.parquet",
+  "historical_union_candidate_cells": 63131,
+  "prior_legacy_footprint": "D1_legacy_native_footprint.json",
+  "scope": "acquisition planning only; scientific groups use dated CVP geometry"
 }

@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\build_research_dataset.py", line 93, in <module>
+    if args.mode=='modis':run_modis(regions,[args.year] if args.year else range(2003,2021),args.max_dates)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\build_research_dataset.py", line 45, in run_modis
+    group[period(item)[0].isoformat()].append(item)
+          ^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\native_quality_control.py", line 12, in period
+    if end!=expected or (start.timetuple().tm_yday-1)%8:raise ValueError('Unexpected native composite period')
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Unexpected native composite period

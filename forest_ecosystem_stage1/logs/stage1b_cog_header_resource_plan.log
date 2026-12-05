@@ -1,0 +1,17 @@
+COG_HEADER_PLANNING {"dataset": "D3", "region": "southeast", "date": "2018-01-01"}
+COG_HEADER_PLANNING {"dataset": "D3", "region": "southeast", "date": "2018-04-07"}
+COG_HEADER_PLANNING {"dataset": "D3", "region": "southeast", "date": "2018-07-12"}
+COG_HEADER_PLANNING {"dataset": "D3", "region": "southeast", "date": "2018-10-16"}
+COG_HEADER_PLANNING {"dataset": "D3", "region": "northeast", "date": "2018-01-01"}
+COG_HEADER_PLANNING {"dataset": "D3", "region": "northeast", "date": "2018-04-07"}
+COG_HEADER_PLANNING {"dataset": "D3", "region": "northeast", "date": "2018-07-12"}
+COG_HEADER_PLANNING {"dataset": "D3", "region": "northeast", "date": "2018-10-16"}
+COG_HEADER_PLANNING {"dataset": "D4", "region": "southeast", "date": "2018-01-01"}
+COG_HEADER_PLANNING {"dataset": "D4", "region": "southeast", "date": "2018-04-07"}
+COG_HEADER_PLANNING {"dataset": "D4", "region": "southeast", "date": "2018-07-12"}
+COG_HEADER_PLANNING {"dataset": "D4", "region": "southeast", "date": "2018-10-16"}
+COG_HEADER_PLANNING {"dataset": "D4", "region": "northeast", "date": "2018-01-01"}
+COG_HEADER_PLANNING {"dataset": "D4", "region": "northeast", "date": "2018-04-07"}
+COG_HEADER_PLANNING {"dataset": "D4", "region": "northeast", "date": "2018-07-12"}
+COG_HEADER_PLANNING {"dataset": "D4", "region": "northeast", "date": "2018-10-16"}
+[{"dataset": "D3", "forecast_compressed_payload_gib_low": 176.21453638181092, "forecast_compressed_payload_gib_high": 230.96049010679127, "unique_native_blocks_per_date_by_asset": {"sur_refl_b01": 243, "sur_refl_b02": 243, "sur_refl_b03": 243, "sur_refl_day_of_year": 243, "sur_refl_qc_500m": 243, "sur_refl_state_500m": 243}, "steps": 828, "forecast_basis": "two approved pilot tiles, four predeclared seasons; per-asset empirical tile mean range; no statistical confidence claim", "omitted": "headers, control traffic, retries, upstream change; geography outside two pilot tiles unvalidated"}, {"dataset": "D4", "forecast_compressed_payload_gib_low": 3.1448663578927514, "forecast_compressed_payload_gib_high": 39.240780903697015, "unique_native_blocks_per_date_by_asset": {"Gpp_500m": 243, "Psn_QC_500m": 243}, "steps": 828, "forecast_basis": "two approved pilot tiles, four predeclared seasons; per-asset empirical tile mean range; no statistical confidence claim", "omitted": "headers, control traffic, retries, upstream change; geography outside two pilot tiles unvalidated"}]

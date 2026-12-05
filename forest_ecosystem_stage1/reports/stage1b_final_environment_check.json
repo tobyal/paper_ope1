@@ -1,0 +1,15 @@
+{
+  "utc": "2026-12-05T15:01:55.487359+00:00",
+  "gee_initialization": "PASS",
+  "gee_project": "myproject-516718",
+  "visible_task_states": {},
+  "task_list_scope": "read-only account-visible API response; not assumed to be exclusive to this project",
+  "tasks_submitted_or_cancelled": 0,
+  "actual_eecu_usage": null,
+  "actual_eecu_status": "not exposed by synchronous extraction responses",
+  "disk_free_bytes": {
+    "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1": 201398800384,
+    "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw": 3809436991488
+  },
+  "pilot_budget_gib": 80
+}

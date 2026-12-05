@@ -1,0 +1,22 @@
+{
+  "dataset": "D4",
+  "region": "southeast",
+  "date": "2018-07-12",
+  "item": "MOD17A2HGF.A2018193.h28v06.061.2021363013300",
+  "asset": "Gpp_500m",
+  "width": 2400,
+  "height": 2400,
+  "block_width": 512,
+  "block_height": 512,
+  "native_blocks": 25,
+  "pilot_intersecting_blocks": 4,
+  "pilot_compressed_block_bytes": 1278688,
+  "pilot_mean_compressed_block_bytes": 319672.0,
+  "all_tile_mean_compressed_block_bytes": 172555.28,
+  "source_file_bytes": 6099195,
+  "source_etag": "\"0x8DA17111DA90FA0\"",
+  "metadata_network_payload_bytes": 16384,
+  "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2018193/MOD17A2HGF.A2018193.h28v06.061.2021363013300_Gpp_500m.tif",
+  "header_only": true,
+  "pixel_imagery_downloaded": false
+}

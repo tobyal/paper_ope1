@@ -1,0 +1,9 @@
+dataset,region,forest_type,rows,valid_area_fraction
+D6,southeast,natural,450,0.9999999999999997
+D6,southeast,planted,450,1.0000000000000004
+D6,northeast,natural,450,0.9999999999999998
+D6,northeast,planted,450,1.0
+D8,southeast,natural,6050,0.8890823419424211
+D8,southeast,planted,6050,0.9072797807128247
+D8,northeast,natural,6050,0.9598033540408483
+D8,northeast,planted,6050,0.9458756175602077

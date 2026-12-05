@@ -1,0 +1,22 @@
+{
+  "dataset": "D4",
+  "region": "southeast",
+  "date": "2018-01-01",
+  "item": "MOD17A2HGF.A2018001.h28v06.061.2021361225419",
+  "asset": "Psn_QC_500m",
+  "width": 2400,
+  "height": 2400,
+  "block_width": 512,
+  "block_height": 512,
+  "native_blocks": 25,
+  "pilot_intersecting_blocks": 4,
+  "pilot_compressed_block_bytes": 154383,
+  "pilot_mean_compressed_block_bytes": 38595.75,
+  "all_tile_mean_compressed_block_bytes": 22405.84,
+  "source_file_bytes": 1283183,
+  "source_etag": "\"0x8DA1710E78E1C77\"",
+  "metadata_network_payload_bytes": 16384,
+  "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2018001/MOD17A2HGF.A2018001.h28v06.061.2021361225419_Psn_QC_500m.tif",
+  "header_only": true,
+  "pixel_imagery_downloaded": false
+}

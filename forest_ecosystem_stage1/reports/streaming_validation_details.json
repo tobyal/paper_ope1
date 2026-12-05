@@ -1,0 +1,4458 @@
+[
+  {
+    "dataset": "D3",
+    "year": 2003,
+    "method": "A",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 0,
+      "qa_rejected": 142,
+      "doy_rejected": 0,
+      "denominator_rejected": 0,
+      "valid_pixels": 1008,
+      "unclipped_outside_minus1_plus1": 0
+    },
+    "source_provenance": [
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_b01.tif",
+        "source_sha256": "3cc3d3c6a2f24deedabbc2b6908bd250225be2a9981b5f91c66998263957d8d6",
+        "source_etag": "\"0x8DA3911770FE21B\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2003209.h28v06.061.2020106013546",
+        "source_asset": "sur_refl_b01",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2003209/MOD09A1.A2003209.h28v06.061.2020106013546_sur_refl_b01.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "01806d689a1f1ca0c0e38b152f1b80fb7ca05139788f4a54692f2824ff5c5893",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "c81c066c717b258767d1d77d363b4527b3da85b0790289b0ec8817542ff6ffea"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_b02.tif",
+        "source_sha256": "922508d679ec754133dcb0a01c2b9770edee19723876adb9756f78ff2f1a322a",
+        "source_etag": "\"0x8DA3911779AF6C8\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2003209.h28v06.061.2020106013546",
+        "source_asset": "sur_refl_b02",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2003209/MOD09A1.A2003209.h28v06.061.2020106013546_sur_refl_b02.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "a81d5d6041f00ed9a5e2755b3527c5d333a08398eecce2aa8b00b9794095cb3c",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "2935f04bdb491b13c7ab8300e9e81542425006fb142a55589082b9b44b071d79"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_b03.tif",
+        "source_sha256": "30aa5da134476be52028611bc33c33b5503c74e772594d4ad59453fec1807e8c",
+        "source_etag": "\"0x8DA391177BCF8AA\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2003209.h28v06.061.2020106013546",
+        "source_asset": "sur_refl_b03",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2003209/MOD09A1.A2003209.h28v06.061.2020106013546_sur_refl_b03.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "a93d06e3f21461be628d41c152704002d55d2fe3cd4cd2813c20fb040e5dae7b",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "3870fb7af35081a4f023a28b9761ad79bb3fae00d520fd2ac44bfa78329d19c1"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_qc_500m.tif",
+        "source_sha256": "9e4180f7152716485fcaf687e08eaae53662cc665a40a879e3368d5200ad194a",
+        "source_etag": "\"0x8DA3911788F932C\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2003209.h28v06.061.2020106013546",
+        "source_asset": "sur_refl_qc_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2003209/MOD09A1.A2003209.h28v06.061.2020106013546_sur_refl_qc_500m.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint32",
+        "raw_nodata": 4294967295.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint32",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "bd66aba014970a175ae7a40aea2c8101a7488723f403d4c62e0529d449d2c5fc",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "739eb01fcb26d7cbd221dce0ad187704e3d749c7648d9660ffd487a9290af510"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_state_500m.tif",
+        "source_sha256": "8c6b405d0c12b4c7ae0ca15a1851a5c1f5028d255a2a70da21227ad00fbaf8ff",
+        "source_etag": "\"0x8DA3911776B1419\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2003209.h28v06.061.2020106013546",
+        "source_asset": "sur_refl_state_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2003209/MOD09A1.A2003209.h28v06.061.2020106013546_sur_refl_state_500m.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "ebb54ef40f2746fb2684051a1bc1e6c765cb5876d6aef4e23578e80b26227143",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "9c413d23b2df73e83e61ec889c475c6ae55bce727018a04ee4db083fa9a7b445"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_day_of_year.tif",
+        "source_sha256": "9dfb876431a3f7ccbf10c2e7b600d7704d97458faf30198ead9edde584422c12",
+        "source_etag": "\"0x8DA3911777C0197\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2003209.h28v06.061.2020106013546",
+        "source_asset": "sur_refl_day_of_year",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2003209/MOD09A1.A2003209.h28v06.061.2020106013546_sur_refl_day_of_year.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "unit": "Julian Day",
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "13e153af10a443d65e2803097f652ed1c4c2b4417dc38da1f5d4f4e3e38396b0",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "d3e36cbccdfea72547207713e95dca2c2beb203935d32e883e0d0bb3e2a889a4"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2000,
+      "cvp_sha": "9c560bfa3c3eeb5a1fb1388fb4b1244838e787dd22bc1188983e1b869c37c5f6",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "6d32ca3ed09c3056cbc6c4f789237a5ec3dc38e3620f2a9df1a77797ac171e00",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\6d32ca3ed09c3056cbc6c4f789237a5ec3dc38e3620f2a9df1a77797ac171e00.parquet",
+      "sha256": "67352d2c8eb91b715fa8f430d0f266f02c57db7bc9835827da8565521934fc6f",
+      "rows": 1501,
+      "area_m2": 236587558.37359262,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D3",
+    "year": 2003,
+    "method": "B",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 0,
+      "qa_rejected": 142,
+      "doy_rejected": 0,
+      "denominator_rejected": 0,
+      "valid_pixels": 1008,
+      "unclipped_outside_minus1_plus1": 0
+    },
+    "source_provenance": [
+      {
+        "network_payload_bytes": 737281,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA3911770FE21B\"",
+        "source_full_bytes": 10205937,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2003209.h28v06.061.2020106013546",
+        "source_asset": "sur_refl_b01",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2003209/MOD09A1.A2003209.h28v06.061.2020106013546_sur_refl_b01.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "01806d689a1f1ca0c0e38b152f1b80fb7ca05139788f4a54692f2824ff5c5893",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "c81c066c717b258767d1d77d363b4527b3da85b0790289b0ec8817542ff6ffea"
+      },
+      {
+        "network_payload_bytes": 819201,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA3911779AF6C8\"",
+        "source_full_bytes": 10349240,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2003209.h28v06.061.2020106013546",
+        "source_asset": "sur_refl_b02",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2003209/MOD09A1.A2003209.h28v06.061.2020106013546_sur_refl_b02.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "a81d5d6041f00ed9a5e2755b3527c5d333a08398eecce2aa8b00b9794095cb3c",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "2935f04bdb491b13c7ab8300e9e81542425006fb142a55589082b9b44b071d79"
+      },
+      {
+        "network_payload_bytes": 704513,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA391177BCF8AA\"",
+        "source_full_bytes": 10236416,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2003209.h28v06.061.2020106013546",
+        "source_asset": "sur_refl_b03",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2003209/MOD09A1.A2003209.h28v06.061.2020106013546_sur_refl_b03.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "a93d06e3f21461be628d41c152704002d55d2fe3cd4cd2813c20fb040e5dae7b",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "3870fb7af35081a4f023a28b9761ad79bb3fae00d520fd2ac44bfa78329d19c1"
+      },
+      {
+        "network_payload_bytes": 65537,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA3911788F932C\"",
+        "source_full_bytes": 5203799,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2003209.h28v06.061.2020106013546",
+        "source_asset": "sur_refl_qc_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2003209/MOD09A1.A2003209.h28v06.061.2020106013546_sur_refl_qc_500m.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint32",
+        "raw_nodata": 4294967295.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint32",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "bd66aba014970a175ae7a40aea2c8101a7488723f403d4c62e0529d449d2c5fc",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "739eb01fcb26d7cbd221dce0ad187704e3d749c7648d9660ffd487a9290af510"
+      },
+      {
+        "network_payload_bytes": 98305,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA3911776B1419\"",
+        "source_full_bytes": 3575912,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2003209.h28v06.061.2020106013546",
+        "source_asset": "sur_refl_state_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2003209/MOD09A1.A2003209.h28v06.061.2020106013546_sur_refl_state_500m.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "ebb54ef40f2746fb2684051a1bc1e6c765cb5876d6aef4e23578e80b26227143",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "9c413d23b2df73e83e61ec889c475c6ae55bce727018a04ee4db083fa9a7b445"
+      },
+      {
+        "network_payload_bytes": 98305,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA3911777C0197\"",
+        "source_full_bytes": 1522980,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2003209.h28v06.061.2020106013546",
+        "source_asset": "sur_refl_day_of_year",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2003209/MOD09A1.A2003209.h28v06.061.2020106013546_sur_refl_day_of_year.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "unit": "Julian Day",
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "13e153af10a443d65e2803097f652ed1c4c2b4417dc38da1f5d4f4e3e38396b0",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "d3e36cbccdfea72547207713e95dca2c2beb203935d32e883e0d0bb3e2a889a4"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2000,
+      "cvp_sha": "9c560bfa3c3eeb5a1fb1388fb4b1244838e787dd22bc1188983e1b869c37c5f6",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "6d32ca3ed09c3056cbc6c4f789237a5ec3dc38e3620f2a9df1a77797ac171e00",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\6d32ca3ed09c3056cbc6c4f789237a5ec3dc38e3620f2a9df1a77797ac171e00.parquet",
+      "sha256": "67352d2c8eb91b715fa8f430d0f266f02c57db7bc9835827da8565521934fc6f",
+      "rows": 1501,
+      "area_m2": 236587558.37359262,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D4",
+    "year": 2003,
+    "method": "A",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 30,
+      "qa_rejected": 93,
+      "valid_pixels": 1057
+    },
+    "source_provenance": [
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2003209.h28v06.061.2020153001022\\Gpp_500m.tif",
+        "source_sha256": "7bbb1680c6df6ea455deaaa0fd6c2992f84e36887772559699bd439f8d76ff1d",
+        "source_etag": "\"0x8DA38FB5A59ABAC\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2003209.h28v06.061.2020153001022",
+        "source_asset": "Gpp_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2003209/MOD17A2HGF.A2003209.h28v06.061.2020153001022_Gpp_500m.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": 32767.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "unit": "kg C/m^2",
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "f122707615572c29fc7db16eef156ae3d975cfa4fd3ea061e19695ffe9a092fb",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "fcf6364c20702e3ac901bb8d8cfb6fc04d6130d94954236acb1ae0f70b8eba0c"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2003209.h28v06.061.2020153001022\\Psn_QC_500m.tif",
+        "source_sha256": "ed4b72dff8c8b1cd80b432cb07ebad80aa39563c934f92d9f1305a5d879fad78",
+        "source_etag": "\"0x8DA38FB5A7C22D6\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2003209.h28v06.061.2020153001022",
+        "source_asset": "Psn_QC_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2003209/MOD17A2HGF.A2003209.h28v06.061.2020153001022_Psn_QC_500m.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint8",
+        "raw_nodata": 255.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint8",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "32aa10d0c5e411be3304df07af4cd728b651fa72fb1654caf0c78d002cf6ba75",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "f62563a380c0a83ba068f57a7188883ff38f716f2a7a16b172d736f97e676a8f"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2000,
+      "cvp_sha": "9c560bfa3c3eeb5a1fb1388fb4b1244838e787dd22bc1188983e1b869c37c5f6",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "6d32ca3ed09c3056cbc6c4f789237a5ec3dc38e3620f2a9df1a77797ac171e00",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\6d32ca3ed09c3056cbc6c4f789237a5ec3dc38e3620f2a9df1a77797ac171e00.parquet",
+      "sha256": "67352d2c8eb91b715fa8f430d0f266f02c57db7bc9835827da8565521934fc6f",
+      "rows": 1501,
+      "area_m2": 236587558.37359262,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D4",
+    "year": 2003,
+    "method": "B",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 30,
+      "qa_rejected": 93,
+      "valid_pixels": 1057
+    },
+    "source_provenance": [
+      {
+        "network_payload_bytes": 606209,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA38FB5A59ABAC\"",
+        "source_full_bytes": 5833513,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2003209.h28v06.061.2020153001022",
+        "source_asset": "Gpp_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2003209/MOD17A2HGF.A2003209.h28v06.061.2020153001022_Gpp_500m.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": 32767.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "unit": "kg C/m^2",
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "f122707615572c29fc7db16eef156ae3d975cfa4fd3ea061e19695ffe9a092fb",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "fcf6364c20702e3ac901bb8d8cfb6fc04d6130d94954236acb1ae0f70b8eba0c"
+      },
+      {
+        "network_payload_bytes": 131073,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA38FB5A7C22D6\"",
+        "source_full_bytes": 1510986,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2003209.h28v06.061.2020153001022",
+        "source_asset": "Psn_QC_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2003209/MOD17A2HGF.A2003209.h28v06.061.2020153001022_Psn_QC_500m.tif",
+        "source_catalog_period_start": "2003-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2003-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint8",
+        "raw_nodata": 255.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint8",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "32aa10d0c5e411be3304df07af4cd728b651fa72fb1654caf0c78d002cf6ba75",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "f62563a380c0a83ba068f57a7188883ff38f716f2a7a16b172d736f97e676a8f"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2000,
+      "cvp_sha": "9c560bfa3c3eeb5a1fb1388fb4b1244838e787dd22bc1188983e1b869c37c5f6",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "6d32ca3ed09c3056cbc6c4f789237a5ec3dc38e3620f2a9df1a77797ac171e00",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\6d32ca3ed09c3056cbc6c4f789237a5ec3dc38e3620f2a9df1a77797ac171e00.parquet",
+      "sha256": "67352d2c8eb91b715fa8f430d0f266f02c57db7bc9835827da8565521934fc6f",
+      "rows": 1501,
+      "area_m2": 236587558.37359262,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D3",
+    "year": 2010,
+    "method": "A",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 0,
+      "qa_rejected": 288,
+      "doy_rejected": 0,
+      "denominator_rejected": 0,
+      "valid_pixels": 862,
+      "unclipped_outside_minus1_plus1": 0
+    },
+    "source_provenance": [
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_b01.tif",
+        "source_sha256": "a84cf117774587e95dffe91cb70b6d0d536dbdc0feb067dc289d79d0996aef50",
+        "source_etag": "\"0x8DA17289C97A91A\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2010209.h28v06.061.2021168000736",
+        "source_asset": "sur_refl_b01",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2010209/MOD09A1.A2010209.h28v06.061.2021168000736_sur_refl_b01.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "f7e735e8f643a834907e24ef8d7297741c1570358a3896495c02ffd5ee507c9a",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "db8f9d5ffd940f25c2404477eedfab9fe5069d363455403fd83682ed21854988"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_b02.tif",
+        "source_sha256": "370722224ba2358ad01bd78783ebee0368e465d0a3d61d9294d2c0d6b9d077ac",
+        "source_etag": "\"0x8DA17289DCB8F00\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2010209.h28v06.061.2021168000736",
+        "source_asset": "sur_refl_b02",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2010209/MOD09A1.A2010209.h28v06.061.2021168000736_sur_refl_b02.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "b4a897af5fda03b1a6658914904adf6ca49ccbe621253aca34a2aa7c0b4324c4",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "abd4e82c645e296c95e41d0bcbd38bc42a2022d10ecbd5e3b04c1463d5681b45"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_b03.tif",
+        "source_sha256": "096851ee81f63d9e21c25843dc0f54f8f34f92918c6696749f7cc87b4f86431e",
+        "source_etag": "\"0x8DA17289E055B2E\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2010209.h28v06.061.2021168000736",
+        "source_asset": "sur_refl_b03",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2010209/MOD09A1.A2010209.h28v06.061.2021168000736_sur_refl_b03.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "866a6cdf771b06e82d3c55d308fd6bce9e5bd4decaa45a7a6b2133c9eeb27404",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "64b27a8660e3e484ed3431b622e908575c897baed5a2a14ecb7058857ced84a7"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_qc_500m.tif",
+        "source_sha256": "92f3e414a54dd3ce78bdb2b8d6c8bd4165b51a70965033dc56a71f1817518ab0",
+        "source_etag": "\"0x8DA17289F67EB5D\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2010209.h28v06.061.2021168000736",
+        "source_asset": "sur_refl_qc_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2010209/MOD09A1.A2010209.h28v06.061.2021168000736_sur_refl_qc_500m.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint32",
+        "raw_nodata": 4294967295.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint32",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "8ce84746c727d128ce1e5d3ba4315ed2281577e70c772f48adfc0a5c4dcad7eb",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "b772d38de47b888d3531009fcea849b2bd8cac2e862a178cd9d524417c65f514"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_state_500m.tif",
+        "source_sha256": "ba634ba7f6bac42a517d60eb99d710a854c8c4b6006b674363420e8b4f9dadd3",
+        "source_etag": "\"0x8DA17289D407A72\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2010209.h28v06.061.2021168000736",
+        "source_asset": "sur_refl_state_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2010209/MOD09A1.A2010209.h28v06.061.2021168000736_sur_refl_state_500m.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "5c12957aa4c13c67e11bc328f4bfdd9ed3ae51ba26b25ffb712160fe8a2b94f5",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "15f60634acb64b9d41792fbfa9c032d62355dd8446084e524147bbb891790a47"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_day_of_year.tif",
+        "source_sha256": "6cce1a96171288e067cf21541da35668a2e5b2f1c47afeed0265232f6c56ae73",
+        "source_etag": "\"0x8DA17289D5D4D03\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2010209.h28v06.061.2021168000736",
+        "source_asset": "sur_refl_day_of_year",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2010209/MOD09A1.A2010209.h28v06.061.2021168000736_sur_refl_day_of_year.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "unit": "Julian Day",
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "d64107de5584458442ba2b866dba479cae4df4f61ce4ecc1a1acc695cd4499fc",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "49ee8bb67383b0cf52d8f2d88de8a4190bc3fb9edf8c48fe2ceb6165875711b3"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2005,
+      "cvp_sha": "560904e34f6a7acbce749d4eb5fc9bfbbb44c9d853befe6003d36836bdb30759",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "ec9f630fa8a09990325a920914c27828bd360baa80e4b32b5c14989a2315dc8a",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\ec9f630fa8a09990325a920914c27828bd360baa80e4b32b5c14989a2315dc8a.parquet",
+      "sha256": "d7c0d1ef46bb612f66b3cdc4b97a47f2176ecd6e434c0a795111968c4fbabd6b",
+      "rows": 1511,
+      "area_m2": 237552776.7014802,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D3",
+    "year": 2010,
+    "method": "B",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 0,
+      "qa_rejected": 288,
+      "doy_rejected": 0,
+      "denominator_rejected": 0,
+      "valid_pixels": 862,
+      "unclipped_outside_minus1_plus1": 0
+    },
+    "source_provenance": [
+      {
+        "network_payload_bytes": 753665,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA17289C97A91A\"",
+        "source_full_bytes": 10450868,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2010209.h28v06.061.2021168000736",
+        "source_asset": "sur_refl_b01",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2010209/MOD09A1.A2010209.h28v06.061.2021168000736_sur_refl_b01.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "f7e735e8f643a834907e24ef8d7297741c1570358a3896495c02ffd5ee507c9a",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "db8f9d5ffd940f25c2404477eedfab9fe5069d363455403fd83682ed21854988"
+      },
+      {
+        "network_payload_bytes": 819201,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA17289DCB8F00\"",
+        "source_full_bytes": 10741071,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2010209.h28v06.061.2021168000736",
+        "source_asset": "sur_refl_b02",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2010209/MOD09A1.A2010209.h28v06.061.2021168000736_sur_refl_b02.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "b4a897af5fda03b1a6658914904adf6ca49ccbe621253aca34a2aa7c0b4324c4",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "abd4e82c645e296c95e41d0bcbd38bc42a2022d10ecbd5e3b04c1463d5681b45"
+      },
+      {
+        "network_payload_bytes": 720897,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA17289E055B2E\"",
+        "source_full_bytes": 10519732,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2010209.h28v06.061.2021168000736",
+        "source_asset": "sur_refl_b03",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2010209/MOD09A1.A2010209.h28v06.061.2021168000736_sur_refl_b03.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "866a6cdf771b06e82d3c55d308fd6bce9e5bd4decaa45a7a6b2133c9eeb27404",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "64b27a8660e3e484ed3431b622e908575c897baed5a2a14ecb7058857ced84a7"
+      },
+      {
+        "network_payload_bytes": 65537,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA17289F67EB5D\"",
+        "source_full_bytes": 5333915,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2010209.h28v06.061.2021168000736",
+        "source_asset": "sur_refl_qc_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2010209/MOD09A1.A2010209.h28v06.061.2021168000736_sur_refl_qc_500m.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint32",
+        "raw_nodata": 4294967295.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint32",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "8ce84746c727d128ce1e5d3ba4315ed2281577e70c772f48adfc0a5c4dcad7eb",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "b772d38de47b888d3531009fcea849b2bd8cac2e862a178cd9d524417c65f514"
+      },
+      {
+        "network_payload_bytes": 163841,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA17289D407A72\"",
+        "source_full_bytes": 4146190,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2010209.h28v06.061.2021168000736",
+        "source_asset": "sur_refl_state_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2010209/MOD09A1.A2010209.h28v06.061.2021168000736_sur_refl_state_500m.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "5c12957aa4c13c67e11bc328f4bfdd9ed3ae51ba26b25ffb712160fe8a2b94f5",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "15f60634acb64b9d41792fbfa9c032d62355dd8446084e524147bbb891790a47"
+      },
+      {
+        "network_payload_bytes": 114689,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA17289D5D4D03\"",
+        "source_full_bytes": 1704697,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2010209.h28v06.061.2021168000736",
+        "source_asset": "sur_refl_day_of_year",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2010209/MOD09A1.A2010209.h28v06.061.2021168000736_sur_refl_day_of_year.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "unit": "Julian Day",
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "d64107de5584458442ba2b866dba479cae4df4f61ce4ecc1a1acc695cd4499fc",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "49ee8bb67383b0cf52d8f2d88de8a4190bc3fb9edf8c48fe2ceb6165875711b3"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2005,
+      "cvp_sha": "560904e34f6a7acbce749d4eb5fc9bfbbb44c9d853befe6003d36836bdb30759",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "ec9f630fa8a09990325a920914c27828bd360baa80e4b32b5c14989a2315dc8a",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\ec9f630fa8a09990325a920914c27828bd360baa80e4b32b5c14989a2315dc8a.parquet",
+      "sha256": "d7c0d1ef46bb612f66b3cdc4b97a47f2176ecd6e434c0a795111968c4fbabd6b",
+      "rows": 1511,
+      "area_m2": 237552776.7014802,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D4",
+    "year": 2010,
+    "method": "A",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 28,
+      "qa_rejected": 321,
+      "valid_pixels": 829
+    },
+    "source_provenance": [
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2010209.h28v06.061.2021183191736\\Gpp_500m.tif",
+        "source_sha256": "96cf01c8d416383eade5c58468b1609002c82108787634afc7a89d5621f53305",
+        "source_etag": "\"0x8DA170F5C0DAB82\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2010209.h28v06.061.2021183191736",
+        "source_asset": "Gpp_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2010209/MOD17A2HGF.A2010209.h28v06.061.2021183191736_Gpp_500m.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": 32767.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "unit": "kg C/m^2",
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "4c937bae7dfa5596f1d51340da18086177710659246292caee43e32f0c87a052",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "676c5fd1f1434d3f5c0361814cafa37becf2c713754ea30f0f9db6d030caf6eb"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2010209.h28v06.061.2021183191736\\Psn_QC_500m.tif",
+        "source_sha256": "f1858ce6dd926db97601fb05c124de3862ab6a9bf0d5b52eb7655b5e68427d4e",
+        "source_etag": "\"0x8DA170F5C4380A5\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2010209.h28v06.061.2021183191736",
+        "source_asset": "Psn_QC_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2010209/MOD17A2HGF.A2010209.h28v06.061.2021183191736_Psn_QC_500m.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint8",
+        "raw_nodata": 255.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint8",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "f98c24286616e24c18d8be81409ee9cf30a4d6b1d2a68f369ffd57365e74f984",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "e9ce9d51c0d3010e78b8a22016122b3198732a84144044ec3ae355478dac8513"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2005,
+      "cvp_sha": "560904e34f6a7acbce749d4eb5fc9bfbbb44c9d853befe6003d36836bdb30759",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "ec9f630fa8a09990325a920914c27828bd360baa80e4b32b5c14989a2315dc8a",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\ec9f630fa8a09990325a920914c27828bd360baa80e4b32b5c14989a2315dc8a.parquet",
+      "sha256": "d7c0d1ef46bb612f66b3cdc4b97a47f2176ecd6e434c0a795111968c4fbabd6b",
+      "rows": 1511,
+      "area_m2": 237552776.7014802,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D4",
+    "year": 2010,
+    "method": "B",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 28,
+      "qa_rejected": 321,
+      "valid_pixels": 829
+    },
+    "source_provenance": [
+      {
+        "network_payload_bytes": 638977,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA170F5C0DAB82\"",
+        "source_full_bytes": 5866696,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2010209.h28v06.061.2021183191736",
+        "source_asset": "Gpp_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2010209/MOD17A2HGF.A2010209.h28v06.061.2021183191736_Gpp_500m.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": 32767.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "unit": "kg C/m^2",
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "4c937bae7dfa5596f1d51340da18086177710659246292caee43e32f0c87a052",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "676c5fd1f1434d3f5c0361814cafa37becf2c713754ea30f0f9db6d030caf6eb"
+      },
+      {
+        "network_payload_bytes": 147457,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA170F5C4380A5\"",
+        "source_full_bytes": 1740522,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2010209.h28v06.061.2021183191736",
+        "source_asset": "Psn_QC_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2010209/MOD17A2HGF.A2010209.h28v06.061.2021183191736_Psn_QC_500m.tif",
+        "source_catalog_period_start": "2010-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2010-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint8",
+        "raw_nodata": 255.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint8",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "f98c24286616e24c18d8be81409ee9cf30a4d6b1d2a68f369ffd57365e74f984",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "e9ce9d51c0d3010e78b8a22016122b3198732a84144044ec3ae355478dac8513"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2005,
+      "cvp_sha": "560904e34f6a7acbce749d4eb5fc9bfbbb44c9d853befe6003d36836bdb30759",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "ec9f630fa8a09990325a920914c27828bd360baa80e4b32b5c14989a2315dc8a",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\ec9f630fa8a09990325a920914c27828bd360baa80e4b32b5c14989a2315dc8a.parquet",
+      "sha256": "d7c0d1ef46bb612f66b3cdc4b97a47f2176ecd6e434c0a795111968c4fbabd6b",
+      "rows": 1511,
+      "area_m2": 237552776.7014802,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D3",
+    "year": 2018,
+    "method": "A",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 0,
+      "qa_rejected": 607,
+      "doy_rejected": 0,
+      "denominator_rejected": 0,
+      "valid_pixels": 543,
+      "unclipped_outside_minus1_plus1": 0
+    },
+    "source_provenance": [
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_b01.tif",
+        "source_sha256": "4cae65898e80d458f10f29b1b96235bd779475c285c364baac36e8cc97f8ab21",
+        "source_etag": "\"0x8DA1711450F9757\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2018209.h28v06.061.2021339012823",
+        "source_asset": "sur_refl_b01",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018209/MOD09A1.A2018209.h28v06.061.2021339012823_sur_refl_b01.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "b46a7f2d2becd12a6cdd7025b88dc821473b94231a4cd3eeef6314f3300dd9da",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "5559f8588970813d216e7a6dd59157b1dacf94191572da8232931369c7e91a98"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_b02.tif",
+        "source_sha256": "57fdd499e0783fe32bb06849030e6fd9617c21567ec1e90dce2903afb800a879",
+        "source_etag": "\"0x8DA171145C92F25\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2018209.h28v06.061.2021339012823",
+        "source_asset": "sur_refl_b02",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018209/MOD09A1.A2018209.h28v06.061.2021339012823_sur_refl_b02.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "ea0ac85e4f02bd5ef1255e14ee11298639c75a05d609bf9d0cee13f81328464c",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "14465d0ba64b5a25e1e9d707b84001a33502f64f57737ba9b39320c958dc7a23"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_b03.tif",
+        "source_sha256": "8e2317bdbaebd8455385717d0885bfd064076d7dd3420c5cfba7f8806b5bf693",
+        "source_etag": "\"0x8DA171145F234F6\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2018209.h28v06.061.2021339012823",
+        "source_asset": "sur_refl_b03",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018209/MOD09A1.A2018209.h28v06.061.2021339012823_sur_refl_b03.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "7da52a056b2cf295bf1fcd5f399fe541593c19d45d54ac89d1a81c5ea7b78ac1",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "7c13a6ede47876b8d8c987755b00b84cd38991d87a378c85091e941a1050085a"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_qc_500m.tif",
+        "source_sha256": "64b0a4819d387ef6f0f5b0d9af30bbdeacbb418cca2b50a64eae1693fe209a2f",
+        "source_etag": "\"0x8DA171146B6528A\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2018209.h28v06.061.2021339012823",
+        "source_asset": "sur_refl_qc_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018209/MOD09A1.A2018209.h28v06.061.2021339012823_sur_refl_qc_500m.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint32",
+        "raw_nodata": 4294967295.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint32",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "713f424d6d9932e19e7e75c838e7c6c331a5259c375cf7cd4912760383ceb566",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "2d1bf7762ef3714b324207be51e4c8eb7105f34a5537be4ca9506de5d59700a2"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_state_500m.tif",
+        "source_sha256": "10eff021d68df4231a891de36f0ae81ea811c286b95156a65eec4351433d83ae",
+        "source_etag": "\"0x8DA171145868A9F\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2018209.h28v06.061.2021339012823",
+        "source_asset": "sur_refl_state_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018209/MOD09A1.A2018209.h28v06.061.2021339012823_sur_refl_state_500m.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "007e0d8099dc9914052c515813abaa6b001d9e295d378a3e37c0de0ae01d93f2",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "025ef118de798c3ce2018d84ee3a07d870fec0d80dbe897b3346b511bec17f31"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_day_of_year.tif",
+        "source_sha256": "2c0fdb500c2ca15d878d9e60027f56e2e968e19f4718413bfaecbd62d5fccf0b",
+        "source_etag": "\"0x8DA171145A0295C\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2018209.h28v06.061.2021339012823",
+        "source_asset": "sur_refl_day_of_year",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018209/MOD09A1.A2018209.h28v06.061.2021339012823_sur_refl_day_of_year.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "unit": "Julian Day",
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "063c5cf88c7a9f1c6aa49651f56cf541d0d21b2b260e1f3bfdbc24638f604236",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "da9510ff5c52850778e952780795b111d8b4a7aa1627b409f526ac6c9405afe7"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2015,
+      "cvp_sha": "a92a9e6af1f4017bd0443089c0ed176364870134964b3da19618e27bd84fc018",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506.parquet",
+      "sha256": "20573cfe8b3b39bf95f3bbe008b8aa2394519bab532158154e00eb40c8e903ff",
+      "rows": 1535,
+      "area_m2": 236785731.96624273,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D3",
+    "year": 2018,
+    "method": "B",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 0,
+      "qa_rejected": 607,
+      "doy_rejected": 0,
+      "denominator_rejected": 0,
+      "valid_pixels": 543,
+      "unclipped_outside_minus1_plus1": 0
+    },
+    "source_provenance": [
+      {
+        "network_payload_bytes": 737281,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA1711450F9757\"",
+        "source_full_bytes": 10711097,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2018209.h28v06.061.2021339012823",
+        "source_asset": "sur_refl_b01",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018209/MOD09A1.A2018209.h28v06.061.2021339012823_sur_refl_b01.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "b46a7f2d2becd12a6cdd7025b88dc821473b94231a4cd3eeef6314f3300dd9da",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "5559f8588970813d216e7a6dd59157b1dacf94191572da8232931369c7e91a98"
+      },
+      {
+        "network_payload_bytes": 802817,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA171145C92F25\"",
+        "source_full_bytes": 10962579,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2018209.h28v06.061.2021339012823",
+        "source_asset": "sur_refl_b02",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018209/MOD09A1.A2018209.h28v06.061.2021339012823_sur_refl_b02.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "ea0ac85e4f02bd5ef1255e14ee11298639c75a05d609bf9d0cee13f81328464c",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "14465d0ba64b5a25e1e9d707b84001a33502f64f57737ba9b39320c958dc7a23"
+      },
+      {
+        "network_payload_bytes": 737281,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA171145F234F6\"",
+        "source_full_bytes": 10820925,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2018209.h28v06.061.2021339012823",
+        "source_asset": "sur_refl_b03",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018209/MOD09A1.A2018209.h28v06.061.2021339012823_sur_refl_b03.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "7da52a056b2cf295bf1fcd5f399fe541593c19d45d54ac89d1a81c5ea7b78ac1",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "7c13a6ede47876b8d8c987755b00b84cd38991d87a378c85091e941a1050085a"
+      },
+      {
+        "network_payload_bytes": 65537,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA171146B6528A\"",
+        "source_full_bytes": 5518635,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2018209.h28v06.061.2021339012823",
+        "source_asset": "sur_refl_qc_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018209/MOD09A1.A2018209.h28v06.061.2021339012823_sur_refl_qc_500m.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint32",
+        "raw_nodata": 4294967295.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint32",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "713f424d6d9932e19e7e75c838e7c6c331a5259c375cf7cd4912760383ceb566",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "2d1bf7762ef3714b324207be51e4c8eb7105f34a5537be4ca9506de5d59700a2"
+      },
+      {
+        "network_payload_bytes": 212993,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA171145868A9F\"",
+        "source_full_bytes": 4680029,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2018209.h28v06.061.2021339012823",
+        "source_asset": "sur_refl_state_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018209/MOD09A1.A2018209.h28v06.061.2021339012823_sur_refl_state_500m.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "007e0d8099dc9914052c515813abaa6b001d9e295d378a3e37c0de0ae01d93f2",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "025ef118de798c3ce2018d84ee3a07d870fec0d80dbe897b3346b511bec17f31"
+      },
+      {
+        "network_payload_bytes": 180225,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA171145A0295C\"",
+        "source_full_bytes": 1921066,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2018209.h28v06.061.2021339012823",
+        "source_asset": "sur_refl_day_of_year",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018209/MOD09A1.A2018209.h28v06.061.2021339012823_sur_refl_day_of_year.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "unit": "Julian Day",
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "063c5cf88c7a9f1c6aa49651f56cf541d0d21b2b260e1f3bfdbc24638f604236",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "da9510ff5c52850778e952780795b111d8b4a7aa1627b409f526ac6c9405afe7"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2015,
+      "cvp_sha": "a92a9e6af1f4017bd0443089c0ed176364870134964b3da19618e27bd84fc018",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506.parquet",
+      "sha256": "20573cfe8b3b39bf95f3bbe008b8aa2394519bab532158154e00eb40c8e903ff",
+      "rows": 1535,
+      "area_m2": 236785731.96624273,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D4",
+    "year": 2018,
+    "method": "A",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 28,
+      "qa_rejected": 341,
+      "valid_pixels": 809
+    },
+    "source_provenance": [
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2018209.h28v06.061.2021363030000\\Gpp_500m.tif",
+        "source_sha256": "0f6808a5e3b24a27dd95d42435da26c79754a0b806e1e875ed8531200accbc35",
+        "source_etag": "\"0x8DA170B705ABC73\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2018209.h28v06.061.2021363030000",
+        "source_asset": "Gpp_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2018209/MOD17A2HGF.A2018209.h28v06.061.2021363030000_Gpp_500m.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": 32767.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "unit": "kg C/m^2",
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "17ebb6dea607533b3275a48c770865d4623b4d48e2f2b8083017da4b77301c5a",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "8340ad150f60b242d6d8604ea8dc33ef9b6abd302b7ff983376487612df303bd"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2018209.h28v06.061.2021363030000\\Psn_QC_500m.tif",
+        "source_sha256": "ee40e546fef9f3d695c9394e6fb5488e0d366ca4dd2ffb9b7feabf4866c0f5be",
+        "source_etag": "\"0x8DA170B70932948\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2018209.h28v06.061.2021363030000",
+        "source_asset": "Psn_QC_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2018209/MOD17A2HGF.A2018209.h28v06.061.2021363030000_Psn_QC_500m.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint8",
+        "raw_nodata": 255.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint8",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "3f81eb92363eae4ec8f7cc4cf4a7faf1320ad42063bf17d3be816077e91fcd70",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "4b9f63cc71d427ae0d4bb1bde6cdc17019da5d31257ab2862fafd6033195fdad"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2015,
+      "cvp_sha": "a92a9e6af1f4017bd0443089c0ed176364870134964b3da19618e27bd84fc018",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506.parquet",
+      "sha256": "20573cfe8b3b39bf95f3bbe008b8aa2394519bab532158154e00eb40c8e903ff",
+      "rows": 1535,
+      "area_m2": 236785731.96624273,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D4",
+    "year": 2018,
+    "method": "B",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 28,
+      "qa_rejected": 341,
+      "valid_pixels": 809
+    },
+    "source_provenance": [
+      {
+        "network_payload_bytes": 655361,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA170B705ABC73\"",
+        "source_full_bytes": 5912824,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2018209.h28v06.061.2021363030000",
+        "source_asset": "Gpp_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2018209/MOD17A2HGF.A2018209.h28v06.061.2021363030000_Gpp_500m.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": 32767.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "unit": "kg C/m^2",
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "17ebb6dea607533b3275a48c770865d4623b4d48e2f2b8083017da4b77301c5a",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "8340ad150f60b242d6d8604ea8dc33ef9b6abd302b7ff983376487612df303bd"
+      },
+      {
+        "network_payload_bytes": 180225,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA170B70932948\"",
+        "source_full_bytes": 1773993,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2018209.h28v06.061.2021363030000",
+        "source_asset": "Psn_QC_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2018209/MOD17A2HGF.A2018209.h28v06.061.2021363030000_Psn_QC_500m.tif",
+        "source_catalog_period_start": "2018-07-28T00:00:00.000000Z",
+        "source_catalog_period_end": "2018-08-04T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint8",
+        "raw_nodata": 255.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint8",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "3f81eb92363eae4ec8f7cc4cf4a7faf1320ad42063bf17d3be816077e91fcd70",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "4b9f63cc71d427ae0d4bb1bde6cdc17019da5d31257ab2862fafd6033195fdad"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2015,
+      "cvp_sha": "a92a9e6af1f4017bd0443089c0ed176364870134964b3da19618e27bd84fc018",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506.parquet",
+      "sha256": "20573cfe8b3b39bf95f3bbe008b8aa2394519bab532158154e00eb40c8e903ff",
+      "rows": 1535,
+      "area_m2": 236785731.96624273,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D3",
+    "year": 2020,
+    "method": "A",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 0,
+      "qa_rejected": 225,
+      "doy_rejected": 0,
+      "denominator_rejected": 0,
+      "valid_pixels": 925,
+      "unclipped_outside_minus1_plus1": 0
+    },
+    "source_provenance": [
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_b01.tif",
+        "source_sha256": "2b911c6a00b1d8bbb9f59038dcddab642a682b89e1795910229f67c86816a837",
+        "source_etag": "\"0x8DA17150724777E\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2020209.h28v06.061.2020341061645",
+        "source_asset": "sur_refl_b01",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2020209/MOD09A1.A2020209.h28v06.061.2020341061645_sur_refl_b01.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "e4c26907cf698d388833ce9bf6564db15fa1ca6c0e74dde56c700b033014b821",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "09c32301934ff98aea2123ea28a94fbf653d22c8d19e711b8e3136785b38e26e"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_b02.tif",
+        "source_sha256": "b11aa67d80d4ea56e91c8e654fa7e4e022e7c983a7f2de53f2784093619a1e30",
+        "source_etag": "\"0x8DA1715084FAC2C\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2020209.h28v06.061.2020341061645",
+        "source_asset": "sur_refl_b02",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2020209/MOD09A1.A2020209.h28v06.061.2020341061645_sur_refl_b02.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "dd60f90546dfafc26fbb0f6ed468fc952baf7674f77084a2276fa6323521cdf1",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "437fe58f6ba4eb8367e5c8a55d3eb2e29f895e952ce42dca3bd8075b909bfd24"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_b03.tif",
+        "source_sha256": "367fa29e5012fd78407c2c180d91710846e838cc3fbca2fdc08f721b906b122f",
+        "source_etag": "\"0x8DA1715089C8862\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2020209.h28v06.061.2020341061645",
+        "source_asset": "sur_refl_b03",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2020209/MOD09A1.A2020209.h28v06.061.2020341061645_sur_refl_b03.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "f578206ca06655b244afd84ced53f7698af15728be09743f6386654be61bf74e",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "9540b1a01c414c4b157c0e4a834493e05f688fd8811a83a3e0cbe788c64222ad"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_qc_500m.tif",
+        "source_sha256": "a7a9934874893d7b9bceecaa07cc64ff0b27b03c03e9819287b853cd614a5caf",
+        "source_etag": "\"0x8DA17150A1312E4\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2020209.h28v06.061.2020341061645",
+        "source_asset": "sur_refl_qc_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2020209/MOD09A1.A2020209.h28v06.061.2020341061645_sur_refl_qc_500m.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint32",
+        "raw_nodata": 4294967295.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint32",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "aa203bfc565e679f7e3074de407255096021364c1e069967a939eceb219a11a2",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "b2442d386df268bc78e443c80f8c4c824ed5c1409a73d8ada1db2b3cad0d5612"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_state_500m.tif",
+        "source_sha256": "bb1cc0d81da48dbef45cd593d14177eb9f3231a6e014dfa771fffbd2792f2ac3",
+        "source_etag": "\"0x8DA171507DDC136\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2020209.h28v06.061.2020341061645",
+        "source_asset": "sur_refl_state_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2020209/MOD09A1.A2020209.h28v06.061.2020341061645_sur_refl_state_500m.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "773d9f609763da9a3ce724d2d816c3468a619a40934d89cc968e15850d17fe51",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "c1d1af83df8ae0814ef607e0588dddcbfdc2882cf2bda42899c0afe4b5f90ddd"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_day_of_year.tif",
+        "source_sha256": "5074df3474d9fe8a5f0ff30081a65ec07a5a6ea56a32bf3f605c3ab2bb56b9f1",
+        "source_etag": "\"0x8DA171507FDA09A\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2020209.h28v06.061.2020341061645",
+        "source_asset": "sur_refl_day_of_year",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2020209/MOD09A1.A2020209.h28v06.061.2020341061645_sur_refl_day_of_year.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "unit": "Julian Day",
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "fd41df74772d9463a7eb5c3b7f56c4736ee22eafd0c462451cdaa200b84b98ca",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "5cffbca14e8dc0fa99dc664476aa41c6caaa8f3ce1e954d2a3d3d02055000c77"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2015,
+      "cvp_sha": "a92a9e6af1f4017bd0443089c0ed176364870134964b3da19618e27bd84fc018",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506.parquet",
+      "sha256": "20573cfe8b3b39bf95f3bbe008b8aa2394519bab532158154e00eb40c8e903ff",
+      "rows": 1535,
+      "area_m2": 236785731.96624273,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D3",
+    "year": 2020,
+    "method": "B",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 0,
+      "qa_rejected": 225,
+      "doy_rejected": 0,
+      "denominator_rejected": 0,
+      "valid_pixels": 925,
+      "unclipped_outside_minus1_plus1": 0
+    },
+    "source_provenance": [
+      {
+        "network_payload_bytes": 720897,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA17150724777E\"",
+        "source_full_bytes": 11113246,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2020209.h28v06.061.2020341061645",
+        "source_asset": "sur_refl_b01",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2020209/MOD09A1.A2020209.h28v06.061.2020341061645_sur_refl_b01.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "e4c26907cf698d388833ce9bf6564db15fa1ca6c0e74dde56c700b033014b821",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "09c32301934ff98aea2123ea28a94fbf653d22c8d19e711b8e3136785b38e26e"
+      },
+      {
+        "network_payload_bytes": 770049,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA1715084FAC2C\"",
+        "source_full_bytes": 11462617,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2020209.h28v06.061.2020341061645",
+        "source_asset": "sur_refl_b02",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2020209/MOD09A1.A2020209.h28v06.061.2020341061645_sur_refl_b02.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "dd60f90546dfafc26fbb0f6ed468fc952baf7674f77084a2276fa6323521cdf1",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "437fe58f6ba4eb8367e5c8a55d3eb2e29f895e952ce42dca3bd8075b909bfd24"
+      },
+      {
+        "network_payload_bytes": 704513,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA1715089C8862\"",
+        "source_full_bytes": 11117643,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2020209.h28v06.061.2020341061645",
+        "source_asset": "sur_refl_b03",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2020209/MOD09A1.A2020209.h28v06.061.2020341061645_sur_refl_b03.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": -28672.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "f578206ca06655b244afd84ced53f7698af15728be09743f6386654be61bf74e",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "9540b1a01c414c4b157c0e4a834493e05f688fd8811a83a3e0cbe788c64222ad"
+      },
+      {
+        "network_payload_bytes": 65537,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA17150A1312E4\"",
+        "source_full_bytes": 4852770,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2020209.h28v06.061.2020341061645",
+        "source_asset": "sur_refl_qc_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2020209/MOD09A1.A2020209.h28v06.061.2020341061645_sur_refl_qc_500m.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint32",
+        "raw_nodata": 4294967295.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint32",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "aa203bfc565e679f7e3074de407255096021364c1e069967a939eceb219a11a2",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "b2442d386df268bc78e443c80f8c4c824ed5c1409a73d8ada1db2b3cad0d5612"
+      },
+      {
+        "network_payload_bytes": 212993,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA171507DDC136\"",
+        "source_full_bytes": 5251559,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2020209.h28v06.061.2020341061645",
+        "source_asset": "sur_refl_state_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2020209/MOD09A1.A2020209.h28v06.061.2020341061645_sur_refl_state_500m.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "773d9f609763da9a3ce724d2d816c3468a619a40934d89cc968e15850d17fe51",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "c1d1af83df8ae0814ef607e0588dddcbfdc2882cf2bda42899c0afe4b5f90ddd"
+      },
+      {
+        "network_payload_bytes": 163841,
+        "range_requests": 3,
+        "source_etag": "\"0x8DA171507FDA09A\"",
+        "source_full_bytes": 2000854,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D3",
+        "product_version": "modis-09A1-061",
+        "source_item": "MOD09A1.A2020209.h28v06.061.2020341061645",
+        "source_asset": "sur_refl_day_of_year",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2020209/MOD09A1.A2020209.h28v06.061.2020341061645_sur_refl_day_of_year.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint16",
+        "raw_nodata": 65535.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "unit": "Julian Day",
+            "data_type": "uint16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "fd41df74772d9463a7eb5c3b7f56c4736ee22eafd0c462451cdaa200b84b98ca",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "5cffbca14e8dc0fa99dc664476aa41c6caaa8f3ce1e954d2a3d3d02055000c77"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2015,
+      "cvp_sha": "a92a9e6af1f4017bd0443089c0ed176364870134964b3da19618e27bd84fc018",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506.parquet",
+      "sha256": "20573cfe8b3b39bf95f3bbe008b8aa2394519bab532158154e00eb40c8e903ff",
+      "rows": 1535,
+      "area_m2": 236785731.96624273,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D4",
+    "year": 2020,
+    "method": "A",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 28,
+      "qa_rejected": 477,
+      "valid_pixels": 673
+    },
+    "source_provenance": [
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2020209.h28v06.061.2021013213240\\Gpp_500m.tif",
+        "source_sha256": "36baa3d45f35b2f8788e8b904c6066c63b4d8c88e1252202621db455405893ac",
+        "source_etag": "\"0x8D9D5D2A0373EBA\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2020209.h28v06.061.2021013213240",
+        "source_asset": "Gpp_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2020209/MOD17A2HGF.A2020209.h28v06.061.2021013213240_Gpp_500m.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": 32767.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "unit": "kg C/m^2",
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "3c70768fcf691b82c76875ae073d437404893b4c0aa2ecae2fc2097e679aa462",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "6b0a51f509fd7ee942cc7c43782c0dbbb87cc9c8c8e59ee7411da0c654c25a6a"
+      },
+      {
+        "source_mode": "verified_existing_native_window",
+        "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2020209.h28v06.061.2021013213240\\Psn_QC_500m.tif",
+        "source_sha256": "661084f23aac7e1224565b49d87bfc442479588881567b9cd5958cdcc5ef84cd",
+        "source_etag": "\"0x8D9D5D2A055E5B8\"",
+        "network_payload_bytes": 0,
+        "range_requests": 0,
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2020209.h28v06.061.2021013213240",
+        "source_asset": "Psn_QC_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2020209/MOD17A2HGF.A2020209.h28v06.061.2021013213240_Psn_QC_500m.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint8",
+        "raw_nodata": 255.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint8",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "9bdf4d51c733ab28eda2de631e640927d961defec59748b19ab067caa22db5b5",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "a58dd5b70156b09453fb6e4b0f1dc470456946d3177e9b65fcae9cbfd941dc49"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2015,
+      "cvp_sha": "a92a9e6af1f4017bd0443089c0ed176364870134964b3da19618e27bd84fc018",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506.parquet",
+      "sha256": "20573cfe8b3b39bf95f3bbe008b8aa2394519bab532158154e00eb40c8e903ff",
+      "rows": 1535,
+      "area_m2": 236785731.96624273,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  },
+  {
+    "dataset": "D4",
+    "year": 2020,
+    "method": "B",
+    "qc": {
+      "total_pixels": 1150,
+      "range_rejected": 28,
+      "qa_rejected": 477,
+      "valid_pixels": 673
+    },
+    "source_provenance": [
+      {
+        "network_payload_bytes": 655361,
+        "range_requests": 3,
+        "source_etag": "\"0x8D9D5D2A0373EBA\"",
+        "source_full_bytes": 6086064,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2020209.h28v06.061.2021013213240",
+        "source_asset": "Gpp_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2020209/MOD17A2HGF.A2020209.h28v06.061.2021013213240_Gpp_500m.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "int16",
+        "raw_nodata": 32767.0,
+        "source_scale_metadata": 0.0001,
+        "stac_band_metadata": [
+          {
+            "unit": "kg C/m^2",
+            "scale": 0.0001,
+            "data_type": "int16",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "3c70768fcf691b82c76875ae073d437404893b4c0aa2ecae2fc2097e679aa462",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "6b0a51f509fd7ee942cc7c43782c0dbbb87cc9c8c8e59ee7411da0c654c25a6a"
+      },
+      {
+        "network_payload_bytes": 180225,
+        "range_requests": 3,
+        "source_etag": "\"0x8D9D5D2A055E5B8\"",
+        "source_full_bytes": 1941528,
+        "source_mode": "signed_COG_native_range_stream",
+        "dataset": "D4",
+        "product_version": "modis-17A2HGF-061",
+        "source_item": "MOD17A2HGF.A2020209.h28v06.061.2021013213240",
+        "source_asset": "Psn_QC_500m",
+        "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2020209/MOD17A2HGF.A2020209.h28v06.061.2021013213240_Psn_QC_500m.tif",
+        "source_catalog_period_start": "2020-07-27T00:00:00.000000Z",
+        "source_catalog_period_end": "2020-08-03T23:59:59.000000Z",
+        "native_window": [
+          1010,
+          323,
+          46,
+          25
+        ],
+        "native_affine": [
+          463.31271652749973,
+          0.0,
+          11587451.040359775,
+          0.0,
+          -463.3127165279167,
+          3186201.5515614827
+        ],
+        "source_native_affine": [
+          463.31271652749973,
+          0.0,
+          11119505.196667,
+          0.0,
+          -463.3127165279167,
+          3335851.559
+        ],
+        "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+        "shape": [
+          25,
+          46
+        ],
+        "raw_dtype": "uint8",
+        "raw_nodata": 255.0,
+        "source_scale_metadata": 1.0,
+        "stac_band_metadata": [
+          {
+            "data_type": "uint8",
+            "spatial_resolution": 500
+          }
+        ],
+        "raw_array_sha256": "9bdf4d51c733ab28eda2de631e640927d961defec59748b19ab067caa22db5b5",
+        "publisher_checksum": null,
+        "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+        "window_key": "a58dd5b70156b09453fb6e4b0f1dc470456946d3177e9b65fcae9cbfd941dc49"
+      }
+    ],
+    "spatial_index": {
+      "grids": [
+        "era5_r0613_c2986",
+        "era5_r0613_c2987",
+        "era5_r0613_c2988",
+        "era5_r0613_c2989",
+        "era5_r0613_c2990",
+        "era5_r0614_c2986",
+        "era5_r0614_c2987",
+        "era5_r0614_c2988",
+        "era5_r0614_c2989",
+        "era5_r0614_c2990",
+        "era5_r0615_c2986",
+        "era5_r0615_c2987",
+        "era5_r0615_c2988",
+        "era5_r0615_c2989",
+        "era5_r0615_c2990"
+      ],
+      "year": 2015,
+      "cvp_sha": "a92a9e6af1f4017bd0443089c0ed176364870134964b3da19618e27bd84fc018",
+      "transform": [
+        463.31271652749973,
+        0.0,
+        11587451.040359775,
+        0.0,
+        -463.3127165279167,
+        3186201.5515614827
+      ],
+      "crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+      "shape": [
+        25,
+        46
+      ],
+      "method": "cvp-equalarea-intersection-densified-v1",
+      "index_id": "9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\forest_grid\\weights\\9858128e4fb6bbe3a8e237d1b20080b672c2de85c7f0a3a7ea9b1e12937ea506.parquet",
+      "sha256": "20573cfe8b3b39bf95f3bbe008b8aa2394519bab532158154e00eb40c8e903ff",
+      "rows": 1535,
+      "area_m2": 236785731.96624273,
+      "forest_identity_resolution_m": 1000,
+      "datum_transform_caveat": "CVP has unspecified Krasovsky datum; PROJ coordinate transform is nominal. No claim of sub-km identity accuracy."
+    },
+    "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+  }
+]

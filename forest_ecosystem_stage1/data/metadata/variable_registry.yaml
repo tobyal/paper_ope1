@@ -1,59 +1,201 @@
 policy:
   values: Preserve raw values; scale not applied during acquisition.
   spatial: Preserve native grids; no final 0.1 degree resampling.
-  masks: Do not create D1 PF/NF masks while class_mapping_verified is false.
+  masks: CVP documented classes may be used for download planning; legacy D1 must
+    never define forest identity.
 D1:
-  class_definition_file: data/metadata/D1_class_mapping.yaml
-  observed_raw_codes: [10, 11, 12]
+  class_definition_file: data/metadata/D1_cvp_semantics.yaml
+  documented_raw_codes:
+    2: Natural forest
+    33: Planted forest
   nodata: -128
-  crs: EPSG:4326
+  crs: Krasovsky 1940 Albers
+  native_resolution_m: 1000
+  observed_years:
+  - 1990
+  - 1995
+  - 2000
+  - 2005
+  - 2010
+  - 2015
+  - 2020
 D2:
   source: https://developers.google.com/earth-engine/datasets/catalog/ECMWF_ERA5_LAND_DAILY_AGGR
   export_fill_value: -9999
-  temperature_2m: {unit: K, aggregation: daily_mean, scale: 1, offset: 0}
-  dewpoint_temperature_2m: {unit: K, aggregation: daily_mean, scale: 1, offset: 0}
-  total_precipitation_sum: {unit: m, aggregation: daily_total, scale: 1, offset: 0}
-  surface_solar_radiation_downwards_sum: {unit: 'J m-2', aggregation: daily_total, scale: 1, offset: 0}
-  volumetric_soil_water_layer_1: {unit: 'm3 m-3', depth_cm: [0, 7], aggregation: daily_mean, scale: 1, offset: 0}
-  volumetric_soil_water_layer_2: {unit: 'm3 m-3', depth_cm: [7, 28], aggregation: daily_mean, scale: 1, offset: 0}
-  volumetric_soil_water_layer_3: {unit: 'm3 m-3', depth_cm: [28, 100], aggregation: daily_mean, scale: 1, offset: 0}
+  temperature_2m:
+    unit: K
+    aggregation: daily_mean
+    scale: 1
+    offset: 0
+  dewpoint_temperature_2m:
+    unit: K
+    aggregation: daily_mean
+    scale: 1
+    offset: 0
+  total_precipitation_sum:
+    unit: m
+    aggregation: daily_total
+    scale: 1
+    offset: 0
+  surface_solar_radiation_downwards_sum:
+    unit: J m-2
+    aggregation: daily_total
+    scale: 1
+    offset: 0
+  volumetric_soil_water_layer_1:
+    unit: m3 m-3
+    depth_cm:
+    - 0
+    - 7
+    aggregation: daily_mean
+    scale: 1
+    offset: 0
+  volumetric_soil_water_layer_2:
+    unit: m3 m-3
+    depth_cm:
+    - 7
+    - 28
+    aggregation: daily_mean
+    scale: 1
+    offset: 0
+  volumetric_soil_water_layer_3:
+    unit: m3 m-3
+    depth_cm:
+    - 28
+    - 100
+    aggregation: daily_mean
+    scale: 1
+    offset: 0
 D3:
   source: https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-09A1-061
-  sur_refl_b01: {role: red, unit: dimensionless, scale: 0.0001, offset: 0}
-  sur_refl_b02: {role: nir, unit: dimensionless, scale: 0.0001, offset: 0}
-  sur_refl_b03: {role: blue, unit: dimensionless, scale: 0.0001, offset: 0}
-  sur_refl_qc_500m: {role: reflectance_quality_bits, dtype: uint32, scale: 1}
-  sur_refl_state_500m: {role: state_quality_bits, dtype: uint16, scale: 1}
-  sur_refl_day_of_year: {unit: day_of_year, dtype: uint16, scale: 1}
+  sur_refl_b01:
+    role: red
+    unit: dimensionless
+    scale: 0.0001
+    offset: 0
+  sur_refl_b02:
+    role: nir
+    unit: dimensionless
+    scale: 0.0001
+    offset: 0
+  sur_refl_b03:
+    role: blue
+    unit: dimensionless
+    scale: 0.0001
+    offset: 0
+  sur_refl_qc_500m:
+    role: reflectance_quality_bits
+    dtype: uint32
+    scale: 1
+  sur_refl_state_500m:
+    role: state_quality_bits
+    dtype: uint16
+    scale: 1
+  sur_refl_day_of_year:
+    unit: day_of_year
+    dtype: uint16
+    scale: 1
   nodata: Per-asset original COG nodata retained; see verified sidecars.
 D4:
   source: https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-17A2HGF-061
-  Gpp_500m: {unit: 'kg C m-2 per composite', scale: 0.0001, offset: 0, temporal_support: cumulative_8day_product}
-  Psn_QC_500m: {role: raw_quality_bits, dtype: uint8, scale: 1}
+  Gpp_500m:
+    unit: kg C m-2 per composite
+    scale: 0.0001
+    offset: 0
+    temporal_support: cumulative_8day_product
+  Psn_QC_500m:
+    role: raw_quality_bits
+    dtype: uint8
+    scale: 1
   gap_filling: Source product includes filling of poor quality LAI/FPAR inputs.
 D5:
   source: https://api.figshare.com/v2/articles/24464170/versions/3
   product_version: CAFA V2.0
-  age: {unit: year, scale: 1, offset: 0, nodata: 32767, non_forest: -1, disturbance_year: 0}
+  age:
+    unit: year
+    scale: 1
+    offset: 0
+    nodata: 32767
+    non_forest: -1
+    disturbance_year: 0
 D6:
   source: https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD12Q1
-  LC_Type1: {scheme: IGBP, valid_codes: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17], scale: 1}
-  QC: {role: categorical_product_quality_not_generic_bitmask, scale: 1}
+  LC_Type1:
+    scheme: IGBP
+    valid_codes:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    scale: 1
+  QC:
+    role: categorical_product_quality_not_generic_bitmask
+    scale: 1
   export_fill_value: 65535
 D7:
   source: https://opentopography.s3.sdsc.edu/raster/SRTM_GL1/
-  elevation: {unit: m, scale: 1, offset: 0, nominal_resolution: 1_arcsecond}
+  elevation:
+    unit: m
+    scale: 1
+    offset: 0
+    nominal_resolution: 1_arcsecond
 D8:
   source: https://planetarycomputer.microsoft.com/api/stac/v1/collections/modis-64A1-061
-  Burn_Date: {unit: day_of_year, scale: 1, offset: 0, unburned: 0}
-  QA: {role: raw_burned_area_quality_bits, scale: 1}
+  Burn_Date:
+    unit: day_of_year
+    scale: 1
+    offset: 0
+    unburned: 0
+  QA:
+    role: raw_burned_area_quality_bits
+    scale: 1
 D9:
   source: https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/download.html
-  lossyear: {unit: years_since_2000, raw_codes: 0_to_25, no_loss: 0, scale: 1}
-  datamask: {0: no_data, 1: land, 2: persistent_water}
+  lossyear:
+    unit: years_since_2000
+    raw_codes: 0_to_25
+    no_loss: 0
+    scale: 1
+  datamask:
+    0: no_data
+    1: land
+    2: persistent_water
 D10:
   source: https://zenodo.org/records/22766916
-  sif_dc: {unit: 'mW m-2 nm-1 sr-1', nominal_scale: 0.0001, offset: 0, fill: -32768}
-  cloud_fraction: {unit: dimensionless, nominal_scale: 0.0001, offset: 0, fill: -32768}
-  n: {unit: number_of_pixels_in_average, fill: -999}
-  temporal_note: Actual native time coordinates and product missingness govern coverage; 2018 starts May 1.
+  sif_dc:
+    unit: mW m-2 nm-1 sr-1
+    nominal_scale: 0.0001
+    offset: 0
+    fill: -32768
+  cloud_fraction:
+    unit: dimensionless
+    nominal_scale: 0.0001
+    offset: 0
+    fill: -32768
+  n:
+    unit: number_of_pixels_in_average
+    fill: -999
+  temporal_note: Actual native time coordinates and product missingness govern coverage;
+    2018 starts May 1.
+D1_legacy:
+  class_definition_file: data/metadata/D1_class_mapping.yaml
+  observed_raw_codes:
+  - 10
+  - 11
+  - 12
+  nodata: -128
+  crs: EPSG:4326
+  status: DEPRECATED

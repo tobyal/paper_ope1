@@ -1,0 +1,10 @@
+{
+  "started_utc": "2026-12-05T13:06:13.507050+00:00",
+  "last_sample_utc": "2026-12-05T13:26:32.402698+00:00",
+  "sampling_interval_seconds": 1,
+  "observations": 121,
+  "sampled_peak_combined_python_rss_bytes": 2139361280,
+  "sampled_peak_temporary_disk_bytes": 241821,
+  "active_python_processes": 8,
+  "scope": "1-second samples during this interval only; includes SQLite journals and atomic output staging, excludes completed earlier jobs; sampled peaks may miss subsecond spikes"
+}

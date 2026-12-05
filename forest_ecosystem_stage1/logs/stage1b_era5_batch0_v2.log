@@ -1,0 +1,6 @@
+ERA5_STRUCTURED_YEAR {"region": "southeast", "year": 1981, "days": 128, "rows": 3200, "network_bytes": 564365}
+ERA5_STRUCTURED_YEAR {"region": "southeast", "year": 1981, "days": 128, "rows": 3200, "network_bytes": 565246}
+ERA5_STRUCTURED_YEAR {"region": "southeast", "year": 1981, "days": 109, "rows": 2725, "network_bytes": 479758}
+ERA5_STRUCTURED_YEAR {"region": "northeast", "year": 1981, "days": 128, "rows": 3200, "network_bytes": 563500}
+ERA5_STRUCTURED_YEAR {"region": "northeast", "year": 1981, "days": 128, "rows": 3200, "network_bytes": 564910}
+ERA5_STRUCTURED_YEAR {"region": "northeast", "year": 1981, "days": 109, "rows": 2725, "network_bytes": 480500}

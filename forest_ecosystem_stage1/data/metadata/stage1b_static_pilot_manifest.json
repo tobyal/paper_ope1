@@ -1,0 +1,174 @@
+[
+  {
+    "dataset": "D7",
+    "filename": "N27E117.tif",
+    "url": "https://opentopography.s3.sdsc.edu/raster/SRTM_GL1/SRTM_GL1_srtm/N27E117.tif",
+    "expected_bytes": 20766712,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N27E117.tif",
+    "south": 27,
+    "west": 117,
+    "selection": "actual selected CVP forest research region intersection",
+    "status": "MANIFEST_READY",
+    "required": true,
+    "regions": [
+      "southeast"
+    ],
+    "verified": true
+  },
+  {
+    "dataset": "D7",
+    "filename": "N27E118.tif",
+    "url": "https://opentopography.s3.sdsc.edu/raster/SRTM_GL1/SRTM_GL1_srtm/N27E118.tif",
+    "expected_bytes": 20012994,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N27E118.tif",
+    "south": 27,
+    "west": 118,
+    "selection": "actual selected CVP forest research region intersection",
+    "status": "MANIFEST_READY",
+    "required": true,
+    "regions": [
+      "southeast"
+    ],
+    "verified": true
+  },
+  {
+    "dataset": "D7",
+    "filename": "N28E117.tif",
+    "url": "https://opentopography.s3.sdsc.edu/raster/SRTM_GL1/SRTM_GL1_srtm/N28E117.tif",
+    "expected_bytes": 16481514,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N28E117.tif",
+    "south": 28,
+    "west": 117,
+    "selection": "actual selected CVP forest research region intersection",
+    "status": "MANIFEST_READY",
+    "required": true,
+    "regions": [
+      "southeast"
+    ],
+    "verified": true
+  },
+  {
+    "dataset": "D7",
+    "filename": "N28E118.tif",
+    "url": "https://opentopography.s3.sdsc.edu/raster/SRTM_GL1/SRTM_GL1_srtm/N28E118.tif",
+    "expected_bytes": 19259222,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N28E118.tif",
+    "south": 28,
+    "west": 118,
+    "selection": "actual selected CVP forest research region intersection",
+    "status": "MANIFEST_READY",
+    "required": true,
+    "regions": [
+      "southeast"
+    ],
+    "verified": true
+  },
+  {
+    "dataset": "D7",
+    "filename": "N44E127.tif",
+    "url": "https://opentopography.s3.sdsc.edu/raster/SRTM_GL1/SRTM_GL1_srtm/N44E127.tif",
+    "expected_bytes": 12722266,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N44E127.tif",
+    "south": 44,
+    "west": 127,
+    "selection": "actual selected CVP forest research region intersection",
+    "status": "MANIFEST_READY",
+    "required": true,
+    "regions": [
+      "northeast"
+    ],
+    "verified": true
+  },
+  {
+    "dataset": "D7",
+    "filename": "N44E128.tif",
+    "url": "https://opentopography.s3.sdsc.edu/raster/SRTM_GL1/SRTM_GL1_srtm/N44E128.tif",
+    "expected_bytes": 16165972,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N44E128.tif",
+    "south": 44,
+    "west": 128,
+    "selection": "actual selected CVP forest research region intersection",
+    "status": "MANIFEST_READY",
+    "required": true,
+    "regions": [
+      "northeast"
+    ],
+    "verified": true
+  },
+  {
+    "dataset": "D9",
+    "filename": "Hansen_GFC-2025-v1.13_lossyear_30N_110E.tif",
+    "url": "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_lossyear_30N_110E.tif",
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\hansen\\Hansen_GFC-2025-v1.13_lossyear_30N_110E.tif",
+    "expected_bytes": 100173392,
+    "http_status": 200,
+    "band": "lossyear",
+    "north": 30,
+    "west": 110,
+    "status": "MANIFEST_READY",
+    "selection": "actual selected CVP forest research region intersection",
+    "checksum": "md5:77e1677e54dcb245fbccc51c1c3f3684",
+    "required": true,
+    "regions": [
+      "southeast"
+    ],
+    "verified": true
+  },
+  {
+    "dataset": "D9",
+    "filename": "Hansen_GFC-2025-v1.13_datamask_30N_110E.tif",
+    "url": "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_datamask_30N_110E.tif",
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\hansen\\Hansen_GFC-2025-v1.13_datamask_30N_110E.tif",
+    "expected_bytes": 25148088,
+    "http_status": 200,
+    "band": "datamask",
+    "north": 30,
+    "west": 110,
+    "status": "MANIFEST_READY",
+    "selection": "actual selected CVP forest research region intersection",
+    "checksum": "md5:cab87764ab975ae035ca4b79fa9ec6c5",
+    "required": true,
+    "regions": [
+      "southeast"
+    ],
+    "verified": true
+  },
+  {
+    "dataset": "D9",
+    "filename": "Hansen_GFC-2025-v1.13_lossyear_50N_120E.tif",
+    "url": "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_lossyear_50N_120E.tif",
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\hansen\\Hansen_GFC-2025-v1.13_lossyear_50N_120E.tif",
+    "expected_bytes": 29384534,
+    "http_status": 200,
+    "band": "lossyear",
+    "north": 50,
+    "west": 120,
+    "status": "MANIFEST_READY",
+    "selection": "actual selected CVP forest research region intersection",
+    "required": true,
+    "regions": [
+      "northeast"
+    ],
+    "checksum": "md5:522389cb2d8b8e8d462fc456a76589d9",
+    "verified": true
+  },
+  {
+    "dataset": "D9",
+    "filename": "Hansen_GFC-2025-v1.13_datamask_50N_120E.tif",
+    "url": "https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/Hansen_GFC-2025-v1.13_datamask_50N_120E.tif",
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\hansen\\Hansen_GFC-2025-v1.13_datamask_50N_120E.tif",
+    "expected_bytes": 16738277,
+    "http_status": 200,
+    "band": "datamask",
+    "north": 50,
+    "west": 120,
+    "status": "MANIFEST_READY",
+    "selection": "actual selected CVP forest research region intersection",
+    "required": true,
+    "regions": [
+      "northeast"
+    ],
+    "checksum": "md5:86ce0fde8f5579daea11c69ff5e0b6c1",
+    "verified": true
+  }
+]

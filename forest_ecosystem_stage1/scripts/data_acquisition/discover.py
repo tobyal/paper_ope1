@@ -7,14 +7,18 @@ STAC='https://planetarycomputer.microsoft.com/api/stac/v1'
 
 def discovery(dataset):
     spec=REGISTRY[dataset]
+    if dataset=='D1_legacy' or not spec.get('active',True):raise ValueError('Deprecated dataset discovery/download is disabled')
+    if dataset=='D1':
+        from migrate_cvp import run
+        return run()
     try:
-        if dataset in ['D1','D5','D10']:
+        if dataset in ['D5','D10']:
             obj=get_json(spec['source']);save_json(META/f'{dataset}_source.json',obj)
             files=[]
             for f in obj.get('files',[]):
                 name=f.get('key',f.get('name'));url=f.get('download_url') or f.get('links',{}).get('self');size=f.get('size',f.get('filesize'));checksum=f.get('checksum') or ('md5:'+f['computed_md5'] if f.get('computed_md5') else None)
                 year=re.search(r'(19|20)\d{2}',name or '')
-                keep=bool(re.fullmatch(r'PF_(199\d|200\d|201\d|2020)\.7z',name)) if dataset=='D1' else name in [f'TROPOMI_ANN_dcSIF_0d05deg_8day_{y}.nc' for y in [2018,2019,2020]] if dataset=='D10' else name=='CAFA_2019.tif'
+                keep=name in [f'TROPOMI_ANN_dcSIF_0d05deg_8day_{y}.nc' for y in [2018,2019,2020]] if dataset=='D10' else name=='CAFA_2019.tif'
                 files.append({'dataset':dataset,'filename':name,'year':int(year.group()) if year else None,'expected_bytes':size,'url':url,'checksum':checksum,'required':keep,'path':str(RAW/spec['output']/name),'status':'MANIFEST_READY'})
             save_json(META/f'{dataset}_files.json',files)
             for f in files:ledger(f)

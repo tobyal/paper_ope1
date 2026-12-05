@@ -9,7 +9,11 @@ def pilot(datasets):
             if not (META/'status'/f'{dataset}.json').exists():
                 if dataset in ['D2','D6']:environment()
                 else:discovery(dataset)
-            if dataset in ['D1','D10']:
+            if dataset not in active_registry():raise ValueError('Inactive/legacy dataset cannot be downloaded')
+            if dataset=='D1':
+                from migrate_cvp import run
+                run()
+            elif dataset=='D10':
                 from download_zenodo import run
                 run(dataset,'pilot')
             elif dataset in ['D3','D4','D8']:
@@ -32,6 +36,8 @@ def pilot(datasets):
             log('PILOT_DATASET_FAILED',dataset=dataset,error=safe_error(e))
 
 def full(datasets,manifest=None,manifest_sha256=None,storage_budget_gib=80):
+    if any(dataset not in active_registry() for dataset in datasets):raise ValueError('Inactive/legacy dataset cannot be downloaded')
+    if any(dataset in ['D2','D3','D4'] for dataset in datasets):raise ValueError('Large raw acquisition is frozen: use build_research_dataset.py streaming mode')
     if manifest:
         p=Path(manifest)
         if not manifest_sha256 or hash_file(p)!=manifest_sha256:raise ValueError('Confirm the actual reviewed file manifest SHA-256 before full acquisition')
@@ -54,7 +60,10 @@ def full(datasets,manifest=None,manifest_sha256=None,storage_budget_gib=80):
         log('FULL_REVIEWED_MANIFEST_FINISHED',files=len(rows),manifest_sha256=manifest_sha256)
         return
     for dataset in datasets:
-        if dataset in ['D1','D10']:
+        if dataset=='D1':
+            from migrate_cvp import run
+            run()
+        elif dataset=='D10':
             from download_zenodo import run
             run(dataset,'full')
         else:log('FULL_MANIFEST_REQUIRED',dataset=dataset,reason='Pilot files retained. Supply a reviewed China-selected manifest with verified sizes; nationwide/global download is not automatic.')

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\extract_sif_pilot.py", line 30, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\extract_sif_pilot.py", line 14, in run
+    specs={k:dict(dtype=str(src[k].dtype),scale_factor=float(getattr(src[k],'scale_factor',1)),add_offset=float(getattr(src[k],'add_offset',0)),fill_value=float(src[k]._FillValue),units=getattr(src[k],'units',None)) for k in ['sif_dc','sif_dc_std','cloud_fraction','cloud_fraction_std','n']}
+                            ~~~^^^
+  File "src\\netCDF4\\_netCDF4.pyx", line 2570, in netCDF4._netCDF4.Dataset.__getitem__
+IndexError: sif_dc_std not found in /

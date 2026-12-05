@@ -1,0 +1,16 @@
+category,dataset,measured_payload_bytes
+additional_native_pair_support_reads,D3,354816461
+additional_native_pair_support_reads,D4,536754
+compressed_block_metadata_only,D3,786432
+compressed_block_metadata_only,D4,262144
+raw_streaming_comparison_reads,D3,31604808
+raw_streaming_comparison_reads,D4,9584664
+retained_representative_window_reads,D3,25319114
+retained_representative_window_reads,D4,9445216
+successful_structured_source_reads,D2,128703369
+successful_structured_source_reads,D3,6273240279
+successful_structured_source_reads,D4,1595879385
+successful_structured_source_reads,D6,272506
+successful_structured_source_reads,D8,44992603
+successful_structured_source_reads,PAIR,0
+temporal_native_doy_probes,D3,1924450

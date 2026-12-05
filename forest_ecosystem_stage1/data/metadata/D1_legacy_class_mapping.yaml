@@ -1,0 +1,18 @@
+dataset_id: D1
+dataset_version: v2
+doi: 10.5281/zenodo.15559086
+file_validation:
+  md5_verified: true
+  archive_integrity_verified: true
+  scope: PF_2020.7z; other files require their own proof
+observed_values: [10, 11, 12]
+nodata: -128
+class_mapping:
+  10: null
+  11: null
+  12: null
+class_mapping_verified: false
+class_mapping_source: null
+status: CLASS_MAPPING_PENDING
+user_confirmation_date: '2026-12-05'
+use_constraint: Do not create planted/natural forest masks until the authoritative mapping is verified.

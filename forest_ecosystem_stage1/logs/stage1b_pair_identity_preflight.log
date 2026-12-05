@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts/data_acquisition\paired_checkpoint_identity.py", line 11, in expected_inputs
+    for key,signature,payload,sha,provenance in db.execute("SELECT id,signature,payload,sha,provenance FROM jobs WHERE state='VERIFIED' AND dataset=? AND region=? AND year=?",(dataset,sig['region'],sig['year'])):
+                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+sqlite3.OperationalError: database is locked

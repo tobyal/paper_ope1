@@ -64,12 +64,12 @@ def test_exact_required_modis_assets_only():
     assert len(ASSETS['D3'])==6 and set(ASSETS['D4'])=={'Gpp_500m','Psn_QC_500m'}
     assert not {'PsnNet_500m','sur_refl_b04','sur_refl_b05'} & set(sum(ASSETS.values(),[]))
 
-def test_real_d1_mapping_stays_unassigned():
-    obj=yaml.safe_load((common.META/'D1_class_mapping.yaml').read_text(encoding='utf-8'))
+def test_real_legacy_d1_mapping_stays_unassigned():
+    obj=yaml.safe_load((common.META/'D1_legacy_class_mapping.yaml').read_text(encoding='utf-8'))
     assert obj['class_mapping_verified'] is False and set(obj['class_mapping'].values())=={None}
 
 def test_real_gpp_four_historical_years_and_raw_qc():
-    proofs=[json.loads(p.read_text(encoding='utf-8')) for p in (common.RAW/'modis_gpp').rglob('*.verified.json')]
+    proofs=[json.loads(p.read_text(encoding='utf-8')) for p in (common.RAW/'modis_gpp').glob('*/*.verified.json')]
     assert len(proofs)==8
     years={int(p['source_item'].split('.A')[1][:4]) for p in proofs}
     assert years=={2003,2010,2018,2020}

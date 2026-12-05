@@ -1,0 +1,6 @@
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+BURN_STRUCTURED_MONTH {"region": "southeast", "date": "2012-09-01"}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+BURN_STRUCTURED_MONTH {"region": "northeast", "date": "2007-08-01"}

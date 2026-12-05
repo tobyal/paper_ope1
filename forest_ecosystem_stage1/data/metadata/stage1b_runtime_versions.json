@@ -1,0 +1,23 @@
+{
+  "python_executable": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\.venv_round2a\\Scripts\\python.exe",
+  "python_version": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "pyarrow": "18.1.0",
+    "rasterio": "1.4.3",
+    "pyproj": "3.8.0",
+    "shapely": "2.0.6",
+    "scipy": "1.14.1",
+    "requests": "2.34.2",
+    "psutil": "7.2.2",
+    "pytest": "9.2.0",
+    "netCDF4": "1.7.2",
+    "PyYAML": "6.0.4",
+    "earthengine-api": "1.7.55"
+  },
+  "gdal": "3.9.3",
+  "proj": "9.8.1",
+  "geos": "3.11.4",
+  "sqlite": "3.45.3"
+}

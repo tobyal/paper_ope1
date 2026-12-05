@@ -1,0 +1,349 @@
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2003-12-27", "completed_dates_this_run": 1}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2004-03-29", "completed_dates_this_run": 2}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2004-12-26", "completed_dates_this_run": 3}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-01-01", "completed_dates_this_run": 4}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-01-09", "completed_dates_this_run": 5}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-01-17", "completed_dates_this_run": 6}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-01-25", "completed_dates_this_run": 7}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-02-02", "completed_dates_this_run": 8}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-02-10", "completed_dates_this_run": 9}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-02-18", "completed_dates_this_run": 10}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-02-26", "completed_dates_this_run": 11}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-03-06", "completed_dates_this_run": 12}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-03-14", "completed_dates_this_run": 13}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-03-22", "completed_dates_this_run": 14}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-03-30", "completed_dates_this_run": 15}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-04-07", "completed_dates_this_run": 16}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-04-15", "completed_dates_this_run": 17}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-04-23", "completed_dates_this_run": 18}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-05-01", "completed_dates_this_run": 19}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-05-09", "completed_dates_this_run": 20}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-05-17", "completed_dates_this_run": 21}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-05-25", "completed_dates_this_run": 22}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-06-02", "completed_dates_this_run": 23}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-06-10", "completed_dates_this_run": 24}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-06-18", "completed_dates_this_run": 25}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-06-26", "completed_dates_this_run": 26}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-07-04", "completed_dates_this_run": 27}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-07-12", "completed_dates_this_run": 28}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-07-20", "completed_dates_this_run": 29}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-07-28", "completed_dates_this_run": 30}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-08-05", "completed_dates_this_run": 31}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-08-13", "completed_dates_this_run": 32}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-08-21", "completed_dates_this_run": 33}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-08-29", "completed_dates_this_run": 34}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-09-06", "completed_dates_this_run": 35}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-09-14", "completed_dates_this_run": 36}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-09-22", "completed_dates_this_run": 37}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-09-30", "completed_dates_this_run": 38}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-10-08", "completed_dates_this_run": 39}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-10-16", "completed_dates_this_run": 40}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-10-24", "completed_dates_this_run": 41}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-11-01", "completed_dates_this_run": 42}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-11-09", "completed_dates_this_run": 43}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-11-17", "completed_dates_this_run": 44}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-11-25", "completed_dates_this_run": 45}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-12-03", "completed_dates_this_run": 46}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-12-11", "completed_dates_this_run": 47}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-12-19", "completed_dates_this_run": 48}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2005-12-27", "completed_dates_this_run": 49}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-01-01", "completed_dates_this_run": 50}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-01-09", "completed_dates_this_run": 51}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-01-17", "completed_dates_this_run": 52}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-01-25", "completed_dates_this_run": 53}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-02-02", "completed_dates_this_run": 54}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-02-10", "completed_dates_this_run": 55}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-02-18", "completed_dates_this_run": 56}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-02-26", "completed_dates_this_run": 57}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-03-06", "completed_dates_this_run": 58}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-03-14", "completed_dates_this_run": 59}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-03-22", "completed_dates_this_run": 60}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-03-30", "completed_dates_this_run": 61}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-04-07", "completed_dates_this_run": 62}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-04-15", "completed_dates_this_run": 63}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-04-23", "completed_dates_this_run": 64}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-05-01", "completed_dates_this_run": 65}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-05-09", "completed_dates_this_run": 66}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-05-17", "completed_dates_this_run": 67}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-05-25", "completed_dates_this_run": 68}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-06-02", "completed_dates_this_run": 69}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-06-10", "completed_dates_this_run": 70}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-06-18", "completed_dates_this_run": 71}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-06-26", "completed_dates_this_run": 72}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-07-04", "completed_dates_this_run": 73}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-07-12", "completed_dates_this_run": 74}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-07-20", "completed_dates_this_run": 75}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-07-28", "completed_dates_this_run": 76}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-08-05", "completed_dates_this_run": 77}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-08-13", "completed_dates_this_run": 78}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-08-21", "completed_dates_this_run": 79}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-08-29", "completed_dates_this_run": 80}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-09-06", "completed_dates_this_run": 81}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-09-14", "completed_dates_this_run": 82}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-09-22", "completed_dates_this_run": 83}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-09-30", "completed_dates_this_run": 84}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-10-08", "completed_dates_this_run": 85}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-10-16", "completed_dates_this_run": 86}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-10-24", "completed_dates_this_run": 87}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-11-01", "completed_dates_this_run": 88}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-11-09", "completed_dates_this_run": 89}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-11-17", "completed_dates_this_run": 90}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-11-25", "completed_dates_this_run": 91}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-12-03", "completed_dates_this_run": 92}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-12-11", "completed_dates_this_run": 93}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-12-19", "completed_dates_this_run": 94}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2006-12-27", "completed_dates_this_run": 95}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-01-01", "completed_dates_this_run": 96}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-01-09", "completed_dates_this_run": 97}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-01-17", "completed_dates_this_run": 98}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-01-25", "completed_dates_this_run": 99}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-02-02", "completed_dates_this_run": 100}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-02-10", "completed_dates_this_run": 101}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-02-18", "completed_dates_this_run": 102}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-02-26", "completed_dates_this_run": 103}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-03-06", "completed_dates_this_run": 104}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-03-14", "completed_dates_this_run": 105}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-03-22", "completed_dates_this_run": 106}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-03-30", "completed_dates_this_run": 107}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-04-07", "completed_dates_this_run": 108}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-04-15", "completed_dates_this_run": 109}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-04-23", "completed_dates_this_run": 110}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-05-01", "completed_dates_this_run": 111}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-05-09", "completed_dates_this_run": 112}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-05-17", "completed_dates_this_run": 113}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-05-25", "completed_dates_this_run": 114}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-06-02", "completed_dates_this_run": 115}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-06-10", "completed_dates_this_run": 116}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-06-18", "completed_dates_this_run": 117}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-06-26", "completed_dates_this_run": 118}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-07-04", "completed_dates_this_run": 119}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-07-12", "completed_dates_this_run": 120}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-07-20", "completed_dates_this_run": 121}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-07-28", "completed_dates_this_run": 122}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-08-05", "completed_dates_this_run": 123}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-08-13", "completed_dates_this_run": 124}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-08-21", "completed_dates_this_run": 125}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-08-29", "completed_dates_this_run": 126}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-09-06", "completed_dates_this_run": 127}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-09-14", "completed_dates_this_run": 128}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-09-22", "completed_dates_this_run": 129}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-09-30", "completed_dates_this_run": 130}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-10-08", "completed_dates_this_run": 131}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-10-16", "completed_dates_this_run": 132}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-10-24", "completed_dates_this_run": 133}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-11-01", "completed_dates_this_run": 134}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-11-09", "completed_dates_this_run": 135}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-11-17", "completed_dates_this_run": 136}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-11-25", "completed_dates_this_run": 137}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-12-03", "completed_dates_this_run": 138}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-12-11", "completed_dates_this_run": 139}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-12-19", "completed_dates_this_run": 140}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2007-12-27", "completed_dates_this_run": 141}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-01-01", "completed_dates_this_run": 142}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-01-09", "completed_dates_this_run": 143}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-01-17", "completed_dates_this_run": 144}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-01-25", "completed_dates_this_run": 145}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-02-02", "completed_dates_this_run": 146}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-02-10", "completed_dates_this_run": 147}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-02-18", "completed_dates_this_run": 148}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-02-26", "completed_dates_this_run": 149}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-03-05", "completed_dates_this_run": 150}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-03-13", "completed_dates_this_run": 151}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-03-21", "completed_dates_this_run": 152}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-03-29", "completed_dates_this_run": 153}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-04-06", "completed_dates_this_run": 154}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-04-14", "completed_dates_this_run": 155}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-04-22", "completed_dates_this_run": 156}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-04-30", "completed_dates_this_run": 157}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-05-08", "completed_dates_this_run": 158}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-05-16", "completed_dates_this_run": 159}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-05-24", "completed_dates_this_run": 160}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-06-01", "completed_dates_this_run": 161}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-06-09", "completed_dates_this_run": 162}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-06-17", "completed_dates_this_run": 163}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-06-25", "completed_dates_this_run": 164}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-07-03", "completed_dates_this_run": 165}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-07-11", "completed_dates_this_run": 166}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-07-19", "completed_dates_this_run": 167}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-07-27", "completed_dates_this_run": 168}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-08-04", "completed_dates_this_run": 169}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-08-12", "completed_dates_this_run": 170}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-08-20", "completed_dates_this_run": 171}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-08-28", "completed_dates_this_run": 172}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-09-05", "completed_dates_this_run": 173}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-09-13", "completed_dates_this_run": 174}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-09-21", "completed_dates_this_run": 175}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-09-29", "completed_dates_this_run": 176}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-10-07", "completed_dates_this_run": 177}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-10-15", "completed_dates_this_run": 178}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-10-23", "completed_dates_this_run": 179}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-10-31", "completed_dates_this_run": 180}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-11-08", "completed_dates_this_run": 181}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-11-16", "completed_dates_this_run": 182}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-11-24", "completed_dates_this_run": 183}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-12-02", "completed_dates_this_run": 184}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-12-10", "completed_dates_this_run": 185}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-12-18", "completed_dates_this_run": 186}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2008-12-26", "completed_dates_this_run": 187}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-01-01", "completed_dates_this_run": 188}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-01-09", "completed_dates_this_run": 189}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-01-17", "completed_dates_this_run": 190}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-01-25", "completed_dates_this_run": 191}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-02-02", "completed_dates_this_run": 192}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-02-10", "completed_dates_this_run": 193}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-02-18", "completed_dates_this_run": 194}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-02-26", "completed_dates_this_run": 195}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-03-06", "completed_dates_this_run": 196}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-03-14", "completed_dates_this_run": 197}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-03-22", "completed_dates_this_run": 198}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-03-30", "completed_dates_this_run": 199}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-04-07", "completed_dates_this_run": 200}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-04-15", "completed_dates_this_run": 201}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-04-23", "completed_dates_this_run": 202}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-05-01", "completed_dates_this_run": 203}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-05-09", "completed_dates_this_run": 204}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-05-17", "completed_dates_this_run": 205}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-05-25", "completed_dates_this_run": 206}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-06-02", "completed_dates_this_run": 207}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-06-10", "completed_dates_this_run": 208}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-06-18", "completed_dates_this_run": 209}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-06-26", "completed_dates_this_run": 210}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-07-04", "completed_dates_this_run": 211}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-07-12", "completed_dates_this_run": 212}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-07-20", "completed_dates_this_run": 213}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-07-28", "completed_dates_this_run": 214}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-08-05", "completed_dates_this_run": 215}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-08-13", "completed_dates_this_run": 216}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-08-21", "completed_dates_this_run": 217}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-08-29", "completed_dates_this_run": 218}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-09-06", "completed_dates_this_run": 219}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-09-14", "completed_dates_this_run": 220}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-09-22", "completed_dates_this_run": 221}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-09-30", "completed_dates_this_run": 222}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-10-08", "completed_dates_this_run": 223}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-10-16", "completed_dates_this_run": 224}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-10-24", "completed_dates_this_run": 225}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-11-01", "completed_dates_this_run": 226}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-11-09", "completed_dates_this_run": 227}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-11-17", "completed_dates_this_run": 228}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-11-25", "completed_dates_this_run": 229}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-12-03", "completed_dates_this_run": 230}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-12-11", "completed_dates_this_run": 231}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-12-19", "completed_dates_this_run": 232}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2009-12-27", "completed_dates_this_run": 233}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-01-01", "completed_dates_this_run": 234}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-01-09", "completed_dates_this_run": 235}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-01-17", "completed_dates_this_run": 236}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-01-25", "completed_dates_this_run": 237}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-02-02", "completed_dates_this_run": 238}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-02-10", "completed_dates_this_run": 239}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-02-18", "completed_dates_this_run": 240}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-02-26", "completed_dates_this_run": 241}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-03-06", "completed_dates_this_run": 242}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-03-14", "completed_dates_this_run": 243}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-03-22", "completed_dates_this_run": 244}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-03-30", "completed_dates_this_run": 245}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-04-07", "completed_dates_this_run": 246}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-04-15", "completed_dates_this_run": 247}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-04-23", "completed_dates_this_run": 248}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-05-01", "completed_dates_this_run": 249}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-05-09", "completed_dates_this_run": 250}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-05-17", "completed_dates_this_run": 251}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-05-25", "completed_dates_this_run": 252}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-06-02", "completed_dates_this_run": 253}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-06-10", "completed_dates_this_run": 254}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-06-18", "completed_dates_this_run": 255}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-06-26", "completed_dates_this_run": 256}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-07-04", "completed_dates_this_run": 257}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-07-12", "completed_dates_this_run": 258}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-07-20", "completed_dates_this_run": 259}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-07-28", "completed_dates_this_run": 260}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-08-05", "completed_dates_this_run": 261}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-08-13", "completed_dates_this_run": 262}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-08-21", "completed_dates_this_run": 263}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-08-29", "completed_dates_this_run": 264}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-09-06", "completed_dates_this_run": 265}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-09-14", "completed_dates_this_run": 266}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-09-22", "completed_dates_this_run": 267}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-09-30", "completed_dates_this_run": 268}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-10-08", "completed_dates_this_run": 269}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-10-16", "completed_dates_this_run": 270}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-10-24", "completed_dates_this_run": 271}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-11-01", "completed_dates_this_run": 272}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-11-09", "completed_dates_this_run": 273}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-11-17", "completed_dates_this_run": 274}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-11-25", "completed_dates_this_run": 275}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-12-03", "completed_dates_this_run": 276}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-12-11", "completed_dates_this_run": 277}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-12-19", "completed_dates_this_run": 278}
+MODIS_STRUCTURED_DATE {"region": "southeast", "date": "2010-12-27", "completed_dates_this_run": 279}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)

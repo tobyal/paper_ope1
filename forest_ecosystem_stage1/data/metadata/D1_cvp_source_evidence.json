@@ -1,0 +1,43 @@
+{
+  "archives": [
+    {
+      "path": "E:\\codex_projects\\paper_ope1\\dataset\\China_Forest_Planted_Natural_Map_1990_2020.zip",
+      "sha256": "9e13e6c5ccd9fefc15238b9c0cd7a77828a63c76e0ae856fa83212b08828247d",
+      "bytes": 4760479,
+      "zip_crc": "PASS",
+      "read_only_external_source": true
+    },
+    {
+      "path": "E:\\codex_projects\\paper_ope1\\dataset\\cvp_pnfm_description_doc.zip",
+      "sha256": "cde5311183b7e8960113ac31e7eae70bd0c9393b92640ae6b1c317cde8db9cb7",
+      "bytes": 33801678,
+      "zip_crc": "PASS",
+      "read_only_external_source": true
+    }
+  ],
+  "documentation_path": "E:\\codex_projects\\paper_ope1\\EcoFM-RAG-CF\\data\\raw\\round2a\\cvp\\9e13e6c5ccd9\\中国人工林与天然林地图\\PNF_Maps\\Data description.docx",
+  "documentation_sha256": "5fe9601d0e0408201b35020c985a88f35bdf457a9a6dda26a09ea81876a7d0f9",
+  "classification_tables": [
+    [
+      [
+        "Label",
+        "Type",
+        "Spatial resolution"
+      ],
+      [
+        "2",
+        "Natural forest",
+        "1 km"
+      ],
+      [
+        "33",
+        "Planted forest",
+        ""
+      ]
+    ]
+  ],
+  "visual_render_status": "UNAVAILABLE_BUNDLED_LIBREOFFICE_MISSING",
+  "structural_docx_read": "PASS",
+  "license": "CC-BY-NC-4.0",
+  "license_page_resource_id": "672d67777e28174998e6324a"
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "year": 2003,
+    "returned_items": 2,
+    "item_ids": [
+      "MOD17A2HGF.A2003209.h28v06.061.2020153001022",
+      "MOD17A2HGF.A2003201.h28v06.061.2020152203051"
+    ],
+    "asset_keys": [
+      "hdf",
+      "Gpp_500m",
+      "metadata",
+      "tilejson",
+      "PsnNet_500m",
+      "Psn_QC_500m",
+      "rendered_preview"
+    ]
+  },
+  {
+    "year": 2010,
+    "returned_items": 2,
+    "item_ids": [
+      "MOD17A2HGF.A2010209.h28v06.061.2021183191736",
+      "MOD17A2HGF.A2010201.h28v06.061.2021183170919"
+    ],
+    "asset_keys": [
+      "hdf",
+      "Gpp_500m",
+      "metadata",
+      "tilejson",
+      "PsnNet_500m",
+      "Psn_QC_500m",
+      "rendered_preview"
+    ]
+  },
+  {
+    "year": 2018,
+    "returned_items": 2,
+    "item_ids": [
+      "MOD17A2HGF.A2018209.h28v06.061.2021363030000",
+      "MOD17A2HGF.A2018201.h28v06.061.2021363021826"
+    ],
+    "asset_keys": [
+      "hdf",
+      "Gpp_500m",
+      "metadata",
+      "tilejson",
+      "PsnNet_500m",
+      "Psn_QC_500m",
+      "rendered_preview"
+    ]
+  },
+  {
+    "year": 2020,
+    "returned_items": 2,
+    "item_ids": [
+      "MOD17A2HGF.A2020209.h28v06.061.2021013213240",
+      "MOD17A2HGF.A2020201.h28v06.061.2021013202841"
+    ],
+    "asset_keys": [
+      "hdf",
+      "Gpp_500m",
+      "metadata",
+      "tilejson",
+      "PsnNet_500m",
+      "Psn_QC_500m",
+      "rendered_preview"
+    ]
+  }
+]

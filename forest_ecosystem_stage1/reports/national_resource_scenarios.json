@@ -1,0 +1,132 @@
+{
+  "utc": "2026-12-05T15:51:22.228899+00:00",
+  "storage_components": [
+    {
+      "component": "core Parquet partitions",
+      "low_gib": 30.314130574911836,
+      "high_gib": 43.180573458112775,
+      "scope": "D2 seven variables + D3/D4 two forest groups; measured regional row costs"
+    },
+    {
+      "component": "structured checkpoint mirror reserve",
+      "low_gib": 30.314130574911836,
+      "high_gib": 43.180573458112775,
+      "scope": "one additional copy reserved; SQLite metadata and historical revisions extra; not source imagery"
+    },
+    {
+      "component": "D6 structured partitions",
+      "low_gib": 1.017422810420394,
+      "high_gib": 1.4123342718929053,
+      "scope": "empirical per-row regional costs; auxiliary checkpoints not included here"
+    },
+    {
+      "component": "D8 structured partitions",
+      "low_gib": 0.5324711774289608,
+      "high_gib": 0.8211284599080682,
+      "scope": "empirical per-row regional costs; auxiliary checkpoints not included here"
+    },
+    {
+      "component": "D10 structured partitions",
+      "low_gib": 0.19883123628795146,
+      "high_gib": 0.27345470689237117,
+      "scope": "empirical per-row regional costs; auxiliary checkpoints not included here"
+    },
+    {
+      "component": "PAIR structured partitions",
+      "low_gib": 2.638887134939432,
+      "high_gib": 5.930827939547598,
+      "scope": "empirical per-row regional costs; auxiliary checkpoints not included here"
+    },
+    {
+      "component": "spatial sparse weights",
+      "low_gib": 1.5657157447189094,
+      "high_gib": 8.233238773606717,
+      "scope": "five historical reference maps including D8 pre-2003; density/layout scaling uncertain"
+    },
+    {
+      "component": "already retained raw archive",
+      "low_gib": 31.240131620317698,
+      "high_gib": 31.240131620317698,
+      "scope": "existing files remain; includes legacy D1, V2/V4 representative and global SIF"
+    }
+  ],
+  "static_catalog": [
+    {
+      "dataset": "D7",
+      "spatial_candidate_tiles": 935,
+      "available_catalog_files": 926,
+      "catalog_file_bytes": 13605869518,
+      "not_confirmed_tiles": 9,
+      "scope": "catalog listing/HEAD sizes, no new pixel download; conservative candidate buffers can include nonland"
+    },
+    {
+      "dataset": "D9",
+      "spatial_candidate_tiles": 22,
+      "available_catalog_files": 44,
+      "catalog_file_bytes": 1270301836,
+      "not_confirmed_tiles": 0,
+      "scope": "catalog listing/HEAD sizes, no new pixel download; conservative candidate buffers can include nonland"
+    }
+  ],
+  "cog_scenarios": {
+    "utc": "2026-12-05T13:54:38.065748+00:00",
+    "scenarios": [
+      {
+        "dataset": "D3",
+        "forecast_compressed_payload_gib_low": 176.21453638181092,
+        "forecast_compressed_payload_gib_high": 230.96049010679127,
+        "unique_native_blocks_per_date_by_asset": {
+          "sur_refl_b01": 243,
+          "sur_refl_b02": 243,
+          "sur_refl_b03": 243,
+          "sur_refl_day_of_year": 243,
+          "sur_refl_qc_500m": 243,
+          "sur_refl_state_500m": 243
+        },
+        "steps": 828,
+        "forecast_basis": "two approved pilot tiles, four predeclared seasons; per-asset empirical tile mean range; no statistical confidence claim",
+        "omitted": "headers, control traffic, retries, upstream change; geography outside two pilot tiles unvalidated"
+      },
+      {
+        "dataset": "D4",
+        "forecast_compressed_payload_gib_low": 3.1448663578927514,
+        "forecast_compressed_payload_gib_high": 39.240780903697015,
+        "unique_native_blocks_per_date_by_asset": {
+          "Gpp_500m": 243,
+          "Psn_QC_500m": 243
+        },
+        "steps": 828,
+        "forecast_basis": "two approved pilot tiles, four predeclared seasons; per-asset empirical tile mean range; no statistical confidence claim",
+        "omitted": "headers, control traffic, retries, upstream change; geography outside two pilot tiles unvalidated"
+      }
+    ],
+    "metadata_probe_payload_bytes": 1048576,
+    "national_pixel_data_acquired": false,
+    "national_execution_authorized": false
+  },
+  "era5_payload_linear_scenario_gib": [
+    120.43490729894488,
+    151.34312935804948
+  ],
+  "cpu_scenarios": [
+    {
+      "dataset": "D3",
+      "local_qa_aggregation_cpu_hours_low": 7.221712500000001,
+      "local_qa_aggregation_cpu_hours_high": 18.1501625,
+      "omits": "network, pairing, final exports, index creation, contention; hardware-specific scenario"
+    },
+    {
+      "dataset": "D4",
+      "local_qa_aggregation_cpu_hours_low": 14.443425000000001,
+      "local_qa_aggregation_cpu_hours_high": 18.1501625,
+      "omits": "network, pairing, final exports, index creation, contention; hardware-specific scenario"
+    }
+  ],
+  "spatial_index_cpu_hour_scenario": [
+    10.160984375000002,
+    14.248315972222223
+  ],
+  "measured_sampled_peak_python_rss_bytes": 2757615616,
+  "measured_sampled_peak_temporary_disk_bytes": 46544168,
+  "national_execution_started": false
+}

@@ -1,0 +1,11 @@
+{
+  "dataset": "D10",
+  "status": "COMPLETE_VERIFIED",
+  "updated_utc": "2026-12-05T10:39:34.486236+00:00",
+  "verified_years": [
+    2018,
+    2019,
+    2020
+  ],
+  "scope": "All three requested annual NetCDF files; actual time coordinates govern partial 2018 coverage"
+}

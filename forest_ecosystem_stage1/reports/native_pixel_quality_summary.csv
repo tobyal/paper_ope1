@@ -1,0 +1,5 @@
+dataset,region,total_pixels,range_rejected,qa_rejected,doy_rejected,denominator_rejected,valid_pixels,unclipped_outside_minus1_plus1
+D3,northeast,27551700,257,14482912,256.0,0.0,13068788,0.0
+D3,southeast,22341924,3332,11503440,170.0,0.0,10838484,0.0
+D4,northeast,27551700,62928,12756757,,,14794943,
+D4,southeast,22341924,181470,9579374,,,12762550,

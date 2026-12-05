@@ -1,15 +1,20 @@
-policy: Source definitions only. No classification masks are generated in Stage 1.
+policy: Stage 1B Revised permits verified CVP masks and area aggregation; no annual identity interpolation or legacy category guesses.
 D1:
-  source: https://zenodo.org/records/15559086
-  verified: false
-  definitions: {10: null, 11: null, 12: null}
+  source: https://doi.org/10.12199/nesdc.ecodb.rs.2024.025
+  verified: true
+  definitions:
+    2: Natural forest
+    33: Planted forest
   nodata: -128
-  authoritative_mapping: null
-  status: CLASS_MAPPING_PENDING
+  nodata_meaning: unknown/unmapped, not confirmed non-forest
+  documentation_sha256: 5fe9601d0e0408201b35020c985a88f35bdf457a9a6dda26a09ea81876a7d0f9
 D5:
   source: https://api.figshare.com/v2/articles/24464170/versions/3
   product: CAFA V2.0
-  special_values: {-1: 非森林, 0: 扰动当年的零年林龄, 32767: NoData}
+  special_values:
+    -1: 非森林
+    0: 扰动当年的零年林龄
+    32767: NoData
   positive_values_unit: year
 D6:
   source: https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD12Q1
@@ -48,6 +53,22 @@ D6:
 D9:
   source: https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/download.html
   product: GFC-2025-v1.13
-  datamask: {0: 无数据, 1: 陆地, 2: 持久水体}
-  lossyear: {0: 产品未标记森林损失, 1_to_25: 对应2001至2025年损失}
+  datamask:
+    0: 无数据
+    1: 陆地
+    2: 持久水体
+  lossyear:
+    0: 产品未标记森林损失
+    1_to_25: 对应2001至2025年损失
   note: Land or no-loss codes are not evidence of planted or natural forest identity.
+D1_legacy:
+  source: https://zenodo.org/records/15559086
+  verified: false
+  definitions:
+    10: null
+    11: null
+    12: null
+  nodata: -128
+  authoritative_mapping: null
+  status: DEPRECATED
+  use_for_scientific_analysis: false

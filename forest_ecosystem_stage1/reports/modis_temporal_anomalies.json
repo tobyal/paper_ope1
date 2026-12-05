@@ -1,0 +1,77 @@
+[
+  {
+    "item": "MOD09A1.A2005361.h28v06.061.2020252215228",
+    "stac_start": "2005-12-27T00:00:00.000000Z",
+    "stac_end": "2006-01-02T23:59:59.000000Z",
+    "xml_sha256": "145bccf840c109e55b1c6dfb63afbba617369a4c0bd14ba49dc9ea16757feafd",
+    "metadata_source": "https://modiseuwest.blob.core.windows.net/modis-061/MOD09A1/28/06/2005361/MOD09A1.A2005361.h28v06.061.2020252215228.hdf.xml",
+    "xml_fields": [
+      "     <PGEVersion>6.1.4</PGEVersion>\n        </PGEVersionClass>\n        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2006-01-02</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2005-12-27</RangeBeginning",
+      "n>\n        </PGEVersionClass>\n        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2006-01-02</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2005-12-27</RangeBeginningDate>\n        </RangeDateTime>\n  ",
+      "        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2006-01-02</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2005-12-27</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>",
+      "        <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2006-01-02</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2005-12-27</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpat",
+      "/RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2005-12-27</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpatialDomainContainer>\n                <GPolygon>\n                    <Boundary>\n                        ",
+      "RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2005-12-27</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpatialDomainContainer>\n                <GPolygon>\n                    <Boundary>\n                        <Point>\n                       "
+    ]
+  },
+  {
+    "item": "MOD09A1.A2008361.h28v06.061.2021114041820",
+    "stac_start": "2008-12-26T00:00:00.000000Z",
+    "stac_end": "2009-01-01T23:59:59.000000Z",
+    "xml_sha256": "0f2801a716ea0d36ac01cdbeab5053b4d6921de15d7dab200c4dea445e0c80bb",
+    "metadata_source": "https://modiseuwest.blob.core.windows.net/modis-061/MOD09A1/28/06/2008361/MOD09A1.A2008361.h28v06.061.2021114041820.hdf.xml",
+    "xml_fields": [
+      "     <PGEVersion>6.1.4</PGEVersion>\n        </PGEVersionClass>\n        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2009-01-01</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2008-12-26</RangeBeginning",
+      "n>\n        </PGEVersionClass>\n        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2009-01-01</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2008-12-26</RangeBeginningDate>\n        </RangeDateTime>\n  ",
+      "        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2009-01-01</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2008-12-26</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>",
+      "        <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2009-01-01</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2008-12-26</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpat",
+      "/RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2008-12-26</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpatialDomainContainer>\n                <GPolygon>\n                    <Boundary>\n                        ",
+      "RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2008-12-26</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpatialDomainContainer>\n                <GPolygon>\n                    <Boundary>\n                        <Point>\n                       "
+    ]
+  },
+  {
+    "item": "MOD09A1.A2012177.h28v06.061.2021211083236",
+    "stac_start": "2012-06-25T00:00:00.000000Z",
+    "stac_end": "2012-07-01T23:59:59.000000Z",
+    "xml_sha256": "1eb09934bda709e16c8efe0661a7f8af2395cab18f962f6857fb681a37ef98e8",
+    "metadata_source": "https://modiseuwest.blob.core.windows.net/modis-061/MOD09A1/28/06/2012177/MOD09A1.A2012177.h28v06.061.2021211083236.hdf.xml",
+    "xml_fields": [
+      "     <PGEVersion>6.1.4</PGEVersion>\n        </PGEVersionClass>\n        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2012-07-01</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2012-06-25</RangeBeginning",
+      "n>\n        </PGEVersionClass>\n        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2012-07-01</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2012-06-25</RangeBeginningDate>\n        </RangeDateTime>\n  ",
+      "        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2012-07-01</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2012-06-25</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>",
+      "        <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2012-07-01</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2012-06-25</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpat",
+      "/RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2012-06-25</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpatialDomainContainer>\n                <GPolygon>\n                    <Boundary>\n                        ",
+      "RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2012-06-25</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpatialDomainContainer>\n                <GPolygon>\n                    <Boundary>\n                        <Point>\n                       "
+    ]
+  },
+  {
+    "item": "MOD09A1.A2015177.h28v06.061.2021326230213",
+    "stac_start": "2015-06-26T00:00:00.000000Z",
+    "stac_end": "2015-07-02T23:59:59.000000Z",
+    "xml_sha256": "f9e53254851b8d2a058922a7a9517fd1a5689e86ffc2de5dca9e6e3b5cbd0a91",
+    "metadata_source": "https://modiseuwest.blob.core.windows.net/modis-061/MOD09A1/28/06/2015177/MOD09A1.A2015177.h28v06.061.2021326230213.hdf.xml",
+    "xml_fields": [
+      "     <PGEVersion>6.1.4</PGEVersion>\n        </PGEVersionClass>\n        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2015-07-02</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2015-06-26</RangeBeginning",
+      "n>\n        </PGEVersionClass>\n        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2015-07-02</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2015-06-26</RangeBeginningDate>\n        </RangeDateTime>\n  ",
+      "        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2015-07-02</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2015-06-26</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>",
+      "        <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2015-07-02</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2015-06-26</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpat",
+      "/RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2015-06-26</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpatialDomainContainer>\n                <GPolygon>\n                    <Boundary>\n                        ",
+      "RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2015-06-26</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpatialDomainContainer>\n                <GPolygon>\n                    <Boundary>\n                        <Point>\n                       "
+    ]
+  },
+  {
+    "item": "MOD09A1.A2016361.h28v06.061.2021363190110",
+    "stac_start": "2016-12-26T00:00:00.000000Z",
+    "stac_end": "2017-01-01T23:59:59.000000Z",
+    "xml_sha256": "08205ff4e58c98dba89a0d531ca12ba48a5a6e1642714b558ae0e8aa663c9a16",
+    "metadata_source": "https://modiseuwest.blob.core.windows.net/modis-061/MOD09A1/28/06/2016361/MOD09A1.A2016361.h28v06.061.2021363190110.hdf.xml",
+    "xml_fields": [
+      "     <PGEVersion>6.1.4</PGEVersion>\n        </PGEVersionClass>\n        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2017-01-01</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2016-12-26</RangeBeginning",
+      "n>\n        </PGEVersionClass>\n        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2017-01-01</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2016-12-26</RangeBeginningDate>\n        </RangeDateTime>\n  ",
+      "        <RangeDateTime>\n            <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2017-01-01</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2016-12-26</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>",
+      "        <RangeEndingTime>23:59:59.000000</RangeEndingTime>\n            <RangeEndingDate>2017-01-01</RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2016-12-26</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpat",
+      "/RangeEndingDate>\n            <RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2016-12-26</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpatialDomainContainer>\n                <GPolygon>\n                    <Boundary>\n                        ",
+      "RangeBeginningTime>00:00:00.000000</RangeBeginningTime>\n            <RangeBeginningDate>2016-12-26</RangeBeginningDate>\n        </RangeDateTime>\n        <SpatialDomainContainer>\n            <HorizontalSpatialDomainContainer>\n                <GPolygon>\n                    <Boundary>\n                        <Point>\n                       "
+    ]
+  }
+]

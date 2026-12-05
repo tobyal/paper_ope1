@@ -1,0 +1,3 @@
+DATASET_STATUS {"dataset": "D1_legacy", "status": "DEPRECATED", "updated_utc": "2026-12-05T12:32:07.076021+00:00", "reason": "CLASS_MAPPING_UNVERIFIED", "use_for_scientific_analysis": false}
+DATASET_STATUS {"dataset": "D1", "status": "COMPLETE_VERIFIED", "updated_utc": "2026-12-05T12:32:07.093050+00:00", "product_version": "CVP_v1_1km", "verified_years": [1990, 1995, 2000, 2005, 2010, 2015, 2020], "scope": "Seven native five-year CVP snapshots only; no annual identity reconstruction", "semantic_validation": "VERIFIED"}
+CVP_MIGRATION_VERIFIED {"files": 7, "archive_hashes_match": true, "documentation_hash_match": true, "class_mapping": {"2": "Natural forest", "33": "Planted forest"}}

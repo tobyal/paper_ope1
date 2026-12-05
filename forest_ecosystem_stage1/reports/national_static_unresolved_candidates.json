@@ -1,0 +1,56 @@
+[
+  {
+    "dataset": "D7",
+    "south": 20,
+    "west": 108,
+    "status": "SPATIAL_CANDIDATE_ONLY"
+  },
+  {
+    "dataset": "D7",
+    "south": 20,
+    "west": 111,
+    "status": "SPATIAL_CANDIDATE_ONLY"
+  },
+  {
+    "dataset": "D7",
+    "south": 22,
+    "west": 119,
+    "status": "SPATIAL_CANDIDATE_ONLY"
+  },
+  {
+    "dataset": "D7",
+    "south": 23,
+    "west": 118,
+    "status": "SPATIAL_CANDIDATE_ONLY"
+  },
+  {
+    "dataset": "D7",
+    "south": 25,
+    "west": 120,
+    "status": "SPATIAL_CANDIDATE_ONLY"
+  },
+  {
+    "dataset": "D7",
+    "south": 33,
+    "west": 121,
+    "status": "SPATIAL_CANDIDATE_ONLY"
+  },
+  {
+    "dataset": "D7",
+    "south": 38,
+    "west": 122,
+    "status": "SPATIAL_CANDIDATE_ONLY"
+  },
+  {
+    "dataset": "D7",
+    "south": 38,
+    "west": 123,
+    "status": "SPATIAL_CANDIDATE_ONLY"
+  },
+  {
+    "dataset": "D7",
+    "south": 39,
+    "west": 120,
+    "status": "SPATIAL_CANDIDATE_ONLY"
+  }
+]

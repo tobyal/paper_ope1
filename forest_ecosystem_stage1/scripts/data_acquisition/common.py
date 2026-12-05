@@ -10,15 +10,29 @@ CFG=yaml.safe_load((ROOT/'configs/data_acquisition.yaml').read_text(encoding='ut
 REGISTRY=yaml.safe_load((ROOT/'configs/dataset_registry.yaml').read_text(encoding='utf-8'))
 RAW=ROOT/'data/raw';META=ROOT/'data/metadata';REPORT=ROOT/'reports';LOG=ROOT/'logs'
 LOCK=threading.RLock();RATE_LOCK=threading.Lock();LAST_REQUEST=0.
+HTTP_SESSION=requests.Session()
+HTTP_ADAPTER=requests.adapters.HTTPAdapter(pool_connections=16,pool_maxsize=16,pool_block=True)
+HTTP_SESSION.mount('https://',HTTP_ADAPTER);HTTP_SESSION.mount('http://',HTTP_ADAPTER)
 for stream in [sys.stdout,sys.stderr]:
     if hasattr(stream,'reconfigure'):stream.reconfigure(encoding='utf-8',errors='backslashreplace')
-STATUSES={'NOT_STARTED','METADATA_VERIFIED','MANIFEST_READY','SAMPLE_DOWNLOADED','SAMPLE_VERIFIED','PARTIAL_DOWNLOADED','COMPLETE_VERIFIED','AUTH_REQUIRED','NETWORK_BLOCKED','SOURCE_UNAVAILABLE','STORAGE_BLOCKED','VALIDATION_FAILED'}
+STATUSES={'NOT_STARTED','METADATA_VERIFIED','MANIFEST_READY','SAMPLE_DOWNLOADED','SAMPLE_VERIFIED','CONTINUOUS_PILOT_VERIFIED','PARTIAL_DOWNLOADED','COMPLETE_VERIFIED','AUTH_REQUIRED','NETWORK_BLOCKED','SOURCE_UNAVAILABLE','STORAGE_BLOCKED','VALIDATION_FAILED','SEMANTIC_VALIDATION_PENDING','DEPRECATED','CANDIDATE_REPLACEMENT_VERIFIED'}
+
+def active_registry():
+    return {k:v for k,v in REGISTRY.items() if v.get('active',True)}
+
+def effective_dataset(proof):
+    """Original sidecars stay immutable: source-directory identity resolves historical D1."""
+    p=Path(proof['path'])
+    if 'forest_type' in p.parts and 'forest_type_cvp' not in p.parts:return 'D1_legacy'
+    if 'forest_age_candidate_v4' in p.parts:return 'D5_candidate_v4'
+    return proof['dataset']
 
 def now():return datetime.datetime.now(datetime.timezone.utc).isoformat()
 def clean_url(value):
     p=urlsplit(str(value));return urlunsplit((p.scheme,p.hostname or '',p.path,'',''))
 def safe_error(error):
     text=re.sub(r'https?://[^\s\"\'<>]+','[URL omitted]',str(error))
+    text=re.sub(r'(?i)(with url:|for url:)\s*\S+',r'\1 [URL omitted]',text)
     return re.sub(r'(?i)(token|sig|authorization|password|secret)\s*[:=]\s*[^\s,;]+',r'\1=[redacted]',text)[:1200]
 def sanitize(value):
     if isinstance(value,dict):return {str(k):sanitize(v) for k,v in value.items() if str(k).lower() not in {'access_token','refresh_token','authorization','client_secret'}}
@@ -84,7 +98,15 @@ def request(method,url,**kwargs):
         if delay>0:time.sleep(delay)
         LAST_REQUEST=time.monotonic()
     kwargs.setdefault('timeout',(CFG['connect_timeout_seconds'],CFG['read_timeout_seconds']));kwargs.setdefault('proxies',proxies())
-    return requests.request(method,url,**kwargs)
+    for attempt in range(CFG['max_retries']+1):
+        try:
+            response=HTTP_SESSION.request(method,url,**kwargs)
+            if method.upper() in ['GET','HEAD'] and response.status_code in [429,500,502,503,504] and attempt<CFG['max_retries']:
+                retry=response.headers.get('Retry-After','');response.close();time.sleep(min(float(retry),60) if retry.isdigit() else 2**(attempt+1));continue
+            return response
+        except (requests.ConnectionError,requests.Timeout):
+            if method.upper() not in ['GET','HEAD'] or attempt==CFG['max_retries']:raise
+            time.sleep(2**(attempt+1))
 def get_json(url,method='GET',payload=None):
     for attempt in range(CFG['max_retries']+1):
         try:

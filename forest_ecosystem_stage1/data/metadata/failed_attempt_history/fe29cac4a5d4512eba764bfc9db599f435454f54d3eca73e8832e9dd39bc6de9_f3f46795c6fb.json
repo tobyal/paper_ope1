@@ -1,0 +1,9 @@
+{
+  "id": "fe29cac4a5d4512eba764bfc9db599f435454f54d3eca73e8832e9dd39bc6de9",
+  "dataset": "D4",
+  "region": "northeast",
+  "year": 2014,
+  "signature": "{\"area_method\": \"cvp-equalarea-intersection-densified-v1\", \"code_version\": \"2bfe55db7f27af227460101350ecea04786c6ddacb0afae0f33c14b8a5eac8ec\", \"dataset\": \"D4\", \"date\": \"2014-02-10\", \"forest_map_sha256\": \"e33cb7390ee57399dcc814cb5cd7bd679a2b7a02712c434265f83f617dd82969\", \"forest_map_year\": 2010, \"grid_version\": \"era5-native-0.1-origin--180.05-90.05-v1\", \"grids\": [\"era5_r0455_c3080\", \"era5_r0455_c3081\", \"era5_r0455_c3082\", \"era5_r0455_c3083\", \"era5_r0455_c3084\", \"era5_r0456_c3080\", \"era5_r0456_c3081\", \"era5_r0456_c3082\", \"era5_r0456_c3083\", \"era5_r0456_c3084\", \"era5_r0457_c3080\", \"era5_r0457_c3081\", \"era5_r0457_c3082\", \"era5_r0457_c3083\", \"era5_r0457_c3084\", \"era5_r0458_c3080\", \"era5_r0458_c3081\", \"era5_r0458_c3082\", \"era5_r0458_c3083\", \"era5_r0458_c3084\", \"era5_r0459_c3080\", \"era5_r0459_c3081\", \"era5_r0459_c3082\", \"era5_r0459_c3083\", \"era5_r0459_c3084\"], \"product\": \"modis-17A2HGF-061\", \"qa_sha256\": \"f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e\", \"region\": \"northeast\", \"sources\": [{\"item\": \"MOD17A2HGF.A2014041.h27v04.061.2021327110146\", \"window\": [283, 1307, 275, 121]}, {\"item\": \"MOD17A2HGF.A2014041.h27v04.061.2022077231952\", \"window\": [283, 1307, 275, 121]}], \"year\": 2014}",
+  "error": "Multiple source versions for same tile/date require review",
+  "utc": "2026-12-05T14:09:36.602379+00:00"
+}

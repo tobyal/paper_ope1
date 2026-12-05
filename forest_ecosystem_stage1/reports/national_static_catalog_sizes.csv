@@ -1,0 +1,3 @@
+dataset,spatial_candidate_tiles,available_catalog_files,catalog_file_bytes,not_confirmed_tiles,scope
+D7,935,926,13605869518,9,"catalog listing/HEAD sizes, no new pixel download; conservative candidate buffers can include nonland"
+D9,22,44,1270301836,0,"catalog listing/HEAD sizes, no new pixel download; conservative candidate buffers can include nonland"

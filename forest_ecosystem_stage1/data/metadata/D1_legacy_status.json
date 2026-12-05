@@ -1,0 +1,11 @@
+{
+  "dataset_id": "D1_legacy",
+  "doi": "10.5281/zenodo.15559086",
+  "status": "DEPRECATED",
+  "reason": "CLASS_MAPPING_UNVERIFIED",
+  "use_for_scientific_analysis": false,
+  "retained_directory": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type",
+  "original_sidecar_ids_preserved": true,
+  "count_in_active_D1_completion": false,
+  "updated_utc": "2026-12-05T12:32:07.075011+00:00"
+}

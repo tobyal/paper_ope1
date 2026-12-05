@@ -1,0 +1,14 @@
+{
+  "utc": "2026-12-05T15:51:14.956912+00:00",
+  "complete": true,
+  "area_and_key_invariants_pass": true,
+  "errors": [],
+  "D6_D8_calendars_complete": true,
+  "static_files": 10,
+  "static_verified": true,
+  "D10_partitions": 6,
+  "D10_native_coverage_verified": true,
+  "D10_2018_Jan_Apr": "source unavailable; not filled",
+  "D10_interpretation": "native 0.05 degree values; no forest-specific inference",
+  "D6_QA": "accept classified official labels including source backfilling/relabeling; exclude QC 1 and 3 unclassified; raw QC histogram retained"
+}

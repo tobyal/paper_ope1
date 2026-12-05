@@ -1,0 +1,22 @@
+
+7-Zip 24.09 (x64) : Copyright (c) 1999-2024 Igor Pavlov : 2024-11-29
+
+Scanning the drive for archives:
+1 file, 755254250 bytes (721 MiB)
+
+Testing archive: E:\codex_projects\paper_ope1\forest_ecosystem_stage1\data\raw\forest_type\PF_1993.7z
+--
+Path = E:\codex_projects\paper_ope1\forest_ecosystem_stage1\data\raw\forest_type\PF_1993.7z
+Type = 7z
+Physical Size = 755254250
+Headers Size = 45193
+Method = LZMA2:24
+Solid = +
+Blocks = 1
+
+Everything is Ok
+
+Folders: 1
+Files: 3516
+Size:       779287698
+Compressed: 755254250

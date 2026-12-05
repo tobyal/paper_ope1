@@ -1,857 +1,1300 @@
 {
-  "checked_utc": "2026-12-05T11:17:18.589117+00:00",
-  "scope": "Existing complete files only; publisher checksums recomputed, archive CRC evidence retained",
+  "checked_utc": "2026-12-05T14:50:14.029846+00:00",
+  "file_integrity": "PASS",
   "files": [
     {
-      "dataset": "D2",
-      "filename": "D2_2003_native_pilot.tif",
+      "dataset_id": "D2",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\era5_land\\D2_2003_native_pilot.tif",
-      "bytes": 42832,
       "sha256": "ba2f5638f704eb66449f038e1d003c8fda6e9def56e9b4fc0cbf522a680c233c",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
+      "actual_bytes": 42832,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D5",
-      "filename": "CAFA_2019.tif",
+      "dataset_id": "D5",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_age\\CAFA_2019.tif",
-      "bytes": 1994703008,
       "sha256": "71b1e404c28600c0c22c51dd2e5e6564af46f74ea29bb18744c0bd58ca47e9d3",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 1994703008,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_1990.7z",
+      "dataset_id": "D5_candidate_v4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_age_candidate_v4\\CAFA_2019_v4.tif",
+      "sha256": "4a70d10f2b066a026582e630a4a267e3d56999586ad5514cd9486ece1cfca062",
+      "actual_bytes": 1999740937,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D5_candidate_v4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_age_candidate_v4\\CAFA_2019_v4.zip",
+      "sha256": "b9e9cfa50d465230caae8c1c9089d7dc573eb9a9d4f141b00ba18ec79a88f189",
+      "actual_bytes": 1587112818,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1990.7z",
-      "bytes": 767035531,
       "sha256": "a6b2441867e9acc0768a5c9b1ec7a77f4bdeebb8679b7ac7d681efb12ed19b35",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 767035531,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_1991.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1991.7z",
-      "bytes": 763880226,
       "sha256": "9a64fcfeb7f7f77c595662918394431e6f55453cdb84a38abfb3c7a568017252",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 763880226,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_1992.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1992.7z",
-      "bytes": 760356365,
       "sha256": "37f191b19a3c0d16b95b2e71bcc32d12937fb181c71c72d7878aaf6deb2d4a42",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 760356365,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_1993.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1993.7z",
-      "bytes": 755254250,
       "sha256": "1d4db8d71cf788ef47f8642cc0d33b1dfbbdd3c9923965618643db9f0f707c45",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 755254250,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_1994.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1994.7z",
-      "bytes": 752848838,
       "sha256": "c2c72d33388c56e9986c47e545ef718829f10aa9ace2278c0652e4ead99e9c0b",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 752848838,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_1995.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1995.7z",
-      "bytes": 751596260,
       "sha256": "4c5e7abec3d1a8963784d5c41473f1556104a706c37b2f2c0758118c88a9746a",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 751596260,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_1996.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1996.7z",
-      "bytes": 749423645,
       "sha256": "aebd0920f7144d19efb0edf3d39b0edf30008ff8621a9bc4c000731709391a31",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 749423645,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_1997.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1997.7z",
-      "bytes": 747620350,
       "sha256": "878703c53ea1edddaa9cd27edbde54e3a4bcf9dcd91ce7b3a83d868ca8b7896a",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 747620350,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_1998.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1998.7z",
-      "bytes": 745424891,
       "sha256": "a417bb1be8e6a084e5b41a92e5fc425e4d08cc3ec7c250d9327da1ede4c23268",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 745424891,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_1999.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_1999.7z",
-      "bytes": 742868000,
       "sha256": "c3db9fe13466bef2772fa85e4b697eef94ef734775a94614a33a949c7138c5d4",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 742868000,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2000.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2000.7z",
-      "bytes": 740675342,
       "sha256": "23614953cb22d08e28495de0b2201a81c768e063e7f49ef3dc4dc671ef4a27a5",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 740675342,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2001.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2001.7z",
-      "bytes": 739647816,
       "sha256": "b6c472445d11fe4631fb83f93df627c8afb25f2b4fa10f314a1f2f5d086332da",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 739647816,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2002.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2002.7z",
-      "bytes": 737839541,
       "sha256": "b69dd957c00980313cc43ac6c9b227be8400a291e7a5eaa9c755140dbc566493",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 737839541,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2003.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2003.7z",
-      "bytes": 736512639,
       "sha256": "971b19f5238ce3c1b62883531a49ac86c792e5aee360bcdf1aaab06a3bd3e8aa",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 736512639,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2004.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2004.7z",
-      "bytes": 735267141,
       "sha256": "a6941b6dd6efbf49a4f4ff0530ac02697fbcbb940587d7b44f27a8b3ebd3068c",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 735267141,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2005.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2005.7z",
-      "bytes": 734951864,
       "sha256": "a36d0fb0ab48a89251a2006baf99cadbeebfef82a35ad2adbcbccafb8b4f09ed",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 734951864,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2006.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2006.7z",
-      "bytes": 737079417,
       "sha256": "9e4e1faa9e3f08603c044008eaa6575bc6318aea788cc8840e54a023be43642d",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 737079417,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2007.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2007.7z",
-      "bytes": 737880428,
       "sha256": "7ea8c16efe714791258590f2b2705945944b56d743590a8043c5d6f2b90ddff6",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 737880428,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2008.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2008.7z",
-      "bytes": 739557840,
       "sha256": "0e070cc774880cd40cdb0aa3a60d3afa318a3d683f344cac59c22d521b8d7545",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 739557840,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2009.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2009.7z",
-      "bytes": 738993189,
       "sha256": "187d035d656e657febc80239004616d96e57bbdca09bdc67d1c92f38b05a50d7",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 738993189,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2010.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2010.7z",
-      "bytes": 739972661,
       "sha256": "7dbc16ac07ba2f6d71ebaf703082e646adde8a149f113f31d5162785dfad3721",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 739972661,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2011.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2011.7z",
-      "bytes": 740959767,
       "sha256": "36a3e18b278f7766667fbff9cbcfbbf81eff533b9dc093d97bef5d59d13d59f3",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 740959767,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2012.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2012.7z",
-      "bytes": 742918668,
       "sha256": "b88d1898e132a6f3a2dd76ca1906879c91ff1bdd7d7354fba855abb889cbf77f",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 742918668,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2013.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2013.7z",
-      "bytes": 747223482,
       "sha256": "ed15ad4fcac1f81cf9af731c62d91c0db5869b1a6eb063e6bf421becd21b7e33",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 747223482,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2014.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2014.7z",
-      "bytes": 748964736,
       "sha256": "27e173e107cc3dd7d5d9a3e51ad06eed20cac385bb6b0703710598932553d7e6",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 748964736,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2015.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2015.7z",
-      "bytes": 751253164,
       "sha256": "52740a74588e17eac0ee4f6b6d873bd57069ae6fa398aa32d185f50c242c7054",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 751253164,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2016.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2016.7z",
-      "bytes": 753724384,
       "sha256": "1981e1f6fc731f4a0736d63fa1d6a187a31c008627069a1b026d21e9a69ef8ae",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 753724384,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2017.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2017.7z",
-      "bytes": 756557109,
       "sha256": "65f4d1f047cdac9a354f00a4cdaf6ffd52754c1b27b98e32b4f14a6e4e90594b",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 756557109,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2018.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2018.7z",
-      "bytes": 753511123,
       "sha256": "c2b9a71ffe5996b8fa5b1a74f5e8d64e927ac8591cd4ce43c224c47a53e01c97",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 753511123,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2019.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2019.7z",
-      "bytes": 752762896,
       "sha256": "b21e39253be7cae3199cd86e169da19376c656fbf1254b2e7400ea37a9b5c70d",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 752762896,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D1",
-      "filename": "PF_2020.7z",
+      "dataset_id": "D1_legacy",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type\\PF_2020.7z",
-      "bytes": 751434693,
       "sha256": "6c073181faf7d2648620e8fce7ee4ee65c03e4987ce9af85173c05e711e7d256",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 751434693,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D9",
-      "filename": "Hansen_GFC-2025-v1.13_datamask_30N_110E.tif",
+      "dataset_id": "D1",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type_cvp\\1990pnf.tif",
+      "sha256": "32034752cb0f70a7441cb68dee5765a6f836e87197f6755faef378ca4938afdd",
+      "actual_bytes": 953117,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D1",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type_cvp\\1995pnf.tif",
+      "sha256": "c8df7987b816786b3e50fd1209ca9a1898cc1b625a8a9a47e66b2a05d9ef586c",
+      "actual_bytes": 958363,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D1",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type_cvp\\2000pnf.tif",
+      "sha256": "9c560bfa3c3eeb5a1fb1388fb4b1244838e787dd22bc1188983e1b869c37c5f6",
+      "actual_bytes": 963507,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D1",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type_cvp\\2005pnf.tif",
+      "sha256": "560904e34f6a7acbce749d4eb5fc9bfbbb44c9d853befe6003d36836bdb30759",
+      "actual_bytes": 965393,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D1",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type_cvp\\2010pnf.tif",
+      "sha256": "e33cb7390ee57399dcc814cb5cd7bd679a2b7a02712c434265f83f617dd82969",
+      "actual_bytes": 999457,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D1",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type_cvp\\2015pnf.tif",
+      "sha256": "a92a9e6af1f4017bd0443089c0ed176364870134964b3da19618e27bd84fc018",
+      "actual_bytes": 1245513,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D1",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_type_cvp\\2020pnf.tif",
+      "sha256": "58927a5150c3a171ca35dbf15311ce4420de67ce32014b2dce2dad3750abb434",
+      "actual_bytes": 1148651,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D9",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\hansen\\Hansen_GFC-2025-v1.13_datamask_30N_110E.tif",
-      "bytes": 25148088,
       "sha256": "575b3e025d6002142ff5268fae6f7523c3c30a299cc0643b5c7acef298df09ce",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 25148088,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D9",
-      "filename": "Hansen_GFC-2025-v1.13_lossyear_30N_110E.tif",
+      "dataset_id": "D9",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\hansen\\Hansen_GFC-2025-v1.13_datamask_50N_120E.tif",
+      "sha256": "6a0a9aa1600e5ebb352e285c4f3bdd1bab396e21d4ef17cd184d3a9dfc0b64bf",
+      "actual_bytes": 16738277,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D9",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\hansen\\Hansen_GFC-2025-v1.13_lossyear_30N_110E.tif",
-      "bytes": 100173392,
       "sha256": "2ec486ab83a3c000b340dcf6b7c37a0b8c9b45a4dc2fdfea359849baff29efc6",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 100173392,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D8",
-      "filename": "Burn_Date.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2003182.h28v06.061.2021308094731\\Burn_Date.tif",
-      "bytes": 6248,
-      "sha256": "fed04f3ee39e493eb68f730b37b3f41a10686ef43bbc2a54e72d83eb52b97680",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
+      "dataset_id": "D9",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\hansen\\Hansen_GFC-2025-v1.13_lossyear_50N_120E.tif",
+      "sha256": "a4c105e70654ef6718db866e5a4925c687408686168b5bc5cb1358536f328c87",
+      "actual_bytes": 29384534,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D8",
-      "filename": "QA.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2003182.h28v06.061.2021308094731\\QA.tif",
-      "bytes": 7080,
-      "sha256": "bc2b8c243976bd2626b5d366616488785c7cc166fdf35ab611ded5e1c9b83c6c",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D8",
-      "filename": "Burn_Date.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2010182.h28v06.061.2021309001502\\Burn_Date.tif",
-      "bytes": 6244,
-      "sha256": "a59f604af861eb224e5e02a2da9cfd6da4d11b851524e92169494e2aefb8b969",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D8",
-      "filename": "QA.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2010182.h28v06.061.2021309001502\\QA.tif",
-      "bytes": 7096,
-      "sha256": "7a851f66d2925369bf6512a0c1aa2592c0467993d44712f83af9be2380f921c6",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D8",
-      "filename": "Burn_Date.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2018182.h28v06.061.2021359083916\\Burn_Date.tif",
-      "bytes": 6246,
-      "sha256": "b632d6da654251a5217d3b1175b5c593aa3271bb66c28457f008c493a9e70342",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D8",
-      "filename": "QA.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2018182.h28v06.061.2021359083916\\QA.tif",
-      "bytes": 7112,
-      "sha256": "8b85d2270dbccbf5f09a5b45ad65962420c78598a46ea9d9adfcf7d780257c43",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D8",
-      "filename": "Burn_Date.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2020183.h28v06.061.2021309111838\\Burn_Date.tif",
-      "bytes": 6246,
-      "sha256": "4b757079d8b99f4a5af9339c5b8c73c9f2396c0ea91f20e58d64f43acb880d77",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D8",
-      "filename": "QA.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2020183.h28v06.061.2021309111838\\QA.tif",
-      "bytes": 7130,
-      "sha256": "1a9d2002a7d649c7b13aae2aca1e4ac88134aba29253a972d8d6069e6b56dff6",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_b01.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_b01.tif",
-      "bytes": 14390,
-      "sha256": "3cc3d3c6a2f24deedabbc2b6908bd250225be2a9981b5f91c66998263957d8d6",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_b02.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_b02.tif",
-      "bytes": 14600,
-      "sha256": "922508d679ec754133dcb0a01c2b9770edee19723876adb9756f78ff2f1a322a",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_b03.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_b03.tif",
-      "bytes": 14338,
-      "sha256": "30aa5da134476be52028611bc33c33b5503c74e772594d4ad59453fec1807e8c",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_day_of_year.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_day_of_year.tif",
-      "bytes": 12604,
-      "sha256": "9dfb876431a3f7ccbf10c2e7b600d7704d97458faf30198ead9edde584422c12",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_qc_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_qc_500m.tif",
-      "bytes": 14256,
-      "sha256": "9e4180f7152716485fcaf687e08eaae53662cc665a40a879e3368d5200ad194a",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_state_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_state_500m.tif",
-      "bytes": 13790,
-      "sha256": "8c6b405d0c12b4c7ae0ca15a1851a5c1f5028d255a2a70da21227ad00fbaf8ff",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_b01.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_b01.tif",
-      "bytes": 14130,
-      "sha256": "a84cf117774587e95dffe91cb70b6d0d536dbdc0feb067dc289d79d0996aef50",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_b02.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_b02.tif",
-      "bytes": 14414,
-      "sha256": "370722224ba2358ad01bd78783ebee0368e465d0a3d61d9294d2c0d6b9d077ac",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_b03.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_b03.tif",
-      "bytes": 14060,
-      "sha256": "096851ee81f63d9e21c25843dc0f54f8f34f92918c6696749f7cc87b4f86431e",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_day_of_year.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_day_of_year.tif",
-      "bytes": 12380,
-      "sha256": "6cce1a96171288e067cf21541da35668a2e5b2f1c47afeed0265232f6c56ae73",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_qc_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_qc_500m.tif",
-      "bytes": 14040,
-      "sha256": "92f3e414a54dd3ce78bdb2b8d6c8bd4165b51a70965033dc56a71f1817518ab0",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_state_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_state_500m.tif",
-      "bytes": 13710,
-      "sha256": "ba634ba7f6bac42a517d60eb99d710a854c8c4b6006b674363420e8b4f9dadd3",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_b01.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_b01.tif",
-      "bytes": 14034,
-      "sha256": "4cae65898e80d458f10f29b1b96235bd779475c285c364baac36e8cc97f8ab21",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_b02.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_b02.tif",
-      "bytes": 14250,
-      "sha256": "57fdd499e0783fe32bb06849030e6fd9617c21567ec1e90dce2903afb800a879",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_b03.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_b03.tif",
-      "bytes": 13990,
-      "sha256": "8e2317bdbaebd8455385717d0885bfd064076d7dd3420c5cfba7f8806b5bf693",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_day_of_year.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_day_of_year.tif",
-      "bytes": 12552,
-      "sha256": "2c0fdb500c2ca15d878d9e60027f56e2e968e19f4718413bfaecbd62d5fccf0b",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_qc_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_qc_500m.tif",
-      "bytes": 14042,
-      "sha256": "64b0a4819d387ef6f0f5b0d9af30bbdeacbb418cca2b50a64eae1693fe209a2f",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_state_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_state_500m.tif",
-      "bytes": 13842,
-      "sha256": "10eff021d68df4231a891de36f0ae81ea811c286b95156a65eec4351433d83ae",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_b01.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_b01.tif",
-      "bytes": 14198,
-      "sha256": "2b911c6a00b1d8bbb9f59038dcddab642a682b89e1795910229f67c86816a837",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_b02.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_b02.tif",
-      "bytes": 14442,
-      "sha256": "b11aa67d80d4ea56e91c8e654fa7e4e022e7c983a7f2de53f2784093619a1e30",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_b03.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_b03.tif",
-      "bytes": 14134,
-      "sha256": "367fa29e5012fd78407c2c180d91710846e838cc3fbca2fdc08f721b906b122f",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_day_of_year.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_day_of_year.tif",
-      "bytes": 12624,
-      "sha256": "5074df3474d9fe8a5f0ff30081a65ec07a5a6ea56a32bf3f605c3ab2bb56b9f1",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_qc_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_qc_500m.tif",
-      "bytes": 14242,
-      "sha256": "a7a9934874893d7b9bceecaa07cc64ff0b27b03c03e9819287b853cd614a5caf",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D3",
-      "filename": "sur_refl_state_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_state_500m.tif",
-      "bytes": 13884,
-      "sha256": "bb1cc0d81da48dbef45cd593d14177eb9f3231a6e014dfa771fffbd2792f2ac3",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D4",
-      "filename": "Gpp_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2003209.h28v06.061.2020153001022\\Gpp_500m.tif",
-      "bytes": 8012,
-      "sha256": "7bbb1680c6df6ea455deaaa0fd6c2992f84e36887772559699bd439f8d76ff1d",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D4",
-      "filename": "Psn_QC_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2003209.h28v06.061.2020153001022\\Psn_QC_500m.tif",
-      "bytes": 6274,
-      "sha256": "ed4b72dff8c8b1cd80b432cb07ebad80aa39563c934f92d9f1305a5d879fad78",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D4",
-      "filename": "Gpp_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2010209.h28v06.061.2021183191736\\Gpp_500m.tif",
-      "bytes": 7988,
-      "sha256": "96cf01c8d416383eade5c58468b1609002c82108787634afc7a89d5621f53305",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D4",
-      "filename": "Psn_QC_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2010209.h28v06.061.2021183191736\\Psn_QC_500m.tif",
-      "bytes": 6336,
-      "sha256": "f1858ce6dd926db97601fb05c124de3862ab6a9bf0d5b52eb7655b5e68427d4e",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D4",
-      "filename": "Gpp_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2018209.h28v06.061.2021363030000\\Gpp_500m.tif",
-      "bytes": 8158,
-      "sha256": "0f6808a5e3b24a27dd95d42435da26c79754a0b806e1e875ed8531200accbc35",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D4",
-      "filename": "Psn_QC_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2018209.h28v06.061.2021363030000\\Psn_QC_500m.tif",
-      "bytes": 6408,
-      "sha256": "ee40e546fef9f3d695c9394e6fb5488e0d366ca4dd2ffb9b7feabf4866c0f5be",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D4",
-      "filename": "Gpp_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2020209.h28v06.061.2021013213240\\Gpp_500m.tif",
-      "bytes": 8102,
-      "sha256": "36baa3d45f35b2f8788e8b904c6066c63b4d8c88e1252202621db455405893ac",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D4",
-      "filename": "Psn_QC_500m.tif",
-      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2020209.h28v06.061.2021013213240\\Psn_QC_500m.tif",
-      "bytes": 6414,
-      "sha256": "661084f23aac7e1224565b49d87bfc442479588881567b9cd5958cdcc5ef84cd",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
-      "errors": []
-    },
-    {
-      "dataset": "D6",
-      "filename": "D6_2003_native_pilot.tif",
+      "dataset_id": "D6",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_landcover\\D6_2003_native_pilot.tif",
-      "bytes": 3684,
       "sha256": "9e904a1b3527bb633da421f37927612e01cdf2053eae6b0c5e7c6fed7ee77409",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
+      "actual_bytes": 3684,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D6",
-      "filename": "D6_2010_native_pilot.tif",
+      "dataset_id": "D6",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_landcover\\D6_2010_native_pilot.tif",
-      "bytes": 3602,
       "sha256": "208e9707562187eb737f1f6c4218896590b25c8f9ad2dc7486e633c47010ac89",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
+      "actual_bytes": 3602,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D6",
-      "filename": "D6_2018_native_pilot.tif",
+      "dataset_id": "D6",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_landcover\\D6_2018_native_pilot.tif",
-      "bytes": 3712,
       "sha256": "7c88aa1288511601fb8c4cf712a190089c36c388457867f0fd759ac973b095c3",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
+      "actual_bytes": 3712,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D6",
-      "filename": "D6_2020_native_pilot.tif",
+      "dataset_id": "D6",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_landcover\\D6_2020_native_pilot.tif",
-      "bytes": 3694,
       "sha256": "e78d8fdc9b5940012c592b0908c87f5d4f81aa85fe599420aad150d3528b6fce",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
+      "actual_bytes": 3694,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D7",
-      "filename": "N28E118.tif",
+      "dataset_id": "D7",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N27E117.tif",
+      "sha256": "be613f0cdcfac9a30fc538d2400ff2396fd0711d8497404412329a18e6c0d17e",
+      "actual_bytes": 20766712,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D7",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N27E118.tif",
+      "sha256": "4ab0ef2796f85561faf7a747fc26b01ad599802293949459503a37a9345d5a4c",
+      "actual_bytes": 20012994,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D7",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N28E117.tif",
+      "sha256": "e0247ecb8a0cf4b950e5b6b95e8751f9b14b5a96d05891adfc892c44d299774e",
+      "actual_bytes": 16481514,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D7",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N28E118.tif",
-      "bytes": 19259222,
       "sha256": "060ab988bfb0da55227801dd31ae1883bde3a412e473f0f298c53a97a0945e5f",
-      "publisher_checksum_recomputed": false,
-      "integrity_pass": true,
+      "actual_bytes": 19259222,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D10",
-      "filename": "TROPOMI_ANN_dcSIF_0d05deg_8day_2018.nc",
+      "dataset_id": "D7",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N44E127.tif",
+      "sha256": "9505fafc08bc6fb02169163099379f21b2de67b246ab412a036ec405a7162963",
+      "actual_bytes": 12722266,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D7",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\srtm\\N44E128.tif",
+      "sha256": "f89643a5e7186129a60e4e4b7d079fa3002681a95781a202b0cf33ccab629f32",
+      "actual_bytes": 16165972,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D10",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2018.nc",
-      "bytes": 1311402796,
       "sha256": "b38665d14b28812245147319a4de51401f0734f863d04d69b880d8246f9d3ba9",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 1311402796,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D10",
-      "filename": "TROPOMI_ANN_dcSIF_0d05deg_8day_2019.nc",
+      "dataset_id": "D10",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2019.nc",
-      "bytes": 1211680584,
       "sha256": "889b60beb6bf27f64b0f0bbdef78240b6b01c2a6efd7617fed0e072e3ca4cbe4",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 1211680584,
+      "integrity": "PASS",
       "errors": []
     },
     {
-      "dataset": "D10",
-      "filename": "TROPOMI_ANN_dcSIF_0d05deg_8day_2020.nc",
+      "dataset_id": "D10",
       "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2020.nc",
-      "bytes": 1224911674,
       "sha256": "f20d83f240c0b26af15434d99e8272a962ac68f8172c9ce854bac9a65f0ba5a6",
-      "publisher_checksum_recomputed": true,
-      "integrity_pass": true,
+      "actual_bytes": 1224911674,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D8",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2003182.h28v06.061.2021308094731\\Burn_Date.tif",
+      "sha256": "fed04f3ee39e493eb68f730b37b3f41a10686ef43bbc2a54e72d83eb52b97680",
+      "actual_bytes": 6248,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D8",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2003182.h28v06.061.2021308094731\\QA.tif",
+      "sha256": "bc2b8c243976bd2626b5d366616488785c7cc166fdf35ab611ded5e1c9b83c6c",
+      "actual_bytes": 7080,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D8",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2010182.h28v06.061.2021309001502\\Burn_Date.tif",
+      "sha256": "a59f604af861eb224e5e02a2da9cfd6da4d11b851524e92169494e2aefb8b969",
+      "actual_bytes": 6244,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D8",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2010182.h28v06.061.2021309001502\\QA.tif",
+      "sha256": "7a851f66d2925369bf6512a0c1aa2592c0467993d44712f83af9be2380f921c6",
+      "actual_bytes": 7096,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D8",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2018182.h28v06.061.2021359083916\\Burn_Date.tif",
+      "sha256": "b632d6da654251a5217d3b1175b5c593aa3271bb66c28457f008c493a9e70342",
+      "actual_bytes": 6246,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D8",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2018182.h28v06.061.2021359083916\\QA.tif",
+      "sha256": "8b85d2270dbccbf5f09a5b45ad65962420c78598a46ea9d9adfcf7d780257c43",
+      "actual_bytes": 7112,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D8",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2020183.h28v06.061.2021309111838\\Burn_Date.tif",
+      "sha256": "4b757079d8b99f4a5af9339c5b8c73c9f2396c0ea91f20e58d64f43acb880d77",
+      "actual_bytes": 6246,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D8",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_burned_area\\MCD64A1.A2020183.h28v06.061.2021309111838\\QA.tif",
+      "sha256": "1a9d2002a7d649c7b13aae2aca1e4ac88134aba29253a972d8d6069e6b56dff6",
+      "actual_bytes": 7130,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_b01.tif",
+      "sha256": "3cc3d3c6a2f24deedabbc2b6908bd250225be2a9981b5f91c66998263957d8d6",
+      "actual_bytes": 14390,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_b02.tif",
+      "sha256": "922508d679ec754133dcb0a01c2b9770edee19723876adb9756f78ff2f1a322a",
+      "actual_bytes": 14600,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_b03.tif",
+      "sha256": "30aa5da134476be52028611bc33c33b5503c74e772594d4ad59453fec1807e8c",
+      "actual_bytes": 14338,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_day_of_year.tif",
+      "sha256": "9dfb876431a3f7ccbf10c2e7b600d7704d97458faf30198ead9edde584422c12",
+      "actual_bytes": 12604,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_qc_500m.tif",
+      "sha256": "9e4180f7152716485fcaf687e08eaae53662cc665a40a879e3368d5200ad194a",
+      "actual_bytes": 14256,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2003209.h28v06.061.2020106013546\\sur_refl_state_500m.tif",
+      "sha256": "8c6b405d0c12b4c7ae0ca15a1851a5c1f5028d255a2a70da21227ad00fbaf8ff",
+      "actual_bytes": 13790,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_b01.tif",
+      "sha256": "a84cf117774587e95dffe91cb70b6d0d536dbdc0feb067dc289d79d0996aef50",
+      "actual_bytes": 14130,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_b02.tif",
+      "sha256": "370722224ba2358ad01bd78783ebee0368e465d0a3d61d9294d2c0d6b9d077ac",
+      "actual_bytes": 14414,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_b03.tif",
+      "sha256": "096851ee81f63d9e21c25843dc0f54f8f34f92918c6696749f7cc87b4f86431e",
+      "actual_bytes": 14060,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_day_of_year.tif",
+      "sha256": "6cce1a96171288e067cf21541da35668a2e5b2f1c47afeed0265232f6c56ae73",
+      "actual_bytes": 12380,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_qc_500m.tif",
+      "sha256": "92f3e414a54dd3ce78bdb2b8d6c8bd4165b51a70965033dc56a71f1817518ab0",
+      "actual_bytes": 14040,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2010209.h28v06.061.2021168000736\\sur_refl_state_500m.tif",
+      "sha256": "ba634ba7f6bac42a517d60eb99d710a854c8c4b6006b674363420e8b4f9dadd3",
+      "actual_bytes": 13710,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_b01.tif",
+      "sha256": "4cae65898e80d458f10f29b1b96235bd779475c285c364baac36e8cc97f8ab21",
+      "actual_bytes": 14034,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_b02.tif",
+      "sha256": "57fdd499e0783fe32bb06849030e6fd9617c21567ec1e90dce2903afb800a879",
+      "actual_bytes": 14250,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_b03.tif",
+      "sha256": "8e2317bdbaebd8455385717d0885bfd064076d7dd3420c5cfba7f8806b5bf693",
+      "actual_bytes": 13990,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_day_of_year.tif",
+      "sha256": "2c0fdb500c2ca15d878d9e60027f56e2e968e19f4718413bfaecbd62d5fccf0b",
+      "actual_bytes": 12552,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_qc_500m.tif",
+      "sha256": "64b0a4819d387ef6f0f5b0d9af30bbdeacbb418cca2b50a64eae1693fe209a2f",
+      "actual_bytes": 14042,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2018209.h28v06.061.2021339012823\\sur_refl_state_500m.tif",
+      "sha256": "10eff021d68df4231a891de36f0ae81ea811c286b95156a65eec4351433d83ae",
+      "actual_bytes": 13842,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_b01.tif",
+      "sha256": "2b911c6a00b1d8bbb9f59038dcddab642a682b89e1795910229f67c86816a837",
+      "actual_bytes": 14198,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_b02.tif",
+      "sha256": "b11aa67d80d4ea56e91c8e654fa7e4e022e7c983a7f2de53f2784093619a1e30",
+      "actual_bytes": 14442,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_b03.tif",
+      "sha256": "367fa29e5012fd78407c2c180d91710846e838cc3fbca2fdc08f721b906b122f",
+      "actual_bytes": 14134,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_day_of_year.tif",
+      "sha256": "5074df3474d9fe8a5f0ff30081a65ec07a5a6ea56a32bf3f605c3ab2bb56b9f1",
+      "actual_bytes": 12624,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_qc_500m.tif",
+      "sha256": "a7a9934874893d7b9bceecaa07cc64ff0b27b03c03e9819287b853cd614a5caf",
+      "actual_bytes": 14242,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_evi\\MOD09A1.A2020209.h28v06.061.2020341061645\\sur_refl_state_500m.tif",
+      "sha256": "bb1cc0d81da48dbef45cd593d14177eb9f3231a6e014dfa771fffbd2792f2ac3",
+      "actual_bytes": 13884,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2003209.h28v06.061.2020153001022\\Gpp_500m.tif",
+      "sha256": "7bbb1680c6df6ea455deaaa0fd6c2992f84e36887772559699bd439f8d76ff1d",
+      "actual_bytes": 8012,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2003209.h28v06.061.2020153001022\\Psn_QC_500m.tif",
+      "sha256": "ed4b72dff8c8b1cd80b432cb07ebad80aa39563c934f92d9f1305a5d879fad78",
+      "actual_bytes": 6274,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2010209.h28v06.061.2021183191736\\Gpp_500m.tif",
+      "sha256": "96cf01c8d416383eade5c58468b1609002c82108787634afc7a89d5621f53305",
+      "actual_bytes": 7988,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2010209.h28v06.061.2021183191736\\Psn_QC_500m.tif",
+      "sha256": "f1858ce6dd926db97601fb05c124de3862ab6a9bf0d5b52eb7655b5e68427d4e",
+      "actual_bytes": 6336,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2018209.h28v06.061.2021363030000\\Gpp_500m.tif",
+      "sha256": "0f6808a5e3b24a27dd95d42435da26c79754a0b806e1e875ed8531200accbc35",
+      "actual_bytes": 8158,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2018209.h28v06.061.2021363030000\\Psn_QC_500m.tif",
+      "sha256": "ee40e546fef9f3d695c9394e6fb5488e0d366ca4dd2ffb9b7feabf4866c0f5be",
+      "actual_bytes": 6408,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2020209.h28v06.061.2021013213240\\Gpp_500m.tif",
+      "sha256": "36baa3d45f35b2f8788e8b904c6066c63b4d8c88e1252202621db455405893ac",
+      "actual_bytes": 8102,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\modis_gpp\\MOD17A2HGF.A2020209.h28v06.061.2021013213240\\Psn_QC_500m.tif",
+      "sha256": "661084f23aac7e1224565b49d87bfc442479588881567b9cd5958cdcc5ef84cd",
+      "actual_bytes": 6414,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\032cb7005f95dfb294e857264db4952d2e8ddb7d0f23a058df29a66cd1d1ac03\\sur_refl_b03.tif",
+      "sha256": "e7c589347ae1122e79f775d153a61be01901317f0b0c3cef7de2e802e235327c",
+      "actual_bytes": 31993,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\06a76f7c61de3d4c74b5eac5516ad34303be81d649be880e0332a4325b9eae98\\sur_refl_qc_500m.tif",
+      "sha256": "4c859a44224dea7f64b9d2941fa6b4f25aebd072af2ddf6e084d1058ed11a871",
+      "actual_bytes": 3213,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\0b8de98fdf98eb8ddc481744a945b410a5d7ddca3b8395dc095b3cdf292aa9c8\\Psn_QC_500m.tif",
+      "sha256": "505a2e3a8cf4106c1e0c44d2c6f8c4313e06ddbc3da4121aa7e00ceb13c79a35",
+      "actual_bytes": 1540,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\0eebc05d6e6e42d31a4c68b880006ee85a1e8608434bc4d45bddbc641fefed43\\sur_refl_state_500m.tif",
+      "sha256": "ecc89ec457ea6edc60bee7ccb161aad432a9d1d7f246a5f261226fec97635586",
+      "actual_bytes": 3644,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\135ec387612f95ec94ae13d5ac731570ad4a7f3c4ed48c246ded67e0fb34f3b4\\Psn_QC_500m.tif",
+      "sha256": "8f9c4b8fa4648d0d02a9defacff43cf826c04f1ac9f9ba9e85f22a4a8667503a",
+      "actual_bytes": 1504,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\1f85688c476a4ea1d581d78c9ba84b59b39480491970863b354e53bc7ac062b6\\sur_refl_b03.tif",
+      "sha256": "32945d16eb05557e0f2fa82e1db34fe904fd021dd5de947d959d1a3a7df5ed1b",
+      "actual_bytes": 58451,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\211a831322380185c0f5e2f8f295b52059b062bbc2fef55d8536cfb87eda03ef\\sur_refl_day_of_year.tif",
+      "sha256": "d298d5cac97dc7dc55376a8a3a3eb37920aa9a272dd62a85f6606148868d0d54",
+      "actual_bytes": 4309,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\25d45472c4422d60381c2d024a3d809e0d4aa1734c434a0ae32507d1422ace3f\\sur_refl_state_500m.tif",
+      "sha256": "e1d487a2735eb1e69c27dd336e8bd59fd4a85f31982cb6f6179f1cf6a48f1d16",
+      "actual_bytes": 19276,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\27b68e24a49d2b3d8c94934bac47dd097fbce07351490b83c72914cdfa778241\\Psn_QC_500m.tif",
+      "sha256": "08cd54f435ed40cde278f4124b47de070468205d7fae470f45d7bdfea0898234",
+      "actual_bytes": 9330,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\3369e6a67d05515a3bc60d22ad38ecef8978494001f0d460b07291d1ef8c69af\\sur_refl_b02.tif",
+      "sha256": "93122d45769e58f5472ba695a86d93b7f5835ecd93568c1ac53c8f4989c1bca1",
+      "actual_bytes": 43245,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\381a5c99d26e6029bf517e472d77ddb6563aa4e4f505080b657622c7d98e7b19\\sur_refl_b02.tif",
+      "sha256": "10b76e89f6b77690e7a795369cb8043fa3762ea76977dfd223310cc8b116e353",
+      "actual_bytes": 59097,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\3e89cef7ea33e6aebb81ebf270dc8361c7b2d2ece98abf6a0521cb56d8941091\\Psn_QC_500m.tif",
+      "sha256": "f68e6ac639d0ddb50f1e2ca18fb7555b95a2890e2ae071a0c2ab6c06c3bdf4fd",
+      "actual_bytes": 5360,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\414826203902ead8815d45ea8e300dab931177e8d1b66511a7752f82bbc335ad\\sur_refl_b02.tif",
+      "sha256": "a50d3d84ca6004fc0d6b524fd4551c132cb3a0c227e251722549b05ebca6c492",
+      "actual_bytes": 43367,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\51f849227ab3d80eb8bc3e01ba2da0db09423bd4318a41d243267471f8a884d7\\Gpp_500m.tif",
+      "sha256": "442df8b5571239c8985a58a3bb73837b243f3ab132d9c3f3bf49a25ce99e6a65",
+      "actual_bytes": 31888,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\565cca3818f29156966c6871dcfb5a2ca4254f9d776e6d791c86bcab2366d06a\\sur_refl_b03.tif",
+      "sha256": "f8d7ef7e79ba96bee17ecf9bcb49921cac7b30f6bca91957f19d6cbf14f8cb8d",
+      "actual_bytes": 41233,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\5858ab018a8652f32c4b5f429761b4643ef4ccdd33c6f5fe6b0f4e3ab04ea556\\Gpp_500m.tif",
+      "sha256": "442df8b5571239c8985a58a3bb73837b243f3ab132d9c3f3bf49a25ce99e6a65",
+      "actual_bytes": 31888,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\5e8b85bc8575f5f3aa0fb1ab7642257c0cf0c43a17d955df3f76257724152d22\\Psn_QC_500m.tif",
+      "sha256": "505a2e3a8cf4106c1e0c44d2c6f8c4313e06ddbc3da4121aa7e00ceb13c79a35",
+      "actual_bytes": 1540,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\5f13ec0a22274ff5dfe3b8aa10626d5d939de7fa4e23e6435b7a9fff63f2576d\\Gpp_500m.tif",
+      "sha256": "393432095a9a5eb6f3f9b7ab5203e583c2e1b9f237ae05c694f3104d37fca32d",
+      "actual_bytes": 2100,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\6507c003bb79f47c9e0c8d8fb8299edb9d7f985c340558293852955b552bcfb7\\Psn_QC_500m.tif",
+      "sha256": "8f9c4b8fa4648d0d02a9defacff43cf826c04f1ac9f9ba9e85f22a4a8667503a",
+      "actual_bytes": 1504,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\66ccea7ed59636551094445c7d159f13c210cff1bdc1b2c9f68dcede05aee3fd\\sur_refl_day_of_year.tif",
+      "sha256": "d5955a69f091daf1aaedf029f7856bd9e6fb2ce36b41edd0f220bd2d15abf92b",
+      "actual_bytes": 2407,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\68e09df9236b5a2368e40f946627c400b363e327526fa52d73aad1145e35e7ca\\sur_refl_b02.tif",
+      "sha256": "39b11af716fd32402b6f006d877bb4af5de31a93400afe7c5c9455c8741434e2",
+      "actual_bytes": 54183,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\6caf33c3ee7b1c7fc8be9f2b0803cb94d4b1f728e9efcf7f75a3edf3e5b452e8\\Gpp_500m.tif",
+      "sha256": "c3c3ed441ab9c265478b63e0861d9eb1fd79da422cb2ad55c2a7c36b602d7ab6",
+      "actual_bytes": 41880,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\6d88a4867bdeb907e64528fb22d43af26a9f630063476d3294f80d6c190a13d8\\Gpp_500m.tif",
+      "sha256": "f99e2a704203c0030ba70b5bf02643f215c259b77915054fcf4f163444a41233",
+      "actual_bytes": 2173,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\6ddd4bdc81e6965ef2e3ba53318202b84982c7c67df1f37c52464482e942f799\\Gpp_500m.tif",
+      "sha256": "393432095a9a5eb6f3f9b7ab5203e583c2e1b9f237ae05c694f3104d37fca32d",
+      "actual_bytes": 2100,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\7063b82e85659fa76648539dc0d4e73fd20eac43856d35312bfceb2cc5f8148f\\sur_refl_day_of_year.tif",
+      "sha256": "619669cc2653f02691bc6493b58688a4c57c24fe1b32c316082dd7c5850b91de",
+      "actual_bytes": 3783,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\81d59e36b68523f397d351521835d0324cac411c5fdf3998f9a1479ebcfa2865\\sur_refl_qc_500m.tif",
+      "sha256": "f453bb19ea7023c7c446f28d6134c6667cdcdf46897b97425d3f44caf686abd9",
+      "actual_bytes": 4907,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\87cbd10070468063fbeb2b218688d00757332d689cafc1cdad495a881cd1f1f2\\sur_refl_state_500m.tif",
+      "sha256": "2bcfc8aa21a0f6b54ec424b79732bd7c323b2801befbacdee9a1cf882cca6387",
+      "actual_bytes": 13462,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\8d729fb525244f42d27d22a3d29c2354c1d02e35bc2e730296f65cbfc7fdd6d1\\Psn_QC_500m.tif",
+      "sha256": "8f9c4b8fa4648d0d02a9defacff43cf826c04f1ac9f9ba9e85f22a4a8667503a",
+      "actual_bytes": 1504,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\944c2ec705518a15fa105f89af121a97a180a9f97e81ffd7a2da55b8d648980d\\sur_refl_state_500m.tif",
+      "sha256": "90badb49d4a113b31fa036d094f14c97702fa976d7d45587e3ffc4e46a971f7f",
+      "actual_bytes": 19790,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\9525b2b5f7360e64106349063a7e69e50c2082ca4b9a38a810bf116a2829f2eb\\sur_refl_qc_500m.tif",
+      "sha256": "ae39810c5b6d86189d259afa34b0f3b1e715503d2f91fb5c259f5f021dd4ebd7",
+      "actual_bytes": 4857,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\953f3530a17f4ed5acbe18239b8e66305ea6218b9ed459244b06f8e65ea8e1ab\\Gpp_500m.tif",
+      "sha256": "f022e927b31e245ef0622ec46ff2e0671964b5348b979a8956cbe8549f77da5b",
+      "actual_bytes": 34926,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\974c56baf3b4c66a9b82798b507661811bfbb1ebac70c57b26ed8632bc3c63df\\sur_refl_qc_500m.tif",
+      "sha256": "2ca398b7d41042e10dfa3fe808925f6ffbd656e7d8658501d5393fd54a34e5d8",
+      "actual_bytes": 3825,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\983d625c33c3c55fb639b3e684405755870e13a0771a3e8c6ec3b08950602651\\sur_refl_b01.tif",
+      "sha256": "47d942e5206d0ed0624157fa0b54ce4d38aaf6232da72b46bb123f093edd4fc9",
+      "actual_bytes": 53481,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\a023b1c8732e3a1a953507e2d593dd46d280479c66b2cf0e907fec5d4a812d2e\\sur_refl_b01.tif",
+      "sha256": "c962b6aeb5a94217a26a5666b6f3b3dfb459f5af9183c0fd9bf1e980e4b7a7a3",
+      "actual_bytes": 39929,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\a5335b87e020475c535acdb3b4633edbfd5d0092b5128d8609a9ef0071c46250\\Psn_QC_500m.tif",
+      "sha256": "9d4c04f200a2248f91899ec3fe29bad68161cff8974a19a89c2011d2ddeb02a2",
+      "actual_bytes": 9462,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\a83d0a8ee61bc71536ace0d278f78381deed87398de959dc546ca75e72f7dfa9\\Gpp_500m.tif",
+      "sha256": "c3c3ed441ab9c265478b63e0861d9eb1fd79da422cb2ad55c2a7c36b602d7ab6",
+      "actual_bytes": 41880,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\b13fe9bbbec2375d45e37f5cf26cecff1f44415462645c0d29a446e7d7b7e186\\Gpp_500m.tif",
+      "sha256": "393432095a9a5eb6f3f9b7ab5203e583c2e1b9f237ae05c694f3104d37fca32d",
+      "actual_bytes": 2100,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\b6813094a33f81a07de348e1d7d2daa8ffc4eada41a1a22045ea817c5fa0f8fb\\sur_refl_qc_500m.tif",
+      "sha256": "5b95625ffe5fc4dc67ef56c7c40e0cca14033cf19359cbd3303b636547659891",
+      "actual_bytes": 3301,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\b7a358b53bd5d1c487bd92a3c982f17c4bc10f0fb27e0317b214e0e3cf001dff\\Psn_QC_500m.tif",
+      "sha256": "505a2e3a8cf4106c1e0c44d2c6f8c4313e06ddbc3da4121aa7e00ceb13c79a35",
+      "actual_bytes": 1540,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\bccd8d95244a81eda8aac8161c306ca88992a5a4cec2a2abab782e0dc4bc2509\\Gpp_500m.tif",
+      "sha256": "6b50536f641632bb7b96f7ab660e1aa1321b40cd7d74226f842d080fdbf67d0a",
+      "actual_bytes": 28884,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\be7534ba1f5a6d842c09ad0e808fc125cba7496df4cdb5b5739ef655d1eb022c\\sur_refl_b02.tif",
+      "sha256": "773b8cd9763b6517a85089cfe3cc543c87d1578b405c0c10f357ff663492079f",
+      "actual_bytes": 43623,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\c3c556142b432780cae5927602f76745c352618ea66516a9a668475d1a2a3f4e\\sur_refl_b01.tif",
+      "sha256": "7de9fed03c17e67387cae3783fe613c5d97c49b4e274454bebf058708350fa85",
+      "actual_bytes": 58993,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\c562924132590f960af45e569bc83bc64842a1de98efa97725f4239fa4d2144f\\Gpp_500m.tif",
+      "sha256": "86c43da81b543b2b40398fdd7da6553d66907fb99d539ae11efa8dcc23c094ea",
+      "actual_bytes": 33781,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\cb1dc462fd250952e35d7903145863ddf94e18bdc9cc1c752a21e8d274f57885\\sur_refl_day_of_year.tif",
+      "sha256": "d567e93cd96b64dd7260446d2176a46daa606fc85afae19eca3087d0e7c377d5",
+      "actual_bytes": 14059,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\cc7e0fe11d9ad86f1aab955f8e361b819c333028bd6cecf9b22901b272f88011\\sur_refl_b03.tif",
+      "sha256": "6f14d1065cf20774cb737218ecd4b5e830ac1d15d18fdd8a832013538299f1f9",
+      "actual_bytes": 37803,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\d07852c98e5acd887e54183f781b92ecbe822dfb711842904e079b21a7c996b4\\sur_refl_day_of_year.tif",
+      "sha256": "f53a0d048c42806a035e01067ba8693bf137f5654f3bfa3596df5e88e94252e4",
+      "actual_bytes": 13209,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\d0faf4e7d078b7fd4389a09d131b86bb30bd879cc3e2f3da30f6a6f03b0b7138\\sur_refl_state_500m.tif",
+      "sha256": "c5df5c08cf846f8fd40c079a3af4495ed3fdaff795459e543b785252e7162422",
+      "actual_bytes": 4074,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\d3ee2e83be2ebfb5fe5e6136cefea8a7c919c5963932184e3efa8b0518e9fa95\\Psn_QC_500m.tif",
+      "sha256": "505a2e3a8cf4106c1e0c44d2c6f8c4313e06ddbc3da4121aa7e00ceb13c79a35",
+      "actual_bytes": 1540,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\d60d6704733f2915494db2d10a19fad90f83639f71efdac9312bf1cf0990710f\\sur_refl_b01.tif",
+      "sha256": "af13e1334825021ecec0f4fe180d429d421e4dcfadbc0b62e47f3b3ba3a4df9b",
+      "actual_bytes": 33733,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\d94c2867c1e8cba162593a2336031c85b5102b3fecd2c12d350396948c6bf996\\Gpp_500m.tif",
+      "sha256": "f022e927b31e245ef0622ec46ff2e0671964b5348b979a8956cbe8549f77da5b",
+      "actual_bytes": 34926,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\d993b32499714b791b06c594acde0c3a41443a02f7a165d67b953de6cc846fc1\\sur_refl_b02.tif",
+      "sha256": "68f59c619e717a0805895a40ff08f78aeee67518288c282551104c223a6c2389",
+      "actual_bytes": 38307,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\db52ad046a4181285c80be8d5325da846b08b549150b02b1a6a2e3ed2831baf6\\sur_refl_b03.tif",
+      "sha256": "208e2ea08ff8b1bd02bd5cfa3b67ecac54b56996b85d1728ef6badcd65b848be",
+      "actual_bytes": 38191,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\dbe5c7140e299d56dba0aebb7389cafef50ce59dcc5cf2cb38915100f66f40b5\\Psn_QC_500m.tif",
+      "sha256": "002ffbe530b8e7b36b42627aa5ed7001e562b9d4d165c7e11a944d8dc510ede4",
+      "actual_bytes": 9436,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D4",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\e18a002cb0b7f4e048102803ee0e66f7373665733ec73d3293960bcf5e29258e\\Psn_QC_500m.tif",
+      "sha256": "8f9c4b8fa4648d0d02a9defacff43cf826c04f1ac9f9ba9e85f22a4a8667503a",
+      "actual_bytes": 1504,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\e65ff00b5160df5d19c2f904a9ec9f0636471914e6816f157ab424d286d6219b\\sur_refl_b01.tif",
+      "sha256": "c28e946c77dfaa3e4438914e42838228b922afd36d04b8537b53211792c5e5c0",
+      "actual_bytes": 39133,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\eb6a0e3a670e50ca9b4d6e8258147ee6e6e50efc677f9150c4e4df30e44f54d4\\sur_refl_day_of_year.tif",
+      "sha256": "7130a18c355cb24aba5a5251786fa829682e0c80cae9c101e3ee4cc01b4313b0",
+      "actual_bytes": 7683,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\ecc6a17b0b34e88e40ede158ad60a331f132500ba98ddc17111a306275d79117\\sur_refl_state_500m.tif",
+      "sha256": "05034ff16baeb95728d8592d8aa7863c4cec1dba3e0d91b81964fc5013b1c869",
+      "actual_bytes": 4332,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\edf061a7701f7c5650645a98232a732706f3c27838ea3f5db35dd6777306a388\\sur_refl_b01.tif",
+      "sha256": "67c69f78f3022279f784ab8fe08c6d89bf745d5c0750e34a5e8d66b28a06dc01",
+      "actual_bytes": 41607,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\f084b7abd1eb4bd0349cd0abed30b6f9e4d174c959555a6bf70f1efe3b5d4e1c\\sur_refl_qc_500m.tif",
+      "sha256": "27af3705a94e68db384f68d6ed4e0cf0fe71d148c303e5349ae81ba65725d709",
+      "actual_bytes": 3379,
+      "integrity": "PASS",
+      "errors": []
+    },
+    {
+      "dataset_id": "D3",
+      "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\f1a71df929f303136e54fa0128e7aad7fc1fe49af524fe09b5effc340c983b28\\sur_refl_b03.tif",
+      "sha256": "3f5a6ae7966933454c76667ef3ddd40773ae541b48cec32c846d295b22423b7c",
+      "actual_bytes": 52735,
+      "integrity": "PASS",
       "errors": []
     }
   ],
-  "counts": {
-    "D2": 1,
-    "D5": 1,
-    "D1": 31,
-    "D9": 2,
-    "D8": 8,
-    "D3": 24,
-    "D4": 8,
-    "D6": 4,
-    "D7": 1,
-    "D10": 3
-  },
   "failures": [],
-  "all_integrity_checks_passed": true,
-  "line_counts": {
-    "data/metadata/download_manifest.jsonl": 229,
-    "logs/data_acquisition.log": 516
+  "D1_semantics": "VERIFIED",
+  "D1_expected_years": [
+    1990,
+    1995,
+    2000,
+    2005,
+    2010,
+    2015,
+    2020
+  ],
+  "manifest_coverage": {
+    "verified_records": 5728,
+    "hash_errors": [],
+    "hashes_recomputed": false,
+    "integrity_pass": true,
+    "continuous_coverage_complete": true,
+    "counts_are_not_completeness_criteria": true
   },
-  "d1_class_mapping_verified": false,
-  "d1_class_mapping_status": "CLASS_MAPPING_PENDING",
-  "full_national_processing_ready": false
+  "counts_are_not_completeness_criteria": true,
+  "legacy_in_active_statistics": false,
+  "manifest_coverage_checked_utc": "2026-12-05T15:47:41.090457+00:00"
 }

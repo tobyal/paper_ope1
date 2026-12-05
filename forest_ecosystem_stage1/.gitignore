@@ -49,3 +49,19 @@ id_ed25519*
 *.download.lock
 .append.lock
 *.tmp
+reports/internal/
+data/cache/
+data/processed/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+*.lock
+
+# Research tables and downloaded source documents stay local.
+*.parquet
+*.feather
+*.arrow
+*.pdf
+*_paper_text.txt
+*.html

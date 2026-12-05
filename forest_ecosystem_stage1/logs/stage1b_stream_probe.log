@@ -1,0 +1,2 @@
+{'sur_refl_b01': [(25, 46), 'int16'], 'sur_refl_b02': [(25, 46), 'int16'], 'sur_refl_b03': [(25, 46), 'int16'], 'sur_refl_qc_500m': [(25, 46), 'uint32'], 'sur_refl_state_500m': [(25, 46), 'uint16'], 'sur_refl_day_of_year': [(25, 46), 'uint16']}
+network 2523142 seconds 12.578000000008615

@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\finalize_stage1b.py", line 48, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\finalize_stage1b.py", line 21, in run
+    assert counts==dict(D2=240,D3=1656,D4=1656,PAIR=1656,D6=36,D8=484),counts
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'D2': 240, 'D3': 1656, 'D4': 1656, 'D6': 36, 'D8': 484, 'PAIR': 1655}

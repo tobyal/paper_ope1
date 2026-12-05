@@ -1,0 +1,7 @@
+{
+  "dataset": "D1_legacy",
+  "status": "DEPRECATED",
+  "updated_utc": "2026-12-05T12:32:07.076021+00:00",
+  "reason": "CLASS_MAPPING_UNVERIFIED",
+  "use_for_scientific_analysis": false
+}

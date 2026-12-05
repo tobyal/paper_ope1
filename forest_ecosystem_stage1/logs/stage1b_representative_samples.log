@@ -1,0 +1,16 @@
+REPRESENTATIVE_REGION_RETAINED {"region": "southeast", "dataset": "D3", "date": "2003-07-20"}
+REPRESENTATIVE_REGION_RETAINED {"region": "southeast", "dataset": "D4", "date": "2003-07-20"}
+Traceback (most recent call last):
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\retain_region_samples.py", line 30, in <module>
+    if __name__=='__main__':run()
+                            ^^^^^
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\retain_region_samples.py", line 15, in run
+    win=get_window(item,region['bbox']);raw,provenance,af,crs=read_item(dataset,item,window=win)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\stream_stac.py", line 62, in get_window
+    return window_for_bbox(Affine(*p['proj:transform']),p['proj:wkt2'],bbox,w,h)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts\data_acquisition\download_stac.py", line 27, in window_for_bbox
+    if c1<=c0 or r1<=r0:raise ValueError('Requested region does not overlap source native tile')
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Requested region does not overlap source native tile

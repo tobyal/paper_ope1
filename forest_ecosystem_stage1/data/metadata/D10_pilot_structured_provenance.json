@@ -1,0 +1,282 @@
+[
+  {
+    "dataset": "D10",
+    "region": "southeast",
+    "year": 2018,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\sif_native\\year=2018\\southeast.parquet",
+    "rows": 3100,
+    "native_time_steps": 31,
+    "first_date": "2018-05-01",
+    "last_date": "2018-12-27",
+    "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2018.nc",
+    "source_sha256": "b38665d14b28812245147319a4de51401f0734f863d04d69b880d8246f9d3ba9",
+    "source_variable_semantics": {
+      "sif_dc": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": "mW/m2/nm/sr"
+      },
+      "sif_dc_std": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": null
+      },
+      "cloud_fraction": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": "-"
+      },
+      "cloud_fraction_std": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": null
+      },
+      "n": {
+        "dtype": "float32",
+        "scale_factor": 1.0,
+        "add_offset": 0.0,
+        "fill_value": -999.0,
+        "units": ""
+      }
+    },
+    "output_sha256": "8d409cb035d1cc2eaf0684843ef6052e3c95265c8ed1f3d537d33fd2e778d0f9",
+    "actual_bytes": 39033,
+    "network_payload_bytes": 0,
+    "source_files_reused": true,
+    "forest_specific_interpretation": false,
+    "scales_not_yet_applied": true,
+    "source_mask_preserved_as_null": true
+  },
+  {
+    "dataset": "D10",
+    "region": "northeast",
+    "year": 2018,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\sif_native\\year=2018\\northeast.parquet",
+    "rows": 3100,
+    "native_time_steps": 31,
+    "first_date": "2018-05-01",
+    "last_date": "2018-12-27",
+    "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2018.nc",
+    "source_sha256": "b38665d14b28812245147319a4de51401f0734f863d04d69b880d8246f9d3ba9",
+    "source_variable_semantics": {
+      "sif_dc": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": "mW/m2/nm/sr"
+      },
+      "sif_dc_std": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": null
+      },
+      "cloud_fraction": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": "-"
+      },
+      "cloud_fraction_std": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": null
+      },
+      "n": {
+        "dtype": "float32",
+        "scale_factor": 1.0,
+        "add_offset": 0.0,
+        "fill_value": -999.0,
+        "units": ""
+      }
+    },
+    "output_sha256": "c8aa57eda54ee567ef896002c2eb0cb983acc7823c64c8f97eed89f9327f17e6",
+    "actual_bytes": 41464,
+    "network_payload_bytes": 0,
+    "source_files_reused": true,
+    "forest_specific_interpretation": false,
+    "scales_not_yet_applied": true,
+    "source_mask_preserved_as_null": true
+  },
+  {
+    "dataset": "D10",
+    "region": "southeast",
+    "year": 2019,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\sif_native\\year=2019\\southeast.parquet",
+    "rows": 4600,
+    "native_time_steps": 46,
+    "first_date": "2019-01-01",
+    "last_date": "2019-12-27",
+    "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2019.nc",
+    "source_sha256": "889b60beb6bf27f64b0f0bbdef78240b6b01c2a6efd7617fed0e072e3ca4cbe4",
+    "source_variable_semantics": {
+      "sif_dc": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": "mW/m2/nm/sr"
+      },
+      "cloud_fraction": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": "-"
+      },
+      "n": {
+        "dtype": "float32",
+        "scale_factor": 1.0,
+        "add_offset": 0.0,
+        "fill_value": -999.0,
+        "units": ""
+      }
+    },
+    "output_sha256": "e91c3bad5b1d8d38d51dfd2233c3c424beae2da49cd5137e902b369766f49508",
+    "actual_bytes": 33642,
+    "network_payload_bytes": 0,
+    "source_files_reused": true,
+    "forest_specific_interpretation": false,
+    "scales_not_yet_applied": true,
+    "source_mask_preserved_as_null": true
+  },
+  {
+    "dataset": "D10",
+    "region": "northeast",
+    "year": 2019,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\sif_native\\year=2019\\northeast.parquet",
+    "rows": 4600,
+    "native_time_steps": 46,
+    "first_date": "2019-01-01",
+    "last_date": "2019-12-27",
+    "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2019.nc",
+    "source_sha256": "889b60beb6bf27f64b0f0bbdef78240b6b01c2a6efd7617fed0e072e3ca4cbe4",
+    "source_variable_semantics": {
+      "sif_dc": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": "mW/m2/nm/sr"
+      },
+      "cloud_fraction": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": "-"
+      },
+      "n": {
+        "dtype": "float32",
+        "scale_factor": 1.0,
+        "add_offset": 0.0,
+        "fill_value": -999.0,
+        "units": ""
+      }
+    },
+    "output_sha256": "545b6dbae8bf8ef090f11fadf6c58826d299234e2f56102c84515d17175c2454",
+    "actual_bytes": 37297,
+    "network_payload_bytes": 0,
+    "source_files_reused": true,
+    "forest_specific_interpretation": false,
+    "scales_not_yet_applied": true,
+    "source_mask_preserved_as_null": true
+  },
+  {
+    "dataset": "D10",
+    "region": "southeast",
+    "year": 2020,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\sif_native\\year=2020\\southeast.parquet",
+    "rows": 4600,
+    "native_time_steps": 46,
+    "first_date": "2020-01-01",
+    "last_date": "2020-12-26",
+    "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2020.nc",
+    "source_sha256": "f20d83f240c0b26af15434d99e8272a962ac68f8172c9ce854bac9a65f0ba5a6",
+    "source_variable_semantics": {
+      "sif_dc": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": "mW/m2/nm/sr"
+      },
+      "cloud_fraction": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": "-"
+      },
+      "n": {
+        "dtype": "float32",
+        "scale_factor": 1.0,
+        "add_offset": 0.0,
+        "fill_value": -999.0,
+        "units": ""
+      }
+    },
+    "output_sha256": "0e0e44a0899d892c1634e179fdf7945165d9fe69150ae4452e9a05f986c26c01",
+    "actual_bytes": 33566,
+    "network_payload_bytes": 0,
+    "source_files_reused": true,
+    "forest_specific_interpretation": false,
+    "scales_not_yet_applied": true,
+    "source_mask_preserved_as_null": true
+  },
+  {
+    "dataset": "D10",
+    "region": "northeast",
+    "year": 2020,
+    "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\processed\\stage1b\\sif_native\\year=2020\\northeast.parquet",
+    "rows": 4600,
+    "native_time_steps": 46,
+    "first_date": "2020-01-01",
+    "last_date": "2020-12-26",
+    "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\tropomi_sif\\TROPOMI_ANN_dcSIF_0d05deg_8day_2020.nc",
+    "source_sha256": "f20d83f240c0b26af15434d99e8272a962ac68f8172c9ce854bac9a65f0ba5a6",
+    "source_variable_semantics": {
+      "sif_dc": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": "mW/m2/nm/sr"
+      },
+      "cloud_fraction": {
+        "dtype": "int16",
+        "scale_factor": 9.999999747378752e-05,
+        "add_offset": 0.0,
+        "fill_value": -32768.0,
+        "units": "-"
+      },
+      "n": {
+        "dtype": "float32",
+        "scale_factor": 1.0,
+        "add_offset": 0.0,
+        "fill_value": -999.0,
+        "units": ""
+      }
+    },
+    "output_sha256": "ae92885c388837de01c547f874f29b066cf562298e213dfc8f1f32380a74dd3a",
+    "actual_bytes": 37513,
+    "network_payload_bytes": 0,
+    "source_files_reused": true,
+    "forest_specific_interpretation": false,
+    "scales_not_yet_applied": true,
+    "source_mask_preserved_as_null": true
+  }
+]

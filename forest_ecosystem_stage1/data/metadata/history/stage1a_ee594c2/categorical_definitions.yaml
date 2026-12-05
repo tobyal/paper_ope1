@@ -1,0 +1,53 @@
+policy: Source definitions only. No classification masks are generated in Stage 1.
+D1:
+  source: https://zenodo.org/records/15559086
+  verified: false
+  definitions: {10: null, 11: null, 12: null}
+  nodata: -128
+  authoritative_mapping: null
+  status: CLASS_MAPPING_PENDING
+D5:
+  source: https://api.figshare.com/v2/articles/24464170/versions/3
+  product: CAFA V2.0
+  special_values: {-1: 非森林, 0: 扰动当年的零年林龄, 32767: NoData}
+  positive_values_unit: year
+D6:
+  source: https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MCD12Q1
+  product: MCD12Q1.061
+  LC_Type1:
+    1: 常绿针叶林
+    2: 常绿阔叶林
+    3: 落叶针叶林
+    4: 落叶阔叶林
+    5: 混交林
+    6: 密闭灌丛
+    7: 开放灌丛
+    8: 木本稀树草原
+    9: 稀树草原
+    10: 草地
+    11: 永久湿地
+    12: 农田
+    13: 城镇和建设用地
+    14: 农田与自然植被镶嵌
+    15: 永久积雪和冰
+    16: 裸地
+    17: 水体
+  QC:
+    0: 已分类陆地
+    1: 缺测未分类陆地，产品标记为裸地
+    2: 已分类水体
+    3: 缺测未分类水体
+    4: 海冰分类按水体与高程条件改为水体
+    5: 水体与陆地掩膜不一致，改用次选类别
+    6: 根据低温条件补标积雪或冰
+    7: 根据高温条件把积雪或冰改标裸地
+    8: 稳定化标签缺失，回填稳定化前结果
+    9: 根据气候条件调整森林类型
+  local_export_nodata: 65535
+  note: IGBP land cover does not distinguish planted versus natural forest.
+D9:
+  source: https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/download.html
+  product: GFC-2025-v1.13
+  datamask: {0: 无数据, 1: 陆地, 2: 持久水体}
+  lossyear: {0: 产品未标记森林损失, 1_to_25: 对应2001至2025年损失}
+  note: Land or no-loss codes are not evidence of planted or natural forest identity.

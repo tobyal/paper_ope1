@@ -3,15 +3,15 @@ import csv,json,collections,math
 import numpy as np,pandas as pd,rasterio
 from common import *
 
-def forest_tiles():
+def legacy_forest_tiles():
     rows=[]
     for p in sorted((RAW/'forest_type/extracted_2020').rglob('*.tif')):
         with rasterio.open(p) as ds:
             rows.append({'path':str(p),'filename':p.name,'bytes':p.stat().st_size,'year':2020,'west':ds.bounds.left,'east':ds.bounds.right,'south':ds.bounds.bottom,'north':ds.bounds.top,'crs':ds.crs.to_string(),'width':ds.width,'height':ds.height,'x_resolution':ds.res[0],'y_resolution':ds.res[1],'nodata':ds.nodata,'status':'SAMPLE_VERIFIED','category_mapping_status':'CLASS_MAPPING_PENDING'})
-    pd.DataFrame(rows).to_csv(META/'D1_2020_native_tile_inventory.csv',index=False)
+    pd.DataFrame(rows).to_csv(META/'D1_legacy_2020_native_tile_inventory.csv',index=False)
     if len(rows)!=3516:raise ValueError('Extracted 2020 archive raster count changed')
     # Tile envelopes describe only the publisher's raster coverage. They are NOT a PF/NF mask.
-    save_json(META/'D1_native_footprint.json',{'status':'METADATA_VERIFIED','tiles':len(rows),'bounds':[min(x['west'] for x in rows),min(x['south'] for x in rows),max(x['east'] for x in rows),max(x['north'] for x in rows)],'selection_use':'publisher raster tile footprints only; code meanings unresolved','native_crs':sorted(set(x['crs'] for x in rows)),'native_resolutions':sorted(set((x['x_resolution'],x['y_resolution']) for x in rows))})
+    save_json(META/'D1_legacy_native_footprint.json',{'dataset':'D1_legacy','status':'DEPRECATED','tiles':len(rows),'bounds':[min(x['west'] for x in rows),min(x['south'] for x in rows),max(x['east'] for x in rows),max(x['north'] for x in rows)],'selection_use':'historical audit only; prohibited for active planning','native_crs':sorted(set(x['crs'] for x in rows)),'native_resolutions':sorted(set((x['x_resolution'],x['y_resolution']) for x in rows))})
     return rows
 
 def quality():
@@ -31,7 +31,7 @@ def quality():
     pd.DataFrame(rows).to_csv(REPORT/'native_sample_quality.csv',index=False)
     # Existing data are inventoried, not merged or silently substituted.
     old=Path(CFG['existing_project_root']);reuse=[
-        {'path':str(old/'reports/round2a_full/national_forest_grid_inventory.parquet'),'role':'prior CVP 1 km derived grid inventory','eligible_for_stage1_raw_reuse':False,'reason':'New D1 is a different annual 30 m dataset; no final resampling in Stage 1'},
+        {'path':str(old/'reports/round2a_full/national_forest_grid_inventory.parquet'),'role':'prior CVP derived grid inventory','eligible_for_stage1_raw_reuse':False,'reason':'Stage 1B recomputes area denominators and historical union from the seven independently verified native CVP grids'},
         {'path':str(old/'data/raw/round2a'),'role':'old ERA5/MOD13Q1/CVP files','eligible_for_stage1_raw_reuse':False,'reason':'MOD13Q1 is not MOD09A1; no replacement. ERA5 may be reused only after source-variable/time/native-affine/hash checks'},
         {'path':'F:/codex_data/paper_ope1/round2a_full/raw/era5','role':'earlier verified ERA5 quarterly windows','eligible_for_stage1_raw_reuse':True,'reason':'1981 windows may serve D2; 2024 data are outside this stage period; files remain in their old location'},
         {'path':CFG['python_runtime'],'role':'existing Python 3.12 runtime with GEE/raster/NetCDF libraries','eligible_for_stage1_raw_reuse':True,'reason':'Runtime reused without changing old project code or data'}]
@@ -61,4 +61,4 @@ def gee_quality():
     pd.DataFrame(rows).to_csv(REPORT/'gee_native_sample_quality.csv',index=False)
     log('GEE_NATIVE_QUALITY_CHECKED',bands=len(rows),unknown_class_rows=sum(x.get('unknown_class_values','[]')!='[]' for x in rows),nonfinite_nonfill_pixels=sum(x['nonfinite_nonfill_pixels'] for x in rows))
 
-if __name__=='__main__':forest_tiles();quality();gee_quality();log('NATIVE_AUDIT_COMPLETE')
+if __name__=='__main__':quality();gee_quality();log('NATIVE_AUDIT_COMPLETE',active_forest_product='CVP_v1_1km')

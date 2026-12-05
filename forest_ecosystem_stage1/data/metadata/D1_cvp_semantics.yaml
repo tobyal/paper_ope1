@@ -1,0 +1,31 @@
+dataset_id: D1
+product: CVP_v1_1km
+doi: 10.12199/nesdc.ecodb.rs.2024.025
+product_version: v1.0
+authors:
+- Cheng Kai
+- Guo Qinghua
+expected_years:
+- 1990
+- 1995
+- 2000
+- 2005
+- 2010
+- 2015
+- 2020
+expected_files: 7
+spatial_resolution_m: 1000
+temporal_interval_years: 5
+class_mapping:
+  2: Natural forest
+  33: Planted forest
+class_mapping_verified: true
+class_mapping_source: Original Data description.docx classification table
+documentation_sha256: 5fe9601d0e0408201b35020c985a88f35bdf457a9a6dda26a09ea81876a7d0f9
+nodata: -128
+nodata_interpretation: unknown or unmapped; not confirmed non-forest
+license: CC-BY-NC-4.0
+license_source: https://nesdc.org.cn/sdo/detail?id=672d67777e28174998e6324a
+area_method: native equal-area pixel determinant; no cross-year index alignment
+cross_year_grids_identical: false
+status: VERIFIED

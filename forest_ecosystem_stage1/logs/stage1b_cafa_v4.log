@@ -1,0 +1,23 @@
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 75497472, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 153092096, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 230686720, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 306184192, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 383778816, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 459276288, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 536870912, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 614465536, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 694157312, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 773849088, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 851443712, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 931135488, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 1010827264, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 1090519040, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 1170210816, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 1249902592, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 1331691520, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 1411383296, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 1491075072, "total": 1587112818}
+DOWNLOAD_PROGRESS {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 1572864000, "total": 1587112818}
+DOWNLOADED {"dataset": "D5_candidate_v4", "file": "CAFA_2019_v4.zip", "bytes": 1587112818}
+DATASET_STATUS {"dataset": "D5_candidate_v4", "status": "SEMANTIC_VALIDATION_PENDING", "updated_utc": "2026-12-05T12:51:16.439462+00:00", "representative_year": 2019, "license_status": "NOT_SPECIFIED", "active_D5_version": "V2.0"}
+CAFA_V4_CANDIDATE_CHECKED {"same_grid": false, "sample_windows": 0, "active_version_changed": false}

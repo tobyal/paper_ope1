@@ -1,0 +1,92 @@
+[
+  {
+    "dataset": "D2",
+    "path": "F:\\codex_data\\paper_ope1\\round2a_full\\raw\\era5\\1981\\era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif",
+    "sha256": "3a01c09b6963baca6048886dc9f475a24be5e4cdbe18455b208e313af8146fde",
+    "bytes": 2094897,
+    "start": "1981-01-01",
+    "end_exclusive": "1981-04-01",
+    "bands_available": [
+      "volumetric_soil_water_layer_1",
+      "volumetric_soil_water_layer_2",
+      "volumetric_soil_water_layer_3",
+      "total_precipitation_sum",
+      "temperature_2m",
+      "dewpoint_temperature_2m",
+      "surface_solar_radiation_downwards_sum",
+      "u_component_of_wind_10m",
+      "v_component_of_wind_10m",
+      "leaf_area_index_high_vegetation",
+      "leaf_area_index_low_vegetation"
+    ],
+    "required_bands": [
+      "temperature_2m",
+      "dewpoint_temperature_2m",
+      "total_precipitation_sum",
+      "surface_solar_radiation_downwards_sum",
+      "volumetric_soil_water_layer_1",
+      "volumetric_soil_water_layer_2",
+      "volumetric_soil_water_layer_3"
+    ],
+    "usage": "read_only_external_reference",
+    "native_crs": "EPSG:4326",
+    "native_affine": [
+      0.1,
+      0.0,
+      73.75,
+      0.0,
+      -0.1,
+      40.14999999999999
+    ],
+    "dimensions": [
+      22,
+      34
+    ],
+    "status": "SAMPLE_VERIFIED"
+  },
+  {
+    "dataset": "D2",
+    "path": "F:\\codex_data\\paper_ope1\\round2a_full\\raw\\era5\\1981\\era5_1981_x2538_y499_7c878cbb0acf388419a0.tif",
+    "sha256": "6786363a21fef801dbad4c69cdc6e29b5a9207b7ce9260935de1b1eb42b7a740",
+    "bytes": 2480879,
+    "start": "1981-04-01",
+    "end_exclusive": "1981-07-01",
+    "bands_available": [
+      "volumetric_soil_water_layer_1",
+      "volumetric_soil_water_layer_2",
+      "volumetric_soil_water_layer_3",
+      "total_precipitation_sum",
+      "temperature_2m",
+      "dewpoint_temperature_2m",
+      "surface_solar_radiation_downwards_sum",
+      "u_component_of_wind_10m",
+      "v_component_of_wind_10m",
+      "leaf_area_index_high_vegetation",
+      "leaf_area_index_low_vegetation"
+    ],
+    "required_bands": [
+      "temperature_2m",
+      "dewpoint_temperature_2m",
+      "total_precipitation_sum",
+      "surface_solar_radiation_downwards_sum",
+      "volumetric_soil_water_layer_1",
+      "volumetric_soil_water_layer_2",
+      "volumetric_soil_water_layer_3"
+    ],
+    "usage": "read_only_external_reference",
+    "native_crs": "EPSG:4326",
+    "native_affine": [
+      0.1,
+      0.0,
+      73.75,
+      0.0,
+      -0.1,
+      40.14999999999999
+    ],
+    "dimensions": [
+      22,
+      34
+    ],
+    "status": "SAMPLE_VERIFIED"
+  }
+]

@@ -1,0 +1,263 @@
+{
+  "checked_utc": "2026-12-05T11:10:02.918379+00:00",
+  "checks": [
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-01-01",
+      "variable": "temperature_2m",
+      "raw_local_float32": 251.8099365234375,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 251.8099333445231,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-01-01",
+      "variable": "dewpoint_temperature_2m",
+      "raw_local_float32": 248.8394317626953,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 248.83942794799805,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-01-01",
+      "variable": "total_precipitation_sum",
+      "raw_local_float32": 3.732442928594537e-05,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 3.732442837645067e-05,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-01-01",
+      "variable": "surface_solar_radiation_downwards_sum",
+      "raw_local_float32": 11301276.0,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 11301276,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-01-01",
+      "variable": "volumetric_soil_water_layer_1",
+      "raw_local_float32": 0.2153523713350296,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.21535237630208334,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-01-01",
+      "variable": "volumetric_soil_water_layer_2",
+      "raw_local_float32": 0.2242584228515625,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.2242584228515625,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-01-01",
+      "variable": "volumetric_soil_water_layer_3",
+      "raw_local_float32": 0.2401580810546875,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.2401580810546875,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-03-31",
+      "variable": "temperature_2m",
+      "raw_local_float32": 260.2555236816406,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 260.25551478068036,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-03-31",
+      "variable": "dewpoint_temperature_2m",
+      "raw_local_float32": 257.2861633300781,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 257.2861728668213,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-03-31",
+      "variable": "total_precipitation_sum",
+      "raw_local_float32": 0.00018536589050199836,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.0001853658969253047,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-03-31",
+      "variable": "surface_solar_radiation_downwards_sum",
+      "raw_local_float32": 22736052.0,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 22736052,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-03-31",
+      "variable": "volumetric_soil_water_layer_1",
+      "raw_local_float32": 0.215240478515625,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.215240478515625,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-03-31",
+      "variable": "volumetric_soil_water_layer_2",
+      "raw_local_float32": 0.2242431640625,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.2242431640625,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7b761b1a4fc85fa85999.tif:1981-03-31",
+      "variable": "volumetric_soil_water_layer_3",
+      "raw_local_float32": 0.2401580810546875,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.2401580810546875,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-04-01",
+      "variable": "temperature_2m",
+      "raw_local_float32": 256.1342468261719,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 256.1342487335205,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-04-01",
+      "variable": "dewpoint_temperature_2m",
+      "raw_local_float32": 253.24505615234375,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 253.24504852294922,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-04-01",
+      "variable": "total_precipitation_sum",
+      "raw_local_float32": 4.6554207074223086e-05,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 4.6554207699500694e-05,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-04-01",
+      "variable": "surface_solar_radiation_downwards_sum",
+      "raw_local_float32": 26418146.0,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 26418146,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-04-01",
+      "variable": "volumetric_soil_water_layer_1",
+      "raw_local_float32": 0.215240478515625,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.215240478515625,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-04-01",
+      "variable": "volumetric_soil_water_layer_2",
+      "raw_local_float32": 0.2242431640625,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.2242431640625,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-04-01",
+      "variable": "volumetric_soil_water_layer_3",
+      "raw_local_float32": 0.2401580810546875,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.2401580810546875,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-06-30",
+      "variable": "temperature_2m",
+      "raw_local_float32": 277.11358642578125,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 277.1135946909587,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-06-30",
+      "variable": "dewpoint_temperature_2m",
+      "raw_local_float32": 271.5877685546875,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 271.5877825419108,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-06-30",
+      "variable": "total_precipitation_sum",
+      "raw_local_float32": 0.00559504609555006,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.005595046281712257,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-06-30",
+      "variable": "surface_solar_radiation_downwards_sum",
+      "raw_local_float32": 27993624.0,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 27993624,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-06-30",
+      "variable": "volumetric_soil_water_layer_1",
+      "raw_local_float32": 0.19243748486042023,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.19243748982747397,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-06-30",
+      "variable": "volumetric_soil_water_layer_2",
+      "raw_local_float32": 0.25414466857910156,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.25414466857910156,
+      "equal_after_float32_export": true
+    },
+    {
+      "check_id": "era5_1981_x2538_y499_7c878cbb0acf388419a0.tif:1981-06-30",
+      "variable": "volumetric_soil_water_layer_3",
+      "raw_local_float32": 0.25704193115234375,
+      "longitude": 74.9,
+      "latitude": 38.39999999999999,
+      "remote_value": 0.25704193115234375,
+      "equal_after_float32_export": true
+    }
+  ],
+  "values_checked": 28,
+  "all_match": true,
+  "source_collection": "ECMWF/ERA5_LAND/DAILY_AGGR",
+  "batch_request_count_this_run": 1,
+  "old_files_modified": false,
+  "actual_eecu": "UNKNOWN"
+}

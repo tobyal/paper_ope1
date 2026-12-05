@@ -1,0 +1,11 @@
+dataset,estimated_bytes,basis,scope,precision,uncompressed_upper_bytes
+D1,23153996256,publisher exact compressed/source sizes,all requested annual source files,EXACT_FILE_LIST,
+D2,134485459080,native 0.1-degree envelope pixels x 14610 days x 7 float32 variables,"40 years, bounding-envelope upper footprint; native monthly partitions",UNCOMPRESSED_ESTIMATE,
+D3,1480164855399,41 actually queried China-envelope MODIS tiles x 828 nominal slots x pilot full-asset mean bytes; one humid-region tile sampled,entire intersecting native tiles; exact forest crop can reduce size after D1 mapping is known,PLANNING_ESTIMATE_NOT_COMPLETE_MANIFEST,2737566720000.0
+D4,260263411362,41 actually queried China-envelope MODIS tiles x 828 nominal slots x pilot full-asset mean bytes; one humid-region tile sampled,entire intersecting native tiles; exact forest crop can reduce size after D1 mapping is known,PLANNING_ESTIMATE_NOT_COMPLETE_MANIFEST,586621440000.0
+D5,35904654144,18 x actual 2019 file size; V2.0 other annual assets unresolved,2003-2020 annual CAFA V2.0,LOW_CONFIDENCE_PROXY,
+D6,8501760000,two native uint8 bands x 18 annual slots x envelope MODIS tile count,native source encoding; GEE pilot exports lossless uint16 with explicit fill,UNCOMPRESSED_ESTIMATE,
+D7,29074006021,actual S3 listing sizes,China envelope candidate tiles; requires final spatial selection,CANDIDATE_SUM_NOT_FINAL_CHINA_VOLUME,
+D8,7721290478,41 actually queried China-envelope MODIS tiles x 242 nominal slots x pilot full-asset mean bytes; one humid-region tile sampled,entire intersecting native tiles; exact forest crop can reduce size after D1 mapping is known,PLANNING_ESTIMATE_NOT_COMPLETE_MANIFEST,171452160000.0
+D9,2373601197,"actual HTTP HEAD sizes, missing tile separately recorded",China envelope candidate tiles; requires final spatial selection,CANDIDATE_SUM_NOT_FINAL_CHINA_VOLUME,
+D10,3747995054,publisher exact compressed/source sizes,all requested annual source files,EXACT_FILE_LIST,

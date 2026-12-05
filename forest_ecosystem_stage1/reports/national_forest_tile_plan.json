@@ -1,0 +1,8 @@
+{
+  "candidate_cells": 63131,
+  "modis_tiles": 19,
+  "srtm_tiles": 935,
+  "hansen_tile_pairs": 22,
+  "national_raw_download_started": false,
+  "not_a_national_coverage_claim": true
+}

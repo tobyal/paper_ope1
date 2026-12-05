@@ -1,0 +1,93 @@
+{
+  "grid_version": "era5-native-0.1-origin--180.05-90.05-v1",
+  "area_version": "cvp-equalarea-intersection-densified-v1",
+  "regions": [
+    {
+      "region_id": "southeast",
+      "bbox": [
+        117.85000000000002,
+        27.749999999999993,
+        118.35000000000002,
+        28.249999999999993
+      ],
+      "grid_ids": [
+        "era5_r0618_c2979",
+        "era5_r0618_c2980",
+        "era5_r0618_c2981",
+        "era5_r0618_c2982",
+        "era5_r0618_c2983",
+        "era5_r0619_c2979",
+        "era5_r0619_c2980",
+        "era5_r0619_c2981",
+        "era5_r0619_c2982",
+        "era5_r0619_c2983",
+        "era5_r0620_c2979",
+        "era5_r0620_c2980",
+        "era5_r0620_c2981",
+        "era5_r0620_c2982",
+        "era5_r0620_c2983",
+        "era5_r0621_c2979",
+        "era5_r0621_c2980",
+        "era5_r0621_c2981",
+        "era5_r0621_c2982",
+        "era5_r0621_c2983",
+        "era5_r0622_c2979",
+        "era5_r0622_c2980",
+        "era5_r0622_c2981",
+        "era5_r0622_c2982",
+        "era5_r0622_c2983"
+      ],
+      "grid_row_start": 618,
+      "grid_col_start": 2979,
+      "height": 5,
+      "width": 5,
+      "grid_count": 25,
+      "selection": "max multi-map center-allocated forest area in predeclared geographic domain; no response data used"
+    },
+    {
+      "region_id": "northeast",
+      "bbox": [
+        127.94999999999999,
+        44.05,
+        128.45,
+        44.55
+      ],
+      "grid_ids": [
+        "era5_r0455_c3080",
+        "era5_r0455_c3081",
+        "era5_r0455_c3082",
+        "era5_r0455_c3083",
+        "era5_r0455_c3084",
+        "era5_r0456_c3080",
+        "era5_r0456_c3081",
+        "era5_r0456_c3082",
+        "era5_r0456_c3083",
+        "era5_r0456_c3084",
+        "era5_r0457_c3080",
+        "era5_r0457_c3081",
+        "era5_r0457_c3082",
+        "era5_r0457_c3083",
+        "era5_r0457_c3084",
+        "era5_r0458_c3080",
+        "era5_r0458_c3081",
+        "era5_r0458_c3082",
+        "era5_r0458_c3083",
+        "era5_r0458_c3084",
+        "era5_r0459_c3080",
+        "era5_r0459_c3081",
+        "era5_r0459_c3082",
+        "era5_r0459_c3083",
+        "era5_r0459_c3084"
+      ],
+      "grid_row_start": 455,
+      "grid_col_start": 3080,
+      "height": 5,
+      "width": 5,
+      "grid_count": 25,
+      "selection": "max multi-map center-allocated forest area in predeclared geographic domain; no response data used"
+    }
+  ],
+  "national_candidate_cells": 63131,
+  "national_center_forest_cells": 50238,
+  "candidate_is_not_forest_definition": true
+}

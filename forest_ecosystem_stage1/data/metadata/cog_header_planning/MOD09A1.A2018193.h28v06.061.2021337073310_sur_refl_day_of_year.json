@@ -1,0 +1,22 @@
+{
+  "dataset": "D3",
+  "region": "southeast",
+  "date": "2018-07-12",
+  "item": "MOD09A1.A2018193.h28v06.061.2021337073310",
+  "asset": "sur_refl_day_of_year",
+  "width": 2400,
+  "height": 2400,
+  "block_width": 512,
+  "block_height": 512,
+  "native_blocks": 25,
+  "pilot_intersecting_blocks": 4,
+  "pilot_compressed_block_bytes": 264962,
+  "pilot_mean_compressed_block_bytes": 66240.5,
+  "all_tile_mean_compressed_block_bytes": 55222.76,
+  "source_file_bytes": 2015565,
+  "source_etag": "\"0x8DA171131A4D67E\"",
+  "metadata_network_payload_bytes": 16384,
+  "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD09A1/28/06/2018193/MOD09A1.A2018193.h28v06.061.2021337073310_sur_refl_day_of_year.tif",
+  "header_only": true,
+  "pixel_imagery_downloaded": false
+}

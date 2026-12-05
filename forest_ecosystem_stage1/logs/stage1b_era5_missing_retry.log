@@ -1,0 +1,6 @@
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts/data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+ERA5_STRUCTURED_YEAR {"region": "southeast", "year": 1990, "days": 128, "rows": 3200, "network_bytes": 565356}
+E:\codex_projects\paper_ope1\forest_ecosystem_stage1\scripts/data_acquisition\processing_store.py:68: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+  frame=pd.concat(frames,ignore_index=True)
+ERA5_STRUCTURED_YEAR {"region": "southeast", "year": 1990, "days": 109, "rows": 2725, "network_bytes": 479621}

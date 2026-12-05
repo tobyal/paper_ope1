@@ -1,0 +1,23 @@
+mode: pilot
+region: China
+# Bounding box is a discovery envelope, NOT a national administrative boundary.
+# Conservatively encloses the observed D1 tile bounds, including southern islands.
+discovery_bbox: [73.0, 2.5, 136.0, 54.5]
+pilot_bbox: [118.75, 28.55, 118.85, 28.65]
+pilot_years: [2003, 2010, 2018, 2020]
+gee_project: myproject-516718
+raw_storage_root: 'F:/codex_data/forest_ecosystem_stage1/data/raw'
+existing_project_root: 'E:/codex_projects/paper_ope1/EcoFM-RAG-CF'
+python_runtime: 'E:/codex_projects/paper_ope1/EcoFM-RAG-CF/.venv_round2a/Scripts/python.exe'
+http_proxy: 'http://127.0.0.1:17891'
+workers: 4
+max_retries: 2
+minimum_request_interval_seconds: 0.35
+connect_timeout_seconds: 30
+read_timeout_seconds: 120
+minimum_free_gib: 40
+pilot_storage_budget_gib: 80
+automatic_national_modis_download: false
+preserve_native_resolution: true
+reuse_old_data_read_only: true
+seven_zip: 'C:/Program Files/7-Zip/7z.exe'

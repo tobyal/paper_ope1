@@ -1,0 +1,12 @@
+{
+  "dataset": "D5_candidate_v4",
+  "product_version": "CAFA V4.0",
+  "figshare_record_version": 5,
+  "year": 2019,
+  "path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\forest_age_candidate_v4\\CAFA_2019_v4.zip",
+  "url": "https://ndownloader.figshare.com/files/65556600",
+  "expected_bytes": 1587112818,
+  "checksum": "md5:c0e44a700853983dcf57110c7324e7a1",
+  "required": true,
+  "scope": "candidate 2019 only; active D5 remains V2.0"
+}

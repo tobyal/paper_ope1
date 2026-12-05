@@ -1,0 +1,11 @@
+{
+  "started_utc": "2026-12-05T13:28:06.921066+00:00",
+  "last_sample_utc": "2026-12-05T15:46:03.700447+00:00",
+  "requested_sampling_pause_seconds": 1,
+  "mean_elapsed_seconds_per_sample": 3.5660413614821227,
+  "observations": 2321,
+  "sampled_peak_combined_python_rss_bytes": 2757615616,
+  "sampled_peak_temporary_disk_bytes": 46544168,
+  "active_python_processes": 0,
+  "scope": "All Python processes whose working directory is this project, including stdin drivers; includes SQLite journals and atomic output staging, excludes completed earlier jobs; measured sampling interval includes scan overhead, sampled peaks can miss short spikes"
+}

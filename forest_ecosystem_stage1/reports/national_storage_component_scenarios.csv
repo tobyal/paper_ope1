@@ -1,0 +1,9 @@
+component,low_gib,high_gib,scope
+core Parquet partitions,30.314130574911836,43.180573458112775,D2 seven variables + D3/D4 two forest groups; measured regional row costs
+structured checkpoint mirror reserve,30.314130574911836,43.180573458112775,one additional copy reserved; SQLite metadata and historical revisions extra; not source imagery
+D6 structured partitions,1.017422810420394,1.4123342718929053,empirical per-row regional costs; auxiliary checkpoints not included here
+D8 structured partitions,0.5324711774289608,0.8211284599080682,empirical per-row regional costs; auxiliary checkpoints not included here
+D10 structured partitions,0.19883123628795146,0.27345470689237117,empirical per-row regional costs; auxiliary checkpoints not included here
+PAIR structured partitions,2.638887134939432,5.930827939547598,empirical per-row regional costs; auxiliary checkpoints not included here
+spatial sparse weights,1.5657157447189094,8.233238773606717,five historical reference maps including D8 pre-2003; density/layout scaling uncertain
+already retained raw archive,31.240131620317698,31.240131620317698,"existing files remain; includes legacy D1, V2/V4 representative and global SIF"

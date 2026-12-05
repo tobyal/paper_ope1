@@ -1,0 +1,16 @@
+{
+  "scientific_revision": "2bfe55db7f27af227460101350ecea04786c6ddacb0afae0f33c14b8a5eac8ec",
+  "scientific_files": {
+    "stream_stac.py": "f4e08f2fce5551c27c289f185d45040120ac19ef8d79cb962d2ca63ed535b586",
+    "native_quality_control.py": "4e14fa170b1de08f0be98df63d1ecd86758ae6a1f548a85dc0d4ebb9b66e408a",
+    "forest_spatial_index.py": "ca686a994e5000724063f71343edddc9541e77ed34e313aa7f7e1d3ed2274dbb",
+    "aggregate_evi.py": "1da4fe39cedc06c193354e0d61dd3b162a19b07e6d1ef7b418fde7c340fbe386",
+    "aggregate_gpp.py": "0ccb1688928743a7d81d96cd1d40f424ebf2681a9cb08e9dbf4fe06c5c3034d0",
+    "build_research_dataset.py": "3e42cf78e2fb1736958560592dde8cadc62ac713db05d3028bab446c8721f260",
+    "extract_era5.py": "7236f6f373ec9245f61bac0340fad544ff4f517a6e708f80c6675e2f6737ed66"
+  },
+  "qa_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e",
+  "previous_revision": "a3d005ca641df045786e47f54a86094f1925bd9e00c6053f30e445bb9d879ad7",
+  "compatibility_note": "Audited selective migration; D3 year-end invalidated, every other scientific column exactly equal; old payloads retained",
+  "migration_report_sha256": "a8a0b8cef6f082f1b8e1efb9dbdde8bea1f3207bcdf45293ffd471491fd013a3"
+}

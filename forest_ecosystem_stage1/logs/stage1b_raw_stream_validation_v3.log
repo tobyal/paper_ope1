@@ -1,0 +1,8 @@
+RAW_STREAM_VALIDATED {"dataset": "D3", "year": 2003, "valid_pixels": 1008}
+RAW_STREAM_VALIDATED {"dataset": "D4", "year": 2003, "valid_pixels": 1057}
+RAW_STREAM_VALIDATED {"dataset": "D3", "year": 2010, "valid_pixels": 862}
+RAW_STREAM_VALIDATED {"dataset": "D4", "year": 2010, "valid_pixels": 829}
+RAW_STREAM_VALIDATED {"dataset": "D3", "year": 2018, "valid_pixels": 543}
+RAW_STREAM_VALIDATED {"dataset": "D4", "year": 2018, "valid_pixels": 809}
+RAW_STREAM_VALIDATED {"dataset": "D3", "year": 2020, "valid_pixels": 925}
+RAW_STREAM_VALIDATED {"dataset": "D4", "year": 2020, "valid_pixels": 673}

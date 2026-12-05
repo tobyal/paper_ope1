@@ -1,0 +1,14 @@
+{
+  "scientific_revision": "a3d005ca641df045786e47f54a86094f1925bd9e00c6053f30e445bb9d879ad7",
+  "scientific_files": {
+    "stream_stac.py": "f4e08f2fce5551c27c289f185d45040120ac19ef8d79cb962d2ca63ed535b586",
+    "native_quality_control.py": "488060df80f2506a12d765cb0ff7e3ef274d3b165a22a95bbdb8a8c457001342",
+    "forest_spatial_index.py": "ca686a994e5000724063f71343edddc9541e77ed34e313aa7f7e1d3ed2274dbb",
+    "aggregate_evi.py": "1da4fe39cedc06c193354e0d61dd3b162a19b07e6d1ef7b418fde7c340fbe386",
+    "aggregate_gpp.py": "0ccb1688928743a7d81d96cd1d40f424ebf2681a9cb08e9dbf4fe06c5c3034d0",
+    "build_research_dataset.py": "f5ccf3d3082c805d4ef622ffc7c2569fc1668fc652c2312b9b9f1e47dede436c",
+    "extract_era5.py": "7236f6f373ec9245f61bac0340fad544ff4f517a6e708f80c6675e2f6737ed66"
+  },
+  "original_store_sha256": "b14c07d662d4fbe8442852d350e2e47af79abe554e890195cd9e7fb33def8e79",
+  "compatibility_note": "Storage engine export optimization preserves identical scientific files and verified payloads; storage implementation SHA recorded separately."
+}

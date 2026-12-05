@@ -1,0 +1,4090 @@
+{
+  "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+  "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+  "decisions": [
+    {
+      "region": "southeast",
+      "acquisition": "2014-01-01",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014001.h28v06.061.2021327072931",
+        "MOD17A2HGF.A2014001.h28v06.061.2022067221035",
+        "MOD17A2HGF.A2014001.h28v06.061.2022075150151",
+        "MOD17A2HGF.A2014001.h28v06.061.2022077202151"
+      ],
+      "candidate_created": [
+        "2021-11-23T07:29:31.000000Z",
+        "2022-03-08T22:10:35.000000Z",
+        "2022-03-16T15:01:51.000000Z",
+        "2022-03-18T20:21:51.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T07:29:31",
+        "2022-03-08T22:10:35",
+        "2022-03-16T15:01:51",
+        "2022-03-18T20:21:51"
+      ],
+      "selected_item": "MOD17A2HGF.A2014001.h28v06.061.2022077202151",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-01-09",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014009.h28v06.061.2021327083059",
+        "MOD17A2HGF.A2014009.h28v06.061.2022077205731"
+      ],
+      "candidate_created": [
+        "2021-11-23T08:30:59.000000Z",
+        "2022-03-18T20:57:31.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T08:30:59",
+        "2022-03-18T20:57:31"
+      ],
+      "selected_item": "MOD17A2HGF.A2014009.h28v06.061.2022077205731",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-01-17",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014017.h28v06.061.2021327091053",
+        "MOD17A2HGF.A2014017.h28v06.061.2022077213444"
+      ],
+      "candidate_created": [
+        "2021-11-23T09:10:53.000000Z",
+        "2022-03-18T21:34:44.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T09:10:53",
+        "2022-03-18T21:34:44"
+      ],
+      "selected_item": "MOD17A2HGF.A2014017.h28v06.061.2022077213444",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-01-25",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014025.h28v06.061.2021327094507",
+        "MOD17A2HGF.A2014025.h28v06.061.2022077220807"
+      ],
+      "candidate_created": [
+        "2021-11-23T09:45:07.000000Z",
+        "2022-03-18T22:08:07.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T09:45:07",
+        "2022-03-18T22:08:07"
+      ],
+      "selected_item": "MOD17A2HGF.A2014025.h28v06.061.2022077220807",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-02-02",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014033.h28v06.061.2021327101942",
+        "MOD17A2HGF.A2014033.h28v06.061.2022077224421"
+      ],
+      "candidate_created": [
+        "2021-11-23T10:19:42.000000Z",
+        "2022-03-18T22:44:21.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T10:19:42",
+        "2022-03-18T22:44:21"
+      ],
+      "selected_item": "MOD17A2HGF.A2014033.h28v06.061.2022077224421",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-02-10",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014041.h28v06.061.2021327105844",
+        "MOD17A2HGF.A2014041.h28v06.061.2022077231953"
+      ],
+      "candidate_created": [
+        "2021-11-23T10:58:44.000000Z",
+        "2022-03-18T23:19:53.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T10:58:44",
+        "2022-03-18T23:19:53"
+      ],
+      "selected_item": "MOD17A2HGF.A2014041.h28v06.061.2022077231953",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-02-18",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014049.h28v06.061.2021327112753",
+        "MOD17A2HGF.A2014049.h28v06.061.2022077235648"
+      ],
+      "candidate_created": [
+        "2021-11-23T11:27:53.000000Z",
+        "2022-03-18T23:56:48.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T11:27:53",
+        "2022-03-18T23:56:48"
+      ],
+      "selected_item": "MOD17A2HGF.A2014049.h28v06.061.2022077235648",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-02-26",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014057.h28v06.061.2021327115823",
+        "MOD17A2HGF.A2014057.h28v06.061.2022078002951"
+      ],
+      "candidate_created": [
+        "2021-11-23T11:58:23.000000Z",
+        "2022-03-19T00:29:51.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T11:58:23",
+        "2022-03-19T00:29:51"
+      ],
+      "selected_item": "MOD17A2HGF.A2014057.h28v06.061.2022078002951",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-03-06",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014065.h28v06.061.2021327122247",
+        "MOD17A2HGF.A2014065.h28v06.061.2022078010652"
+      ],
+      "candidate_created": [
+        "2021-11-23T12:22:47.000000Z",
+        "2022-03-19T01:06:52.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T12:22:47",
+        "2022-03-19T01:06:52"
+      ],
+      "selected_item": "MOD17A2HGF.A2014065.h28v06.061.2022078010652",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-03-14",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014073.h28v06.061.2021327125449",
+        "MOD17A2HGF.A2014073.h28v06.061.2022078014148"
+      ],
+      "candidate_created": [
+        "2021-11-23T12:54:49.000000Z",
+        "2022-03-19T01:41:48.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T12:54:49",
+        "2022-03-19T01:41:48"
+      ],
+      "selected_item": "MOD17A2HGF.A2014073.h28v06.061.2022078014148",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-03-22",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014081.h28v06.061.2021327132424",
+        "MOD17A2HGF.A2014081.h28v06.061.2022078021618"
+      ],
+      "candidate_created": [
+        "2021-11-23T13:24:24.000000Z",
+        "2022-03-19T02:16:18.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T13:24:24",
+        "2022-03-19T02:16:18"
+      ],
+      "selected_item": "MOD17A2HGF.A2014081.h28v06.061.2022078021618",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-03-30",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014089.h28v06.061.2021327135052",
+        "MOD17A2HGF.A2014089.h28v06.061.2022078024945"
+      ],
+      "candidate_created": [
+        "2021-11-23T13:50:52.000000Z",
+        "2022-03-19T02:49:45.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T13:50:52",
+        "2022-03-19T02:49:45"
+      ],
+      "selected_item": "MOD17A2HGF.A2014089.h28v06.061.2022078024945",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-04-07",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014097.h28v06.061.2021327141651",
+        "MOD17A2HGF.A2014097.h28v06.061.2022078032545"
+      ],
+      "candidate_created": [
+        "2021-11-23T14:16:51.000000Z",
+        "2022-03-19T03:25:45.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T14:16:51",
+        "2022-03-19T03:25:45"
+      ],
+      "selected_item": "MOD17A2HGF.A2014097.h28v06.061.2022078032545",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-04-15",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014105.h28v06.061.2021327145024",
+        "MOD17A2HGF.A2014105.h28v06.061.2022078040310"
+      ],
+      "candidate_created": [
+        "2021-11-23T14:50:24.000000Z",
+        "2022-03-19T04:03:10.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T14:50:24",
+        "2022-03-19T04:03:10"
+      ],
+      "selected_item": "MOD17A2HGF.A2014105.h28v06.061.2022078040310",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-04-23",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014113.h28v06.061.2021327153401",
+        "MOD17A2HGF.A2014113.h28v06.061.2022078043656"
+      ],
+      "candidate_created": [
+        "2021-11-23T15:34:01.000000Z",
+        "2022-03-19T04:36:56.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T15:34:01",
+        "2022-03-19T04:36:56"
+      ],
+      "selected_item": "MOD17A2HGF.A2014113.h28v06.061.2022078043656",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-05-01",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014121.h28v06.061.2021327161354",
+        "MOD17A2HGF.A2014121.h28v06.061.2022078051207"
+      ],
+      "candidate_created": [
+        "2021-11-23T16:13:54.000000Z",
+        "2022-03-19T05:12:07.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T16:13:54",
+        "2022-03-19T05:12:07"
+      ],
+      "selected_item": "MOD17A2HGF.A2014121.h28v06.061.2022078051207",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-05-09",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014129.h28v06.061.2021327165340",
+        "MOD17A2HGF.A2014129.h28v06.061.2022078055010"
+      ],
+      "candidate_created": [
+        "2021-11-23T16:53:40.000000Z",
+        "2022-03-19T05:50:10.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T16:53:40",
+        "2022-03-19T05:50:10"
+      ],
+      "selected_item": "MOD17A2HGF.A2014129.h28v06.061.2022078055010",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-05-17",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014137.h28v06.061.2021327173252",
+        "MOD17A2HGF.A2014137.h28v06.061.2022078062407"
+      ],
+      "candidate_created": [
+        "2021-11-23T17:32:52.000000Z",
+        "2022-03-19T06:24:07.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T17:32:52",
+        "2022-03-19T06:24:07"
+      ],
+      "selected_item": "MOD17A2HGF.A2014137.h28v06.061.2022078062407",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-05-25",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014145.h28v06.061.2021327181201",
+        "MOD17A2HGF.A2014145.h28v06.061.2022078065949"
+      ],
+      "candidate_created": [
+        "2021-11-23T18:12:01.000000Z",
+        "2022-03-19T06:59:49.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T18:12:01",
+        "2022-03-19T06:59:49"
+      ],
+      "selected_item": "MOD17A2HGF.A2014145.h28v06.061.2022078065949",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-06-02",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014153.h28v06.061.2021327185224",
+        "MOD17A2HGF.A2014153.h28v06.061.2022078073518"
+      ],
+      "candidate_created": [
+        "2021-11-23T18:52:24.000000Z",
+        "2022-03-19T07:35:18.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T18:52:24",
+        "2022-03-19T07:35:18"
+      ],
+      "selected_item": "MOD17A2HGF.A2014153.h28v06.061.2022078073518",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-06-10",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014161.h28v06.061.2021328005646",
+        "MOD17A2HGF.A2014161.h28v06.061.2022078081252"
+      ],
+      "candidate_created": [
+        "2021-11-24T00:56:46.000000Z",
+        "2022-03-19T08:12:52.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T00:56:46",
+        "2022-03-19T08:12:52"
+      ],
+      "selected_item": "MOD17A2HGF.A2014161.h28v06.061.2022078081252",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-06-18",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014169.h28v06.061.2021328063445",
+        "MOD17A2HGF.A2014169.h28v06.061.2022078084626"
+      ],
+      "candidate_created": [
+        "2021-11-24T06:34:45.000000Z",
+        "2022-03-19T08:46:26.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T06:34:45",
+        "2022-03-19T08:46:26"
+      ],
+      "selected_item": "MOD17A2HGF.A2014169.h28v06.061.2022078084626",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-06-26",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014177.h28v06.061.2021328101534",
+        "MOD17A2HGF.A2014177.h28v06.061.2022078092153"
+      ],
+      "candidate_created": [
+        "2021-11-24T10:15:34.000000Z",
+        "2022-03-19T09:21:53.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T10:15:34",
+        "2022-03-19T09:21:53"
+      ],
+      "selected_item": "MOD17A2HGF.A2014177.h28v06.061.2022078092153",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-07-04",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014185.h28v06.061.2021328115158",
+        "MOD17A2HGF.A2014185.h28v06.061.2022078095649"
+      ],
+      "candidate_created": [
+        "2021-11-24T11:51:58.000000Z",
+        "2022-03-19T09:56:49.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T11:51:58",
+        "2022-03-19T09:56:49"
+      ],
+      "selected_item": "MOD17A2HGF.A2014185.h28v06.061.2022078095649",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-07-12",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014193.h28v06.061.2021328122108",
+        "MOD17A2HGF.A2014193.h28v06.061.2022078103222"
+      ],
+      "candidate_created": [
+        "2021-11-24T12:21:08.000000Z",
+        "2022-03-19T10:32:22.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T12:21:08",
+        "2022-03-19T10:32:22"
+      ],
+      "selected_item": "MOD17A2HGF.A2014193.h28v06.061.2022078103222",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-07-20",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014201.h28v06.061.2021328125351",
+        "MOD17A2HGF.A2014201.h28v06.061.2022078110823"
+      ],
+      "candidate_created": [
+        "2021-11-24T12:53:51.000000Z",
+        "2022-03-19T11:08:23.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T12:53:51",
+        "2022-03-19T11:08:23"
+      ],
+      "selected_item": "MOD17A2HGF.A2014201.h28v06.061.2022078110823",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-07-28",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014209.h28v06.061.2021328132026",
+        "MOD17A2HGF.A2014209.h28v06.061.2022078114549"
+      ],
+      "candidate_created": [
+        "2021-11-24T13:20:26.000000Z",
+        "2022-03-19T11:45:49.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T13:20:26",
+        "2022-03-19T11:45:49"
+      ],
+      "selected_item": "MOD17A2HGF.A2014209.h28v06.061.2022078114549",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-08-05",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014217.h28v06.061.2021328134814",
+        "MOD17A2HGF.A2014217.h28v06.061.2022078121921"
+      ],
+      "candidate_created": [
+        "2021-11-24T13:48:14.000000Z",
+        "2022-03-19T12:19:21.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T13:48:14",
+        "2022-03-19T12:19:21"
+      ],
+      "selected_item": "MOD17A2HGF.A2014217.h28v06.061.2022078121921",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-08-13",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014225.h28v06.061.2021328144923",
+        "MOD17A2HGF.A2014225.h28v06.061.2022078125646"
+      ],
+      "candidate_created": [
+        "2021-11-24T14:49:23.000000Z",
+        "2022-03-19T12:56:46.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T14:49:23",
+        "2022-03-19T12:56:46"
+      ],
+      "selected_item": "MOD17A2HGF.A2014225.h28v06.061.2022078125646",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-08-21",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014233.h28v06.061.2021328185245",
+        "MOD17A2HGF.A2014233.h28v06.061.2022078133115"
+      ],
+      "candidate_created": [
+        "2021-11-24T18:52:45.000000Z",
+        "2022-03-19T13:31:15.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T18:52:45",
+        "2022-03-19T13:31:15"
+      ],
+      "selected_item": "MOD17A2HGF.A2014233.h28v06.061.2022078133115",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-08-29",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014241.h28v06.061.2021329010517",
+        "MOD17A2HGF.A2014241.h28v06.061.2022078140553"
+      ],
+      "candidate_created": [
+        "2021-11-25T01:05:17.000000Z",
+        "2022-03-19T14:05:53.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-25T01:05:17",
+        "2022-03-19T14:05:53"
+      ],
+      "selected_item": "MOD17A2HGF.A2014241.h28v06.061.2022078140553",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-09-06",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014249.h28v06.061.2021329092846",
+        "MOD17A2HGF.A2014249.h28v06.061.2022078144228"
+      ],
+      "candidate_created": [
+        "2021-11-25T09:28:46.000000Z",
+        "2022-03-19T14:42:28.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-25T09:28:46",
+        "2022-03-19T14:42:28"
+      ],
+      "selected_item": "MOD17A2HGF.A2014249.h28v06.061.2022078144228",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-09-14",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014257.h28v06.061.2021329161407",
+        "MOD17A2HGF.A2014257.h28v06.061.2022078151918"
+      ],
+      "candidate_created": [
+        "2021-11-25T16:14:07.000000Z",
+        "2022-03-19T15:19:18.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-25T16:14:07",
+        "2022-03-19T15:19:18"
+      ],
+      "selected_item": "MOD17A2HGF.A2014257.h28v06.061.2022078151918",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-09-22",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014265.h28v06.061.2021329204512",
+        "MOD17A2HGF.A2014265.h28v06.061.2022078155743"
+      ],
+      "candidate_created": [
+        "2021-11-25T20:45:12.000000Z",
+        "2022-03-19T15:57:43.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-25T20:45:12",
+        "2022-03-19T15:57:43"
+      ],
+      "selected_item": "MOD17A2HGF.A2014265.h28v06.061.2022078155743",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-09-30",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014273.h28v06.061.2021330002521",
+        "MOD17A2HGF.A2014273.h28v06.061.2022078163158"
+      ],
+      "candidate_created": [
+        "2021-11-26T00:25:21.000000Z",
+        "2022-03-19T16:31:58.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T00:25:21",
+        "2022-03-19T16:31:58"
+      ],
+      "selected_item": "MOD17A2HGF.A2014273.h28v06.061.2022078163158",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-10-08",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014281.h28v06.061.2021330052841",
+        "MOD17A2HGF.A2014281.h28v06.061.2022078170820"
+      ],
+      "candidate_created": [
+        "2021-11-26T05:28:41.000000Z",
+        "2022-03-19T17:08:20.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T05:28:41",
+        "2022-03-19T17:08:20"
+      ],
+      "selected_item": "MOD17A2HGF.A2014281.h28v06.061.2022078170820",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-10-16",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014289.h28v06.061.2021330094231",
+        "MOD17A2HGF.A2014289.h28v06.061.2022078174447"
+      ],
+      "candidate_created": [
+        "2021-11-26T09:42:31.000000Z",
+        "2022-03-19T17:44:47.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T09:42:31",
+        "2022-03-19T17:44:47"
+      ],
+      "selected_item": "MOD17A2HGF.A2014289.h28v06.061.2022078174447",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-10-24",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014297.h28v06.061.2021330132322",
+        "MOD17A2HGF.A2014297.h28v06.061.2022078182143"
+      ],
+      "candidate_created": [
+        "2021-11-26T13:23:22.000000Z",
+        "2022-03-19T18:21:43.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T13:23:22",
+        "2022-03-19T18:21:43"
+      ],
+      "selected_item": "MOD17A2HGF.A2014297.h28v06.061.2022078182143",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-11-01",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014305.h28v06.061.2021330170511",
+        "MOD17A2HGF.A2014305.h28v06.061.2022078185849"
+      ],
+      "candidate_created": [
+        "2021-11-26T17:05:11.000000Z",
+        "2022-03-19T18:58:49.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T17:05:11",
+        "2022-03-19T18:58:49"
+      ],
+      "selected_item": "MOD17A2HGF.A2014305.h28v06.061.2022078185849",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-11-09",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014313.h28v06.061.2021330205534",
+        "MOD17A2HGF.A2014313.h28v06.061.2022078193625"
+      ],
+      "candidate_created": [
+        "2021-11-26T20:55:34.000000Z",
+        "2022-03-19T19:36:25.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T20:55:34",
+        "2022-03-19T19:36:25"
+      ],
+      "selected_item": "MOD17A2HGF.A2014313.h28v06.061.2022078193625",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-11-17",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014321.h28v06.061.2021331011753",
+        "MOD17A2HGF.A2014321.h28v06.061.2022078201353"
+      ],
+      "candidate_created": [
+        "2021-11-27T01:17:53.000000Z",
+        "2022-03-19T20:13:53.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T01:17:53",
+        "2022-03-19T20:13:53"
+      ],
+      "selected_item": "MOD17A2HGF.A2014321.h28v06.061.2022078201353",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-11-25",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014329.h28v06.061.2021331052616",
+        "MOD17A2HGF.A2014329.h28v06.061.2022078205051"
+      ],
+      "candidate_created": [
+        "2021-11-27T05:26:16.000000Z",
+        "2022-03-19T20:50:51.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T05:26:16",
+        "2022-03-19T20:50:51"
+      ],
+      "selected_item": "MOD17A2HGF.A2014329.h28v06.061.2022078205051",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-12-03",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014337.h28v06.061.2021331064159",
+        "MOD17A2HGF.A2014337.h28v06.061.2022078212756"
+      ],
+      "candidate_created": [
+        "2021-11-27T06:41:59.000000Z",
+        "2022-03-19T21:27:56.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T06:41:59",
+        "2022-03-19T21:27:56"
+      ],
+      "selected_item": "MOD17A2HGF.A2014337.h28v06.061.2022078212756",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-12-11",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014345.h28v06.061.2021331082637",
+        "MOD17A2HGF.A2014345.h28v06.061.2022078220717"
+      ],
+      "candidate_created": [
+        "2021-11-27T08:26:37.000000Z",
+        "2022-03-19T22:07:17.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T08:26:37",
+        "2022-03-19T22:07:17"
+      ],
+      "selected_item": "MOD17A2HGF.A2014345.h28v06.061.2022078220717",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-12-19",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014353.h28v06.061.2021331092759",
+        "MOD17A2HGF.A2014353.h28v06.061.2022078224253"
+      ],
+      "candidate_created": [
+        "2021-11-27T09:27:59.000000Z",
+        "2022-03-19T22:42:53.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T09:27:59",
+        "2022-03-19T22:42:53"
+      ],
+      "selected_item": "MOD17A2HGF.A2014353.h28v06.061.2022078224253",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "southeast",
+      "acquisition": "2014-12-27",
+      "tile": "h28v06",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014361.h28v06.061.2021331095316",
+        "MOD17A2HGF.A2014361.h28v06.061.2022078230740"
+      ],
+      "candidate_created": [
+        "2021-11-27T09:53:16.000000Z",
+        "2022-03-19T23:07:40.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T09:53:16",
+        "2022-03-19T23:07:40"
+      ],
+      "selected_item": "MOD17A2HGF.A2014361.h28v06.061.2022078230740",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-01-01",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014001.h26v04.061.2021327075532",
+        "MOD17A2HGF.A2014001.h26v04.061.2022067221037",
+        "MOD17A2HGF.A2014001.h26v04.061.2022075150456",
+        "MOD17A2HGF.A2014001.h26v04.061.2022077202156"
+      ],
+      "candidate_created": [
+        "2021-11-23T07:55:32.000000Z",
+        "2022-03-08T22:10:37.000000Z",
+        "2022-03-16T15:04:56.000000Z",
+        "2022-03-18T20:21:56.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T07:55:32",
+        "2022-03-08T22:10:37",
+        "2022-03-16T15:04:56",
+        "2022-03-18T20:21:56"
+      ],
+      "selected_item": "MOD17A2HGF.A2014001.h26v04.061.2022077202156",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-01-01",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014001.h27v04.061.2021327074525",
+        "MOD17A2HGF.A2014001.h27v04.061.2022067221617",
+        "MOD17A2HGF.A2014001.h27v04.061.2022075150017",
+        "MOD17A2HGF.A2014001.h27v04.061.2022077202154"
+      ],
+      "candidate_created": [
+        "2021-11-23T07:45:25.000000Z",
+        "2022-03-08T22:16:17.000000Z",
+        "2022-03-16T15:00:17.000000Z",
+        "2022-03-18T20:21:54.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T07:45:25",
+        "2022-03-08T22:16:17",
+        "2022-03-16T15:00:17",
+        "2022-03-18T20:21:54"
+      ],
+      "selected_item": "MOD17A2HGF.A2014001.h27v04.061.2022077202154",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-01-09",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014009.h26v04.061.2021327090520",
+        "MOD17A2HGF.A2014009.h26v04.061.2022077205736"
+      ],
+      "candidate_created": [
+        "2021-11-23T09:05:20.000000Z",
+        "2022-03-18T20:57:36.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T09:05:20",
+        "2022-03-18T20:57:36"
+      ],
+      "selected_item": "MOD17A2HGF.A2014009.h26v04.061.2022077205736",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-01-09",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014009.h27v04.061.2021327084450",
+        "MOD17A2HGF.A2014009.h27v04.061.2022077205730"
+      ],
+      "candidate_created": [
+        "2021-11-23T08:44:50.000000Z",
+        "2022-03-18T20:57:30.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T08:44:50",
+        "2022-03-18T20:57:30"
+      ],
+      "selected_item": "MOD17A2HGF.A2014009.h27v04.061.2022077205730",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-01-17",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014017.h26v04.061.2021327094222",
+        "MOD17A2HGF.A2014017.h26v04.061.2022077213456"
+      ],
+      "candidate_created": [
+        "2021-11-23T09:42:22.000000Z",
+        "2022-03-18T21:34:56.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T09:42:22",
+        "2022-03-18T21:34:56"
+      ],
+      "selected_item": "MOD17A2HGF.A2014017.h26v04.061.2022077213456",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-01-17",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014017.h27v04.061.2021327092016",
+        "MOD17A2HGF.A2014017.h27v04.061.2022077213246"
+      ],
+      "candidate_created": [
+        "2021-11-23T09:20:16.000000Z",
+        "2022-03-18T21:32:46.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T09:20:16",
+        "2022-03-18T21:32:46"
+      ],
+      "selected_item": "MOD17A2HGF.A2014017.h27v04.061.2022077213246",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-01-25",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014025.h26v04.061.2021327102603",
+        "MOD17A2HGF.A2014025.h26v04.061.2022077220815"
+      ],
+      "candidate_created": [
+        "2021-11-23T10:26:03.000000Z",
+        "2022-03-18T22:08:15.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T10:26:03",
+        "2022-03-18T22:08:15"
+      ],
+      "selected_item": "MOD17A2HGF.A2014025.h26v04.061.2022077220815",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-01-25",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014025.h27v04.061.2021327095117",
+        "MOD17A2HGF.A2014025.h27v04.061.2022077220806"
+      ],
+      "candidate_created": [
+        "2021-11-23T09:51:17.000000Z",
+        "2022-03-18T22:08:06.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T09:51:17",
+        "2022-03-18T22:08:06"
+      ],
+      "selected_item": "MOD17A2HGF.A2014025.h27v04.061.2022077220806",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-02-02",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014033.h26v04.061.2021327110420",
+        "MOD17A2HGF.A2014033.h26v04.061.2022077224624"
+      ],
+      "candidate_created": [
+        "2021-11-23T11:04:20.000000Z",
+        "2022-03-18T22:46:24.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T11:04:20",
+        "2022-03-18T22:46:24"
+      ],
+      "selected_item": "MOD17A2HGF.A2014033.h26v04.061.2022077224624",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-02-02",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014033.h27v04.061.2021327102612",
+        "MOD17A2HGF.A2014033.h27v04.061.2022077224426"
+      ],
+      "candidate_created": [
+        "2021-11-23T10:26:12.000000Z",
+        "2022-03-18T22:44:26.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T10:26:12",
+        "2022-03-18T22:44:26"
+      ],
+      "selected_item": "MOD17A2HGF.A2014033.h27v04.061.2022077224426",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-02-10",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014041.h26v04.061.2021327113559",
+        "MOD17A2HGF.A2014041.h26v04.061.2022077232000"
+      ],
+      "candidate_created": [
+        "2021-11-23T11:35:59.000000Z",
+        "2022-03-18T23:20:00.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T11:35:59",
+        "2022-03-18T23:20:00"
+      ],
+      "selected_item": "MOD17A2HGF.A2014041.h26v04.061.2022077232000",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-02-10",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014041.h27v04.061.2021327110146",
+        "MOD17A2HGF.A2014041.h27v04.061.2022077231952"
+      ],
+      "candidate_created": [
+        "2021-11-23T11:01:46.000000Z",
+        "2022-03-18T23:19:52.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T11:01:46",
+        "2022-03-18T23:19:52"
+      ],
+      "selected_item": "MOD17A2HGF.A2014041.h27v04.061.2022077231952",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-02-18",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014049.h26v04.061.2021327121725",
+        "MOD17A2HGF.A2014049.h26v04.061.2022077235650"
+      ],
+      "candidate_created": [
+        "2021-11-23T12:17:25.000000Z",
+        "2022-03-18T23:56:50.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T12:17:25",
+        "2022-03-18T23:56:50"
+      ],
+      "selected_item": "MOD17A2HGF.A2014049.h26v04.061.2022077235650",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-02-18",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014049.h27v04.061.2021327113018",
+        "MOD17A2HGF.A2014049.h27v04.061.2022077235451"
+      ],
+      "candidate_created": [
+        "2021-11-23T11:30:18.000000Z",
+        "2022-03-18T23:54:51.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T11:30:18",
+        "2022-03-18T23:54:51"
+      ],
+      "selected_item": "MOD17A2HGF.A2014049.h27v04.061.2022077235451",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-02-26",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014057.h26v04.061.2021327124925",
+        "MOD17A2HGF.A2014057.h26v04.061.2022078003147"
+      ],
+      "candidate_created": [
+        "2021-11-23T12:49:25.000000Z",
+        "2022-03-19T00:31:47.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T12:49:25",
+        "2022-03-19T00:31:47"
+      ],
+      "selected_item": "MOD17A2HGF.A2014057.h26v04.061.2022078003147",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-02-26",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014057.h27v04.061.2021327120631",
+        "MOD17A2HGF.A2014057.h27v04.061.2022078002946"
+      ],
+      "candidate_created": [
+        "2021-11-23T12:06:31.000000Z",
+        "2022-03-19T00:29:46.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T12:06:31",
+        "2022-03-19T00:29:46"
+      ],
+      "selected_item": "MOD17A2HGF.A2014057.h27v04.061.2022078002946",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-03-06",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014065.h26v04.061.2021327131613",
+        "MOD17A2HGF.A2014065.h26v04.061.2022078010700"
+      ],
+      "candidate_created": [
+        "2021-11-23T13:16:13.000000Z",
+        "2022-03-19T01:07:00.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T13:16:13",
+        "2022-03-19T01:07:00"
+      ],
+      "selected_item": "MOD17A2HGF.A2014065.h26v04.061.2022078010700",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-03-06",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014065.h27v04.061.2021327124119",
+        "MOD17A2HGF.A2014065.h27v04.061.2022078010440"
+      ],
+      "candidate_created": [
+        "2021-11-23T12:41:19.000000Z",
+        "2022-03-19T01:04:40.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T12:41:19",
+        "2022-03-19T01:04:40"
+      ],
+      "selected_item": "MOD17A2HGF.A2014065.h27v04.061.2022078010440",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-03-14",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014073.h26v04.061.2021327134828",
+        "MOD17A2HGF.A2014073.h26v04.061.2022078014001"
+      ],
+      "candidate_created": [
+        "2021-11-23T13:48:28.000000Z",
+        "2022-03-19T01:40:01.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T13:48:28",
+        "2022-03-19T01:40:01"
+      ],
+      "selected_item": "MOD17A2HGF.A2014073.h26v04.061.2022078014001",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-03-14",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014073.h27v04.061.2021327130818",
+        "MOD17A2HGF.A2014073.h27v04.061.2022078013952"
+      ],
+      "candidate_created": [
+        "2021-11-23T13:08:18.000000Z",
+        "2022-03-19T01:39:52.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T13:08:18",
+        "2022-03-19T01:39:52"
+      ],
+      "selected_item": "MOD17A2HGF.A2014073.h27v04.061.2022078013952",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-03-22",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014081.h26v04.061.2021327141422",
+        "MOD17A2HGF.A2014081.h26v04.061.2022078021416"
+      ],
+      "candidate_created": [
+        "2021-11-23T14:14:22.000000Z",
+        "2022-03-19T02:14:16.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T14:14:22",
+        "2022-03-19T02:14:16"
+      ],
+      "selected_item": "MOD17A2HGF.A2014081.h26v04.061.2022078021416",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-03-22",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014081.h27v04.061.2021327134542",
+        "MOD17A2HGF.A2014081.h27v04.061.2022078021407"
+      ],
+      "candidate_created": [
+        "2021-11-23T13:45:42.000000Z",
+        "2022-03-19T02:14:07.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T13:45:42",
+        "2022-03-19T02:14:07"
+      ],
+      "selected_item": "MOD17A2HGF.A2014081.h27v04.061.2022078021407",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-03-30",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014089.h26v04.061.2021327143950",
+        "MOD17A2HGF.A2014089.h26v04.061.2022078025147"
+      ],
+      "candidate_created": [
+        "2021-11-23T14:39:50.000000Z",
+        "2022-03-19T02:51:47.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T14:39:50",
+        "2022-03-19T02:51:47"
+      ],
+      "selected_item": "MOD17A2HGF.A2014089.h26v04.061.2022078025147",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-03-30",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014089.h27v04.061.2021327141149",
+        "MOD17A2HGF.A2014089.h27v04.061.2022078024954"
+      ],
+      "candidate_created": [
+        "2021-11-23T14:11:49.000000Z",
+        "2022-03-19T02:49:54.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T14:11:49",
+        "2022-03-19T02:49:54"
+      ],
+      "selected_item": "MOD17A2HGF.A2014089.h27v04.061.2022078024954",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-04-07",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014097.h26v04.061.2021327150927",
+        "MOD17A2HGF.A2014097.h26v04.061.2022078032556"
+      ],
+      "candidate_created": [
+        "2021-11-23T15:09:27.000000Z",
+        "2022-03-19T03:25:56.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T15:09:27",
+        "2022-03-19T03:25:56"
+      ],
+      "selected_item": "MOD17A2HGF.A2014097.h26v04.061.2022078032556",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-04-07",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014097.h27v04.061.2021327143722",
+        "MOD17A2HGF.A2014097.h27v04.061.2022078032547"
+      ],
+      "candidate_created": [
+        "2021-11-23T14:37:22.000000Z",
+        "2022-03-19T03:25:47.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T14:37:22",
+        "2022-03-19T03:25:47"
+      ],
+      "selected_item": "MOD17A2HGF.A2014097.h27v04.061.2022078032547",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-04-15",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014105.h26v04.061.2021327153403",
+        "MOD17A2HGF.A2014105.h26v04.061.2022078040316"
+      ],
+      "candidate_created": [
+        "2021-11-23T15:34:03.000000Z",
+        "2022-03-19T04:03:16.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T15:34:03",
+        "2022-03-19T04:03:16"
+      ],
+      "selected_item": "MOD17A2HGF.A2014105.h26v04.061.2022078040316",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-04-15",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014105.h27v04.061.2021327150650",
+        "MOD17A2HGF.A2014105.h27v04.061.2022078040124"
+      ],
+      "candidate_created": [
+        "2021-11-23T15:06:50.000000Z",
+        "2022-03-19T04:01:24.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T15:06:50",
+        "2022-03-19T04:01:24"
+      ],
+      "selected_item": "MOD17A2HGF.A2014105.h27v04.061.2022078040124",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-04-23",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014113.h26v04.061.2021327155852",
+        "MOD17A2HGF.A2014113.h26v04.061.2022078044049"
+      ],
+      "candidate_created": [
+        "2021-11-23T15:58:52.000000Z",
+        "2022-03-19T04:40:49.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T15:58:52",
+        "2022-03-19T04:40:49"
+      ],
+      "selected_item": "MOD17A2HGF.A2014113.h26v04.061.2022078044049",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-04-23",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014113.h27v04.061.2021327153356",
+        "MOD17A2HGF.A2014113.h27v04.061.2022078043650"
+      ],
+      "candidate_created": [
+        "2021-11-23T15:33:56.000000Z",
+        "2022-03-19T04:36:50.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T15:33:56",
+        "2022-03-19T04:36:50"
+      ],
+      "selected_item": "MOD17A2HGF.A2014113.h27v04.061.2022078043650",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-05-01",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014121.h26v04.061.2021327162413",
+        "MOD17A2HGF.A2014121.h26v04.061.2022078051413"
+      ],
+      "candidate_created": [
+        "2021-11-23T16:24:13.000000Z",
+        "2022-03-19T05:14:13.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T16:24:13",
+        "2022-03-19T05:14:13"
+      ],
+      "selected_item": "MOD17A2HGF.A2014121.h26v04.061.2022078051413",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-05-01",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014121.h27v04.061.2021327161350",
+        "MOD17A2HGF.A2014121.h27v04.061.2022078051216"
+      ],
+      "candidate_created": [
+        "2021-11-23T16:13:50.000000Z",
+        "2022-03-19T05:12:16.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T16:13:50",
+        "2022-03-19T05:12:16"
+      ],
+      "selected_item": "MOD17A2HGF.A2014121.h27v04.061.2022078051216",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-05-09",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014129.h26v04.061.2021327165322",
+        "MOD17A2HGF.A2014129.h26v04.061.2022078054817"
+      ],
+      "candidate_created": [
+        "2021-11-23T16:53:22.000000Z",
+        "2022-03-19T05:48:18.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T16:53:22",
+        "2022-03-19T05:48:17"
+      ],
+      "selected_item": "MOD17A2HGF.A2014129.h26v04.061.2022078054817",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-05-09",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014129.h27v04.061.2021327165332",
+        "MOD17A2HGF.A2014129.h27v04.061.2022078054824"
+      ],
+      "candidate_created": [
+        "2021-11-23T16:53:32.000000Z",
+        "2022-03-19T05:48:24.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T16:53:32",
+        "2022-03-19T05:48:24"
+      ],
+      "selected_item": "MOD17A2HGF.A2014129.h27v04.061.2022078054824",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-05-17",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014137.h26v04.061.2021327173252",
+        "MOD17A2HGF.A2014137.h26v04.061.2022078062418"
+      ],
+      "candidate_created": [
+        "2021-11-23T17:32:52.000000Z",
+        "2022-03-19T06:24:18.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T17:32:52",
+        "2022-03-19T06:24:18"
+      ],
+      "selected_item": "MOD17A2HGF.A2014137.h26v04.061.2022078062418",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-05-17",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014137.h27v04.061.2021327173249",
+        "MOD17A2HGF.A2014137.h27v04.061.2022078062413"
+      ],
+      "candidate_created": [
+        "2021-11-23T17:32:49.000000Z",
+        "2022-03-19T06:24:13.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T17:32:49",
+        "2022-03-19T06:24:13"
+      ],
+      "selected_item": "MOD17A2HGF.A2014137.h27v04.061.2022078062413",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-05-25",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014145.h26v04.061.2021327181159",
+        "MOD17A2HGF.A2014145.h26v04.061.2022078070146"
+      ],
+      "candidate_created": [
+        "2021-11-23T18:11:59.000000Z",
+        "2022-03-19T07:01:46.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T18:11:59",
+        "2022-03-19T07:01:46"
+      ],
+      "selected_item": "MOD17A2HGF.A2014145.h26v04.061.2022078070146",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-05-25",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014145.h27v04.061.2021327181201",
+        "MOD17A2HGF.A2014145.h27v04.061.2022078065947"
+      ],
+      "candidate_created": [
+        "2021-11-23T18:12:01.000000Z",
+        "2022-03-19T06:59:47.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T18:12:01",
+        "2022-03-19T06:59:47"
+      ],
+      "selected_item": "MOD17A2HGF.A2014145.h27v04.061.2022078065947",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-06-02",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014153.h26v04.061.2021327185255",
+        "MOD17A2HGF.A2014153.h26v04.061.2022078073525"
+      ],
+      "candidate_created": [
+        "2021-11-23T18:52:55.000000Z",
+        "2022-03-19T07:35:25.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T18:52:55",
+        "2022-03-19T07:35:25"
+      ],
+      "selected_item": "MOD17A2HGF.A2014153.h26v04.061.2022078073525",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-06-02",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014153.h27v04.061.2021327185231",
+        "MOD17A2HGF.A2014153.h27v04.061.2022078073518"
+      ],
+      "candidate_created": [
+        "2021-11-23T18:52:31.000000Z",
+        "2022-03-19T07:35:18.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-23T18:52:31",
+        "2022-03-19T07:35:18"
+      ],
+      "selected_item": "MOD17A2HGF.A2014153.h27v04.061.2022078073518",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-06-10",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014161.h26v04.061.2021328015806",
+        "MOD17A2HGF.A2014161.h26v04.061.2022078081253"
+      ],
+      "candidate_created": [
+        "2021-11-24T01:58:06.000000Z",
+        "2022-03-19T08:12:53.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T01:58:06",
+        "2022-03-19T08:12:53"
+      ],
+      "selected_item": "MOD17A2HGF.A2014161.h26v04.061.2022078081253",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-06-10",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014161.h27v04.061.2021328015222",
+        "MOD17A2HGF.A2014161.h27v04.061.2022078081043"
+      ],
+      "candidate_created": [
+        "2021-11-24T01:52:22.000000Z",
+        "2022-03-19T08:10:43.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T01:52:22",
+        "2022-03-19T08:10:43"
+      ],
+      "selected_item": "MOD17A2HGF.A2014161.h27v04.061.2022078081043",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-06-18",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014169.h26v04.061.2021328063511",
+        "MOD17A2HGF.A2014169.h26v04.061.2022078084824"
+      ],
+      "candidate_created": [
+        "2021-11-24T06:35:11.000000Z",
+        "2022-03-19T08:48:24.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T06:35:11",
+        "2022-03-19T08:48:24"
+      ],
+      "selected_item": "MOD17A2HGF.A2014169.h26v04.061.2022078084824",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-06-18",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014169.h27v04.061.2021328065335",
+        "MOD17A2HGF.A2014169.h27v04.061.2022078084624"
+      ],
+      "candidate_created": [
+        "2021-11-24T06:53:35.000000Z",
+        "2022-03-19T08:46:24.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T06:53:35",
+        "2022-03-19T08:46:24"
+      ],
+      "selected_item": "MOD17A2HGF.A2014169.h27v04.061.2022078084624",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-06-26",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014177.h26v04.061.2021328102545",
+        "MOD17A2HGF.A2014177.h26v04.061.2022078092356"
+      ],
+      "candidate_created": [
+        "2021-11-24T10:25:45.000000Z",
+        "2022-03-19T09:23:56.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T10:25:45",
+        "2022-03-19T09:23:56"
+      ],
+      "selected_item": "MOD17A2HGF.A2014177.h26v04.061.2022078092356",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-06-26",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014177.h27v04.061.2021328102526",
+        "MOD17A2HGF.A2014177.h27v04.061.2022078092151"
+      ],
+      "candidate_created": [
+        "2021-11-24T10:25:26.000000Z",
+        "2022-03-19T09:21:51.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T10:25:26",
+        "2022-03-19T09:21:51"
+      ],
+      "selected_item": "MOD17A2HGF.A2014177.h27v04.061.2022078092151",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-07-04",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014185.h26v04.061.2021328115216",
+        "MOD17A2HGF.A2014185.h26v04.061.2022078095650"
+      ],
+      "candidate_created": [
+        "2021-11-24T11:52:16.000000Z",
+        "2022-03-19T09:56:50.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T11:52:16",
+        "2022-03-19T09:56:50"
+      ],
+      "selected_item": "MOD17A2HGF.A2014185.h26v04.061.2022078095650",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-07-04",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014185.h27v04.061.2021328115159",
+        "MOD17A2HGF.A2014185.h27v04.061.2022078095642"
+      ],
+      "candidate_created": [
+        "2021-11-24T11:51:59.000000Z",
+        "2022-03-19T09:56:42.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T11:51:59",
+        "2022-03-19T09:56:42"
+      ],
+      "selected_item": "MOD17A2HGF.A2014185.h27v04.061.2022078095642",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-07-12",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014193.h26v04.061.2021328122418",
+        "MOD17A2HGF.A2014193.h26v04.061.2022078103209"
+      ],
+      "candidate_created": [
+        "2021-11-24T12:24:18.000000Z",
+        "2022-03-19T10:32:09.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T12:24:18",
+        "2022-03-19T10:32:09"
+      ],
+      "selected_item": "MOD17A2HGF.A2014193.h26v04.061.2022078103209",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-07-12",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014193.h27v04.061.2021328122102",
+        "MOD17A2HGF.A2014193.h27v04.061.2022078103220"
+      ],
+      "candidate_created": [
+        "2021-11-24T12:21:02.000000Z",
+        "2022-03-19T10:32:20.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T12:21:02",
+        "2022-03-19T10:32:20"
+      ],
+      "selected_item": "MOD17A2HGF.A2014193.h27v04.061.2022078103220",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-07-20",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014201.h26v04.061.2021328125358",
+        "MOD17A2HGF.A2014201.h26v04.061.2022078111025"
+      ],
+      "candidate_created": [
+        "2021-11-24T12:53:58.000000Z",
+        "2022-03-19T11:10:25.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T12:53:58",
+        "2022-03-19T11:10:25"
+      ],
+      "selected_item": "MOD17A2HGF.A2014201.h26v04.061.2022078111025",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-07-20",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014201.h27v04.061.2021328125354",
+        "MOD17A2HGF.A2014201.h27v04.061.2022078110822"
+      ],
+      "candidate_created": [
+        "2021-11-24T12:53:54.000000Z",
+        "2022-03-19T11:08:22.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T12:53:54",
+        "2022-03-19T11:08:22"
+      ],
+      "selected_item": "MOD17A2HGF.A2014201.h27v04.061.2022078110822",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-07-28",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014209.h26v04.061.2021328132034",
+        "MOD17A2HGF.A2014209.h26v04.061.2022078114552"
+      ],
+      "candidate_created": [
+        "2021-11-24T13:20:34.000000Z",
+        "2022-03-19T11:45:52.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T13:20:34",
+        "2022-03-19T11:45:52"
+      ],
+      "selected_item": "MOD17A2HGF.A2014209.h26v04.061.2022078114552",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-07-28",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014209.h27v04.061.2021328132028",
+        "MOD17A2HGF.A2014209.h27v04.061.2022078114346"
+      ],
+      "candidate_created": [
+        "2021-11-24T13:20:28.000000Z",
+        "2022-03-19T11:43:46.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T13:20:28",
+        "2022-03-19T11:43:46"
+      ],
+      "selected_item": "MOD17A2HGF.A2014209.h27v04.061.2022078114346",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-08-05",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014217.h26v04.061.2021328134820",
+        "MOD17A2HGF.A2014217.h26v04.061.2022078122122"
+      ],
+      "candidate_created": [
+        "2021-11-24T13:48:20.000000Z",
+        "2022-03-19T12:21:22.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T13:48:20",
+        "2022-03-19T12:21:22"
+      ],
+      "selected_item": "MOD17A2HGF.A2014217.h26v04.061.2022078122122",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-08-05",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014217.h27v04.061.2021328134759",
+        "MOD17A2HGF.A2014217.h27v04.061.2022078121920"
+      ],
+      "candidate_created": [
+        "2021-11-24T13:47:59.000000Z",
+        "2022-03-19T12:19:20.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T13:47:59",
+        "2022-03-19T12:19:20"
+      ],
+      "selected_item": "MOD17A2HGF.A2014217.h27v04.061.2022078121920",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-08-13",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014225.h26v04.061.2021328144844",
+        "MOD17A2HGF.A2014225.h26v04.061.2022078125703"
+      ],
+      "candidate_created": [
+        "2021-11-24T14:48:44.000000Z",
+        "2022-03-19T12:57:03.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T14:48:44",
+        "2022-03-19T12:57:03"
+      ],
+      "selected_item": "MOD17A2HGF.A2014225.h26v04.061.2022078125703",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-08-13",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014225.h27v04.061.2021328145007",
+        "MOD17A2HGF.A2014225.h27v04.061.2022078125700"
+      ],
+      "candidate_created": [
+        "2021-11-24T14:50:07.000000Z",
+        "2022-03-19T12:57:00.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T14:50:07",
+        "2022-03-19T12:57:00"
+      ],
+      "selected_item": "MOD17A2HGF.A2014225.h27v04.061.2022078125700",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-08-21",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014233.h26v04.061.2021328182542",
+        "MOD17A2HGF.A2014233.h26v04.061.2022078133120"
+      ],
+      "candidate_created": [
+        "2021-11-24T18:25:42.000000Z",
+        "2022-03-19T13:31:20.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T18:25:42",
+        "2022-03-19T13:31:20"
+      ],
+      "selected_item": "MOD17A2HGF.A2014233.h26v04.061.2022078133120",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-08-21",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014233.h27v04.061.2021328182459",
+        "MOD17A2HGF.A2014233.h27v04.061.2022078132921"
+      ],
+      "candidate_created": [
+        "2021-11-24T18:24:59.000000Z",
+        "2022-03-19T13:29:21.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-24T18:24:59",
+        "2022-03-19T13:29:21"
+      ],
+      "selected_item": "MOD17A2HGF.A2014233.h27v04.061.2022078132921",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-08-29",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014241.h26v04.061.2021329000216",
+        "MOD17A2HGF.A2014241.h26v04.061.2022078140558"
+      ],
+      "candidate_created": [
+        "2021-11-25T00:02:16.000000Z",
+        "2022-03-19T14:05:58.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-25T00:02:16",
+        "2022-03-19T14:05:58"
+      ],
+      "selected_item": "MOD17A2HGF.A2014241.h26v04.061.2022078140558",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-08-29",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014241.h27v04.061.2021329003320",
+        "MOD17A2HGF.A2014241.h27v04.061.2022078140549"
+      ],
+      "candidate_created": [
+        "2021-11-25T00:33:20.000000Z",
+        "2022-03-19T14:05:49.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-25T00:33:20",
+        "2022-03-19T14:05:49"
+      ],
+      "selected_item": "MOD17A2HGF.A2014241.h27v04.061.2022078140549",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-09-06",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014249.h26v04.061.2021329073208",
+        "MOD17A2HGF.A2014249.h26v04.061.2022078144426"
+      ],
+      "candidate_created": [
+        "2021-11-25T07:32:08.000000Z",
+        "2022-03-19T14:44:26.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-25T07:32:08",
+        "2022-03-19T14:44:26"
+      ],
+      "selected_item": "MOD17A2HGF.A2014249.h26v04.061.2022078144426",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-09-06",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014249.h27v04.061.2021329084002",
+        "MOD17A2HGF.A2014249.h27v04.061.2022078144216"
+      ],
+      "candidate_created": [
+        "2021-11-25T08:40:02.000000Z",
+        "2022-03-19T14:42:16.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-25T08:40:02",
+        "2022-03-19T14:42:16"
+      ],
+      "selected_item": "MOD17A2HGF.A2014249.h27v04.061.2022078144216",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-09-14",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014257.h26v04.061.2021329145616",
+        "MOD17A2HGF.A2014257.h26v04.061.2022078152118"
+      ],
+      "candidate_created": [
+        "2021-11-25T14:56:16.000000Z",
+        "2022-03-19T15:21:18.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-25T14:56:16",
+        "2022-03-19T15:21:18"
+      ],
+      "selected_item": "MOD17A2HGF.A2014257.h26v04.061.2022078152118",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-09-14",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014257.h27v04.061.2021329152527",
+        "MOD17A2HGF.A2014257.h27v04.061.2022078151916"
+      ],
+      "candidate_created": [
+        "2021-11-25T15:25:27.000000Z",
+        "2022-03-19T15:19:16.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-25T15:25:27",
+        "2022-03-19T15:19:16"
+      ],
+      "selected_item": "MOD17A2HGF.A2014257.h27v04.061.2022078151916",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-09-22",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014265.h26v04.061.2021329195424",
+        "MOD17A2HGF.A2014265.h26v04.061.2022078155748"
+      ],
+      "candidate_created": [
+        "2021-11-25T19:54:24.000000Z",
+        "2022-03-19T15:57:48.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-25T19:54:24",
+        "2022-03-19T15:57:48"
+      ],
+      "selected_item": "MOD17A2HGF.A2014265.h26v04.061.2022078155748",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-09-22",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014265.h27v04.061.2021329202647",
+        "MOD17A2HGF.A2014265.h27v04.061.2022078155519"
+      ],
+      "candidate_created": [
+        "2021-11-25T20:26:47.000000Z",
+        "2022-03-19T15:55:19.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-25T20:26:47",
+        "2022-03-19T15:55:19"
+      ],
+      "selected_item": "MOD17A2HGF.A2014265.h27v04.061.2022078155519",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-09-30",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014273.h26v04.061.2021330001724",
+        "MOD17A2HGF.A2014273.h26v04.061.2022078163206"
+      ],
+      "candidate_created": [
+        "2021-11-26T00:17:24.000000Z",
+        "2022-03-19T16:32:06.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T00:17:24",
+        "2022-03-19T16:32:06"
+      ],
+      "selected_item": "MOD17A2HGF.A2014273.h26v04.061.2022078163206",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-09-30",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014273.h27v04.061.2021330003921",
+        "MOD17A2HGF.A2014273.h27v04.061.2022078163159"
+      ],
+      "candidate_created": [
+        "2021-11-26T00:39:21.000000Z",
+        "2022-03-19T16:31:59.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T00:39:21",
+        "2022-03-19T16:31:59"
+      ],
+      "selected_item": "MOD17A2HGF.A2014273.h27v04.061.2022078163159",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-10-08",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014281.h26v04.061.2021330053834",
+        "MOD17A2HGF.A2014281.h26v04.061.2022078170820"
+      ],
+      "candidate_created": [
+        "2021-11-26T05:38:34.000000Z",
+        "2022-03-19T17:08:20.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T05:38:34",
+        "2022-03-19T17:08:20"
+      ],
+      "selected_item": "MOD17A2HGF.A2014281.h26v04.061.2022078170820",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-10-08",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014281.h27v04.061.2021330054325",
+        "MOD17A2HGF.A2014281.h27v04.061.2022078170819"
+      ],
+      "candidate_created": [
+        "2021-11-26T05:43:25.000000Z",
+        "2022-03-19T17:08:19.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T05:43:25",
+        "2022-03-19T17:08:19"
+      ],
+      "selected_item": "MOD17A2HGF.A2014281.h27v04.061.2022078170819",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-10-16",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014289.h26v04.061.2021330095501",
+        "MOD17A2HGF.A2014289.h26v04.061.2022078174651"
+      ],
+      "candidate_created": [
+        "2021-11-26T09:55:01.000000Z",
+        "2022-03-19T17:46:51.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T09:55:01",
+        "2022-03-19T17:46:51"
+      ],
+      "selected_item": "MOD17A2HGF.A2014289.h26v04.061.2022078174651",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-10-16",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014289.h27v04.061.2021330094228",
+        "MOD17A2HGF.A2014289.h27v04.061.2022078174446"
+      ],
+      "candidate_created": [
+        "2021-11-26T09:42:28.000000Z",
+        "2022-03-19T17:44:46.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T09:42:28",
+        "2022-03-19T17:44:46"
+      ],
+      "selected_item": "MOD17A2HGF.A2014289.h27v04.061.2022078174446",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-10-24",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014297.h26v04.061.2021330134910",
+        "MOD17A2HGF.A2014297.h26v04.061.2022078182349"
+      ],
+      "candidate_created": [
+        "2021-11-26T13:49:10.000000Z",
+        "2022-03-19T18:23:49.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T13:49:10",
+        "2022-03-19T18:23:49"
+      ],
+      "selected_item": "MOD17A2HGF.A2014297.h26v04.061.2022078182349",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-10-24",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014297.h27v04.061.2021330132311",
+        "MOD17A2HGF.A2014297.h27v04.061.2022078182145"
+      ],
+      "candidate_created": [
+        "2021-11-26T13:23:11.000000Z",
+        "2022-03-19T18:21:45.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T13:23:11",
+        "2022-03-19T18:21:45"
+      ],
+      "selected_item": "MOD17A2HGF.A2014297.h27v04.061.2022078182145",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-11-01",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014305.h26v04.061.2021330173302",
+        "MOD17A2HGF.A2014305.h26v04.061.2022078190133"
+      ],
+      "candidate_created": [
+        "2021-11-26T17:33:02.000000Z",
+        "2022-03-19T19:01:33.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T17:33:02",
+        "2022-03-19T19:01:33"
+      ],
+      "selected_item": "MOD17A2HGF.A2014305.h26v04.061.2022078190133",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-11-01",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014305.h27v04.061.2021330171042",
+        "MOD17A2HGF.A2014305.h27v04.061.2022078185900"
+      ],
+      "candidate_created": [
+        "2021-11-26T17:10:42.000000Z",
+        "2022-03-19T18:59:00.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T17:10:42",
+        "2022-03-19T18:59:00"
+      ],
+      "selected_item": "MOD17A2HGF.A2014305.h27v04.061.2022078185900",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-11-09",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014313.h26v04.061.2021330221121",
+        "MOD17A2HGF.A2014313.h26v04.061.2022078193624"
+      ],
+      "candidate_created": [
+        "2021-11-26T22:11:21.000000Z",
+        "2022-03-19T19:36:24.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T22:11:21",
+        "2022-03-19T19:36:24"
+      ],
+      "selected_item": "MOD17A2HGF.A2014313.h26v04.061.2022078193624",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-11-09",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014313.h27v04.061.2021330212252",
+        "MOD17A2HGF.A2014313.h27v04.061.2022078193625"
+      ],
+      "candidate_created": [
+        "2021-11-26T21:22:52.000000Z",
+        "2022-03-19T19:36:25.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-26T21:22:52",
+        "2022-03-19T19:36:25"
+      ],
+      "selected_item": "MOD17A2HGF.A2014313.h27v04.061.2022078193625",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-11-17",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014321.h26v04.061.2021331030107",
+        "MOD17A2HGF.A2014321.h26v04.061.2022078201350"
+      ],
+      "candidate_created": [
+        "2021-11-27T03:01:07.000000Z",
+        "2022-03-19T20:13:50.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T03:01:07",
+        "2022-03-19T20:13:50"
+      ],
+      "selected_item": "MOD17A2HGF.A2014321.h26v04.061.2022078201350",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-11-17",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014321.h27v04.061.2021331015840",
+        "MOD17A2HGF.A2014321.h27v04.061.2022078201346"
+      ],
+      "candidate_created": [
+        "2021-11-27T01:58:40.000000Z",
+        "2022-03-19T20:13:46.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T01:58:40",
+        "2022-03-19T20:13:46"
+      ],
+      "selected_item": "MOD17A2HGF.A2014321.h27v04.061.2022078201346",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-11-25",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014329.h26v04.061.2021331054758",
+        "MOD17A2HGF.A2014329.h26v04.061.2022078205048"
+      ],
+      "candidate_created": [
+        "2021-11-27T05:47:58.000000Z",
+        "2022-03-19T20:50:48.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T05:47:58",
+        "2022-03-19T20:50:48"
+      ],
+      "selected_item": "MOD17A2HGF.A2014329.h26v04.061.2022078205048",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-11-25",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014329.h27v04.061.2021331053825",
+        "MOD17A2HGF.A2014329.h27v04.061.2022078205104"
+      ],
+      "candidate_created": [
+        "2021-11-27T05:38:25.000000Z",
+        "2022-03-19T20:51:04.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T05:38:25",
+        "2022-03-19T20:51:04"
+      ],
+      "selected_item": "MOD17A2HGF.A2014329.h27v04.061.2022078205104",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-12-03",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014337.h26v04.061.2021331065943",
+        "MOD17A2HGF.A2014337.h26v04.061.2022078212750"
+      ],
+      "candidate_created": [
+        "2021-11-27T06:59:43.000000Z",
+        "2022-03-19T21:27:50.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T06:59:43",
+        "2022-03-19T21:27:50"
+      ],
+      "selected_item": "MOD17A2HGF.A2014337.h26v04.061.2022078212750",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-12-03",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014337.h27v04.061.2021331065927",
+        "MOD17A2HGF.A2014337.h27v04.061.2022078212746"
+      ],
+      "candidate_created": [
+        "2021-11-27T06:59:27.000000Z",
+        "2022-03-19T21:27:46.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T06:59:27",
+        "2022-03-19T21:27:46"
+      ],
+      "selected_item": "MOD17A2HGF.A2014337.h27v04.061.2022078212746",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-12-11",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014345.h26v04.061.2021331085054",
+        "MOD17A2HGF.A2014345.h26v04.061.2022078220519"
+      ],
+      "candidate_created": [
+        "2021-11-27T08:50:54.000000Z",
+        "2022-03-19T22:05:19.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T08:50:54",
+        "2022-03-19T22:05:19"
+      ],
+      "selected_item": "MOD17A2HGF.A2014345.h26v04.061.2022078220519",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-12-11",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014345.h27v04.061.2021331083755",
+        "MOD17A2HGF.A2014345.h27v04.061.2022078220524"
+      ],
+      "candidate_created": [
+        "2021-11-27T08:37:55.000000Z",
+        "2022-03-19T22:05:24.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T08:37:55",
+        "2022-03-19T22:05:24"
+      ],
+      "selected_item": "MOD17A2HGF.A2014345.h27v04.061.2022078220524",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-12-19",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014353.h26v04.061.2021331093119",
+        "MOD17A2HGF.A2014353.h26v04.061.2022078224456"
+      ],
+      "candidate_created": [
+        "2021-11-27T09:31:19.000000Z",
+        "2022-03-19T22:44:56.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T09:31:19",
+        "2022-03-19T22:44:56"
+      ],
+      "selected_item": "MOD17A2HGF.A2014353.h26v04.061.2022078224456",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-12-19",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014353.h27v04.061.2021331092514",
+        "MOD17A2HGF.A2014353.h27v04.061.2022078224313"
+      ],
+      "candidate_created": [
+        "2021-11-27T09:25:14.000000Z",
+        "2022-03-19T22:43:13.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T09:25:14",
+        "2022-03-19T22:43:13"
+      ],
+      "selected_item": "MOD17A2HGF.A2014353.h27v04.061.2022078224313",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-12-27",
+      "tile": "h26v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014361.h26v04.061.2021331095949",
+        "MOD17A2HGF.A2014361.h26v04.061.2022078230544"
+      ],
+      "candidate_created": [
+        "2021-11-27T09:59:49.000000Z",
+        "2022-03-19T23:05:44.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T09:59:49",
+        "2022-03-19T23:05:44"
+      ],
+      "selected_item": "MOD17A2HGF.A2014361.h26v04.061.2022078230544",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    },
+    {
+      "region": "northeast",
+      "acquisition": "2014-12-27",
+      "tile": "h27v04",
+      "candidate_ids": [
+        "MOD17A2HGF.A2014361.h27v04.061.2021331095325",
+        "MOD17A2HGF.A2014361.h27v04.061.2022078230543"
+      ],
+      "candidate_created": [
+        "2021-11-27T09:53:25.000000Z",
+        "2022-03-19T23:05:43.000000Z"
+      ],
+      "filename_production_utc": [
+        "2021-11-27T09:53:25",
+        "2022-03-19T23:05:43"
+      ],
+      "selected_item": "MOD17A2HGF.A2014361.h27v04.061.2022078230543",
+      "policy": "latest production UTC within identical Terra product, acquisition date, tile and Collection 061; never outcome-based",
+      "source": "https://landweb.modaps.eosdis.nasa.gov/help/hdf_filename",
+      "filename_is_production_identity": true,
+      "created_precision_tolerance_seconds": 1
+    }
+  ],
+  "real_native_comparisons": [
+    {
+      "region": "southeast",
+      "date": "2014-01-01",
+      "oldest": "MOD17A2HGF.A2014001.h28v06.061.2021327072931",
+      "selected": "MOD17A2HGF.A2014001.h28v06.061.2022077202151",
+      "changed_raw_gpp_pixels": 0,
+      "changed_raw_qc_pixels": 0,
+      "changed_valid_mask_pixels": 0,
+      "records": [
+        {
+          "item": "MOD17A2HGF.A2014001.h28v06.061.2021327072931",
+          "qa": {
+            "total_pixels": 26983,
+            "range_rejected": 215,
+            "qa_rejected": 26983,
+            "valid_pixels": 0
+          },
+          "assets": [
+            {
+              "source_mode": "verified_existing_native_window",
+              "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\51f849227ab3d80eb8bc3e01ba2da0db09423bd4318a41d243267471f8a884d7\\Gpp_500m.tif",
+              "source_sha256": "442df8b5571239c8985a58a3bb73837b243f3ab132d9c3f3bf49a25ce99e6a65",
+              "source_etag": "\"0x8D9D5D16A9BF671\"",
+              "network_payload_bytes": 0,
+              "range_requests": 0,
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014001.h28v06.061.2021327072931",
+              "source_asset": "Gpp_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2014001/MOD17A2HGF.A2014001.h28v06.061.2021327072931_Gpp_500m.tif",
+              "source_catalog_period_start": "2014-01-01T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-01-08T23:59:59.000000Z",
+              "native_window": [
+                915,
+                419,
+                223,
+                121
+              ],
+              "native_affine": [
+                463.31271652749973,
+                0.0,
+                11543436.332289662,
+                0.0,
+                -463.3127165279167,
+                3141723.530774803
+              ],
+              "source_native_affine": [
+                463.31271652749973,
+                0.0,
+                11119505.196667,
+                0.0,
+                -463.3127165279167,
+                3335851.559
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                223
+              ],
+              "raw_dtype": "int16",
+              "raw_nodata": 32767.0,
+              "source_scale_metadata": 0.0001,
+              "stac_band_metadata": [
+                {
+                  "unit": "kg C/m^2",
+                  "scale": 0.0001,
+                  "data_type": "int16",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "c1f04622cb3351e696b8f3cfba8f009ca3a66c766616c2170548da4af96dc748",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "51f849227ab3d80eb8bc3e01ba2da0db09423bd4318a41d243267471f8a884d7"
+            },
+            {
+              "source_mode": "verified_existing_native_window",
+              "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\e18a002cb0b7f4e048102803ee0e66f7373665733ec73d3293960bcf5e29258e\\Psn_QC_500m.tif",
+              "source_sha256": "8f9c4b8fa4648d0d02a9defacff43cf826c04f1ac9f9ba9e85f22a4a8667503a",
+              "source_etag": "\"0x8D9D5D16AB7DEBA\"",
+              "network_payload_bytes": 0,
+              "range_requests": 0,
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014001.h28v06.061.2021327072931",
+              "source_asset": "Psn_QC_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2014001/MOD17A2HGF.A2014001.h28v06.061.2021327072931_Psn_QC_500m.tif",
+              "source_catalog_period_start": "2014-01-01T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-01-08T23:59:59.000000Z",
+              "native_window": [
+                915,
+                419,
+                223,
+                121
+              ],
+              "native_affine": [
+                463.31271652749973,
+                0.0,
+                11543436.332289662,
+                0.0,
+                -463.3127165279167,
+                3141723.530774803
+              ],
+              "source_native_affine": [
+                463.31271652749973,
+                0.0,
+                11119505.196667,
+                0.0,
+                -463.3127165279167,
+                3335851.559
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                223
+              ],
+              "raw_dtype": "uint8",
+              "raw_nodata": 255.0,
+              "source_scale_metadata": 1.0,
+              "stac_band_metadata": [
+                {
+                  "data_type": "uint8",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "cbee45f81b5a6022c8c4d1bc27b1d62f2e491fd98a11616eb40990296d90cfeb",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "e18a002cb0b7f4e048102803ee0e66f7373665733ec73d3293960bcf5e29258e"
+            }
+          ]
+        },
+        {
+          "item": "MOD17A2HGF.A2014001.h28v06.061.2022077202151",
+          "qa": {
+            "total_pixels": 26983,
+            "range_rejected": 215,
+            "qa_rejected": 26983,
+            "valid_pixels": 0
+          },
+          "assets": [
+            {
+              "source_mode": "verified_existing_native_window",
+              "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\5858ab018a8652f32c4b5f429761b4643ef4ccdd33c6f5fe6b0f4e3ab04ea556\\Gpp_500m.tif",
+              "source_sha256": "442df8b5571239c8985a58a3bb73837b243f3ab132d9c3f3bf49a25ce99e6a65",
+              "source_etag": "\"0x8D9D5D16A9BF671\"",
+              "network_payload_bytes": 0,
+              "range_requests": 0,
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014001.h28v06.061.2022077202151",
+              "source_asset": "Gpp_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2014001/MOD17A2HGF.A2014001.h28v06.061.2021327072931_Gpp_500m.tif",
+              "source_catalog_period_start": "2014-01-01T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-01-08T23:59:59.000000Z",
+              "native_window": [
+                915,
+                419,
+                223,
+                121
+              ],
+              "native_affine": [
+                463.31271652749973,
+                0.0,
+                11543436.332289662,
+                0.0,
+                -463.3127165279167,
+                3141723.530774803
+              ],
+              "source_native_affine": [
+                463.31271652749973,
+                0.0,
+                11119505.196667,
+                0.0,
+                -463.3127165279167,
+                3335851.559
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                223
+              ],
+              "raw_dtype": "int16",
+              "raw_nodata": 32767.0,
+              "source_scale_metadata": 0.0001,
+              "stac_band_metadata": [
+                {
+                  "unit": "kg C/m^2",
+                  "scale": 0.0001,
+                  "data_type": "int16",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "c1f04622cb3351e696b8f3cfba8f009ca3a66c766616c2170548da4af96dc748",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "5858ab018a8652f32c4b5f429761b4643ef4ccdd33c6f5fe6b0f4e3ab04ea556"
+            },
+            {
+              "source_mode": "verified_existing_native_window",
+              "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\8d729fb525244f42d27d22a3d29c2354c1d02e35bc2e730296f65cbfc7fdd6d1\\Psn_QC_500m.tif",
+              "source_sha256": "8f9c4b8fa4648d0d02a9defacff43cf826c04f1ac9f9ba9e85f22a4a8667503a",
+              "source_etag": "\"0x8D9D5D16AB7DEBA\"",
+              "network_payload_bytes": 0,
+              "range_requests": 0,
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014001.h28v06.061.2022077202151",
+              "source_asset": "Psn_QC_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2014001/MOD17A2HGF.A2014001.h28v06.061.2021327072931_Psn_QC_500m.tif",
+              "source_catalog_period_start": "2014-01-01T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-01-08T23:59:59.000000Z",
+              "native_window": [
+                915,
+                419,
+                223,
+                121
+              ],
+              "native_affine": [
+                463.31271652749973,
+                0.0,
+                11543436.332289662,
+                0.0,
+                -463.3127165279167,
+                3141723.530774803
+              ],
+              "source_native_affine": [
+                463.31271652749973,
+                0.0,
+                11119505.196667,
+                0.0,
+                -463.3127165279167,
+                3335851.559
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                223
+              ],
+              "raw_dtype": "uint8",
+              "raw_nodata": 255.0,
+              "source_scale_metadata": 1.0,
+              "stac_band_metadata": [
+                {
+                  "data_type": "uint8",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "cbee45f81b5a6022c8c4d1bc27b1d62f2e491fd98a11616eb40990296d90cfeb",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "8d729fb525244f42d27d22a3d29c2354c1d02e35bc2e730296f65cbfc7fdd6d1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region": "southeast",
+      "date": "2014-07-12",
+      "oldest": "MOD17A2HGF.A2014193.h28v06.061.2021328122108",
+      "selected": "MOD17A2HGF.A2014193.h28v06.061.2022078103222",
+      "changed_raw_gpp_pixels": 0,
+      "changed_raw_qc_pixels": 0,
+      "changed_valid_mask_pixels": 0,
+      "records": [
+        {
+          "item": "MOD17A2HGF.A2014193.h28v06.061.2021328122108",
+          "qa": {
+            "total_pixels": 26983,
+            "range_rejected": 215,
+            "qa_rejected": 26983,
+            "valid_pixels": 0
+          },
+          "assets": [
+            {
+              "source_mode": "verified_existing_native_window",
+              "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\d94c2867c1e8cba162593a2336031c85b5102b3fecd2c12d350396948c6bf996\\Gpp_500m.tif",
+              "source_sha256": "f022e927b31e245ef0622ec46ff2e0671964b5348b979a8956cbe8549f77da5b",
+              "source_etag": "\"0x8D9D5D18A8D6C35\"",
+              "network_payload_bytes": 0,
+              "range_requests": 0,
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014193.h28v06.061.2021328122108",
+              "source_asset": "Gpp_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2014193/MOD17A2HGF.A2014193.h28v06.061.2021328122108_Gpp_500m.tif",
+              "source_catalog_period_start": "2014-07-12T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-07-19T23:59:59.000000Z",
+              "native_window": [
+                915,
+                419,
+                223,
+                121
+              ],
+              "native_affine": [
+                463.31271652749973,
+                0.0,
+                11543436.332289662,
+                0.0,
+                -463.3127165279167,
+                3141723.530774803
+              ],
+              "source_native_affine": [
+                463.31271652749973,
+                0.0,
+                11119505.196667,
+                0.0,
+                -463.3127165279167,
+                3335851.559
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                223
+              ],
+              "raw_dtype": "int16",
+              "raw_nodata": 32767.0,
+              "source_scale_metadata": 0.0001,
+              "stac_band_metadata": [
+                {
+                  "unit": "kg C/m^2",
+                  "scale": 0.0001,
+                  "data_type": "int16",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "b13620b773ccf94d0548fa223f37c422235edccdfb5909473ac89cbc26307cef",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "d94c2867c1e8cba162593a2336031c85b5102b3fecd2c12d350396948c6bf996"
+            },
+            {
+              "source_mode": "verified_existing_native_window",
+              "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\135ec387612f95ec94ae13d5ac731570ad4a7f3c4ed48c246ded67e0fb34f3b4\\Psn_QC_500m.tif",
+              "source_sha256": "8f9c4b8fa4648d0d02a9defacff43cf826c04f1ac9f9ba9e85f22a4a8667503a",
+              "source_etag": "\"0x8D9D5D18AA89155\"",
+              "network_payload_bytes": 0,
+              "range_requests": 0,
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014193.h28v06.061.2021328122108",
+              "source_asset": "Psn_QC_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2014193/MOD17A2HGF.A2014193.h28v06.061.2021328122108_Psn_QC_500m.tif",
+              "source_catalog_period_start": "2014-07-12T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-07-19T23:59:59.000000Z",
+              "native_window": [
+                915,
+                419,
+                223,
+                121
+              ],
+              "native_affine": [
+                463.31271652749973,
+                0.0,
+                11543436.332289662,
+                0.0,
+                -463.3127165279167,
+                3141723.530774803
+              ],
+              "source_native_affine": [
+                463.31271652749973,
+                0.0,
+                11119505.196667,
+                0.0,
+                -463.3127165279167,
+                3335851.559
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                223
+              ],
+              "raw_dtype": "uint8",
+              "raw_nodata": 255.0,
+              "source_scale_metadata": 1.0,
+              "stac_band_metadata": [
+                {
+                  "data_type": "uint8",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "cbee45f81b5a6022c8c4d1bc27b1d62f2e491fd98a11616eb40990296d90cfeb",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "135ec387612f95ec94ae13d5ac731570ad4a7f3c4ed48c246ded67e0fb34f3b4"
+            }
+          ]
+        },
+        {
+          "item": "MOD17A2HGF.A2014193.h28v06.061.2022078103222",
+          "qa": {
+            "total_pixels": 26983,
+            "range_rejected": 215,
+            "qa_rejected": 26983,
+            "valid_pixels": 0
+          },
+          "assets": [
+            {
+              "source_mode": "verified_existing_native_window",
+              "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\953f3530a17f4ed5acbe18239b8e66305ea6218b9ed459244b06f8e65ea8e1ab\\Gpp_500m.tif",
+              "source_sha256": "f022e927b31e245ef0622ec46ff2e0671964b5348b979a8956cbe8549f77da5b",
+              "source_etag": "\"0x8D9D5D18A8D6C35\"",
+              "network_payload_bytes": 0,
+              "range_requests": 0,
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014193.h28v06.061.2022078103222",
+              "source_asset": "Gpp_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2014193/MOD17A2HGF.A2014193.h28v06.061.2021328122108_Gpp_500m.tif",
+              "source_catalog_period_start": "2014-07-12T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-07-19T23:59:59.000000Z",
+              "native_window": [
+                915,
+                419,
+                223,
+                121
+              ],
+              "native_affine": [
+                463.31271652749973,
+                0.0,
+                11543436.332289662,
+                0.0,
+                -463.3127165279167,
+                3141723.530774803
+              ],
+              "source_native_affine": [
+                463.31271652749973,
+                0.0,
+                11119505.196667,
+                0.0,
+                -463.3127165279167,
+                3335851.559
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                223
+              ],
+              "raw_dtype": "int16",
+              "raw_nodata": 32767.0,
+              "source_scale_metadata": 0.0001,
+              "stac_band_metadata": [
+                {
+                  "unit": "kg C/m^2",
+                  "scale": 0.0001,
+                  "data_type": "int16",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "b13620b773ccf94d0548fa223f37c422235edccdfb5909473ac89cbc26307cef",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "953f3530a17f4ed5acbe18239b8e66305ea6218b9ed459244b06f8e65ea8e1ab"
+            },
+            {
+              "source_mode": "verified_existing_native_window",
+              "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\6507c003bb79f47c9e0c8d8fb8299edb9d7f985c340558293852955b552bcfb7\\Psn_QC_500m.tif",
+              "source_sha256": "8f9c4b8fa4648d0d02a9defacff43cf826c04f1ac9f9ba9e85f22a4a8667503a",
+              "source_etag": "\"0x8D9D5D18AA89155\"",
+              "network_payload_bytes": 0,
+              "range_requests": 0,
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014193.h28v06.061.2022078103222",
+              "source_asset": "Psn_QC_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/28/06/2014193/MOD17A2HGF.A2014193.h28v06.061.2021328122108_Psn_QC_500m.tif",
+              "source_catalog_period_start": "2014-07-12T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-07-19T23:59:59.000000Z",
+              "native_window": [
+                915,
+                419,
+                223,
+                121
+              ],
+              "native_affine": [
+                463.31271652749973,
+                0.0,
+                11543436.332289662,
+                0.0,
+                -463.3127165279167,
+                3141723.530774803
+              ],
+              "source_native_affine": [
+                463.31271652749973,
+                0.0,
+                11119505.196667,
+                0.0,
+                -463.3127165279167,
+                3335851.559
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                223
+              ],
+              "raw_dtype": "uint8",
+              "raw_nodata": 255.0,
+              "source_scale_metadata": 1.0,
+              "stac_band_metadata": [
+                {
+                  "data_type": "uint8",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "cbee45f81b5a6022c8c4d1bc27b1d62f2e491fd98a11616eb40990296d90cfeb",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "6507c003bb79f47c9e0c8d8fb8299edb9d7f985c340558293852955b552bcfb7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region": "northeast",
+      "date": "2014-01-01",
+      "oldest": "MOD17A2HGF.A2014001.h27v04.061.2021327074525",
+      "selected": "MOD17A2HGF.A2014001.h27v04.061.2022077202154",
+      "changed_raw_gpp_pixels": 0,
+      "changed_raw_qc_pixels": 0,
+      "changed_valid_mask_pixels": 0,
+      "records": [
+        {
+          "item": "MOD17A2HGF.A2014001.h27v04.061.2021327074525",
+          "qa": {
+            "total_pixels": 33275,
+            "range_rejected": 76,
+            "qa_rejected": 33275,
+            "valid_pixels": 0
+          },
+          "assets": [
+            {
+              "source_mode": "verified_existing_native_window",
+              "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\b13fe9bbbec2375d45e37f5cf26cecff1f44415462645c0d29a446e7d7b7e186\\Gpp_500m.tif",
+              "source_sha256": "393432095a9a5eb6f3f9b7ab5203e583c2e1b9f237ae05c694f3104d37fca32d",
+              "source_etag": "\"0x8D9D5CF71F8D8F3\"",
+              "network_payload_bytes": 0,
+              "range_requests": 0,
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014001.h27v04.061.2021327074525",
+              "source_asset": "Gpp_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/27/04/2014001/MOD17A2HGF.A2014001.h27v04.061.2021327074525_Gpp_500m.tif",
+              "source_catalog_period_start": "2014-01-01T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-01-08T23:59:59.000000Z",
+              "native_window": [
+                283,
+                1307,
+                275,
+                121
+              ],
+              "native_affine": [
+                463.31271652791725,
+                0.0,
+                10138672.1757774,
+                0.0,
+                -463.31271652750013,
+                4954202.877831558
+              ],
+              "source_native_affine": [
+                463.31271652791725,
+                0.0,
+                10007554.677,
+                0.0,
+                -463.31271652750013,
+                5559752.598333
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                275
+              ],
+              "raw_dtype": "int16",
+              "raw_nodata": 32767.0,
+              "source_scale_metadata": 0.0001,
+              "stac_band_metadata": [
+                {
+                  "unit": "kg C/m^2",
+                  "scale": 0.0001,
+                  "data_type": "int16",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "0888e6ae3f7cd03a41d4e9f0a6011b3d25809bceaaf338b6db9a83f912dfd6a9",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "b13fe9bbbec2375d45e37f5cf26cecff1f44415462645c0d29a446e7d7b7e186"
+            },
+            {
+              "source_mode": "verified_existing_native_window",
+              "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\0b8de98fdf98eb8ddc481744a945b410a5d7ddca3b8395dc095b3cdf292aa9c8\\Psn_QC_500m.tif",
+              "source_sha256": "505a2e3a8cf4106c1e0c44d2c6f8c4313e06ddbc3da4121aa7e00ceb13c79a35",
+              "source_etag": "\"0x8D9D5CF720C5E14\"",
+              "network_payload_bytes": 0,
+              "range_requests": 0,
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014001.h27v04.061.2021327074525",
+              "source_asset": "Psn_QC_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/27/04/2014001/MOD17A2HGF.A2014001.h27v04.061.2021327074525_Psn_QC_500m.tif",
+              "source_catalog_period_start": "2014-01-01T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-01-08T23:59:59.000000Z",
+              "native_window": [
+                283,
+                1307,
+                275,
+                121
+              ],
+              "native_affine": [
+                463.31271652791725,
+                0.0,
+                10138672.1757774,
+                0.0,
+                -463.31271652750013,
+                4954202.877831558
+              ],
+              "source_native_affine": [
+                463.31271652791725,
+                0.0,
+                10007554.677,
+                0.0,
+                -463.31271652750013,
+                5559752.598333
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                275
+              ],
+              "raw_dtype": "uint8",
+              "raw_nodata": 255.0,
+              "source_scale_metadata": 1.0,
+              "stac_band_metadata": [
+                {
+                  "data_type": "uint8",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "947bc55f50426eeb102c4fa559178042b6d3e45596a30e868c44abb92ea5bf84",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "0b8de98fdf98eb8ddc481744a945b410a5d7ddca3b8395dc095b3cdf292aa9c8"
+            }
+          ]
+        },
+        {
+          "item": "MOD17A2HGF.A2014001.h27v04.061.2022077202154",
+          "qa": {
+            "total_pixels": 33275,
+            "range_rejected": 76,
+            "qa_rejected": 33275,
+            "valid_pixels": 0
+          },
+          "assets": [
+            {
+              "source_mode": "verified_existing_native_window",
+              "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\6ddd4bdc81e6965ef2e3ba53318202b84982c7c67df1f37c52464482e942f799\\Gpp_500m.tif",
+              "source_sha256": "393432095a9a5eb6f3f9b7ab5203e583c2e1b9f237ae05c694f3104d37fca32d",
+              "source_etag": "\"0x8D9D5CF71F8D8F3\"",
+              "network_payload_bytes": 0,
+              "range_requests": 0,
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014001.h27v04.061.2022077202154",
+              "source_asset": "Gpp_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/27/04/2014001/MOD17A2HGF.A2014001.h27v04.061.2021327074525_Gpp_500m.tif",
+              "source_catalog_period_start": "2014-01-01T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-01-08T23:59:59.000000Z",
+              "native_window": [
+                283,
+                1307,
+                275,
+                121
+              ],
+              "native_affine": [
+                463.31271652791725,
+                0.0,
+                10138672.1757774,
+                0.0,
+                -463.31271652750013,
+                4954202.877831558
+              ],
+              "source_native_affine": [
+                463.31271652791725,
+                0.0,
+                10007554.677,
+                0.0,
+                -463.31271652750013,
+                5559752.598333
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                275
+              ],
+              "raw_dtype": "int16",
+              "raw_nodata": 32767.0,
+              "source_scale_metadata": 0.0001,
+              "stac_band_metadata": [
+                {
+                  "unit": "kg C/m^2",
+                  "scale": 0.0001,
+                  "data_type": "int16",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "0888e6ae3f7cd03a41d4e9f0a6011b3d25809bceaaf338b6db9a83f912dfd6a9",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "6ddd4bdc81e6965ef2e3ba53318202b84982c7c67df1f37c52464482e942f799"
+            },
+            {
+              "source_mode": "verified_existing_native_window",
+              "source_path": "E:\\codex_projects\\paper_ope1\\forest_ecosystem_stage1\\data\\raw\\representative_samples\\d3ee2e83be2ebfb5fe5e6136cefea8a7c919c5963932184e3efa8b0518e9fa95\\Psn_QC_500m.tif",
+              "source_sha256": "505a2e3a8cf4106c1e0c44d2c6f8c4313e06ddbc3da4121aa7e00ceb13c79a35",
+              "source_etag": "\"0x8D9D5CF720C5E14\"",
+              "network_payload_bytes": 0,
+              "range_requests": 0,
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014001.h27v04.061.2022077202154",
+              "source_asset": "Psn_QC_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/27/04/2014001/MOD17A2HGF.A2014001.h27v04.061.2021327074525_Psn_QC_500m.tif",
+              "source_catalog_period_start": "2014-01-01T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-01-08T23:59:59.000000Z",
+              "native_window": [
+                283,
+                1307,
+                275,
+                121
+              ],
+              "native_affine": [
+                463.31271652791725,
+                0.0,
+                10138672.1757774,
+                0.0,
+                -463.31271652750013,
+                4954202.877831558
+              ],
+              "source_native_affine": [
+                463.31271652791725,
+                0.0,
+                10007554.677,
+                0.0,
+                -463.31271652750013,
+                5559752.598333
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                275
+              ],
+              "raw_dtype": "uint8",
+              "raw_nodata": 255.0,
+              "source_scale_metadata": 1.0,
+              "stac_band_metadata": [
+                {
+                  "data_type": "uint8",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "947bc55f50426eeb102c4fa559178042b6d3e45596a30e868c44abb92ea5bf84",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "d3ee2e83be2ebfb5fe5e6136cefea8a7c919c5963932184e3efa8b0518e9fa95"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "region": "northeast",
+      "date": "2014-07-12",
+      "oldest": "MOD17A2HGF.A2014193.h27v04.061.2021328122102",
+      "selected": "MOD17A2HGF.A2014193.h27v04.061.2022078103220",
+      "changed_raw_gpp_pixels": 0,
+      "changed_raw_qc_pixels": 0,
+      "changed_valid_mask_pixels": 0,
+      "records": [
+        {
+          "item": "MOD17A2HGF.A2014193.h27v04.061.2021328122102",
+          "qa": {
+            "total_pixels": 33275,
+            "range_rejected": 76,
+            "qa_rejected": 33275,
+            "valid_pixels": 0
+          },
+          "assets": [
+            {
+              "network_payload_bytes": 638977,
+              "range_requests": 3,
+              "source_etag": "\"0x8D9D5CF92943100\"",
+              "source_full_bytes": 5811948,
+              "source_mode": "signed_COG_native_range_stream",
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014193.h27v04.061.2021328122102",
+              "source_asset": "Gpp_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/27/04/2014193/MOD17A2HGF.A2014193.h27v04.061.2021328122102_Gpp_500m.tif",
+              "source_catalog_period_start": "2014-07-12T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-07-19T23:59:59.000000Z",
+              "native_window": [
+                283,
+                1307,
+                275,
+                121
+              ],
+              "native_affine": [
+                463.31271652791725,
+                0.0,
+                10138672.1757774,
+                0.0,
+                -463.31271652750013,
+                4954202.877831558
+              ],
+              "source_native_affine": [
+                463.31271652791725,
+                0.0,
+                10007554.677,
+                0.0,
+                -463.31271652750013,
+                5559752.598333
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                275
+              ],
+              "raw_dtype": "int16",
+              "raw_nodata": 32767.0,
+              "source_scale_metadata": 0.0001,
+              "stac_band_metadata": [
+                {
+                  "unit": "kg C/m^2",
+                  "scale": 0.0001,
+                  "data_type": "int16",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "3fb6a6b0b8e5fefbdede77f2d149025e60dc29ae6a6f97494b10a8b2700d2a7d",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "6caf33c3ee7b1c7fc8be9f2b0803cb94d4b1f728e9efcf7f75a3edf3e5b452e8"
+            },
+            {
+              "network_payload_bytes": 28851,
+              "range_requests": 3,
+              "source_etag": "\"0x8D9D5CF92AE6BE1\"",
+              "source_full_bytes": 28850,
+              "source_mode": "signed_COG_native_range_stream",
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014193.h27v04.061.2021328122102",
+              "source_asset": "Psn_QC_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/27/04/2014193/MOD17A2HGF.A2014193.h27v04.061.2021328122102_Psn_QC_500m.tif",
+              "source_catalog_period_start": "2014-07-12T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-07-19T23:59:59.000000Z",
+              "native_window": [
+                283,
+                1307,
+                275,
+                121
+              ],
+              "native_affine": [
+                463.31271652791725,
+                0.0,
+                10138672.1757774,
+                0.0,
+                -463.31271652750013,
+                4954202.877831558
+              ],
+              "source_native_affine": [
+                463.31271652791725,
+                0.0,
+                10007554.677,
+                0.0,
+                -463.31271652750013,
+                5559752.598333
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                275
+              ],
+              "raw_dtype": "uint8",
+              "raw_nodata": 255.0,
+              "source_scale_metadata": 1.0,
+              "stac_band_metadata": [
+                {
+                  "data_type": "uint8",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "947bc55f50426eeb102c4fa559178042b6d3e45596a30e868c44abb92ea5bf84",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "b7a358b53bd5d1c487bd92a3c982f17c4bc10f0fb27e0317b214e0e3cf001dff"
+            }
+          ]
+        },
+        {
+          "item": "MOD17A2HGF.A2014193.h27v04.061.2022078103220",
+          "qa": {
+            "total_pixels": 33275,
+            "range_rejected": 76,
+            "qa_rejected": 33275,
+            "valid_pixels": 0
+          },
+          "assets": [
+            {
+              "network_payload_bytes": 638977,
+              "range_requests": 3,
+              "source_etag": "\"0x8D9D5CF92943100\"",
+              "source_full_bytes": 5811948,
+              "source_mode": "signed_COG_native_range_stream",
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014193.h27v04.061.2022078103220",
+              "source_asset": "Gpp_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/27/04/2014193/MOD17A2HGF.A2014193.h27v04.061.2021328122102_Gpp_500m.tif",
+              "source_catalog_period_start": "2014-07-12T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-07-19T23:59:59.000000Z",
+              "native_window": [
+                283,
+                1307,
+                275,
+                121
+              ],
+              "native_affine": [
+                463.31271652791725,
+                0.0,
+                10138672.1757774,
+                0.0,
+                -463.31271652750013,
+                4954202.877831558
+              ],
+              "source_native_affine": [
+                463.31271652791725,
+                0.0,
+                10007554.677,
+                0.0,
+                -463.31271652750013,
+                5559752.598333
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                275
+              ],
+              "raw_dtype": "int16",
+              "raw_nodata": 32767.0,
+              "source_scale_metadata": 0.0001,
+              "stac_band_metadata": [
+                {
+                  "unit": "kg C/m^2",
+                  "scale": 0.0001,
+                  "data_type": "int16",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "3fb6a6b0b8e5fefbdede77f2d149025e60dc29ae6a6f97494b10a8b2700d2a7d",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "a83d0a8ee61bc71536ace0d278f78381deed87398de959dc546ca75e72f7dfa9"
+            },
+            {
+              "network_payload_bytes": 28851,
+              "range_requests": 3,
+              "source_etag": "\"0x8D9D5CF92AE6BE1\"",
+              "source_full_bytes": 28850,
+              "source_mode": "signed_COG_native_range_stream",
+              "dataset": "D4",
+              "product_version": "modis-17A2HGF-061",
+              "source_item": "MOD17A2HGF.A2014193.h27v04.061.2022078103220",
+              "source_asset": "Psn_QC_500m",
+              "source_url": "https://modiseuwest.blob.core.windows.net/modis-061-cogs/MOD17A2HGF/27/04/2014193/MOD17A2HGF.A2014193.h27v04.061.2021328122102_Psn_QC_500m.tif",
+              "source_catalog_period_start": "2014-07-12T00:00:00.000000Z",
+              "source_catalog_period_end": "2014-07-19T23:59:59.000000Z",
+              "native_window": [
+                283,
+                1307,
+                275,
+                121
+              ],
+              "native_affine": [
+                463.31271652791725,
+                0.0,
+                10138672.1757774,
+                0.0,
+                -463.31271652750013,
+                4954202.877831558
+              ],
+              "source_native_affine": [
+                463.31271652791725,
+                0.0,
+                10007554.677,
+                0.0,
+                -463.31271652750013,
+                5559752.598333
+              ],
+              "native_crs": "PROJCS[\"unnamed\",GEOGCS[\"Unknown datum based upon the custom spheroid\",DATUM[\"Not specified (based on custom spheroid)\",SPHEROID[\"Custom spheroid\",6371007.181,0]],PRIMEM[\"Greenwich\",0],UNIT[\"degree\",0.0174532925199433,AUTHORITY[\"EPSG\",\"9122\"]]],PROJECTION[\"Sinusoidal\"],PARAMETER[\"longitude_of_center\",0],PARAMETER[\"false_easting\",0],PARAMETER[\"false_northing\",0],UNIT[\"metre\",1,AUTHORITY[\"EPSG\",\"9001\"]],AXIS[\"Easting\",EAST],AXIS[\"Northing\",NORTH]]",
+              "shape": [
+                121,
+                275
+              ],
+              "raw_dtype": "uint8",
+              "raw_nodata": 255.0,
+              "source_scale_metadata": 1.0,
+              "stac_band_metadata": [
+                {
+                  "data_type": "uint8",
+                  "spatial_resolution": 500
+                }
+              ],
+              "raw_array_sha256": "947bc55f50426eeb102c4fa559178042b6d3e45596a30e868c44abb92ea5bf84",
+              "publisher_checksum": null,
+              "publisher_checksum_status": "not supplied in STAC; ETag not assumed to be a checksum",
+              "window_key": "5e8b85bc8575f5f3aa0fb1ab7642257c0cf0c43a17d955df3f76257724152d22"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numerical_outcomes_not_used_for_selection": true,
+  "collection_changed": false,
+  "active_catalogue_changed": true,
+  "activated_utc": "2026-12-05T15:34:46.101447+00:00"
+}

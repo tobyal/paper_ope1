@@ -1,16 +1,7 @@
-# Stage 1 验证报告
+# Stage 1B Revised 测试记录
 
-实际执行：`python -m pytest tests -q --junitxml=reports/tests.xml`。
+更新：2026-12-05T15:51:14.972983+00:00
 
-- 12 项测试，0 项失败。
-- 本地 HTTP 测试验证 Range 续传和已验证文件跳过、MD5 不符不发布最终文件、已有未验证文件保护、签名 URL 脱敏。测试字节只用于临时目录中的协议测试，不进入科研数据目录。
-- 已缓存文件必须匹配当前发布方清单的校验和；不匹配时保留原文件并报错，不静默跳过或覆盖。
-- 原生窗口裁切无像元偏移，资产白名单排除不需要的波段。
-- 真实 GPP 四个历史年份共 8 个文件的 SHA-256、原生窗口尺寸和 QC dtype 检查通过。
-- GEE 与在线源 29 个原生数值逐项一致；填充值元数据和文件哈希检查通过。
-- D1 类别保持 null；CAFA 明确使用 V2.0/记录版本 3 的真实 2019 栅格。
-- `pip check`：No broken requirements found.
+实际 pytest：38 项，失败 0，错误 0。完整结果 tests_stage1b_revised.xml，日志 logs/stage1b_revised_tests.log。覆盖原始/流式真实数组一致性、比例因子、先像元 EVI 后聚合、GPP 周期单位、窗口缓存身份、QA/NoData、地理森林分组、面积矩、共同支持、历史地图、断点恢复、来源关联、临时清理边界、真实日历要求和最终分区损坏恢复。数值夹具只在 pytest 临时目录，不进入研究数据。
 
-一条 Affine 运算接口的 PendingDeprecationWarning 已保留，当前裁切结果验证通过。未运行任何模型或干旱/生态科学实验。
-
-压缩包完整性日志、逐文件源校验和、后续新增年度的状态以各 `.verified.json` 和 download_manifest.jsonl 为准。测试通过不代表全国全部数据已准备完毕。
+保留第三方 Affine PendingDeprecationWarning；不影响已核验的数值。另有 Pandas 全空列 concat FutureWarning，缺测仍以 NaN/null 保存，没有填零。测试通过不代表长期时空覆盖已经完成。

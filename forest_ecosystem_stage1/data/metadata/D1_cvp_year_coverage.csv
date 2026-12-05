@@ -1,0 +1,8 @@
+dataset_id,product_version,expected_year,available,interpolated_annual_identity
+D1,CVP_v1_1km,1990,True,False
+D1,CVP_v1_1km,1995,True,False
+D1,CVP_v1_1km,2000,True,False
+D1,CVP_v1_1km,2005,True,False
+D1,CVP_v1_1km,2010,True,False
+D1,CVP_v1_1km,2015,True,False
+D1,CVP_v1_1km,2020,True,False
