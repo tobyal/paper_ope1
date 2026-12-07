@@ -1,0 +1,386 @@
+{
+  "status": "PASS",
+  "definition": "At least one eligible observation satisfying unchanged >=0.5 valid forest-area fraction; not a recovery-study inclusion rule.",
+  "readiness_screen": "Each national forest type/year/metric has >=100 available independent grids in >=2 fixed reporting regions. Regional <100 is retained as a warning, not significance.",
+  "regional_warnings": [
+    {
+      "year": 2003,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 6
+    },
+    {
+      "year": 2003,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 6
+    },
+    {
+      "year": 2003,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 6
+    },
+    {
+      "year": 2004,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 6
+    },
+    {
+      "year": 2004,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 6
+    },
+    {
+      "year": 2004,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 6
+    },
+    {
+      "year": 2005,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 6
+    },
+    {
+      "year": 2005,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 6
+    },
+    {
+      "year": 2005,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 6
+    },
+    {
+      "year": 2006,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2006,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2006,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2007,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2007,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2007,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2008,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2008,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2008,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2009,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2009,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2009,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2010,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2010,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2010,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 8
+    },
+    {
+      "year": 2011,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2011,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2011,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2012,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2012,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2012,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2013,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2013,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2013,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2014,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2014,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2014,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2015,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2015,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2015,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 36
+    },
+    {
+      "year": 2016,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2016,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2016,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2017,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2017,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2017,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2018,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2018,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2018,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2019,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2019,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2019,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2020,
+      "metric": "evi",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2020,
+      "metric": "gpp",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    },
+    {
+      "year": 2020,
+      "metric": "joint",
+      "region": "NORTHWEST_BOX",
+      "forest_type": "planted",
+      "available_grids": 53
+    }
+  ],
+  "severe_national_gaps": []
+}

@@ -1,0 +1,2549 @@
+{
+  "status": "PREPARED_PENDING_QUOTA_READING_AND_IMPLEMENTATION",
+  "source_product": "MOD17A2HGF.061",
+  "replacement_collection": "MODIS/061/MOD17A2HGF",
+  "repair_scope": "All 46 composites and all frozen acquisition forest groups in calendar year 2014, uniformly; no per-pixel or per-region cherry picking.",
+  "selection_reason": "Verified same-product distribution differences in the existing 2014 source gap investigation; not ecological response effects.",
+  "strict_QA_sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e",
+  "QA_unchanged": true,
+  "control_windows": [
+    {
+      "region": "northeast",
+      "date": "2013-01-01",
+      "strict_QA_valid_masks_identical": true,
+      "scaled_GPP_equal_on_valid_support": true,
+      "raw_fill_differences_not_silently_changed": true,
+      "PC_raw_sha256": "34c2c976c552cc671d78afe809f96ac9fe276ff3c9e8de83cf3e048a65596a0f",
+      "GEE_raw_sha256": "ed50af60afcfc79579e4c22cd83cb54df7c825271d94309dfe20d97504529cfe"
+    },
+    {
+      "region": "northeast",
+      "date": "2015-01-01",
+      "strict_QA_valid_masks_identical": true,
+      "scaled_GPP_equal_on_valid_support": true,
+      "raw_fill_differences_not_silently_changed": true,
+      "PC_raw_sha256": "82e8436a28e42ba7dbaa01166531931b80719b3d9e22ce76018367717039df61",
+      "GEE_raw_sha256": "e421602db75d1c087d7aa51e18720f1041666c7194ca97900707d96ba1006ae2"
+    },
+    {
+      "region": "southeast",
+      "date": "2013-01-01",
+      "strict_QA_valid_masks_identical": true,
+      "scaled_GPP_equal_on_valid_support": true,
+      "raw_fill_differences_not_silently_changed": true,
+      "PC_raw_sha256": "2dc313e325277279a703d92118a59b45646257dd03e7604a6154044ec9a92d8e",
+      "GEE_raw_sha256": "6e266ee6fe93ed62cf2549cfa2084150a5a4903fc51be1a176bd592d89156972"
+    },
+    {
+      "region": "southeast",
+      "date": "2015-01-01",
+      "strict_QA_valid_masks_identical": true,
+      "scaled_GPP_equal_on_valid_support": true,
+      "raw_fill_differences_not_silently_changed": true,
+      "PC_raw_sha256": "eaa55ffc93c9ed03643beb91ae67374dd5f74b8d47166a79d1b57bcc235bd426",
+      "GEE_raw_sha256": "025ea7afa0a0659d00a777c3afa37b5bfc263cf36f893026db4d28a8775dc5cd"
+    },
+    {
+      "region": "southwest",
+      "date": "2013-01-01",
+      "strict_QA_valid_masks_identical": true,
+      "scaled_GPP_equal_on_valid_support": true,
+      "raw_fill_differences_not_silently_changed": true,
+      "PC_raw_sha256": "93a7f975dede4ab79c989b2d03aa64868d77ca7b2f1f7a381f0b0fc36621ecbe",
+      "GEE_raw_sha256": "3d73e861e280b12612308a4906ec4de4f22bcae6c8a151000b794810e864d592"
+    },
+    {
+      "region": "southwest",
+      "date": "2015-01-01",
+      "strict_QA_valid_masks_identical": true,
+      "scaled_GPP_equal_on_valid_support": true,
+      "raw_fill_differences_not_silently_changed": true,
+      "PC_raw_sha256": "37e80f08649094249aa118ee60b5aba1f419fb8ca3bbdc14b01e7bac2b8ebbaf",
+      "GEE_raw_sha256": "e04dc8feec73170f49ff378aea15ed20bfb2e0b33af253e3d4258fa3d3ee465e"
+    },
+    {
+      "region": "central",
+      "date": "2013-01-01",
+      "strict_QA_valid_masks_identical": true,
+      "scaled_GPP_equal_on_valid_support": true,
+      "raw_fill_differences_not_silently_changed": true,
+      "PC_raw_sha256": "6b5b27cde00a73fbffb26e53d70718fd3f399951418598a1d89ffba08f146de9",
+      "GEE_raw_sha256": "777af288263d76b0d7db5d77c4c1add20829443a4f5a6c67b41f41b518dde955"
+    },
+    {
+      "region": "central",
+      "date": "2015-01-01",
+      "strict_QA_valid_masks_identical": true,
+      "scaled_GPP_equal_on_valid_support": true,
+      "raw_fill_differences_not_silently_changed": true,
+      "PC_raw_sha256": "612b4630b08f651da8d1e22836ad0e378d3edcfd0377dbe2312504950f6398ea",
+      "GEE_raw_sha256": "e9594c41b18d3243332f969259886d564cc2e303745e934343dea09478618608"
+    },
+    {
+      "region": "northwest",
+      "date": "2013-01-01",
+      "strict_QA_valid_masks_identical": true,
+      "scaled_GPP_equal_on_valid_support": true,
+      "raw_fill_differences_not_silently_changed": true,
+      "PC_raw_sha256": "06196c9594d6b498b126785845b30a5c7b011133b1896752419162608786d7c8",
+      "GEE_raw_sha256": "79089aed0d8bffee6bb38167d44d92a64c8f14764bb81ad41a60923ea2d5b91e"
+    },
+    {
+      "region": "northwest",
+      "date": "2015-01-01",
+      "strict_QA_valid_masks_identical": true,
+      "scaled_GPP_equal_on_valid_support": true,
+      "raw_fill_differences_not_silently_changed": true,
+      "PC_raw_sha256": "a913334a7d9ab2715a5d7ac2ca8166140e48c1fcc92fac3bf44c8ee9c37e5fcf",
+      "GEE_raw_sha256": "7b0564047d7148e771dc0d198bcb586d6f517fd126049183e25df49d07e438f8"
+    }
+  ],
+  "official_2014_image_calendar": [
+    {
+      "date": "2014-01-01",
+      "image_id": "2014_01_01",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675249615000,
+        "num_tiles": 290,
+        "system:asset_size": 1020719395,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_01_01",
+        "system:index": "2014_01_01",
+        "system:time_end": 1389225600000,
+        "system:time_start": 1388534400000,
+        "system:version": 1790878601953320.0
+      },
+      "system_index": "2014_01_01",
+      "time_start": 1388534400000
+    },
+    {
+      "date": "2014-01-09",
+      "image_id": "2014_01_09",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675249739000,
+        "num_tiles": 290,
+        "system:asset_size": 1045227141,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_01_09",
+        "system:index": "2014_01_09",
+        "system:time_end": 1389916800000,
+        "system:time_start": 1389225600000,
+        "system:version": 1790880050892259
+      },
+      "system_index": "2014_01_09",
+      "time_start": 1389225600000
+    },
+    {
+      "date": "2014-01-17",
+      "image_id": "2014_01_17",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675249839000,
+        "num_tiles": 290,
+        "system:asset_size": 1047673096,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_01_17",
+        "system:index": "2014_01_17",
+        "system:time_end": 1390608000000,
+        "system:time_start": 1389916800000,
+        "system:version": 1790881143185678
+      },
+      "system_index": "2014_01_17",
+      "time_start": 1389916800000
+    },
+    {
+      "date": "2014-01-25",
+      "image_id": "2014_01_25",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675250035000,
+        "num_tiles": 290,
+        "system:asset_size": 1045103917,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_01_25",
+        "system:index": "2014_01_25",
+        "system:time_end": 1391299200000,
+        "system:time_start": 1390608000000,
+        "system:version": 1790882088883175
+      },
+      "system_index": "2014_01_25",
+      "time_start": 1390608000000
+    },
+    {
+      "date": "2014-02-02",
+      "image_id": "2014_02_02",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675250136000,
+        "num_tiles": 290,
+        "system:asset_size": 1035732739,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_02_02",
+        "system:index": "2014_02_02",
+        "system:time_end": 1391990400000,
+        "system:time_start": 1391299200000,
+        "system:version": 1790881917427312
+      },
+      "system_index": "2014_02_02",
+      "time_start": 1391299200000
+    },
+    {
+      "date": "2014-02-10",
+      "image_id": "2014_02_10",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675250396000,
+        "num_tiles": 290,
+        "system:asset_size": 1074011769,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_02_10",
+        "system:index": "2014_02_10",
+        "system:time_end": 1392681600000,
+        "system:time_start": 1391990400000,
+        "system:version": 1790879717912391
+      },
+      "system_index": "2014_02_10",
+      "time_start": 1391990400000
+    },
+    {
+      "date": "2014-02-18",
+      "image_id": "2014_02_18",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675250398000,
+        "num_tiles": 290,
+        "system:asset_size": 1117985126,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_02_18",
+        "system:index": "2014_02_18",
+        "system:time_end": 1393372800000,
+        "system:time_start": 1392681600000,
+        "system:version": 1790880487315784
+      },
+      "system_index": "2014_02_18",
+      "time_start": 1392681600000
+    },
+    {
+      "date": "2014-02-26",
+      "image_id": "2014_02_26",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675250396000,
+        "num_tiles": 290,
+        "system:asset_size": 1118302733,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_02_26",
+        "system:index": "2014_02_26",
+        "system:time_end": 1394064000000,
+        "system:time_start": 1393372800000,
+        "system:version": 1790881129154748
+      },
+      "system_index": "2014_02_26",
+      "time_start": 1393372800000
+    },
+    {
+      "date": "2014-03-06",
+      "image_id": "2014_03_06",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675250398000,
+        "num_tiles": 290,
+        "system:asset_size": 1179282378,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_03_06",
+        "system:index": "2014_03_06",
+        "system:time_end": 1394755200000,
+        "system:time_start": 1394064000000,
+        "system:version": 1790881625526785
+      },
+      "system_index": "2014_03_06",
+      "time_start": 1394064000000
+    },
+    {
+      "date": "2014-03-14",
+      "image_id": "2014_03_14",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675250630000,
+        "num_tiles": 290,
+        "system:asset_size": 1205666875,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_03_14",
+        "system:index": "2014_03_14",
+        "system:time_end": 1395446400000,
+        "system:time_start": 1394755200000,
+        "system:version": 1790880489205257
+      },
+      "system_index": "2014_03_14",
+      "time_start": 1394755200000
+    },
+    {
+      "date": "2014-03-22",
+      "image_id": "2014_03_22",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675250696000,
+        "num_tiles": 290,
+        "system:asset_size": 1240794917,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_03_22",
+        "system:index": "2014_03_22",
+        "system:time_end": 1396137600000,
+        "system:time_start": 1395446400000,
+        "system:version": 1790881884926462
+      },
+      "system_index": "2014_03_22",
+      "time_start": 1395446400000
+    },
+    {
+      "date": "2014-03-30",
+      "image_id": "2014_03_30",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675250810000,
+        "num_tiles": 290,
+        "system:asset_size": 1273751719,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_03_30",
+        "system:index": "2014_03_30",
+        "system:time_end": 1396828800000,
+        "system:time_start": 1396137600000,
+        "system:version": 1790881000357164
+      },
+      "system_index": "2014_03_30",
+      "time_start": 1396137600000
+    },
+    {
+      "date": "2014-04-07",
+      "image_id": "2014_04_07",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675250995000,
+        "num_tiles": 290,
+        "system:asset_size": 1345944104,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_04_07",
+        "system:index": "2014_04_07",
+        "system:time_end": 1397520000000,
+        "system:time_start": 1396828800000,
+        "system:version": 1790879808315527
+      },
+      "system_index": "2014_04_07",
+      "time_start": 1396828800000
+    },
+    {
+      "date": "2014-04-15",
+      "image_id": "2014_04_15",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675251125000,
+        "num_tiles": 290,
+        "system:asset_size": 1384066444,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_04_15",
+        "system:index": "2014_04_15",
+        "system:time_end": 1398211200000,
+        "system:time_start": 1397520000000,
+        "system:version": 1790878940241880.0
+      },
+      "system_index": "2014_04_15",
+      "time_start": 1397520000000
+    },
+    {
+      "date": "2014-04-23",
+      "image_id": "2014_04_23",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675251170000,
+        "num_tiles": 290,
+        "system:asset_size": 1406245180,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_04_23",
+        "system:index": "2014_04_23",
+        "system:time_end": 1398902400000,
+        "system:time_start": 1398211200000,
+        "system:version": 1790878888864942
+      },
+      "system_index": "2014_04_23",
+      "time_start": 1398211200000
+    },
+    {
+      "date": "2014-05-01",
+      "image_id": "2014_05_01",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675251235000,
+        "num_tiles": 290,
+        "system:asset_size": 1462785892,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_05_01",
+        "system:index": "2014_05_01",
+        "system:time_end": 1399593600000,
+        "system:time_start": 1398902400000,
+        "system:version": 1790879936993169
+      },
+      "system_index": "2014_05_01",
+      "time_start": 1398902400000
+    },
+    {
+      "date": "2014-05-09",
+      "image_id": "2014_05_09",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675251534000,
+        "num_tiles": 290,
+        "system:asset_size": 1515817416,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_05_09",
+        "system:index": "2014_05_09",
+        "system:time_end": 1400284800000,
+        "system:time_start": 1399593600000,
+        "system:version": 1790882104441607
+      },
+      "system_index": "2014_05_09",
+      "time_start": 1399593600000
+    },
+    {
+      "date": "2014-05-17",
+      "image_id": "2014_05_17",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675251534000,
+        "num_tiles": 290,
+        "system:asset_size": 1550004324,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_05_17",
+        "system:index": "2014_05_17",
+        "system:time_end": 1400976000000,
+        "system:time_start": 1400284800000,
+        "system:version": 1790881004168068
+      },
+      "system_index": "2014_05_17",
+      "time_start": 1400284800000
+    },
+    {
+      "date": "2014-05-25",
+      "image_id": "2014_05_25",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675251534000,
+        "num_tiles": 290,
+        "system:asset_size": 1587606218,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_05_25",
+        "system:index": "2014_05_25",
+        "system:time_end": 1401667200000,
+        "system:time_start": 1400976000000,
+        "system:version": 1790879893352585
+      },
+      "system_index": "2014_05_25",
+      "time_start": 1400976000000
+    },
+    {
+      "date": "2014-06-02",
+      "image_id": "2014_06_02",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675251640000,
+        "num_tiles": 290,
+        "system:asset_size": 1599665375,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_06_02",
+        "system:index": "2014_06_02",
+        "system:time_end": 1402358400000,
+        "system:time_start": 1401667200000,
+        "system:version": 1790879806258988
+      },
+      "system_index": "2014_06_02",
+      "time_start": 1401667200000
+    },
+    {
+      "date": "2014-06-10",
+      "image_id": "2014_06_10",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675251827000,
+        "num_tiles": 290,
+        "system:asset_size": 1632621563,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_06_10",
+        "system:index": "2014_06_10",
+        "system:time_end": 1403049600000,
+        "system:time_start": 1402358400000,
+        "system:version": 1790878845816792
+      },
+      "system_index": "2014_06_10",
+      "time_start": 1402358400000
+    },
+    {
+      "date": "2014-06-18",
+      "image_id": "2014_06_18",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675251893000,
+        "num_tiles": 290,
+        "system:asset_size": 1646059060,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_06_18",
+        "system:index": "2014_06_18",
+        "system:time_end": 1403740800000,
+        "system:time_start": 1403049600000,
+        "system:version": 1790881574071667
+      },
+      "system_index": "2014_06_18",
+      "time_start": 1403049600000
+    },
+    {
+      "date": "2014-06-26",
+      "image_id": "2014_06_26",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675252133000,
+        "num_tiles": 290,
+        "system:asset_size": 1653865772,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_06_26",
+        "system:index": "2014_06_26",
+        "system:time_end": 1404432000000,
+        "system:time_start": 1403740800000,
+        "system:version": 1790879904460311
+      },
+      "system_index": "2014_06_26",
+      "time_start": 1403740800000
+    },
+    {
+      "date": "2014-07-04",
+      "image_id": "2014_07_04",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675252135000,
+        "num_tiles": 290,
+        "system:asset_size": 1658776394,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_07_04",
+        "system:index": "2014_07_04",
+        "system:time_end": 1405123200000,
+        "system:time_start": 1404432000000,
+        "system:version": 1790881214891648
+      },
+      "system_index": "2014_07_04",
+      "time_start": 1404432000000
+    },
+    {
+      "date": "2014-07-12",
+      "image_id": "2014_07_12",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675252238000,
+        "num_tiles": 290,
+        "system:asset_size": 1658604831,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_07_12",
+        "system:index": "2014_07_12",
+        "system:time_end": 1405814400000,
+        "system:time_start": 1405123200000,
+        "system:version": 1790881668740005
+      },
+      "system_index": "2014_07_12",
+      "time_start": 1405123200000
+    },
+    {
+      "date": "2014-07-20",
+      "image_id": "2014_07_20",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675252374000,
+        "num_tiles": 290,
+        "system:asset_size": 1654572811,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_07_20",
+        "system:index": "2014_07_20",
+        "system:time_end": 1406505600000,
+        "system:time_start": 1405814400000,
+        "system:version": 1790881351256874
+      },
+      "system_index": "2014_07_20",
+      "time_start": 1405814400000
+    },
+    {
+      "date": "2014-07-28",
+      "image_id": "2014_07_28",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675252655000,
+        "num_tiles": 290,
+        "system:asset_size": 1655143386,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_07_28",
+        "system:index": "2014_07_28",
+        "system:time_end": 1407196800000,
+        "system:time_start": 1406505600000,
+        "system:version": 1790880219375846
+      },
+      "system_index": "2014_07_28",
+      "time_start": 1406505600000
+    },
+    {
+      "date": "2014-08-05",
+      "image_id": "2014_08_05",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675252655000,
+        "num_tiles": 290,
+        "system:asset_size": 1645877941,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_08_05",
+        "system:index": "2014_08_05",
+        "system:time_end": 1407888000000,
+        "system:time_start": 1407196800000,
+        "system:version": 1790878988313629
+      },
+      "system_index": "2014_08_05",
+      "time_start": 1407196800000
+    },
+    {
+      "date": "2014-08-13",
+      "image_id": "2014_08_13",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675252745000,
+        "num_tiles": 290,
+        "system:asset_size": 1632697990,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_08_13",
+        "system:index": "2014_08_13",
+        "system:time_end": 1408579200000,
+        "system:time_start": 1407888000000,
+        "system:version": 1790880783262412
+      },
+      "system_index": "2014_08_13",
+      "time_start": 1407888000000
+    },
+    {
+      "date": "2014-08-21",
+      "image_id": "2014_08_21",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675252744000,
+        "num_tiles": 290,
+        "system:asset_size": 1605558862,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_08_21",
+        "system:index": "2014_08_21",
+        "system:time_end": 1409270400000,
+        "system:time_start": 1408579200000,
+        "system:version": 1790879442635206
+      },
+      "system_index": "2014_08_21",
+      "time_start": 1408579200000
+    },
+    {
+      "date": "2014-08-29",
+      "image_id": "2014_08_29",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675253094000,
+        "num_tiles": 290,
+        "system:asset_size": 1579173786,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_08_29",
+        "system:index": "2014_08_29",
+        "system:time_end": 1409961600000,
+        "system:time_start": 1409270400000,
+        "system:version": 1790881490742750.0
+      },
+      "system_index": "2014_08_29",
+      "time_start": 1409270400000
+    },
+    {
+      "date": "2014-09-06",
+      "image_id": "2014_09_06",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675253095000,
+        "num_tiles": 290,
+        "system:asset_size": 1556987938,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_09_06",
+        "system:index": "2014_09_06",
+        "system:time_end": 1410652800000,
+        "system:time_start": 1409961600000,
+        "system:version": 1790879269532649
+      },
+      "system_index": "2014_09_06",
+      "time_start": 1409961600000
+    },
+    {
+      "date": "2014-09-14",
+      "image_id": "2014_09_14",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675253096000,
+        "num_tiles": 290,
+        "system:asset_size": 1517192652,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_09_14",
+        "system:index": "2014_09_14",
+        "system:time_end": 1411344000000,
+        "system:time_start": 1410652800000,
+        "system:version": 1790880805274056
+      },
+      "system_index": "2014_09_14",
+      "time_start": 1410652800000
+    },
+    {
+      "date": "2014-09-22",
+      "image_id": "2014_09_22",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675360889000,
+        "num_tiles": 290,
+        "system:asset_size": 1459321217,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_09_22",
+        "system:index": "2014_09_22",
+        "system:time_end": 1412035200000,
+        "system:time_start": 1411344000000,
+        "system:version": 1790879977273459
+      },
+      "system_index": "2014_09_22",
+      "time_start": 1411344000000
+    },
+    {
+      "date": "2014-09-30",
+      "image_id": "2014_09_30",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675253239000,
+        "num_tiles": 290,
+        "system:asset_size": 1414155410,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_09_30",
+        "system:index": "2014_09_30",
+        "system:time_end": 1412726400000,
+        "system:time_start": 1412035200000,
+        "system:version": 1790879608000593
+      },
+      "system_index": "2014_09_30",
+      "time_start": 1412035200000
+    },
+    {
+      "date": "2014-10-08",
+      "image_id": "2014_10_08",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675253502000,
+        "num_tiles": 290,
+        "system:asset_size": 1349999177,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_10_08",
+        "system:index": "2014_10_08",
+        "system:time_end": 1413417600000,
+        "system:time_start": 1412726400000,
+        "system:version": 1790882204758033
+      },
+      "system_index": "2014_10_08",
+      "time_start": 1412726400000
+    },
+    {
+      "date": "2014-10-16",
+      "image_id": "2014_10_16",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675253882000,
+        "num_tiles": 290,
+        "system:asset_size": 1285269416,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_10_16",
+        "system:index": "2014_10_16",
+        "system:time_end": 1414108800000,
+        "system:time_start": 1413417600000,
+        "system:version": 1790878145062096
+      },
+      "system_index": "2014_10_16",
+      "time_start": 1413417600000
+    },
+    {
+      "date": "2014-10-24",
+      "image_id": "2014_10_24",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675253882000,
+        "num_tiles": 290,
+        "system:asset_size": 1228951980,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_10_24",
+        "system:index": "2014_10_24",
+        "system:time_end": 1414800000000,
+        "system:time_start": 1414108800000,
+        "system:version": 1790879382658685
+      },
+      "system_index": "2014_10_24",
+      "time_start": 1414108800000
+    },
+    {
+      "date": "2014-11-01",
+      "image_id": "2014_11_01",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675360884000,
+        "num_tiles": 290,
+        "system:asset_size": 1208211855,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_11_01",
+        "system:index": "2014_11_01",
+        "system:time_end": 1415491200000,
+        "system:time_start": 1414800000000,
+        "system:version": 1790881602734778
+      },
+      "system_index": "2014_11_01",
+      "time_start": 1414800000000
+    },
+    {
+      "date": "2014-11-09",
+      "image_id": "2014_11_09",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675253883000,
+        "num_tiles": 290,
+        "system:asset_size": 1141483551,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_11_09",
+        "system:index": "2014_11_09",
+        "system:time_end": 1416182400000,
+        "system:time_start": 1415491200000,
+        "system:version": 1790878967296618
+      },
+      "system_index": "2014_11_09",
+      "time_start": 1415491200000
+    },
+    {
+      "date": "2014-11-17",
+      "image_id": "2014_11_17",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675254115000,
+        "num_tiles": 290,
+        "system:asset_size": 1106733640,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_11_17",
+        "system:index": "2014_11_17",
+        "system:time_end": 1416873600000,
+        "system:time_start": 1416182400000,
+        "system:version": 1790879162883821
+      },
+      "system_index": "2014_11_17",
+      "time_start": 1416182400000
+    },
+    {
+      "date": "2014-11-25",
+      "image_id": "2014_11_25",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675254118000,
+        "num_tiles": 290,
+        "system:asset_size": 1078549554,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_11_25",
+        "system:index": "2014_11_25",
+        "system:time_end": 1417564800000,
+        "system:time_start": 1416873600000,
+        "system:version": 1790880302097977
+      },
+      "system_index": "2014_11_25",
+      "time_start": 1416873600000
+    },
+    {
+      "date": "2014-12-03",
+      "image_id": "2014_12_03",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675254117000,
+        "num_tiles": 290,
+        "system:asset_size": 1065108552,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_12_03",
+        "system:index": "2014_12_03",
+        "system:time_end": 1418256000000,
+        "system:time_start": 1417564800000,
+        "system:version": 1790879552700135
+      },
+      "system_index": "2014_12_03",
+      "time_start": 1417564800000
+    },
+    {
+      "date": "2014-12-11",
+      "image_id": "2014_12_11",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675254414000,
+        "num_tiles": 290,
+        "system:asset_size": 1067293982,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_12_11",
+        "system:index": "2014_12_11",
+        "system:time_end": 1418947200000,
+        "system:time_start": 1418256000000,
+        "system:version": 1790880574986919
+      },
+      "system_index": "2014_12_11",
+      "time_start": 1418256000000
+    },
+    {
+      "date": "2014-12-19",
+      "image_id": "2014_12_19",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675254415000,
+        "num_tiles": 290,
+        "system:asset_size": 1070557255,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_12_19",
+        "system:index": "2014_12_19",
+        "system:time_end": 1419638400000,
+        "system:time_start": 1418947200000,
+        "system:version": 1790882301926193
+      },
+      "system_index": "2014_12_19",
+      "time_start": 1418947200000
+    },
+    {
+      "date": "2014-12-27",
+      "image_id": "2014_12_27",
+      "projection": {
+        "type": "Projection",
+        "crs": "SR-ORG:6974",
+        "transform": [
+          463.3127165279165,
+          0,
+          -20015109.354,
+          0,
+          -463.3127165279167,
+          10007554.677003
+        ]
+      },
+      "properties": {
+        "google:max_source_file_timestamp": 1675254416000,
+        "num_tiles": 290,
+        "system:asset_size": 936846790,
+        "system:footprint": {
+          "type": "LinearRing",
+          "coordinates": [
+            [
+              -180,
+              -90
+            ],
+            [
+              180,
+              -90
+            ],
+            [
+              180,
+              90
+            ],
+            [
+              -180,
+              90
+            ],
+            [
+              -180,
+              -90
+            ]
+          ]
+        },
+        "system:id": "MODIS/061/MOD17A2HGF/2014_12_27",
+        "system:index": "2014_12_27",
+        "system:time_end": 1420329600000,
+        "system:time_start": 1419638400000,
+        "system:version": 1790879025832659
+      },
+      "system_index": "2014_12_27",
+      "time_start": 1419638400000
+    }
+  ],
+  "NASA_original_HDF_same_batch_comparison": "BLOCKED_EARTHDATA_AUTH_REQUIRED",
+  "exact_producer_batch_equivalence": false,
+  "attribution_limit": "Do not claim a specific COG conversion defect. This is an explicitly versioned official-distribution repair with provenance, not a fabricated correction.",
+  "native_geometry_policy": "Export exact GEE native lattice; before use, validate correspondence and quantify coordinate representation differences against PC native footprints.",
+  "national_data_downloads_started": false,
+  "national_source_repair_applied": false,
+  "usage_gate": "Cloud Monitoring returned insufficient scopes; requested current monthly usage from user. No new GEE national repair queue until usage is verified.",
+  "diagnostic_report_sha256": "17a4869220565f7d030628babd5d8856d35ac2d899e1d4cd28705d09dc409a4d"
+}

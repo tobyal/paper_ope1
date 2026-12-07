@@ -1,0 +1,39 @@
+{
+  "scope": "Pointers to full immutable inventories and archives retained on the research server; no observation payloads or credentials",
+  "server_project_root": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_stage1c/forest_ecosystem_stage1",
+  "canonical_dataset_version": "dataset_version.json",
+  "freeze_status": "FINAL_DATASET_READY",
+  "frozen_file_count": 415580,
+  "artifacts": [
+    {
+      "path": "data/metadata/final_dataset_v1/source_provenance.jsonl",
+      "bytes": 114887437,
+      "sha256": "133d91db8498dfaf1aebcc387a83589baa80e09c15d7229308e000b4e9c6292a",
+      "storage": "server_only"
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/processing_manifest.jsonl",
+      "bytes": 114154851,
+      "sha256": "4c12bce82364e6a67f652384507b5033efd79a400b8910c211f94eacf8341a05",
+      "storage": "server_only"
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/frozen_file_inventory.jsonl",
+      "bytes": 94246931,
+      "sha256": "16feaec2cf41ea2acb7260f2a41e20581890d1009629485104d8d6ada31f260a",
+      "storage": "server_only"
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/frozen_reports.tar.gz",
+      "bytes": 3298349,
+      "sha256": "5005ac06c6ff8006dacca557ec60fff07589135c385c9127c89c1865c100d208",
+      "storage": "server_only"
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/frozen_code_and_configuration.tar.gz",
+      "bytes": 318586,
+      "sha256": "24c42f938b39b356c6869bb30761870a58e697a174ce7aa60da210644845fa3b",
+      "storage": "server_only"
+    }
+  ]
+}

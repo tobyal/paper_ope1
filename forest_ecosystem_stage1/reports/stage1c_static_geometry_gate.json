@@ -1,0 +1,91 @@
+{
+  "status": "PASS",
+  "source_file": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_stage1c/forest_ecosystem_stage1/data/raw/srtm/N44E127.tif",
+  "source_sha256": "9505fafc08bc6fb02169163099379f21b2de67b246ab412a036ec405a7162963",
+  "actual_windows": [
+    {
+      "window": [
+        3235,
+        3029,
+        64,
+        64
+      ],
+      "native_cells": 70,
+      "max_cell_area_error_m2": 1.0572591691015987e-07,
+      "slope_scalar_checks": [
+        {
+          "row": 1,
+          "col": 1,
+          "slope_degrees": 17.992146953890146
+        },
+        {
+          "row": 24,
+          "col": 37,
+          "slope_degrees": 13.177921640058445
+        },
+        {
+          "row": 50,
+          "col": 50,
+          "slope_degrees": 6.4694749128717435
+        }
+      ]
+    },
+    {
+      "window": [
+        3266,
+        3031,
+        64,
+        64
+      ],
+      "native_cells": 403,
+      "max_cell_area_error_m2": 1.1357599305483745e-07,
+      "slope_scalar_checks": [
+        {
+          "row": 1,
+          "col": 1,
+          "slope_degrees": 17.92741414505052
+        },
+        {
+          "row": 24,
+          "col": 37,
+          "slope_degrees": 11.76344300936109
+        },
+        {
+          "row": 50,
+          "col": 50,
+          "slope_degrees": 29.005955597248743
+        }
+      ]
+    },
+    {
+      "window": [
+        3308,
+        3037,
+        64,
+        64
+      ],
+      "native_cells": 756,
+      "max_cell_area_error_m2": 1.2099690138711594e-07,
+      "slope_scalar_checks": [
+        {
+          "row": 1,
+          "col": 1,
+          "slope_degrees": 24.721409328740457
+        },
+        {
+          "row": 24,
+          "col": 37,
+          "slope_degrees": 24.381906100286567
+        },
+        {
+          "row": 50,
+          "col": 50,
+          "slope_degrees": 35.6516468835295
+        }
+      ]
+    }
+  ],
+  "implementation_sha256": "cfa09702dfa01a0ffde3d80b94d7e971946923f6f5c4c48e5fbe2afdb964a6e1",
+  "area_method": "Analytic CVP ellipsoid full cells; original CVP projected intersections for boundary cells; 25m inverse-edge enumeration with 12.5m convergence check.",
+  "datum_caveat": "CVP Krasovsky datum is unspecified; nominal PROJ transformation, inherited from Stage1B."
+}

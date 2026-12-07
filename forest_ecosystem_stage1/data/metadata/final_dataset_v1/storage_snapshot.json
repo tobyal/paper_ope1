@@ -1,0 +1,9 @@
+{
+  "snapshot_utc": "2026-12-07T06:08:40.656397+00:00",
+  "server_project_bytes": 99920198423,
+  "published_table_bytes": 56996962149,
+  "disk_free_bytes": 252182499328,
+  "project_budget_gib": 250,
+  "minimum_free_gib": 40,
+  "local_preserved_snapshot_also_counted_by_runtime_budget": true
+}

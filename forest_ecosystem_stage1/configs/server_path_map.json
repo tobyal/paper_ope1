@@ -1,0 +1,8 @@
+{
+  "policy": "Resolve only explicitly registered prefixes; preserve historical manifest bytes and scientific processing IDs",
+  "mappings": [
+    {"source_prefix": "E:/codex_projects/paper_ope1/forest_ecosystem_stage1", "target_prefix": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_stage1c/forest_ecosystem_stage1"},
+    {"source_prefix": "F:/codex_data/forest_ecosystem_stage1/data/raw", "target_prefix": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_stage1c/forest_ecosystem_stage1/data/raw"},
+    {"source_prefix": "F:/codex_data/paper_ope1/round2a_full/raw/era5", "target_prefix": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_stage1c/forest_ecosystem_stage1/data/raw/reused_external_era5"}
+  ]
+}

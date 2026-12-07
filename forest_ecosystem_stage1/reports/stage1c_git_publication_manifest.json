@@ -1,0 +1,1388 @@
+{
+  "published_utc": "2026-12-07T07:50:16.972115+00:00",
+  "repository": "https://github.com/tobyal/paper_ope1",
+  "server_dataset_status": "FINAL_DATASET_READY",
+  "frozen_utc": "2026-12-07T06:56:02.295578+00:00",
+  "frozen_runtime_files_matched": 176,
+  "frozen_reports_matched": 57,
+  "source_observations_uploaded": false,
+  "authentication_files_uploaded": false,
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 7384,
+      "sha256": "9a951d0f3bb9ea9a25452b6e116c32305478fdda4e07cf222e74eebbadf3cc44"
+    },
+    {
+      "path": "forest_ecosystem_stage1/.gitattributes",
+      "bytes": 88,
+      "sha256": "52acf151de2208364eba8fa7bad89f04f895d6d8bb6906df7c79464e9eaab989"
+    },
+    {
+      "path": "forest_ecosystem_stage1/.gitignore",
+      "bytes": 1378,
+      "sha256": "36a9d0393dede285b47df51c984b50a73b2d2722ba28208a6dfa088d9327c18d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/README.md",
+      "bytes": 4207,
+      "sha256": "d98b7e1660ab9279a9eb25c8a620dc2ac601d42467b6a18bae224e5e2de2df75"
+    },
+    {
+      "path": "forest_ecosystem_stage1/configs/data_acquisition.yaml",
+      "bytes": 922,
+      "sha256": "7c90a7a8246fb32774f1c550ca99a36b9f9c967c21dd5876e3b6e312073b1357"
+    },
+    {
+      "path": "forest_ecosystem_stage1/configs/dataset_registry.yaml",
+      "bytes": 2777,
+      "sha256": "8d72315960ac94c21d29995e65c2a15042337618f725125ccee4ec7f6b614246"
+    },
+    {
+      "path": "forest_ecosystem_stage1/configs/server_path_map.json",
+      "bytes": 682,
+      "sha256": "f38c26505f07fca3915758dda7b62aec7df4767fabacb82272bef2669845f622"
+    },
+    {
+      "path": "forest_ecosystem_stage1/configs/server_runtime.yaml",
+      "bytes": 1054,
+      "sha256": "af9535f62f9b001a4cbc9a1aac959efb2974ff89a86f66e58a2ecc4308767e49"
+    },
+    {
+      "path": "forest_ecosystem_stage1/configs/stage1b_processing.yaml",
+      "bytes": 2176,
+      "sha256": "f52d655616d807de78bdf22f5922ecc0f629796e107c35cef21bac75f2909c9e"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/D10_processing_semantics.json",
+      "bytes": 72895,
+      "sha256": "5d87d3547d6f438a40b1acd794c3ee7576a382d6493a34fe85d40d50f2903cc2"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/D2_systematic_source_gaps.csv",
+      "bytes": 10586,
+      "sha256": "2881d37ac47366647971f509582e035a8baa7b14233ad720474f160b2f26c67e"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/D4_source_repair_execution.json",
+      "bytes": 1847,
+      "sha256": "b3396a5989f609c432e4587c0ff1c7502d3ddff57f6afa0c5f529fd3ac9309c8"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/D4_source_repair_preparation.json",
+      "bytes": 61886,
+      "sha256": "a366b3d10c29f2c9122899e11192ee3cf2b9283fcb06cc11d45d8e7210eac844"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/D5_final_decision.json",
+      "bytes": 946,
+      "sha256": "fcbb38c207f3403ffd5f722a41d4c5cef9e80a87348b1f9517c89b0fb6032afa"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/D5_official_version5_recheck.json",
+      "bytes": 7466,
+      "sha256": "3474bba80b1cbfaf4689ecbdca1d1df543deb94dd52a5b6da9af15cb99bd9aa6"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/auxiliary_coverage.csv",
+      "bytes": 58248,
+      "sha256": "d1a75c5162917bf964267e249a718fb2910db98e80ac2eac53e8373e84a4d9b7"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/auxiliary_coverage_D6_D7_D9.csv",
+      "bytes": 9823,
+      "sha256": "dd544e1097d54ecc0460c5caec230bfbd741f1cf72d6c4c9f853f4614f68bf49"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/availability_acceptance.json",
+      "bytes": 8475,
+      "sha256": "69113a405d8515d04a06d24a4a8575e0b3de2293b059cbb3da82c94bdfb732d9"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/availability_review_region_temporal_support.csv",
+      "bytes": 40484,
+      "sha256": "3278a95af2e504bec1dace0bba71fbcb639348355d17b18dd990a06f92c9dd1a"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/availability_review_required.json",
+      "bytes": 794,
+      "sha256": "703a8fa14d5f0dd3bd94052694b5b0b105e7bf22e39ddbca07627c073f388bad"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/availability_review_spatial_block_support.csv",
+      "bytes": 2851,
+      "sha256": "c1ddfd7fa31ea70cc8ba08879f8f01dabdca4f1ba27871c12548621ad45199f8"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/data_availability_assessment.json",
+      "bytes": 6308,
+      "sha256": "d66f804650c5727468b1a2bef293a94feb5d8cc96850f0a251d9d60c8b6dab18"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/data_availability_review_metrics.json",
+      "bytes": 18348,
+      "sha256": "edf95f9e6624ca14c621e50946581199be49e5ad3921d1f07dd494cd4a132c79"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/data_quality_summary.csv",
+      "bytes": 691,
+      "sha256": "cd21433e70e249bb56a48546a7d2bd351608a0070a6298c78fe73960c7fc8229"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/dataset_checksums.json",
+      "bytes": 39674,
+      "sha256": "9ae85afc3cf0e1a08be9bb5a832b14b84dc025d39d005075b1918e0f82bc9275"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/dataset_registry.yaml",
+      "bytes": 2742,
+      "sha256": "6c906ec0dd6633c62c9311cf9d57522d402da4bc2a5fc28ee756515cb7e7b719"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/dataset_version.json",
+      "bytes": 1038,
+      "sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/ecological_missing_run_distribution.csv",
+      "bytes": 61316,
+      "sha256": "8954c116b653600429127f173d1e8dacfbd4c5c4fadd0e924c17cf4d01df2379"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/final_acceptance_audit.json",
+      "bytes": 580,
+      "sha256": "1db2fe41e30779f7be3e40094f0559306eede99cde098101c2a72180dc759088"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/forest_sif_key_audit.json",
+      "bytes": 103,
+      "sha256": "af0b26ff2431b789d8289fc6c9044e07d5632230029c87705adfdd22207cc618"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/frozen_execution_environment.json",
+      "bytes": 2097,
+      "sha256": "195bbb8cff48962b4cf044d2242294d31a09511ef8f6315577c7b80c6368c66a"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/frozen_report_inventory.json",
+      "bytes": 10101,
+      "sha256": "ad47ea9899b551178eb19f214f386ceb4446cbe44b748bd61b9305366411c7c1"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/historical_identity_calendar.csv",
+      "bytes": 1004,
+      "sha256": "3fe0debb254eace4f7563689ad57cfb862f8e1462020a5692305cb363f94a5ad"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/missing_observations.csv",
+      "bytes": 3868,
+      "sha256": "0c36a8da1dd30a64a8ef1f808d8e87f7182457f4687177b37a77dd0a4cfce67c"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/national_ecological_availability.csv",
+      "bytes": 10685,
+      "sha256": "583a241b5fa5085d73df4ea478836ab9b9086a1c3648a23b99775a480e2e47cb"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/pentad_key_audit.json",
+      "bytes": 4879,
+      "sha256": "91b89b8d83ea02d3e50af191251d51ce983eeaa78fbde3708db1ead54f7a0f04"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/published_partition_inventory.csv",
+      "bytes": 852461,
+      "sha256": "d8c6c683fb8590f3339f1d096e32859758792171f43e91b8131ab0cdff627892"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/receipt_payload_integrity.json",
+      "bytes": 102,
+      "sha256": "ee92024356dce92c8fe1de73b10ce811a184ef44003aec35890c50835c8b9448"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/regional_ecological_availability.csv",
+      "bytes": 51576,
+      "sha256": "492eb1b8c925b6dca8d048ce0ef63fe2ff6c628fed07e52f8b2fffbd3b16bb79"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/research_boundary.yaml",
+      "bytes": 1822,
+      "sha256": "7e33d180fa46b0c7ab9e933acbb5e6ccfb5c0031b696ee27fab8f748c4088615"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/server_only_artifact_index.json",
+      "bytes": 1529,
+      "sha256": "f24fa0aaf6143c3994b335ac804a1d300974c93911ae8cd4f5975a78b953f950"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/spatial_coverage.csv",
+      "bytes": 646,
+      "sha256": "6eaba33809db9276c468148169f4b8ef9de714509c6c59c600efdac33814b80e"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/storage_snapshot.json",
+      "bytes": 292,
+      "sha256": "de5ec95db4fe892622b7fd5d6f64894a3ec78b66fa473d83e9016c78b1f5dd8d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/temporal_coverage.csv",
+      "bytes": 8751,
+      "sha256": "2f94b2a6525f2d9373f551d4e554b4e1056d83a32e74ed85983ca7e4677aeb20"
+    },
+    {
+      "path": "forest_ecosystem_stage1/data/metadata/final_dataset_v1/variable_dictionary.yaml",
+      "bytes": 98212,
+      "sha256": "ea11f879af5d10e1ccd9cc0fa12e86ea37ef9c4bf58e48f1982375c0822d8877"
+    },
+    {
+      "path": "forest_ecosystem_stage1/docs/product_semantics.md",
+      "bytes": 4472,
+      "sha256": "76fb7c13a984ab05c7d8f52f2995afb46d9defa3762a1f7aaccbe96b8af4651a"
+    },
+    {
+      "path": "forest_ecosystem_stage1/docs/publication_contents.md",
+      "bytes": 2184,
+      "sha256": "5b93b8cd9a1c334e3191f324bf7891aec11d0acc8e706a77a877de2f2286c856"
+    },
+    {
+      "path": "forest_ecosystem_stage1/docs/stage1_task.md",
+      "bytes": 9385,
+      "sha256": "429037cfc86ec5b5b5df9b7b20ab3b460b434792be6527502957ee9cf9fb6c92"
+    },
+    {
+      "path": "forest_ecosystem_stage1/docs/stage1b_revised_task.md",
+      "bytes": 24162,
+      "sha256": "6391671d0932cfe4d54b4019b3794de1b2a2463e90fa4f0df1a78ca8554796f6"
+    },
+    {
+      "path": "forest_ecosystem_stage1/docs/stage1b_streaming_operations.md",
+      "bytes": 6611,
+      "sha256": "5ae4f7d72352eb2258f2530947ec69dbe9646931ebad79bbf36a6f3631f29716"
+    },
+    {
+      "path": "forest_ecosystem_stage1/docs/stage1b_task.md",
+      "bytes": 25483,
+      "sha256": "bad6f504f57d0baba5aa6cef15f8350a0417b58713c7a83cb07c53217d4299a6"
+    },
+    {
+      "path": "forest_ecosystem_stage1/docs/stage1c_repository_publication.md",
+      "bytes": 3497,
+      "sha256": "8925c6b151c5c6edd9721aba0fa22433f980ea0954a4ac7380dcd279efb08686"
+    },
+    {
+      "path": "forest_ecosystem_stage1/docs/stage1c_server_operations.md",
+      "bytes": 6046,
+      "sha256": "08c3fe40687d491bf99e57bdf2afe4ee6085af78012fb9003784e11b39d537bf"
+    },
+    {
+      "path": "forest_ecosystem_stage1/docs/stage1c_task.md",
+      "bytes": 17866,
+      "sha256": "a6cb94bfe8113c56b19b86d8cd638e99cdac389137d9f999a55da4a1b7a742f0"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/final_data_quality_report.md",
+      "bytes": 2571,
+      "sha256": "fbb40c603fcc71c2e42acd83637bd0ed0a6bdb776123a5aa93b20f66f97557f9"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/final_dataset_limitations.md",
+      "bytes": 1820,
+      "sha256": "fb89cb8dd74743e7799f69e8d6074872f05865fe713c04af7ce3bcf5668bc728"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/final_dataset_readiness.md",
+      "bytes": 917,
+      "sha256": "9a4a24dffa302d7a9a8048efb13e263dafd43b49b98b4336a23d738be33e1543"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/final_storage_report.md",
+      "bytes": 307,
+      "sha256": "d31d57d171cb4ef8d1ea2edc50fd099d35769ad8c5233bd140942504a310c540"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/finalization_run.json",
+      "bytes": 333,
+      "sha256": "faa5f0cbcc5d2864b6db961f26b59398165f99fc76cd4b61a126846e29124ee3"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/national_data_coverage.md",
+      "bytes": 1156,
+      "sha256": "8d61a3d6284158905c0095c9cef0b4c2a182fa3357cf1eb3f3c2892f099efb88"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/national_forest_sample_statistics.csv",
+      "bytes": 685,
+      "sha256": "fd9aa8bf46ea36e0ba78b2ed4667aaed0aec7be2f9a3425991b3dec791ade3ef"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/server_migration_report.md",
+      "bytes": 8772,
+      "sha256": "47417558fc2cf9d74f34ef5538cdf7b4b6a24b37c9ce638261557fac128a5479"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_D6_native_area_conservation.json",
+      "bytes": 779,
+      "sha256": "eac5b4fea9d5b326802bc4b056405318b2a77e772301d36c06c337e428a6cb53"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_D8_native_area_conservation.json",
+      "bytes": 930,
+      "sha256": "754aeddadfde32528bbba525c23965ff9fa9d1098916b8b8c2ac9f4db8be616d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_adaptive_equivalence.json",
+      "bytes": 97810,
+      "sha256": "3db9f9768fa017de2e54828b6ad4dc0ffe8a008e2518212a74a4bc388bb693eb"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_adaptive_tests.xml",
+      "bytes": 692,
+      "sha256": "f35ca7ade51fe6bce24b9215be32a2841cda155c2bb72c9c613df6e622eb814c"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_all_tests.xml",
+      "bytes": 7179,
+      "sha256": "cbd2b6a543622811e5c2c7f72c09fb92b97ae4f8bb1133f31cb05ea82ce8c2ad"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_auth_transport_diagnostic.json",
+      "bytes": 373,
+      "sha256": "b99c441399672d881d27b970312236152caa3c5a546646beebc5f8b76bc0b988"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_blockset_reader_gate.json",
+      "bytes": 560,
+      "sha256": "19f5afbfb6f7fc30367588b67b9b4e6895b423b1efe145f5fb4feec60c8d2f69"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_climate_acceptance_tests.xml",
+      "bytes": 545,
+      "sha256": "b11f247f40a97f3c48469598573fecbf45dc103858bf404556ea5d765a187d8b"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_climate_source_quality.json",
+      "bytes": 1248915,
+      "sha256": "9b5937b47912d75f3608e13a721c5447828d4e0d17958e7c29979bdd0604dd48"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_climate_source_quality.md",
+      "bytes": 1595,
+      "sha256": "2752a049b150dba64729cbf4be1e7870f524076c5aab9d3a99a17c30823d3512"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_coverage_review_guard_tests.xml",
+      "bytes": 398,
+      "sha256": "768d187ab856d090a0e19cd4795cfb3fb2dbf0dc00eb92333efb5318ea4e873b"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_cross_tile_gate.json",
+      "bytes": 118527,
+      "sha256": "c7e7055ae914f1c93e980eeec2dffdd7b6f97d94bef3d567d3ea05185ecfcf36"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_data_availability_assessment.md",
+      "bytes": 5486,
+      "sha256": "abe11e6609af97880f8103db941fda8a86bec2cf4f6459ea28a31eaf555eb362"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_disk_pressure_tests.xml",
+      "bytes": 697,
+      "sha256": "f3043649a08c54c3ed774c82b8406727e10133cdec61024699e03d2eb8fe8be2"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_doy_header_probe.json",
+      "bytes": 224,
+      "sha256": "5bf0baeed34e5c6c6546a2a0615f1a7adf46d42d4d11a80ce6a4c9015b296a66"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_final_acceptance_tests.xml",
+      "bytes": 852,
+      "sha256": "3813f8a39c7ab2aa12f3ef0fe2ae1e3a5e4b4eea19d40962a969db7f4472de75"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_final_report.md",
+      "bytes": 1025,
+      "sha256": "b40ee92538011a8d2ca8c50512717999abe33c4d613842fcbbeef5a7081d9079"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_fire_tile_equivalence.json",
+      "bytes": 4271,
+      "sha256": "1647560581b12b54a7668d3012d04d9eea35b933328cb8467e82932ae97136fe"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_fire_tile_runtime_tests.xml",
+      "bytes": 420,
+      "sha256": "22960360be90e5494bbc8420eeba9d05e39315f9b50f5c6e2019c7b8b94f9816"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_gpp_GEE_distribution_check.json",
+      "bytes": 33502,
+      "sha256": "17a4869220565f7d030628babd5d8856d35ac2d899e1d4cd28705d09dc409a4d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_gpp_GEE_initial_grid_precision_failure.json",
+      "bytes": 97,
+      "sha256": "317f941b1fe52fd54b1c2ac0d2e7b53ca0da6acea5e2c408dd24f87a3c22b83d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_gpp_distribution_summary.json",
+      "bytes": 4669,
+      "sha256": "1960687942635cfc9e7fc44bd7299a8406a2e25fd26aaa61c08e5660c0967bd6"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_gpp_geographic_quality.csv",
+      "bytes": 2456,
+      "sha256": "772635b9fa5ed8178349b713ff8d0fbe13ce1a1ac16e1ce6fbb24b48ea630ad1"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_gpp_repair_geometry_gate.json",
+      "bytes": 647,
+      "sha256": "9ced6d9cac6d741fb321bb0c63a04af5bc54a729f632d5526259cf419b93c6c8"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_gpp_source_investigation.json",
+      "bytes": 148102,
+      "sha256": "76c6a6128dc3ab9ff55dd7e2e73ce91c46c1a52250015a4ec835b70817882f27"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_gpp_source_repair.md",
+      "bytes": 1396,
+      "sha256": "babee4d01ed55decbe7c41df26cd6ee744dc3ec30c683541ceb0c941f2402d7b"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_guard_timeout_classification_tests.xml",
+      "bytes": 2645,
+      "sha256": "3425d450ed28d88c07e4226bbcd88f6af44586998c520545246b6518033bb6d4"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_incremental_tests.xml",
+      "bytes": 1689,
+      "sha256": "b49a663b77cd0eb4493c0df2c27c9d61e368aa76aa1f32819345c4735b65cbed"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_io_pressure_diagnosis.json",
+      "bytes": 3223,
+      "sha256": "81e8051af3aa52b0a8f6cb2701ce1a30f5f6b99264fe7177a8ca3d10adec5dd2"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_missing_run_tests.xml",
+      "bytes": 410,
+      "sha256": "7706d61372ab65855f871d1fc949d36bf37e05291381dcb052878241e3183c44"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_national_native_area_conservation.json",
+      "bytes": 742,
+      "sha256": "eef1eb110d49b7dfc50f40becf7d61bd913a7b73f4e401317bde1614290616f5"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_native_grid_diagnostic.json",
+      "bytes": 1118,
+      "sha256": "cc1e9d7bcb779350052a09d45681d15a2603d9e5703356328069ec0415f3f1f8"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_native_weight_equivalence.json",
+      "bytes": 1458,
+      "sha256": "011a8c3acc8c0cced5e89691bff2e5f1e315737478dd406500cfc36404f2897d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_network_route_benchmark.json",
+      "bytes": 1057,
+      "sha256": "01d1c7f13fe6cb8ffd3491a47fdaaa6e3e60730d357c0ec80dc7417315598829"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_pc_route_comparison.json",
+      "bytes": 1749,
+      "sha256": "4a2a62b638b01f810b36edf90751ed5ca9882eaca2398ce5829946426fc56b3b"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_performance_optimization.json",
+      "bytes": 273264,
+      "sha256": "56d9ab3b45a976d9a9c8f53bceeaa82065a7ec19536ac05cfe6a98f74c96fded"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_performance_optimization.md",
+      "bytes": 13893,
+      "sha256": "6230206bd6b0364b92bd86e4cc640a47d04fca06aceba61797ab3a188536b414"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_progress_check_20261207.md",
+      "bytes": 2229,
+      "sha256": "4cacb1604bb450c82d899e85e55ba4d835d59018ea9174dc98a358cf079fb78e"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_recovery_full_tests.xml",
+      "bytes": 10329,
+      "sha256": "11bb8c8f472ce76bb22f09253353a116db6a6984983cd5330f199bc816fb2194"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_runtime_recovery_tests.xml",
+      "bytes": 1346,
+      "sha256": "ac9c5e3e67310cbee879c2804f9c162664b3d75f504244784882f40685fdb8e4"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_signing_cache_gate.json",
+      "bytes": 420,
+      "sha256": "8791d13b85e043d5efb3d03a801d850bded086188d5d85b9e4fd792162597450"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_source_signing_latency.json",
+      "bytes": 656,
+      "sha256": "9b0c8456c0bced717ec9fb4485788b0224750ddaa1e7cd30209f6ba65bd79325"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_srtm_missing_tile_audit.json",
+      "bytes": 3750,
+      "sha256": "8b8a75b337c2f7052b63143c1134fe8a5cf600fc6d958b03a6f8589009e6f351"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_static_geometry_gate.json",
+      "bytes": 2233,
+      "sha256": "3e140d7080ae99442b69dc6846bd727af5750f7def101e54f57b939323dfffef"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_timeout_recovery.json",
+      "bytes": 11049810,
+      "sha256": "62c4fce9ee94b79a79ee6b13647e7a214739134092f31cc593366b0f93bcea8e"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_timeout_recovery.md",
+      "bytes": 3063,
+      "sha256": "72b2d322608da0eab38c80570156f2f7003ae80acc06dd47a9ccef0042dd76b5"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_timeout_recovery_performance.json",
+      "bytes": 6725,
+      "sha256": "2b3451d8e951172fa8b905900e55053c8a99da2ba5b7bd3ee3ae017882273bbd"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_timeout_recovery_tests.xml",
+      "bytes": 1468,
+      "sha256": "80d27fd6f2199f7d882bd3e0fe40406f1d0f6e8f7063033d9b17c65d92cdf6f7"
+    },
+    {
+      "path": "forest_ecosystem_stage1/reports/stage1c_valid_throughput.json",
+      "bytes": 694666,
+      "sha256": "6ff34a368bf65f098b1dfe29f3e37cea2402e1e7b7dc691dda1112df3b4aaf56"
+    },
+    {
+      "path": "forest_ecosystem_stage1/requirements-stage1c.txt",
+      "bytes": 146,
+      "sha256": "5792ce2d27ce46718bf61544a862091cb2fa0849d898f4b5876eb4b05a6bbd8d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/activate_stage1c_adaptive.py",
+      "bytes": 3827,
+      "sha256": "34b0c882810619f788e4cecbd78c19f56f57bde7e1d9a017314e0a3c5fa0511b"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/activate_stage1c_shared_signing.py",
+      "bytes": 984,
+      "sha256": "2ffb2ef6150fb7c0aef5db6dfc4bbf540a687ae3adafb6619f486911c9cc8539"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/acquire_pilot_auxiliary.py",
+      "bytes": 9039,
+      "sha256": "98a3e7424bf968d463ddb36fd5a29de349b81db38ad4cf75dedf8cf753da8add"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/aggregate_evi.py",
+      "bytes": 1956,
+      "sha256": "1da4fe39cedc06c193354e0d61dd3b162a19b07e6d1ef7b418fde7c340fbe386"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/aggregate_gpp.py",
+      "bytes": 291,
+      "sha256": "0ccb1688928743a7d81d96cd1d40f424ebf2681a9cb08e9dbf4fe06c5c3034d0"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/audit_cafa_v4.py",
+      "bytes": 5608,
+      "sha256": "fc1095e6a9ec9670ed6a29d5bd0770633ef30745664249bced73ef8849dea6f6"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/audit_cafa_v4_followup.py",
+      "bytes": 5588,
+      "sha256": "1fa9ba50ee52ee8d6deda3cb596b07b8ccc243e434413e3bbbcebf7288950ec3"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/audit_gpp_fill_windows.py",
+      "bytes": 3597,
+      "sha256": "300988b3d19f04b8e698ae794db239ec283413e7eab81914a527309412631f48"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/audit_logged_retries.py",
+      "bytes": 2025,
+      "sha256": "2d5c6eec14e82bbd5f9e0789baa7bc2084e5be33e8746e7811e23e2297dd509e"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/audit_native.py",
+      "bytes": 6562,
+      "sha256": "0f7997eb89ec8494fa2d3022514b424c54d537277c1a5dc848f172b79cd7736e"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/audit_native_quality.py",
+      "bytes": 3513,
+      "sha256": "ddab14927083015fb07ac443a6f1b1b2398c82d17bce0b963865b4420a9421cf"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/audit_pilot_auxiliary.py",
+      "bytes": 4087,
+      "sha256": "f673a4d2121382ea301f9e2fab8efcc6b12ddc083564eb3727484b875e1d7eb0"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/audit_processing_failures.py",
+      "bytes": 3839,
+      "sha256": "36beccf3800448aab6462a17b565c9bf8f9ccdafbe31dc15a86a933467a0fcb8"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/audit_reuse.py",
+      "bytes": 2645,
+      "sha256": "3202a66b538e54d4df55d72c342e4f0a654c06dc9a2279547980585e974abb4d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/audit_sif.py",
+      "bytes": 2439,
+      "sha256": "7c53dbf1eb36fdde9e7cfa5b4a20932f2c7897b16aa430e60bc4d587d2bfaffd"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/audit_transfer_accounting.py",
+      "bytes": 4092,
+      "sha256": "83a94160a869057c6f3f5e1d6951a2e08f1ddf40049a42191cb374f43241ae9c"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/benchmark_pilot_aggregation.py",
+      "bytes": 3366,
+      "sha256": "890a9856d5022f2c3887df9a09dd3af32090c2adf27110209bcb66e7a6eaf8d3"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/build_continuous_manifest.py",
+      "bytes": 5402,
+      "sha256": "25dda2e785f79c15436ce6e301b67bcac0df81bf06b4fe905250ce647af01949"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/build_research_dataset.py",
+      "bytes": 9555,
+      "sha256": "3e42cf78e2fb1736958560592dde8cadc62ac713db05d3028bab446c8721f260"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/cache_safety.py",
+      "bytes": 1094,
+      "sha256": "495576f97f19fd58bd865b36120c68795673bf2e2604a884085411d2f75e1169"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/catalog.py",
+      "bytes": 721,
+      "sha256": "15efcf8558beca561527d970d7534df0ba86a9cf7ba5c88528cd95f6a562c23f"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/common.py",
+      "bytes": 13741,
+      "sha256": "02a2240b68a003eb3909f5c262a2557658b5f00b9c9be9de91cc03a5f533411a"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/coverage_validation.py",
+      "bytes": 4832,
+      "sha256": "ed083f5b99c317e464fe76ece2364e17097dd6dfff366be0ac77e4dd2def49ac"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/discover.py",
+      "bytes": 5713,
+      "sha256": "fd9daf25d3b4a9c6c3d91a99467a3de4161a002fcd6c4eccb9e9ede809fb19ce"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/download_all.py",
+      "bytes": 4596,
+      "sha256": "af5a68b2849051f2348771ae6e8d83ee8d9025a2e5e225baedca85b094201303"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/download_figshare.py",
+      "bytes": 1636,
+      "sha256": "26b1579b033f9f09659f7a9d0eeb8eb5b88e246cffe36aa4fae3eddc2e40a6f6"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/download_gee.py",
+      "bytes": 5087,
+      "sha256": "2ddac4980ef27231b1b063cc69ed951bf509ad79697673512d5f4c85cd14939c"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/download_hansen.py",
+      "bytes": 3148,
+      "sha256": "c57497773da3b32e46f456fef21d687e186436a83d2fafc5ccc1c92e23596ea0"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/download_srtm.py",
+      "bytes": 2279,
+      "sha256": "ff7c6acd1f84ba96948cda6a9d7188d810709a45653f99af2029821e423dff92"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/download_stac.py",
+      "bytes": 7099,
+      "sha256": "ecdede1041a8c9e6abec6883892be266e3704726931e044c709c894f06d8c5af"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/download_zenodo.py",
+      "bytes": 2212,
+      "sha256": "25b9453f02e6d9e5c671ed8a8942e441fa8ed04df2eb2df852cc02047075e7d5"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/estimate_cog_block_resources.py",
+      "bytes": 7684,
+      "sha256": "2e5322af69bc363923469c36cfb4136e73d820b47f76733651cdd13411143f6b"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/extract_era5.py",
+      "bytes": 4711,
+      "sha256": "7236f6f373ec9245f61bac0340fad544ff4f517a6e708f80c6675e2f6737ed66"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/extract_sif_pilot.py",
+      "bytes": 3159,
+      "sha256": "e35a14283660ab1693694d2c045c1d283be19469f3ead51ce37b103ab582c155"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/final_dataset.py",
+      "bytes": 5141,
+      "sha256": "a20f1be70b6fc98c0981aa4d46504d5b0010bfca533e44b54933f235a66344b5"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/finalize_stage1b.py",
+      "bytes": 3531,
+      "sha256": "198c1c2c676fbadd00062aca495a716bbe4cd532cc0b15ee012b3e74ab0b59bd"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/finish_reviewed_gpp.py",
+      "bytes": 1526,
+      "sha256": "8738a6ec07f0d25c7b1f62ad63a0dbe19d8df00de2e47839481d24357bd593f8"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/forest_spatial_index.py",
+      "bytes": 10515,
+      "sha256": "ca686a994e5000724063f71343edddc9541e77ed34e313aa7f7e1d3ed2274dbb"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/harden_auxiliary_resume.py",
+      "bytes": 5653,
+      "sha256": "31e5950deeeb9a9a085fc1a62efae8efde978120f516e1903a08e3e84eec7870"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/harden_checkpoint_io.py",
+      "bytes": 2911,
+      "sha256": "dd8106e909450236c1370d97b7666fa1386673158d323d23c3b4dbb7d31634fd"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/harden_pair_checkpoints.py",
+      "bytes": 3726,
+      "sha256": "a2598bb0cffa574364ce0ec06f51ed0133f43aa148ce5f69e5bfebdd330c1675"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/migrate_cvp.py",
+      "bytes": 10974,
+      "sha256": "1ee49fc67aa87b85ba59db367305426c4f5227b208981c76aec92853cb6e262e"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/migrate_temporal_revision.py",
+      "bytes": 6571,
+      "sha256": "189b42d7c27a3bc919c536bb95b6c71f305529804f74cb25abdda91586e52872"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/monitor_stream_resources.py",
+      "bytes": 2006,
+      "sha256": "54d603ea1e03f9cfdde5f0233b87da76419faeb454e95a9e4ba5863da6637709"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/native_quality_control.py",
+      "bytes": 3685,
+      "sha256": "4e14fa170b1de08f0be98df63d1ecd86758ae6a1f548a85dc0d4ebb9b66e408a"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/paired_checkpoint_identity.py",
+      "bytes": 2542,
+      "sha256": "5d2536c42b30a3f493e52a2cdc33d6bde3cb959b15e1c5821047172814c26d45"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/plot_coverage.py",
+      "bytes": 1433,
+      "sha256": "51c6c341c5ff00d0e682acfe3d50c05cac0ba9ce5902820cc0aa180af8990475"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/plot_pilot_quality.py",
+      "bytes": 2320,
+      "sha256": "9417146234c739cefacb82a529503a92d32a62412090183d4fdd81214c1e0e94"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/processing_store.py",
+      "bytes": 9347,
+      "sha256": "2b3cdcaca5c94178cbbc87d81d57b4344cb210093a0797f2cc80f0a2f3c51ed8"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/report.py",
+      "bytes": 4630,
+      "sha256": "1a93d427626f4e7eac3ddd8be88c0db95eb6aec67061d134e8b75ec78ab5c31d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/report_resource_scenarios.py",
+      "bytes": 9483,
+      "sha256": "d8d1afc0b806c32b4675b23021697b9c1e00f6b267896854c5e1b89e2c66325e"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/report_stage1b_revised.py",
+      "bytes": 28624,
+      "sha256": "76da11e2f70153795ba5d547c7b846d8ed843464c209ccf8aa0d65981c88d574"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/retain_region_samples.py",
+      "bytes": 2495,
+      "sha256": "7d489113bcd17b9a2afb636c87a8eb85d59219ccc56bb304f5bfabfe176a1549"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/retry_reviewed_gpp_year.py",
+      "bytes": 2846,
+      "sha256": "14b7ccf13c195252fe6048c5114b3079034a2dfc23df07169e28b70930d9ec8a"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/review_stac_production_versions.py",
+      "bytes": 6553,
+      "sha256": "b76d364479455bc4c3413b947f8a9c788a6a62b16595b64fd0b76dc26816d53f"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/run_modis_partition.py",
+      "bytes": 1098,
+      "sha256": "3a1886df4dbf66caf1d9c10fc3a896795beec06f43d44c912d16fb011699732f"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/runtime_paths.py",
+      "bytes": 1148,
+      "sha256": "a96c286e55310463761330d8809f9afe97f7c45cd2e80bc4225c88733fda1028"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/server_gee.py",
+      "bytes": 6899,
+      "sha256": "3ea6538e6539ca950ffa0734c39bb6540fb896c2824a998c4edc8d209e82abd6"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_adaptive_runtime.py",
+      "bytes": 3066,
+      "sha256": "41c55bf29784b96561d04ef88a56839ef843ca03d593556f055f9d571f4c1b2c"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_auxiliary.py",
+      "bytes": 14442,
+      "sha256": "8a6645a5bc25a9d582a2805d262d25c27c3915eb9b7d38ba1eccae4e3829ff10"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_auxiliary_support.py",
+      "bytes": 4655,
+      "sha256": "dac0f6aaa3441216f3ebe915430d1fd974d04d6521efc6eb3dfb42f7c4f3edda"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_blockset_reader.py",
+      "bytes": 4225,
+      "sha256": "a76f4b33ebfd1f58cc7cfa1f3c0d8f61bca46f1d2beef3991226fb4ba9637a7f"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_climate.py",
+      "bytes": 16423,
+      "sha256": "fcc348c4778243b0db2cf164e1eb9f15597e14cdebc9f746c4a7a0f453d4d560"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_cross_tile_gate.py",
+      "bytes": 8714,
+      "sha256": "d7085a0f48e60dc8f3d4b88464a8394183f8029c5e743c81425dccae1158577a"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_fire_tile_runtime.py",
+      "bytes": 3024,
+      "sha256": "e1f49d277333cf41bad672b9ab2f6b4e1d4908e1bac9e296ea5efd2db5b82332"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_forest_domain.py",
+      "bytes": 11058,
+      "sha256": "821fb58768a764375cfcec5433155e31fa07fd184678e5f5754f440202286329"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_freeze_guard.py",
+      "bytes": 369,
+      "sha256": "cdab647fb84a3108b62f7ee77d947e125fe1d6de5c2465b228ad4b39e10b5200"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_gpp_gee_compare.py",
+      "bytes": 5019,
+      "sha256": "d52aafca1f192a4ea3af141f92524c555b18aeb4c9f2c66db347c538b96b5d56"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_gpp_repair_aggregate.py",
+      "bytes": 9772,
+      "sha256": "fa4c49091cde0dcb26eddb1bd5f509082feea4eeda16fe865e3c9b6983605db6"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_gpp_repair_source.py",
+      "bytes": 9668,
+      "sha256": "5dcdb1f0abedc049f58a3a581e63bcf96acd27929b4cb1cf31736309634ce6a5"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_gpp_repair_weights.py",
+      "bytes": 6976,
+      "sha256": "69c344a85867d8c2fcff2164cc9316b2e244361447c8ba70d77d400a0245d40d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_gpp_source_audit.py",
+      "bytes": 6747,
+      "sha256": "395d5bf0e3408161babd2bed39feca1696e37e50e35e9d1e7a43503f7a0951d0"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_http_bridge_worker.py",
+      "bytes": 4257,
+      "sha256": "641454cc6e7f74d9acb5ba9df029e9594a35596aaeedf612112361880b499a63"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_landcover.py",
+      "bytes": 4633,
+      "sha256": "120b45db1ca2c5179e39018510502923888276cd9d53224463299a2e21d459d5"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_modis.py",
+      "bytes": 23779,
+      "sha256": "45faa07b3336198881690488d68cd4b91a188b23304f0b0d95c63a980cd67426"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_moments.py",
+      "bytes": 4289,
+      "sha256": "941d688aea3242f42e52afc4c90967be2a8d9b47f589f0b8695f20a042ceb95e"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_native_support.py",
+      "bytes": 8982,
+      "sha256": "ccb86f71cb3912b96a16963167bcf7bdd3cb21f036f3b3c8f664feb7c0185a1c"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_precompute_weights.py",
+      "bytes": 3316,
+      "sha256": "5e4ac40d81517124d14c9d22de06f3ef70eb98d5c1b4c53cefcd0721a0558f4d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_process_bridge.py",
+      "bytes": 2162,
+      "sha256": "551973e84eb5f71d5262dd733ad7d538f4a5a7c4ea44f8bb5b55f13e0556475d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_sif.py",
+      "bytes": 10567,
+      "sha256": "9ae57a9aef3fb3f727a10d50b3faec33362c1026992d6260518cfc8ad9209d6d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_signing_client.py",
+      "bytes": 2014,
+      "sha256": "6d4397b566a3b828e4569970d18f13dd9d0b5ebb5e416bfa5439089571e8b75f"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_static_aggregate.py",
+      "bytes": 14474,
+      "sha256": "d02e9e6af5f57a6bf7cd4962f275cf16acd85c5452786d85167ebce6f3c9a1cb"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_static_geometry.py",
+      "bytes": 3832,
+      "sha256": "cfa09702dfa01a0ffde3d80b94d7e971946923f6f5c4c48e5fbe2afdb964a6e1"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_static_sources.py",
+      "bytes": 7261,
+      "sha256": "8e1743baaaebe735daa9df44eebb6324860d57aeaf536410425ae9358ace10aa"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_stream.py",
+      "bytes": 7850,
+      "sha256": "31852c8923ed6c9f5a38c2e4ae9f86c561c5b45a769c20a27258a45f853e5f53"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stage1c_throttle.py",
+      "bytes": 7911,
+      "sha256": "61595f87fd0051b9bff38c0e6d8ac3b2e65168d7e3cbfdb2865bb06990c8beca"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/stream_stac.py",
+      "bytes": 8984,
+      "sha256": "f4e08f2fce5551c27c289f185d45040120ac19ef8d79cb962d2ca63ed535b586"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/validate_project.py",
+      "bytes": 3325,
+      "sha256": "5ce9e3093ef8926cc8614d894d31b052197ecf6f76bdd204e42db0288bf51a38"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/validate_temporal_pair_support.py",
+      "bytes": 4417,
+      "sha256": "d9a155bd9de7c8801d004b223fcc7f63700051a77a1e2e129ba50dbd55037a36"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/validate_temporal_windows.py",
+      "bytes": 4351,
+      "sha256": "05ecf22e5557192516783dc97a37c8df94378c05675815495705c12cb04d88dd"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/verify_aggregation.py",
+      "bytes": 5995,
+      "sha256": "57efb876fb710245ec6d14a100f89ca34f2f9828705bcf0bca5c7fe151809f63"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/data_acquisition/verify_downloads.py",
+      "bytes": 2982,
+      "sha256": "8b72dabb78021f9af1a2acffe793a2fcd91e0ce0c5b2cd6c339d3df6d3e79191"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/diagnose_doy_header.py",
+      "bytes": 996,
+      "sha256": "81b0d2c657baf7faed9647925292bf750f12afac6d12c7e15bbf42400661cd15"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/diagnose_source_signing_latency.py",
+      "bytes": 844,
+      "sha256": "deead41f980ec1f1b1d038c66dede0c171e93b06531a48623d0a1c591184b034"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/diagnose_stage1c_auth_transport.py",
+      "bytes": 1323,
+      "sha256": "02e56266b47c64deb3e7a61811658fa29371c9e579d6f31d183ae533b9cd9587"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/diagnose_stage1c_native_grids.py",
+      "bytes": 1549,
+      "sha256": "293d971b7d772ffbca73fdeb61a36dbc00200f83032009c56d6e1efb87e7d9b9"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/handoff_stage1c_io.py",
+      "bytes": 2042,
+      "sha256": "1eb57f99bb902c00b3ca54e9bcaf64714e0840ab4d92b0e00e60b75f18674c3d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/inspect_stage1c_requests.py",
+      "bytes": 553,
+      "sha256": "a1f6d43c792406ce50cd525e06169a9d39cf7431be72c92ab00572ead5eb88c0"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/prepare_stage1c_gpp_repair.py",
+      "bytes": 5001,
+      "sha256": "120e2549941e35825dbc17e754ffde634461caa62be9a61d7b7164cc6dae3aaf"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/publication/prepare_stage1b_publication.py",
+      "bytes": 6012,
+      "sha256": "44ce84bb818e37fbfefa2553d2cf26d4b4d23910fcc03d63ccc9fd3b1f3dc65e"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/recover_stage1c_native_tile.py",
+      "bytes": 3033,
+      "sha256": "5c0dfc8ffe47ec04d8301c906a3847128ba1b5da44c02b96de5847bf148a45c1"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/resume_stage1c_adaptive.py",
+      "bytes": 2438,
+      "sha256": "aa7b9561fdc875c573e2c55db0b0d7ff7db9189303160f26ef6e28b167ef5f48"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/resume_stage1c_timeout_recovery.py",
+      "bytes": 2953,
+      "sha256": "352e9bda7fbec862cd76d603af42c772918b18b5863077223279aac3ddad43b0"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/run_server.sh",
+      "bytes": 869,
+      "sha256": "43c59f5570c60d59d0c063cb01613e1613b74793badc5dcdd44809d55e66d2c2"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/server_access_check.py",
+      "bytes": 5373,
+      "sha256": "ca9b1a3b69631df6d133189c3ec6d6bb969cb7c3c22746f69f1588652d3e33a5"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/server_checkpoint_audit.py",
+      "bytes": 4514,
+      "sha256": "fb09e8636bbeaceccfc6b6a5ce1bead6c87ec03a487b1666852c6f34976fbb64"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/server_gee_auth_diagnostic.py",
+      "bytes": 1864,
+      "sha256": "ef2731b4e14cdc49f3ec5ea96fdeb613dcb3958de1caaa02112d43b94da7d666"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/server_gee_usage.py",
+      "bytes": 3544,
+      "sha256": "f4a5e1708f7d6af598a3a71286881f4da40f8d07c36088582b51c2a70327dddb"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/server_gee_verify.py",
+      "bytes": 4856,
+      "sha256": "56ca92a48402c4a4b8b63c1f22c6d63514c10ad75b396de4393c430f26420f0d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/server_migration_inventory.py",
+      "bytes": 2749,
+      "sha256": "be28ad8bcd99cb050533aa88d5fc74a48cb64ed25d2d02f51e08c915d62ecff2"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/server_migration_report.py",
+      "bytes": 12594,
+      "sha256": "b7959d93a80b629cefe0631fe37b873a6b3ddcb44dc2240f0884dbe3fcc5d576"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/server_migration_transfer.py",
+      "bytes": 3874,
+      "sha256": "bf33c3fe45f5d5fd5d0748f05f2ad21451c4836e0f51e2446647f06dd14dfa93"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/server_network_benchmark.py",
+      "bytes": 1937,
+      "sha256": "a4adc26e4b5254dbc5a3824fdf67b749fe3ebce307e10539153cbaf1fc089b76"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_adaptive_controller.py",
+      "bytes": 6373,
+      "sha256": "a8363360ee05764dd0c4d99c2932f9dc6f8c696c84a6f4adf4520f22ce118724"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_adaptive_production.py",
+      "bytes": 5912,
+      "sha256": "48afe97bd0a29a9fec2356c34033ac1f5c9f1b36882435f4f8306fd5b8a25ce3"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_climate_source_quality_report.py",
+      "bytes": 4590,
+      "sha256": "064667cb7beab90be30c0d848eeb139bf9e39b22e60b099dc8950b09281807ba"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_compare_production_routes.py",
+      "bytes": 599,
+      "sha256": "dc00cdd1ba5d6a8cbfe8b87bbb465f6ae57d02f647377ffada35f65ed7550bad"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_export_report_manifest.py",
+      "bytes": 1449,
+      "sha256": "b5892e4a03cd5d1801a1523400837f897ad8f7256368a4b7a2be4c639c19699b"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_final_acceptance.py",
+      "bytes": 35803,
+      "sha256": "31fd7705d76ce7cf8f06b9248f533cca0fd9183a234005229f86a1796a4c7a01"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_finish_when_complete.py",
+      "bytes": 2197,
+      "sha256": "553bd2c194d6e737507c06648bcd0579cc3568f6398e0b3848de4ce73ffb9fe9"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_fire_checkpoint_handoff.py",
+      "bytes": 2969,
+      "sha256": "de548280d19141fd4f90c9f21ac6be0c124aa608c34f359759772c42978a9589"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_gpp_dynamic_queue.py",
+      "bytes": 5496,
+      "sha256": "ec916e811ea7412fc673b7fd1ca34a5e2836a520b0bbccbf9ec4f5702326fa44"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_gpp_repair_status.py",
+      "bytes": 3976,
+      "sha256": "3256201cf25620967a1826ecf69636e286ea11cca3b7b2a9dfe16c8eead90d37"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_guarded_pipeline.py",
+      "bytes": 3470,
+      "sha256": "c20591174b58921f7405dc9ae0c12e10b97b7d3f2e90643004373065f66a09d4"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_io_diagnosis.py",
+      "bytes": 2996,
+      "sha256": "a3cce5480e50b7cc23fba53867808313db9fd15bac84f4b5ff205e744e80f339"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_modis_checkpoint_handoff.py",
+      "bytes": 2722,
+      "sha256": "0ea85f60f476042eca69f464bd32fdd664fb651bc7ca7dd4b757a93417019be0"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_performance_monitor.py",
+      "bytes": 3581,
+      "sha256": "6b88bc0bcebc67e157c422dc4d95b54bae21119a744f601423feeaf19ebe254b"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_performance_report.py",
+      "bytes": 20632,
+      "sha256": "22f13f75f9198c49c0432ea03adf99fb3996c7cc46c8252db720d41204ab599c"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_progress_report.py",
+      "bytes": 15191,
+      "sha256": "51d79e82362a93b51beae4a5e79c51f070d822c07e09a2caecd730f95164496d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_quality_audit.py",
+      "bytes": 15313,
+      "sha256": "069a55fb2293e6b1ffce5f2eba0058bd664014c50c1ec553cefb751a8985272f"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_recovery_report.py",
+      "bytes": 7169,
+      "sha256": "04da494b4b488741aab3eb2d4b0fb261c4f77457df0a68f441215fba3719ed2a"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_recovery_status.py",
+      "bytes": 2190,
+      "sha256": "46fe35032fa2b8c02008cee1c2286c3fa7b6c0d5ac1129dd1f3e43787cef3f1a"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_route_control.py",
+      "bytes": 1411,
+      "sha256": "aeac938a4c3d175bff440242c54d2188e3f3503e078a6e73737bc72c8e2535de"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_select_production_route.py",
+      "bytes": 3060,
+      "sha256": "b2cebff9e50f308b5dd5949ec8e78963271fa50693a27033b9efe48add8f1bc5"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_signing_broker.py",
+      "bytes": 7598,
+      "sha256": "3df42f5630a47e730ba5ba84fad999db6b28305e2f26814b7363d88081dc9044"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_source_decisions.py",
+      "bytes": 3773,
+      "sha256": "5e18db0c41c6e3a8b63241cb19bf6aac2a0a08b756d33d9e8466f9f22074182f"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_valid_throughput.py",
+      "bytes": 2939,
+      "sha256": "8559e967c7d298f79408d34eb6326a6d34c734b597df427e7984a84573e27e1c"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_variable_dictionary.py",
+      "bytes": 6603,
+      "sha256": "93a12a1c747e18aa5769060ec69ee272054de7c818b2460b32a4448b50f04508"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/stage1c_watch_completion.py",
+      "bytes": 2432,
+      "sha256": "d8dcf1cf1f528b477cdf1c18694149e38c88bf9f83f159c4803ac233f19cfedf"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/summarize_gpp_distribution_check.py",
+      "bytes": 1411,
+      "sha256": "22145fbef0e45dadaae02369c7f3c49002f516cbf4225b1263a91d034ee86787"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/verify_climate_vectorization.py",
+      "bytes": 2518,
+      "sha256": "880d4a34118bb37da944f93b076906206503af69cfc4a34cf19dca2ff93ff074"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/verify_modis_transport_compatibility.py",
+      "bytes": 3875,
+      "sha256": "929605b3e1efe11a11ba8fa53030e585e7b3a721d6d26825242776232bbbfc7c"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/verify_stage1c_adaptive_equivalence.py",
+      "bytes": 3776,
+      "sha256": "7f45fdfa07fde353d49dca11b0b281c647727ff4756b2f520b9c0b3cce93fc47"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/verify_stage1c_blockset_reader.py",
+      "bytes": 2041,
+      "sha256": "b121362e835e269ef089cc85374921b6c9d1449b65ad1d3ec268da40c1a415f4"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/verify_stage1c_fire_tile_equivalence.py",
+      "bytes": 3256,
+      "sha256": "a3abb73cdaf8581d31d2f353d8e9ea3eb5b26709d77b275301261c2c0a67b9d2"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/verify_stage1c_signing_cache.py",
+      "bytes": 1234,
+      "sha256": "58df47d8eb22ec62ce3c93653c98ea61ace51bb39af6f8127a9ddccb334407b1"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/verify_stage1c_static_geometry.py",
+      "bytes": 3718,
+      "sha256": "abcabe6fb1dbcbc8f41438c2117d1c0b4353134fc2dc11b5508967dc209dab91"
+    },
+    {
+      "path": "forest_ecosystem_stage1/scripts/verify_stage1c_timeout_recovery.py",
+      "bytes": 3137,
+      "sha256": "0a876de545b0ac61aee825c90cfd2d7ea348ac8fb5d8461af25f2abbca7b42bd"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_acquisition.py",
+      "bytes": 5713,
+      "sha256": "ac8278e212094bc9d82da70ffde335dd4f6e3884ea771a99fff85d8cc4e1da52"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1b_acceptance.py",
+      "bytes": 8645,
+      "sha256": "4a997b5e8309bd25761fa580cd18ca8f7b26f4e5bc92c7b3719a5484273861d6"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1c_adaptive_limits.py",
+      "bytes": 2695,
+      "sha256": "f3ddb1bcf73715de542ed9bd31a9817dd7601694c1995a6b8b7597d5afbf293f"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1c_auxiliary_and_interface.py",
+      "bytes": 2740,
+      "sha256": "327b8009a0847da8f087d2dec41cd5e4489ad55a6ec10977dcf3e2ed5f2a882e"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1c_climate_acceptance.py",
+      "bytes": 1225,
+      "sha256": "9563460d106a4968efad96c0e9b104c5b8ee43ecc39efc1d918dbf0f344404fc"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1c_credential_refresh.py",
+      "bytes": 3236,
+      "sha256": "d00aaaa6446ebdfe9722232f26660b4deba72b1dd26f8dae1feedfeb54c4267d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1c_disk_pressure.py",
+      "bytes": 1235,
+      "sha256": "8078499b8f68783b2f4a09534a83590262d45fe635cb3896a0c3e4255996c07b"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1c_final_acceptance.py",
+      "bytes": 3215,
+      "sha256": "e78c8ffe2f1594426e56dba26194df27e1820f8e47f57ce957f9afcf5bdda0a0"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1c_fire_tile_runtime.py",
+      "bytes": 1992,
+      "sha256": "fb6adf7f7f3fc80929504e2d05a8aa1e7732eb259363352ee5c8f33064e5703d"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1c_guarded_pipeline.py",
+      "bytes": 2839,
+      "sha256": "9c15015da96b42ddfb9492c6dff6da761ba2d63092b470e69d898aee704e9288"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1c_missing_runs.py",
+      "bytes": 700,
+      "sha256": "6918b49b457758b702afe2c48d922c9b6b1500e1e0d33e7c6fe245052333cb1f"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1c_server.py",
+      "bytes": 2635,
+      "sha256": "509ba499680d57d6992f0e9ce1e9256369169b4f4a9844d7fc6734455b812925"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1c_signature_generation.py",
+      "bytes": 1509,
+      "sha256": "dcdc5d9bbe42bc8d5138702c99b31576d509790b310bc1c36b170e1a26e99c11"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_stage1c_timeout_recovery.py",
+      "bytes": 3795,
+      "sha256": "fe17029e8104c34ae943bf807ecfeb9cf3eec8119e5d4ce994249c297b011efb"
+    },
+    {
+      "path": "forest_ecosystem_stage1/tests/test_streaming.py",
+      "bytes": 7269,
+      "sha256": "c7e892014b193710a14c9a012e25f0e5253cba7137de95f064aac11b9eb03d0b"
+    }
+  ],
+  "note": "This publication inventory excludes itself. Server-only artifacts are indexed separately. Readmes, ignore rules and publication documentation are delivery updates."
+}

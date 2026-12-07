@@ -1,0 +1,117 @@
+freeze_state: FROZEN
+products:
+  D1:
+    name: CVP planted/natural forest maps
+    product: CVP_v1_1km
+    product_version: CVP_v1_1km
+    priority: P0
+    years:
+    - 1990
+    - 2020
+    expected_years:
+    - 1990
+    - 1995
+    - 2000
+    - 2005
+    - 2010
+    - 2015
+    - 2020
+    expected_files: 7
+    spatial_resolution_m: 1000
+    temporal_interval_years: 5
+    doi: 10.12199/nesdc.ecodb.rs.2024.025
+    source: https://nesdc.org.cn/sdo/detail?id=672d67777e28174998e6324a
+    source_mode: verified_local_reuse
+    output: forest_type_cvp
+    active: true
+    license: CC-BY-NC-4.0
+  D2:
+    name: ERA5-Land daily
+    priority: P0
+    years:
+    - 1981
+    - 2020
+    collection: ECMWF/ERA5_LAND/DAILY_AGGR
+    output: era5_land
+    bands:
+    - temperature_2m
+    - dewpoint_temperature_2m
+    - total_precipitation_sum
+    - surface_solar_radiation_downwards_sum
+    - volumetric_soil_water_layer_1
+    - volumetric_soil_water_layer_2
+    - volumetric_soil_water_layer_3
+  D3:
+    name: MODIS surface reflectance
+    priority: P0
+    years:
+    - 2003
+    - 2020
+    collection: modis-09A1-061
+    platform: terra
+    output: modis_evi
+  D4:
+    name: MODIS GPP
+    priority: P0
+    years:
+    - 2003
+    - 2020
+    collection: modis-17A2HGF-061
+    platform: terra
+    output: modis_gpp
+    distribution_investigation: PC/GEE native 2014 distribution differences verified;
+      same HDF production batch not established; uniform same-product repair has published
+      46/46 national periods.
+  D5:
+    product: CAFA V4.0
+    figshare_record_version: 5
+    status: NOT_ADOPTED
+    reason: Official V4 license/usage conditions remain unspecified; V2 license not
+      substituted.
+    source: https://api.figshare.com/v2/articles/24464170/versions/5
+  D6:
+    name: MODIS land cover
+    priority: P1
+    years:
+    - 2003
+    - 2020
+    collection: MODIS/061/MCD12Q1
+    output: modis_landcover
+    bands:
+    - LC_Type1
+    - QC
+  D7:
+    name: SRTM GL1
+    priority: P1
+    source: https://opentopography.s3.sdsc.edu/raster
+    prefix: SRTM_GL1/
+    output: srtm
+    access: anonymous_s3
+  D8:
+    name: MODIS burned area
+    priority: P1
+    years:
+    - 2000
+    - 2020
+    start: '2000-11-01'
+    collection: modis-64A1-061
+    platform: terra_aqua_combined
+    output: modis_burned_area
+  D9:
+    name: Hansen Global Forest Change
+    priority: P1
+    product_version: GFC-2025-v1.13
+    source: https://storage.googleapis.com/earthenginepartners-hansen/GFC-2025-v1.13/download.html
+    output: hansen
+    bands:
+    - lossyear
+    - datamask
+  D10:
+    name: TROPOMI ANN dcSIF
+    priority: P2
+    years:
+    - 2018
+    - 2020
+    source: https://zenodo.org/api/records/22766916
+    output: tropomi_sif
+    expected_files: 3

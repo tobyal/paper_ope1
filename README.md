@@ -1,3 +1,15 @@
+# paper_ope1 — 当前成果：Stage 1C 全国森林生态数据集
+
+Stage 1C 已于 **2026-12-07 14:56（北京时间）**完成最终验收并冻结：`FINAL_DATASET_READY`。本阶段完成真实数据建设与质量验收，未开展新的模型训练或生态科学实验。
+
+- [Stage 1C 项目入口](forest_ecosystem_stage1/README.md)
+- [最终报告](forest_ecosystem_stage1/reports/stage1c_final_report.md)与[数据质量报告](forest_ecosystem_stage1/reports/final_data_quality_report.md)
+- [Git 发布范围与服务器数据位置](forest_ecosystem_stage1/docs/stage1c_repository_publication.md)
+
+Git 保存代码、报告及精简清单；原始数据、研究数据表、认证文件和运行缓存保留在 Git 之外。以下 Round 1 内容为此前独立研究阶段的历史记录，其样本数及阻塞状态不代表 Stage 1C 当前状态。
+
+---
+
 # EcoFM-RAG-CF — Round 1
 
 ## Executed results

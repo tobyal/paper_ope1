@@ -95,7 +95,13 @@ def test_real_auxiliary_calendars_and_original_integrity():
     aux=json.loads((REPORT/'auxiliary_validation.json').read_text(encoding='utf-8'));assert aux['complete'] and not aux['errors']
     integrity=json.loads((REPORT/'project_validation.json').read_text(encoding='utf-8'));assert integrity['file_integrity']=='PASS' and not integrity['failures']
     from catalog import proofs
-    assert {r['path'] for r in integrity['files']}=={p['path'] for p in proofs(False)}
+    import os
+    if os.environ.get('FOREST_PATH_MAP'):
+        # Migration explicitly excludes deprecated D1; retain its historical
+        # report unchanged and require every other verified source to be present.
+        expected={r['path'] for r in integrity['files'] if '/forest_type/' not in r['path'].replace('\\','/')}
+    else:expected={r['path'] for r in integrity['files']}
+    assert expected=={p['path'] for p in proofs(False)}
     evidence=json.loads((REPORT/'temporal_boundary_validation.json').read_text(encoding='utf-8'));assert evidence['status']=='PASS' and len(evidence['results'])==4
 
 def test_verified_payload_survives_transient_export_error(tmp_path):

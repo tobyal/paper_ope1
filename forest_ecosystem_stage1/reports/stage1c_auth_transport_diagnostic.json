@@ -1,0 +1,19 @@
+{
+  "token_endpoint_host": "oauth2.googleapis.com",
+  "network_checks": [
+    {
+      "status": 404,
+      "seconds": 0.5760461091995239
+    },
+    {
+      "status": 404,
+      "seconds": 0.8803614005446434
+    },
+    {
+      "status": 404,
+      "seconds": 1.2373625431209803
+    }
+  ],
+  "existing_credentials_initialization": "PASS",
+  "actual_ERA5_collection_size": 1
+}

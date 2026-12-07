@@ -1,0 +1,4 @@
+# Server Python 3.12.16; existing Stage 1B scientific dependency versions retained.
+-r requirements-stage1b.txt
+exactextract==0.3.0
+affine==3.0.1

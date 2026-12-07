@@ -1,0 +1,11 @@
+{
+  "status": "COVERAGE_REVIEW_REQUIRED",
+  "coverage_sha256": {
+    "national_ecological_availability.csv": "583a241b5fa5085d73df4ea478836ab9b9086a1c3648a23b99775a480e2e47cb",
+    "regional_ecological_availability.csv": "492eb1b8c925b6dca8d048ce0ef63fe2ff6c628fed07e52f8b2fffbd3b16bb79",
+    "missing_observations.csv": "0c36a8da1dd30a64a8ef1f808d8e87f7182457f4687177b37a77dd0a4cfce67c",
+    "ecological_missing_run_distribution.csv": "8954c116b653600429127f173d1e8dacfbd4c5c4fadd0e924c17cf4d01df2379",
+    "spatial_grid_registry.parquet": "724c75ec5495c86119597aedf89e9e8f6f86c5f8cc22a6011d4f5d1c5d06ffcb"
+  },
+  "purpose": "Assess adequate observed temporal and geographic support from complete availability distributions; do not filter on ecological responses or infer statistical power."
+}

@@ -52,7 +52,7 @@ class Store:
         index=json.loads(index_path.read_text()) if index_path.exists() else {}
         group='|'.join(map(str,[sig['dataset'],sig['region'],sig['year']]))
         entry=index.get(group)
-        if not entry or not Path(entry['path']).exists() or hash_file(entry['path'])!=entry['sha256']:
+        if not entry or not resolve_historical_path(entry['path']).exists() or hash_file(entry['path'])!=entry['sha256']:
             self.export()  # Recover a damaged/missing partition from checked payloads.
         return True
     def save(self,sig,frame,provenance):
@@ -90,8 +90,8 @@ class Store:
         names={'D2':'era5_daily','D3':'evi_8day','D4':'gpp_8day','PAIR':'quality_control/paired_8day','D6':'forest_attributes','D8':'disturbances'}
         for (dataset,region,year),payloads in groups.items():
             group='|'.join(map(str,[dataset,region,year]));payload_revision=identity(sorted((key,sha) for key,_,sha in payloads));previous=old_index.get(group)
-            if previous and previous['payload_revision']==payload_revision and Path(previous['path']).exists() and hash_file(previous['path'])==previous['sha256']:
-                path=Path(previous['path']);sha=previous['sha256'];row_counts=previous['row_counts']
+            if previous and previous['payload_revision']==payload_revision and resolve_historical_path(previous['path']).exists() and hash_file(previous['path'])==previous['sha256']:
+                path=resolve_historical_path(previous['path']);sha=previous['sha256'];row_counts=previous['row_counts']
                 for m in manifest:
                     if (m['dataset'],m['region'],m['year'])==(dataset,region,year) and m['state']=='VERIFIED':m.update(rows=row_counts[m['processing_id']],output_path=str(path),output_sha256=sha,output_bytes=path.stat().st_size)
                 new_index[group]=previous

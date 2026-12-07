@@ -1,0 +1,43 @@
+{
+  "status": "PASS",
+  "reviewed_utc": "2026-12-07T06:08:11.708467+00:00",
+  "reviewer": "Codex evidence-based data-availability audit; not an external scientific peer review",
+  "coverage_sha256": {
+    "national_ecological_availability.csv": "583a241b5fa5085d73df4ea478836ab9b9086a1c3648a23b99775a480e2e47cb",
+    "regional_ecological_availability.csv": "492eb1b8c925b6dca8d048ce0ef63fe2ff6c628fed07e52f8b2fffbd3b16bb79",
+    "missing_observations.csv": "0c36a8da1dd30a64a8ef1f808d8e87f7182457f4687177b37a77dd0a4cfce67c",
+    "ecological_missing_run_distribution.csv": "8954c116b653600429127f173d1e8dacfbd4c5c4fadd0e924c17cf4d01df2379",
+    "spatial_grid_registry.parquet": "724c75ec5495c86119597aedf89e9e8f6f86c5f8cc22a6011d4f5d1c5d06ffcb"
+  },
+  "rationale": [
+    "Complete production and QA evidence: 6,925 partitions, 828 ecological dates, 242 fire months, 46 repaired 2014 GPP dates; all 465,138,570 climate grid-days and 39,362,292 ecological group-periods processed. No unprocessed observations remain.",
+    "Availability was reviewed beyond the automatic >=1-observation screen. Across all 18 years, >=12 joint sufficient-area periods plus complete 1981-2020 climate exist for 19,280-24,249 natural and 8,310-13,332 planted distinct grids per year. All metrics retain original native QA and >=0.5 valid forest-area threshold.",
+    "Temporal support is substantial but incomplete: 14,914 natural and 5,946 planted grids have >=12 joint valid periods in each of all 18 years; 21,993 and 10,823 respectively have this support in at least 10 years. Twelve periods is descriptive, not a post hoc scientific inclusion rule.",
+    "Geographic coverage is not confined to one site: annual >=12-joint-period grids occupy 507-545 natural and 409-454 planted fixed 1-degree blocks. Six of seven fixed reporting regions retain both types with >=12 joint periods and complete climate in every year (minimum among these regions/types/years is 518 distinct grids). Northwest planted coverage remains limited and is not certified for a regional two-type comparison.",
+    "Long gaps and systematic missingness were explicitly reviewed rather than hidden by calendar completion. All observations and forest groups are retained. D6/D7/D9 are spatially aligned with strong coverage; D8 missing observed area is explicit; D10 support restrictions and D5 non-adoption are documented.",
+    "On this evidence the national data asset has an adequate multi-year, multi-region observed basis to freeze after the remaining integrity/provenance gates. This is data-readiness assessment only; no event selection, ecological effect analysis, hypothesis test or statistical power claim was performed."
+  ],
+  "limitations": [
+    "QA-sufficient joint observations comprise only 35.48%-44.52% of eligible natural and 33.90%-46.07% of eligible planted annual periods. Annual medians are 17-21 and 15-22 periods out of 46. This does not establish adequate observations around any specific drought/recovery event.",
+    "Among groups eligible at least once during 2003-2020, 138 natural and 68 planted grids never have a >=0.5-area joint observation. Maximum below-half-area missing runs reach all 828 periods; 1,223 natural and 464 planted groups have at least one run >=46 periods. No imputation or deletion was used.",
+    "For below-half-area joint support, per-grid maximum missing-run medians are 21 natural and 19 planted periods; 90th percentiles are 32 and 30. Runs break when historical forest identity is ineligible. Acquisition-calendar run lengths do not prove uninterrupted source support or justify filling gaps.",
+    "Northwest planted coverage is 6-53 distinct grids per year, including the >=12-period count. All 54 original <100 warnings (18 years x 3 metrics) remain. The 100-grid reference and 12/23-period summaries are not significance/power guarantees, and distinct grids are not assumed statistically independent.",
+    "The South reporting region may have only 20 natural and 19 planted grids with >=23 joint periods in its sparsest years. Dense year-round or recovery-window support must be checked prospectively at the event level before scientific use; this review does not approve those future sample rules.",
+    "Forty-nine of 31,837 acquisition grids have no day with all seven original climate fields, producing 715,890 incomplete climate grid-days; retain them explicitly. The remaining 31,788 grids have complete seven-field 1981-2020 support. Retained negative VPD approximations and original-field limitations remain documented.",
+    "Fire observation coverage varies: monthly area fractions reach minima 0.570364 natural and 0.376407 planted; absent fire observation cannot be interpreted as zero burned area.",
+    "Fixed coordinate reporting regions and 1-degree blocks are not verified reproductions of the mother paper climate zones. Preserve the frozen national domain; do not infer climate-zone comparison readiness from these counts.",
+    "CVP five-year identity and nominal datum transformation, 2014 GPP distributor differences with NASA HDF authentication/batch verification unresolved, SIF coarse mixed footprint and unresolved final 2020 source end bound, and D5 V4 license-driven NOT_ADOPTED all remain in force.",
+    "Assessment PASS is not FINAL_DATASET_READY. The finalizer must still verify complete file integrity, freeze source/code/configuration evidence, and write canonical frozen=true only after every remaining gate passes."
+  ],
+  "additional_evidence_sha256": {
+    "data_availability_review_metrics.json": "edf95f9e6624ca14c621e50946581199be49e5ad3921d1f07dd494cd4a132c79",
+    "availability_review_region_temporal_support.csv": "3278a95af2e504bec1dace0bba71fbcb639348355d17b18dd990a06f92c9dd1a",
+    "availability_review_spatial_block_support.csv": "c1ddfd7fa31ea70cc8ba08879f8f01dabdca4f1ba27871c12548621ad45199f8",
+    "auxiliary_coverage.csv": "d1a75c5162917bf964267e249a718fb2910db98e80ac2eac53e8373e84a4d9b7",
+    "D2_systematic_source_gaps.csv": "2881d37ac47366647971f509582e035a8baa7b14233ad720474f160b2f26c67e",
+    "receipt_payload_integrity.json": "ee92024356dce92c8fe1de73b10ce811a184ef44003aec35890c50835c8b9448"
+  },
+  "no_scientific_experiments_performed": true,
+  "no_domain_or_QA_change": true,
+  "no_response_effect_based_selection": true
+}

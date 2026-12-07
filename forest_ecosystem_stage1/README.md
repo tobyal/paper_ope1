@@ -1,3 +1,22 @@
+# Stage 1C：全国森林生态研究数据集已验收冻结
+
+截至 **2026-12-07 14:56（北京时间）**，服务器数据集 `final_research_dataset_v1` 的权威状态为 **`FINAL_DATASET_READY` / `frozen=true`**。最终验收通过，未开展科学实验或大模型训练。
+
+覆盖 31,837 个 ERA5 原生 0.1° 网格、47,539 个历史森林类型组合；1981–2020 气象数据 465,138,570 条网格日记录，2003–2020 生态数据 828 期、39,362,292 条记录，火灾 242 月；2014 年 GPP 同版本修复 46 期已完成。处理日历完整不等于所有源观测无缺测，原生 QA、缺测及覆盖限制均保留。D5 按最终决策不采用。
+
+- [最终报告](reports/stage1c_final_report.md) · [就绪说明](reports/final_dataset_readiness.md)
+- [数据质量报告](reports/final_data_quality_report.md) · [已知限制](reports/final_dataset_limitations.md)
+- [全国覆盖](reports/national_data_coverage.md) · [数据可用性评估](reports/stage1c_data_availability_assessment.md)
+- [冻结状态](data/metadata/final_dataset_v1/dataset_version.json) · [验收凭据](data/metadata/final_dataset_v1/final_acceptance_audit.json)
+- [变量字典](data/metadata/final_dataset_v1/variable_dictionary.yaml) · [已发布分区清单](data/metadata/final_dataset_v1/published_partition_inventory.csv)
+- [发布范围、复现环境与完整清单位置](docs/stage1c_repository_publication.md)
+
+正式数据位于服务器 `/mnt/sda/ubuntu/lkx/papers/paper_ope1_stage1c/forest_ecosystem_stage1/data/processed/final_research_dataset_v1`。此 Git 仓库不包含原始栅格或研究数据表；克隆仓库不会取得完整数据集。认证留在各执行环境的标准凭据存储中。
+
+服务器冻结代码、配置和报告按原字节发布；当前 README、Git 忽略规则及发布说明是本次交付新增的导航，不改变冻结的研究数据、处理身份或数值结果。冻结后的 v1 不应重跑写入型生产/报告脚本；后续变更需新版本与独立输出目录。下文 Stage 1A/1B 内容及旧进度报告均为历史快照。
+
+---
+
 # Stage 1B Revised：流式森林生态研究数据
 
 当前以 `docs/stage1b_revised_task.md` 为最新规范，增量扩展已有工程。已验证原始数据全部保留。D1 为 CVP 七期 1 km 地图；旧 D1 已弃用。D2/D3/D4 使用原生读取、严格 QA、森林面积交叠和按年分区的结构化存储，不再启动大规模原始遥感归档。

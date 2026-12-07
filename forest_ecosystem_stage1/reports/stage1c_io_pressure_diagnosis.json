@@ -1,0 +1,129 @@
+{
+  "utc": "2026-12-06T07:59:52.121785+00:00",
+  "elapsed_seconds": 34.52567791938782,
+  "disk": "sdb",
+  "disk_delta": {
+    "read_count": 34074,
+    "write_count": 1317,
+    "read_bytes": 165179392,
+    "write_bytes": 46821376,
+    "read_time": 36899,
+    "write_time": 4843,
+    "busy_time": 32936
+  },
+  "disk_read_MiB_s": 4.562614067066323,
+  "disk_write_MiB_s": 1.2933082401526308,
+  "disk_busy_fraction": 0.9539566486399059,
+  "disk_mean_queue_depth": 1.240844570815588,
+  "disk_mean_request_wait_ms": 1.179452403153344,
+  "host_iowait_fraction": 0.004422727760236811,
+  "project_observed_io_by_script": {
+    "stage1c_signing_broker.py": {
+      "read": 0.0,
+      "write": 0.0,
+      "read_chars": 0.0,
+      "write_chars": 0.0,
+      "cpu": 0.040000000000000036
+    },
+    "stage1c_guarded_pipeline.py": {
+      "read": 0.0,
+      "write": 0.0,
+      "read_chars": 0.0,
+      "write_chars": 0.0,
+      "cpu": 0.0
+    },
+    "stage1c_adaptive_runtime.py": {
+      "read": 12288.0,
+      "write": 48373760.0,
+      "read_chars": 1938885567.0,
+      "write_chars": 47388240.0,
+      "cpu": 41.46999999999959
+    },
+    "stage1c_finish_when_complete.py": {
+      "read": 0.0,
+      "write": 0.0,
+      "read_chars": 0.0,
+      "write_chars": 0.0,
+      "cpu": 0.0
+    },
+    "stage1c_watch_completion.py": {
+      "read": 0.0,
+      "write": 0.0,
+      "read_chars": 0.0,
+      "write_chars": 0.0,
+      "cpu": 0.0
+    },
+    "stage1c_adaptive_controller.py": {
+      "read": 0.0,
+      "write": 0.0,
+      "read_chars": 0.0,
+      "write_chars": 0.0,
+      "cpu": 0.0
+    },
+    "stage1c_performance_monitor.py": {
+      "read": 0.0,
+      "write": 69632.0,
+      "read_chars": 715928725.0,
+      "write_chars": 62436.0,
+      "cpu": 5.809999999999491
+    },
+    "stage1c_io_diagnosis.py": {
+      "read": 0.0,
+      "write": 0.0,
+      "read_chars": 31921668.0,
+      "write_chars": 0.0,
+      "cpu": 3.6599999999999997
+    },
+    "stage1c_http_bridge_worker.py": {
+      "read": 8192.0,
+      "write": 2363392.0,
+      "read_chars": 460908098.0,
+      "write_chars": 1325478.0,
+      "cpu": 28.249999999999986
+    }
+  },
+  "project_io_is_lower_bound_short_lived_processes_can_be_missed": true,
+  "latest_feedback": {
+    "utc": "2026-12-06T07:57:27.241781+00:00",
+    "window_seconds": 300,
+    "requests": {
+      "gee": {
+        "attempts": 0,
+        "successes": 0,
+        "success_rate": null,
+        "retry_attempt_rate": null,
+        "http_429": 0,
+        "payload_bytes": 0,
+        "mean_request_seconds": null
+      },
+      "pc": {
+        "attempts": 5336,
+        "successes": 5336,
+        "success_rate": 1.0,
+        "retry_attempt_rate": 0.0,
+        "http_429": 0,
+        "payload_bytes": 1291077844,
+        "mean_request_seconds": 0.7130649000911721
+      }
+    },
+    "changes": {
+      "pc": {
+        "from": 18,
+        "to": 13,
+        "reason": "backoff"
+      }
+    },
+    "host_cpu_percent": 74.0,
+    "disk_busy_fraction": 0.9543920946449282,
+    "memory_pressure": false,
+    "disk_free_pressure": false,
+    "EECU_measured": "UNAVAILABLE_SCOPE_403",
+    "effective_limits": {
+      "gee": 2,
+      "pc": 13,
+      "cpu": 12,
+      "gee_rps": 20,
+      "pc_rps": 30
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "maps": [
+    {
+      "forest_map_year": 1995,
+      "forest_groups": 47539,
+      "maximum_absolute_area_error_m2": 2.9638409614562988e-05
+    },
+    {
+      "forest_map_year": 2000,
+      "forest_groups": 47539,
+      "maximum_absolute_area_error_m2": 2.9653310775756836e-05
+    },
+    {
+      "forest_map_year": 2005,
+      "forest_groups": 47539,
+      "maximum_absolute_area_error_m2": 2.9653310775756836e-05
+    },
+    {
+      "forest_map_year": 2010,
+      "forest_groups": 47539,
+      "maximum_absolute_area_error_m2": 2.7820467948913574e-05
+    },
+    {
+      "forest_map_year": 2015,
+      "forest_groups": 47539,
+      "maximum_absolute_area_error_m2": 2.9668211936950684e-05
+    }
+  ],
+  "atol_m2": 0.01
+}

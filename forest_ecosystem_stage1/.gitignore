@@ -65,3 +65,17 @@ data/processed/
 *.pdf
 *_paper_text.txt
 *.html
+
+# Stage 1C: host execution state and complete large inventories stay on the server.
+logs/
+data/metadata/performance/
+data/metadata/server_migration/
+data/metadata/stac_continuous/
+data/metadata/final_dataset_v1/source_provenance.jsonl
+data/metadata/final_dataset_v1/processing_manifest.jsonl
+data/metadata/final_dataset_v1/frozen_file_inventory.jsonl
+reports/internal/
+reports/*live_status.json
+reports/stage1c_artifact_manifest.json
+reports/stage1c_final_acceptance_progress.json
+reports/server_frozen_*/

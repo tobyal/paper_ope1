@@ -1,0 +1,33 @@
+status: SPATIAL_ACQUISITION_BOUNDARY_FROZEN
+candidate_grids: 63131
+selected_acquisition_grids: 31837
+selection: historical union of eligible mapped forest groups; annual samples always
+  use strictly prior map
+minimum_mapped_forest_fraction: 0.3
+minimum_target_type_fraction_of_grid: 0.1
+minimum_target_type_area_km2: 5
+threshold_decision: predeclared suggested thresholds retained; 20/30/50% audited without
+  ecological response access
+signature: 89022ee20404238e88c0ef59653d22a781db38f43406b0205b3a4c79f5bcc7b5
+grid_registry_sha256: 724c75ec5495c86119597aedf89e9e8f6f86c5f8cc22a6011d4f5d1c5d06ffcb
+stage1b_exact_area_regression_max_absolute_m2:
+  total_grid_area: 1.5050172805786133e-05
+  natural_mapped_area: 1.4260411262512207e-05
+  planted_mapped_area: 1.2010335922241211e-05
+  total_mapped_forest_area: 1.4901161193847656e-05
+  unknown_or_nodata_area: 4.902482032775879e-06
+regression_rows: 350
+crs: PROJCS["Krasovsky_1940_Albers",GEOGCS["Unknown datum based upon the Krassowsky
+  1940 ellipsoid",DATUM["Not_specified_based_on_Krassowsky_1940_ellipsoid",SPHEROID["Krassowsky
+  1940",6378245,298.3,AUTHORITY["EPSG","7024"]],AUTHORITY["EPSG","6024"]],PRIMEM["Greenwich",0],UNIT["degree",0.0174532925199433,AUTHORITY["EPSG","9122"]],AUTHORITY["EPSG","4024"]],PROJECTION["Albers_Conic_Equal_Area"],PARAMETER["latitude_of_center",0],PARAMETER["longitude_of_center",105],PARAMETER["standard_parallel_1",25],PARAMETER["standard_parallel_2",47],PARAMETER["false_easting",0],PARAMETER["false_northing",0],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH]]
+native_era5_transform:
+- 0.1
+- 0.0
+- -180.05
+- 0.0
+- -0.1
+- 90.05
+area_method: cvp-equalarea-intersection-densified-v1
+no_data_semantics: unknown, not confirmed nonforest
+full_dataset_status: FINAL_DATASET_READY
+dataset_frozen: true

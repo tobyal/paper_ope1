@@ -7,10 +7,14 @@ from contextlib import contextmanager
 
 ROOT=Path(__file__).resolve().parents[2]
 CFG=yaml.safe_load((ROOT/'configs/data_acquisition.yaml').read_text(encoding='utf-8'))
+if os.environ.get('FOREST_RUNTIME_CONFIG'):
+    CFG.update(yaml.safe_load(Path(os.environ['FOREST_RUNTIME_CONFIG']).read_text(encoding='utf-8')))
+from runtime_paths import resolve_historical_path
 REGISTRY=yaml.safe_load((ROOT/'configs/dataset_registry.yaml').read_text(encoding='utf-8'))
 RAW=ROOT/'data/raw';META=ROOT/'data/metadata';REPORT=ROOT/'reports';LOG=ROOT/'logs'
 LOCK=threading.RLock();RATE_LOCK=threading.Lock();LAST_REQUEST=0.
 HTTP_SESSION=requests.Session()
+if os.environ.get('FOREST_RUNTIME_CONFIG'):HTTP_SESSION.trust_env=False
 HTTP_ADAPTER=requests.adapters.HTTPAdapter(pool_connections=16,pool_maxsize=16,pool_block=True)
 HTTP_SESSION.mount('https://',HTTP_ADAPTER);HTTP_SESSION.mount('http://',HTTP_ADAPTER)
 for stream in [sys.stdout,sys.stderr]:
@@ -22,7 +26,7 @@ def active_registry():
 
 def effective_dataset(proof):
     """Original sidecars stay immutable: source-directory identity resolves historical D1."""
-    p=Path(proof['path'])
+    p=Path(str(proof['path']).replace('\\','/'))
     if 'forest_type' in p.parts and 'forest_type_cvp' not in p.parts:return 'D1_legacy'
     if 'forest_age_candidate_v4' in p.parts:return 'D5_candidate_v4'
     return proof['dataset']
@@ -45,14 +49,18 @@ def save_json(path,value):
         tmp.write_text(json.dumps(sanitize(value),ensure_ascii=False,indent=2,default=str,allow_nan=False),encoding='utf-8');os.replace(tmp,path)
 def hash_file(path,algorithm='sha256'):
     h=hashlib.new(algorithm)
-    with Path(path).open('rb') as f:
+    with resolve_historical_path(path).open('rb') as f:
         for b in iter(lambda:f.read(8*1024**2),b''):h.update(b)
     return h.hexdigest()
 
 @contextmanager
 def process_lock(path,timeout=120):
     """Cooperate across Windows processes; lock files are retained, never used as credentials."""
-    p=Path(path);p.parent.mkdir(parents=True,exist_ok=True)
+    p=Path(path)
+    if p.name.endswith('writer.lock') and ROOT/'data/processed/final_research_dataset_v1' in p.parents:
+        from stage1c_freeze_guard import require_unfrozen
+        require_unfrozen()
+    p.parent.mkdir(parents=True,exist_ok=True)
     with p.open('a+b') as stream:
         if p.stat().st_size==0:stream.write(b'0');stream.flush()
         deadline=time.monotonic()+timeout
@@ -85,9 +93,13 @@ def ledger(row):
 def status(dataset,state,**extra):
     if state not in STATUSES:raise ValueError(state)
     value={'dataset':dataset,'status':state,'updated_utc':now(),**extra};save_json(META/'status'/f'{dataset}.json',value);log('DATASET_STATUS',**value);return value
-def proxies():
+def proxies(url=None):
     proxy=CFG.get('http_proxy')
     if not proxy:return None
+    domains=CFG.get('proxy_domains')
+    if domains and url:
+        hostname=urlsplit(url).hostname or ''
+        if not any(hostname==d or hostname.endswith('.'+d) for d in domains):return None
     p=urlsplit(proxy)
     with socket.create_connection((p.hostname,p.port or 80),timeout=2):pass
     return {'http':proxy,'https':proxy}
@@ -97,7 +109,7 @@ def request(method,url,**kwargs):
         delay=CFG['minimum_request_interval_seconds']-(time.monotonic()-LAST_REQUEST)
         if delay>0:time.sleep(delay)
         LAST_REQUEST=time.monotonic()
-    kwargs.setdefault('timeout',(CFG['connect_timeout_seconds'],CFG['read_timeout_seconds']));kwargs.setdefault('proxies',proxies())
+    kwargs.setdefault('timeout',(CFG['connect_timeout_seconds'],CFG['read_timeout_seconds']));kwargs.setdefault('proxies',proxies(url))
     for attempt in range(CFG['max_retries']+1):
         try:
             response=HTTP_SESSION.request(method,url,**kwargs)

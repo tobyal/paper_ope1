@@ -1,0 +1,19 @@
+{
+  "dataset": "D5",
+  "candidate": "CAFA V4.0 / Figshare record version 5",
+  "official_api": "https://api.figshare.com/v2/articles/24464170/versions/5",
+  "official_record_license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "official_folder": "https://drive.google.com/drive/folders/1exF1KpGr0EJqZ10yqPIkzqLfh6gGj3Sa?usp=sharing",
+  "representative_v2_and_v4_preserved": true,
+  "mixed_versions": false,
+  "scope": "sensitivity control only; retrospective estimates can use future observations",
+  "official_api_sha256": "e689a79d6285dfd2835f897505023225a65d1c147691cec4955bdb40a8e05783",
+  "official_folder_sha256": "99147126334bbc8541e8880789768a7c85615e3da3fa198df0a85dcc39acbd3a",
+  "access_checked_utc": "2026-12-05T16:47:06Z",
+  "status": "NOT_ADOPTED",
+  "reason": "V4 record has no explicit research reuse license; public annual folder access alone does not establish conditions. V2 license not transferred to V4."
+}

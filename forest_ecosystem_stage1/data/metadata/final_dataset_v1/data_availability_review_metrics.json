@@ -1,0 +1,226 @@
+{
+  "utc": "2026-12-07T06:06:56.949657+00:00",
+  "scope": "Availability counts only, unchanged QA and area>=0.5; 12/23 periods are descriptive counts, not sample inclusion or power thresholds; no ecological response values used",
+  "longitudinal": [
+    {
+      "metric": "evi",
+      "forest_type": "natural",
+      "ever_eligible_grids": 28938,
+      "never_any_sufficient_observation": 112,
+      "eligible_all_18_years": 24644,
+      "at_least_12_periods_in_all_18_years": 17509,
+      "at_least_12_periods_in_at_least_10_years": 23970
+    },
+    {
+      "metric": "evi",
+      "forest_type": "planted",
+      "ever_eligible_grids": 15892,
+      "never_any_sufficient_observation": 57,
+      "eligible_all_18_years": 11250,
+      "at_least_12_periods_in_all_18_years": 7151,
+      "at_least_12_periods_in_at_least_10_years": 12291
+    },
+    {
+      "metric": "gpp",
+      "forest_type": "natural",
+      "ever_eligible_grids": 28938,
+      "never_any_sufficient_observation": 0,
+      "eligible_all_18_years": 24644,
+      "at_least_12_periods_in_all_18_years": 24050,
+      "at_least_12_periods_in_at_least_10_years": 26934
+    },
+    {
+      "metric": "gpp",
+      "forest_type": "planted",
+      "ever_eligible_grids": 15892,
+      "never_any_sufficient_observation": 0,
+      "eligible_all_18_years": 11250,
+      "at_least_12_periods_in_all_18_years": 10953,
+      "at_least_12_periods_in_at_least_10_years": 14254
+    },
+    {
+      "metric": "joint",
+      "forest_type": "natural",
+      "ever_eligible_grids": 28938,
+      "never_any_sufficient_observation": 138,
+      "eligible_all_18_years": 24644,
+      "at_least_12_periods_in_all_18_years": 14914,
+      "at_least_12_periods_in_at_least_10_years": 21993
+    },
+    {
+      "metric": "joint",
+      "forest_type": "planted",
+      "ever_eligible_grids": 15892,
+      "never_any_sufficient_observation": 68,
+      "eligible_all_18_years": 11250,
+      "at_least_12_periods_in_all_18_years": 5946,
+      "at_least_12_periods_in_at_least_10_years": 10823
+    }
+  ],
+  "long_missing_runs": [
+    {
+      "metric": "evi",
+      "definition": "source_or_QA_missing",
+      "forest_type": "natural",
+      "ever_eligible_grids": 28938,
+      "max_run_q50": 10.0,
+      "max_run_q90": 21.0,
+      "max_run_q99": 26.0,
+      "max_run_max": 141,
+      "grids_with_run_ge12": 12361,
+      "grids_with_run_ge23": 1775,
+      "grids_with_run_ge46": 23
+    },
+    {
+      "metric": "evi",
+      "definition": "source_or_QA_missing",
+      "forest_type": "planted",
+      "ever_eligible_grids": 15892,
+      "max_run_q50": 9.0,
+      "max_run_q90": 18.0,
+      "max_run_q99": 24.0,
+      "max_run_max": 98,
+      "grids_with_run_ge12": 5142,
+      "grids_with_run_ge23": 203,
+      "grids_with_run_ge46": 2
+    },
+    {
+      "metric": "evi",
+      "definition": "below_half_valid_area",
+      "forest_type": "natural",
+      "ever_eligible_grids": 28938,
+      "max_run_q50": 20.0,
+      "max_run_q90": 28.0,
+      "max_run_q99": 185.63000000000102,
+      "max_run_max": 828,
+      "grids_with_run_ge12": 23705,
+      "grids_with_run_ge23": 8395,
+      "grids_with_run_ge46": 982
+    },
+    {
+      "metric": "evi",
+      "definition": "below_half_valid_area",
+      "forest_type": "planted",
+      "ever_eligible_grids": 15892,
+      "max_run_q50": 17.0,
+      "max_run_q90": 27.0,
+      "max_run_q99": 125.09000000000015,
+      "max_run_max": 828,
+      "grids_with_run_ge12": 11911,
+      "grids_with_run_ge23": 3356,
+      "grids_with_run_ge46": 308
+    },
+    {
+      "metric": "gpp",
+      "definition": "source_or_QA_missing",
+      "forest_type": "natural",
+      "ever_eligible_grids": 28938,
+      "max_run_q50": 4.0,
+      "max_run_q90": 9.0,
+      "max_run_q99": 12.0,
+      "max_run_max": 22,
+      "grids_with_run_ge12": 525,
+      "grids_with_run_ge23": 0,
+      "grids_with_run_ge46": 0
+    },
+    {
+      "metric": "gpp",
+      "definition": "source_or_QA_missing",
+      "forest_type": "planted",
+      "ever_eligible_grids": 15892,
+      "max_run_q50": 3.0,
+      "max_run_q90": 7.0,
+      "max_run_q99": 11.0,
+      "max_run_max": 20,
+      "grids_with_run_ge12": 127,
+      "grids_with_run_ge23": 0,
+      "grids_with_run_ge46": 0
+    },
+    {
+      "metric": "gpp",
+      "definition": "below_half_valid_area",
+      "forest_type": "natural",
+      "ever_eligible_grids": 28938,
+      "max_run_q50": 12.0,
+      "max_run_q90": 22.0,
+      "max_run_q99": 27.0,
+      "max_run_max": 75,
+      "grids_with_run_ge12": 15536,
+      "grids_with_run_ge23": 2872,
+      "grids_with_run_ge46": 2
+    },
+    {
+      "metric": "gpp",
+      "definition": "below_half_valid_area",
+      "forest_type": "planted",
+      "ever_eligible_grids": 15892,
+      "max_run_q50": 11.0,
+      "max_run_q90": 19.0,
+      "max_run_q99": 25.0,
+      "max_run_max": 45,
+      "grids_with_run_ge12": 6991,
+      "grids_with_run_ge23": 417,
+      "grids_with_run_ge46": 0
+    },
+    {
+      "metric": "joint",
+      "definition": "source_or_QA_missing",
+      "forest_type": "natural",
+      "ever_eligible_grids": 28938,
+      "max_run_q50": 11.0,
+      "max_run_q90": 21.0,
+      "max_run_q99": 26.0,
+      "max_run_max": 141,
+      "grids_with_run_ge12": 12706,
+      "grids_with_run_ge23": 1852,
+      "grids_with_run_ge46": 25
+    },
+    {
+      "metric": "joint",
+      "definition": "source_or_QA_missing",
+      "forest_type": "planted",
+      "ever_eligible_grids": 15892,
+      "max_run_q50": 9.0,
+      "max_run_q90": 18.0,
+      "max_run_q99": 24.0,
+      "max_run_max": 98,
+      "grids_with_run_ge12": 5358,
+      "grids_with_run_ge23": 219,
+      "grids_with_run_ge46": 2
+    },
+    {
+      "metric": "joint",
+      "definition": "below_half_valid_area",
+      "forest_type": "natural",
+      "ever_eligible_grids": 28938,
+      "max_run_q50": 21.0,
+      "max_run_q90": 32.0,
+      "max_run_q99": 230.0,
+      "max_run_max": 828,
+      "grids_with_run_ge12": 26148,
+      "grids_with_run_ge23": 10693,
+      "grids_with_run_ge46": 1223
+    },
+    {
+      "metric": "joint",
+      "definition": "below_half_valid_area",
+      "forest_type": "planted",
+      "ever_eligible_grids": 15892,
+      "max_run_q50": 19.0,
+      "max_run_q90": 30.0,
+      "max_run_q99": 198.45000000000073,
+      "max_run_max": 828,
+      "grids_with_run_ge12": 13768,
+      "grids_with_run_ge23": 4569,
+      "grids_with_run_ge46": 464
+    }
+  ],
+  "regional_temporal_summary": "{\"('grids_12_periods', 'min')\":{\"('evi', 'CENTRAL_BOX', 'natural')\":3778,\"('evi', 'CENTRAL_BOX', 'planted')\":2227,\"('evi', 'EAST_BOX', 'natural')\":2143,\"('evi', 'EAST_BOX', 'planted')\":2085,\"('evi', 'NORTHEAST_BOX', 'natural')\":7270,\"('evi', 'NORTHEAST_BOX', 'planted')\":2099,\"('evi', 'NORTHWEST_BOX', 'natural')\":181,\"('evi', 'NORTHWEST_BOX', 'planted')\":6,\"('evi', 'NORTH_CENTRAL_BOX', 'natural')\":946,\"('evi', 'NORTH_CENTRAL_BOX', 'planted')\":520,\"('evi', 'SOUTHWEST_BOX', 'natural')\":5103,\"('evi', 'SOUTHWEST_BOX', 'planted')\":931,\"('evi', 'SOUTH_BOX', 'natural')\":1000,\"('evi', 'SOUTH_BOX', 'planted')\":921,\"('gpp', 'CENTRAL_BOX', 'natural')\":6059,\"('gpp', 'CENTRAL_BOX', 'planted')\":3242,\"('gpp', 'EAST_BOX', 'natural')\":2335,\"('gpp', 'EAST_BOX', 'planted')\":2237,\"('gpp', 'NORTHEAST_BOX', 'natural')\":7361,\"('gpp', 'NORTHEAST_BOX', 'planted')\":2121,\"('gpp', 'NORTHWEST_BOX', 'natural')\":197,\"('gpp', 'NORTHWEST_BOX', 'planted')\":6,\"('gpp', 'NORTH_CENTRAL_BOX', 'natural')\":949,\"('gpp', 'NORTH_CENTRAL_BOX', 'planted')\":522,\"('gpp', 'SOUTHWEST_BOX', 'natural')\":6285,\"('gpp', 'SOUTHWEST_BOX', 'planted')\":1150,\"('gpp', 'SOUTH_BOX', 'natural')\":2697,\"('gpp', 'SOUTH_BOX', 'planted')\":2375,\"('joint', 'CENTRAL_BOX', 'natural')\":2821,\"('joint', 'CENTRAL_BOX', 'planted')\":1807,\"('joint', 'EAST_BOX', 'natural')\":1952,\"('joint', 'EAST_BOX', 'planted')\":1988,\"('joint', 'NORTHEAST_BOX', 'natural')\":7123,\"('joint', 'NORTHEAST_BOX', 'planted')\":2081,\"('joint', 'NORTHWEST_BOX', 'natural')\":172,\"('joint', 'NORTHWEST_BOX', 'planted')\":6,\"('joint', 'NORTH_CENTRAL_BOX', 'natural')\":943,\"('joint', 'NORTH_CENTRAL_BOX', 'planted')\":518,\"('joint', 'SOUTHWEST_BOX', 'natural')\":4664,\"('joint', 'SOUTHWEST_BOX', 'planted')\":879,\"('joint', 'SOUTH_BOX', 'natural')\":709,\"('joint', 'SOUTH_BOX', 'planted')\":693},\"('grids_12_periods', 'max')\":{\"('evi', 'CENTRAL_BOX', 'natural')\":6049,\"('evi', 'CENTRAL_BOX', 'planted')\":4011,\"('evi', 'EAST_BOX', 'natural')\":2577,\"('evi', 'EAST_BOX', 'planted')\":2461,\"('evi', 'NORTHEAST_BOX', 'natural')\":7515,\"('evi', 'NORTHEAST_BOX', 'planted')\":2635,\"('evi', 'NORTHWEST_BOX', 'natural')\":276,\"('evi', 'NORTHWEST_BOX', 'planted')\":53,\"('evi', 'NORTH_CENTRAL_BOX', 'natural')\":971,\"('evi', 'NORTH_CENTRAL_BOX', 'planted')\":788,\"('evi', 'SOUTHWEST_BOX', 'natural')\":5852,\"('evi', 'SOUTHWEST_BOX', 'planted')\":1831,\"('evi', 'SOUTH_BOX', 'natural')\":2579,\"('evi', 'SOUTH_BOX', 'planted')\":2456,\"('gpp', 'CENTRAL_BOX', 'natural')\":6459,\"('gpp', 'CENTRAL_BOX', 'planted')\":4317,\"('gpp', 'EAST_BOX', 'natural')\":2693,\"('gpp', 'EAST_BOX', 'planted')\":2545,\"('gpp', 'NORTHEAST_BOX', 'natural')\":7598,\"('gpp', 'NORTHEAST_BOX', 'planted')\":2662,\"('gpp', 'NORTHWEST_BOX', 'natural')\":280,\"('gpp', 'NORTHWEST_BOX', 'planted')\":53,\"('gpp', 'NORTH_CENTRAL_BOX', 'natural')\":975,\"('gpp', 'NORTH_CENTRAL_BOX', 'planted')\":791,\"('gpp', 'SOUTHWEST_BOX', 'natural')\":6526,\"('gpp', 'SOUTHWEST_BOX', 'planted')\":2002,\"('gpp', 'SOUTH_BOX', 'natural')\":2910,\"('gpp', 'SOUTH_BOX', 'planted')\":2901,\"('joint', 'CENTRAL_BOX', 'natural')\":5801,\"('joint', 'CENTRAL_BOX', 'planted')\":3742,\"('joint', 'EAST_BOX', 'natural')\":2530,\"('joint', 'EAST_BOX', 'planted')\":2406,\"('joint', 'NORTHEAST_BOX', 'natural')\":7479,\"('joint', 'NORTHEAST_BOX', 'planted')\":2628,\"('joint', 'NORTHWEST_BOX', 'natural')\":275,\"('joint', 'NORTHWEST_BOX', 'planted')\":53,\"('joint', 'NORTH_CENTRAL_BOX', 'natural')\":971,\"('joint', 'NORTH_CENTRAL_BOX', 'planted')\":788,\"('joint', 'SOUTHWEST_BOX', 'natural')\":5577,\"('joint', 'SOUTHWEST_BOX', 'planted')\":1722,\"('joint', 'SOUTH_BOX', 'natural')\":2296,\"('joint', 'SOUTH_BOX', 'planted')\":2052},\"('grids_23_periods', 'min')\":{\"('evi', 'CENTRAL_BOX', 'natural')\":948,\"('evi', 'CENTRAL_BOX', 'planted')\":626,\"('evi', 'EAST_BOX', 'natural')\":422,\"('evi', 'EAST_BOX', 'planted')\":443,\"('evi', 'NORTHEAST_BOX', 'natural')\":1684,\"('evi', 'NORTHEAST_BOX', 'planted')\":1257,\"('evi', 'NORTHWEST_BOX', 'natural')\":76,\"('evi', 'NORTHWEST_BOX', 'planted')\":1,\"('evi', 'NORTH_CENTRAL_BOX', 'natural')\":919,\"('evi', 'NORTH_CENTRAL_BOX', 'planted')\":511,\"('evi', 'SOUTHWEST_BOX', 'natural')\":1747,\"('evi', 'SOUTHWEST_BOX', 'planted')\":304,\"('evi', 'SOUTH_BOX', 'natural')\":74,\"('evi', 'SOUTH_BOX', 'planted')\":74,\"('gpp', 'CENTRAL_BOX', 'natural')\":2818,\"('gpp', 'CENTRAL_BOX', 'planted')\":1728,\"('gpp', 'EAST_BOX', 'natural')\":2094,\"('gpp', 'EAST_BOX', 'planted')\":2152,\"('gpp', 'NORTHEAST_BOX', 'natural')\":2528,\"('gpp', 'NORTHEAST_BOX', 'planted')\":1397,\"('gpp', 'NORTHWEST_BOX', 'natural')\":150,\"('gpp', 'NORTHWEST_BOX', 'planted')\":6,\"('gpp', 'NORTH_CENTRAL_BOX', 'natural')\":948,\"('gpp', 'NORTH_CENTRAL_BOX', 'planted')\":520,\"('gpp', 'SOUTHWEST_BOX', 'natural')\":5141,\"('gpp', 'SOUTHWEST_BOX', 'planted')\":922,\"('gpp', 'SOUTH_BOX', 'natural')\":698,\"('gpp', 'SOUTH_BOX', 'planted')\":689,\"('joint', 'CENTRAL_BOX', 'natural')\":413,\"('joint', 'CENTRAL_BOX', 'planted')\":295,\"('joint', 'EAST_BOX', 'natural')\":146,\"('joint', 'EAST_BOX', 'planted')\":172,\"('joint', 'NORTHEAST_BOX', 'natural')\":1148,\"('joint', 'NORTHEAST_BOX', 'planted')\":773,\"('joint', 'NORTHWEST_BOX', 'natural')\":49,\"('joint', 'NORTHWEST_BOX', 'planted')\":0,\"('joint', 'NORTH_CENTRAL_BOX', 'natural')\":839,\"('joint', 'NORTH_CENTRAL_BOX', 'planted')\":455,\"('joint', 'SOUTHWEST_BOX', 'natural')\":1220,\"('joint', 'SOUTHWEST_BOX', 'planted')\":186,\"('joint', 'SOUTH_BOX', 'natural')\":20,\"('joint', 'SOUTH_BOX', 'planted')\":19},\"('grids_23_periods', 'max')\":{\"('evi', 'CENTRAL_BOX', 'natural')\":2739,\"('evi', 'CENTRAL_BOX', 'planted')\":1488,\"('evi', 'EAST_BOX', 'natural')\":2228,\"('evi', 'EAST_BOX', 'planted')\":1925,\"('evi', 'NORTHEAST_BOX', 'natural')\":5890,\"('evi', 'NORTHEAST_BOX', 'planted')\":2338,\"('evi', 'NORTHWEST_BOX', 'natural')\":156,\"('evi', 'NORTHWEST_BOX', 'planted')\":45,\"('evi', 'NORTH_CENTRAL_BOX', 'natural')\":971,\"('evi', 'NORTH_CENTRAL_BOX', 'planted')\":788,\"('evi', 'SOUTHWEST_BOX', 'natural')\":4149,\"('evi', 'SOUTHWEST_BOX', 'planted')\":1197,\"('evi', 'SOUTH_BOX', 'natural')\":809,\"('evi', 'SOUTH_BOX', 'planted')\":690,\"('gpp', 'CENTRAL_BOX', 'natural')\":6033,\"('gpp', 'CENTRAL_BOX', 'planted')\":3748,\"('gpp', 'EAST_BOX', 'natural')\":2684,\"('gpp', 'EAST_BOX', 'planted')\":2493,\"('gpp', 'NORTHEAST_BOX', 'natural')\":6891,\"('gpp', 'NORTHEAST_BOX', 'planted')\":2386,\"('gpp', 'NORTHWEST_BOX', 'natural')\":256,\"('gpp', 'NORTHWEST_BOX', 'planted')\":52,\"('gpp', 'NORTH_CENTRAL_BOX', 'natural')\":975,\"('gpp', 'NORTH_CENTRAL_BOX', 'planted')\":791,\"('gpp', 'SOUTHWEST_BOX', 'natural')\":5861,\"('gpp', 'SOUTHWEST_BOX', 'planted')\":1729,\"('gpp', 'SOUTH_BOX', 'natural')\":2544,\"('gpp', 'SOUTH_BOX', 'planted')\":2125,\"('joint', 'CENTRAL_BOX', 'natural')\":2022,\"('joint', 'CENTRAL_BOX', 'planted')\":1089,\"('joint', 'EAST_BOX', 'natural')\":1791,\"('joint', 'EAST_BOX', 'planted')\":1626,\"('joint', 'NORTHEAST_BOX', 'natural')\":4605,\"('joint', 'NORTHEAST_BOX', 'planted')\":1745,\"('joint', 'NORTHWEST_BOX', 'natural')\":139,\"('joint', 'NORTHWEST_BOX', 'planted')\":34,\"('joint', 'NORTH_CENTRAL_BOX', 'natural')\":955,\"('joint', 'NORTH_CENTRAL_BOX', 'planted')\":774,\"('joint', 'SOUTHWEST_BOX', 'natural')\":3340,\"('joint', 'SOUTHWEST_BOX', 'planted')\":1015,\"('joint', 'SOUTH_BOX', 'natural')\":446,\"('joint', 'SOUTH_BOX', 'planted')\":372},\"('grids_12_periods_complete_climate', 'min')\":{\"('evi', 'CENTRAL_BOX', 'natural')\":3778,\"('evi', 'CENTRAL_BOX', 'planted')\":2227,\"('evi', 'EAST_BOX', 'natural')\":2143,\"('evi', 'EAST_BOX', 'planted')\":2082,\"('evi', 'NORTHEAST_BOX', 'natural')\":7270,\"('evi', 'NORTHEAST_BOX', 'planted')\":2099,\"('evi', 'NORTHWEST_BOX', 'natural')\":181,\"('evi', 'NORTHWEST_BOX', 'planted')\":6,\"('evi', 'NORTH_CENTRAL_BOX', 'natural')\":946,\"('evi', 'NORTH_CENTRAL_BOX', 'planted')\":520,\"('evi', 'SOUTHWEST_BOX', 'natural')\":5103,\"('evi', 'SOUTHWEST_BOX', 'planted')\":931,\"('evi', 'SOUTH_BOX', 'natural')\":1000,\"('evi', 'SOUTH_BOX', 'planted')\":918,\"('gpp', 'CENTRAL_BOX', 'natural')\":6059,\"('gpp', 'CENTRAL_BOX', 'planted')\":3242,\"('gpp', 'EAST_BOX', 'natural')\":2329,\"('gpp', 'EAST_BOX', 'planted')\":2231,\"('gpp', 'NORTHEAST_BOX', 'natural')\":7361,\"('gpp', 'NORTHEAST_BOX', 'planted')\":2121,\"('gpp', 'NORTHWEST_BOX', 'natural')\":197,\"('gpp', 'NORTHWEST_BOX', 'planted')\":6,\"('gpp', 'NORTH_CENTRAL_BOX', 'natural')\":949,\"('gpp', 'NORTH_CENTRAL_BOX', 'planted')\":522,\"('gpp', 'SOUTHWEST_BOX', 'natural')\":6285,\"('gpp', 'SOUTHWEST_BOX', 'planted')\":1150,\"('gpp', 'SOUTH_BOX', 'natural')\":2694,\"('gpp', 'SOUTH_BOX', 'planted')\":2353,\"('joint', 'CENTRAL_BOX', 'natural')\":2821,\"('joint', 'CENTRAL_BOX', 'planted')\":1807,\"('joint', 'EAST_BOX', 'natural')\":1952,\"('joint', 'EAST_BOX', 'planted')\":1985,\"('joint', 'NORTHEAST_BOX', 'natural')\":7123,\"('joint', 'NORTHEAST_BOX', 'planted')\":2081,\"('joint', 'NORTHWEST_BOX', 'natural')\":172,\"('joint', 'NORTHWEST_BOX', 'planted')\":6,\"('joint', 'NORTH_CENTRAL_BOX', 'natural')\":943,\"('joint', 'NORTH_CENTRAL_BOX', 'planted')\":518,\"('joint', 'SOUTHWEST_BOX', 'natural')\":4664,\"('joint', 'SOUTHWEST_BOX', 'planted')\":879,\"('joint', 'SOUTH_BOX', 'natural')\":709,\"('joint', 'SOUTH_BOX', 'planted')\":692},\"('grids_12_periods_complete_climate', 'max')\":{\"('evi', 'CENTRAL_BOX', 'natural')\":6049,\"('evi', 'CENTRAL_BOX', 'planted')\":4011,\"('evi', 'EAST_BOX', 'natural')\":2574,\"('evi', 'EAST_BOX', 'planted')\":2459,\"('evi', 'NORTHEAST_BOX', 'natural')\":7515,\"('evi', 'NORTHEAST_BOX', 'planted')\":2635,\"('evi', 'NORTHWEST_BOX', 'natural')\":276,\"('evi', 'NORTHWEST_BOX', 'planted')\":53,\"('evi', 'NORTH_CENTRAL_BOX', 'natural')\":971,\"('evi', 'NORTH_CENTRAL_BOX', 'planted')\":788,\"('evi', 'SOUTHWEST_BOX', 'natural')\":5852,\"('evi', 'SOUTHWEST_BOX', 'planted')\":1831,\"('evi', 'SOUTH_BOX', 'natural')\":2578,\"('evi', 'SOUTH_BOX', 'planted')\":2453,\"('gpp', 'CENTRAL_BOX', 'natural')\":6459,\"('gpp', 'CENTRAL_BOX', 'planted')\":4317,\"('gpp', 'EAST_BOX', 'natural')\":2684,\"('gpp', 'EAST_BOX', 'planted')\":2535,\"('gpp', 'NORTHEAST_BOX', 'natural')\":7598,\"('gpp', 'NORTHEAST_BOX', 'planted')\":2662,\"('gpp', 'NORTHWEST_BOX', 'natural')\":280,\"('gpp', 'NORTHWEST_BOX', 'planted')\":53,\"('gpp', 'NORTH_CENTRAL_BOX', 'natural')\":975,\"('gpp', 'NORTH_CENTRAL_BOX', 'planted')\":791,\"('gpp', 'SOUTHWEST_BOX', 'natural')\":6526,\"('gpp', 'SOUTHWEST_BOX', 'planted')\":2002,\"('gpp', 'SOUTH_BOX', 'natural')\":2902,\"('gpp', 'SOUTH_BOX', 'planted')\":2883,\"('joint', 'CENTRAL_BOX', 'natural')\":5801,\"('joint', 'CENTRAL_BOX', 'planted')\":3742,\"('joint', 'EAST_BOX', 'natural')\":2527,\"('joint', 'EAST_BOX', 'planted')\":2403,\"('joint', 'NORTHEAST_BOX', 'natural')\":7479,\"('joint', 'NORTHEAST_BOX', 'planted')\":2628,\"('joint', 'NORTHWEST_BOX', 'natural')\":275,\"('joint', 'NORTHWEST_BOX', 'planted')\":53,\"('joint', 'NORTH_CENTRAL_BOX', 'natural')\":971,\"('joint', 'NORTH_CENTRAL_BOX', 'planted')\":788,\"('joint', 'SOUTHWEST_BOX', 'natural')\":5577,\"('joint', 'SOUTHWEST_BOX', 'planted')\":1722,\"('joint', 'SOUTH_BOX', 'natural')\":2296,\"('joint', 'SOUTH_BOX', 'planted')\":2052}}",
+  "input_binding": {
+    "national_ecological_availability.csv": "583a241b5fa5085d73df4ea478836ab9b9086a1c3648a23b99775a480e2e47cb",
+    "regional_ecological_availability.csv": "492eb1b8c925b6dca8d048ce0ef63fe2ff6c628fed07e52f8b2fffbd3b16bb79",
+    "missing_observations.csv": "0c36a8da1dd30a64a8ef1f808d8e87f7182457f4687177b37a77dd0a4cfce67c",
+    "ecological_missing_run_distribution.csv": "8954c116b653600429127f173d1e8dacfbd4c5c4fadd0e924c17cf4d01df2379",
+    "spatial_grid_registry.parquet": "724c75ec5495c86119597aedf89e9e8f6f86c5f8cc22a6011d4f5d1c5d06ffcb"
+  }
+}

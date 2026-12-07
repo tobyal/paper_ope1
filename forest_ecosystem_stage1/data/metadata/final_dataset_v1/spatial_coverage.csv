@@ -1,0 +1,15 @@
+reporting_region,forest_type,independent_acquisition_grids,below_100_grid_coverage_warning,annual_scientific_eligibility_required
+CENTRAL_BOX,natural,7200,False,True
+CENTRAL_BOX,planted,4881,False,True
+EAST_BOX,natural,2936,False,True
+EAST_BOX,planted,2696,False,True
+NORTHEAST_BOX,natural,8233,False,True
+NORTHEAST_BOX,planted,3016,False,True
+NORTHWEST_BOX,natural,366,False,True
+NORTHWEST_BOX,planted,119,False,True
+NORTH_CENTRAL_BOX,natural,1280,False,True
+NORTH_CENTRAL_BOX,planted,1064,False,True
+SOUTHWEST_BOX,natural,7010,False,True
+SOUTHWEST_BOX,planted,2253,False,True
+SOUTH_BOX,natural,3367,False,True
+SOUTH_BOX,planted,3118,False,True

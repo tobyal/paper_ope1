@@ -1,0 +1,160 @@
+{
+  "status": "PASS",
+  "real_retained_windows": [
+    {
+      "source_item": "MCD64A1.A2003182.h28v06.061.2021308094731",
+      "asset": "Burn_Date",
+      "window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "shape": [
+        25,
+        46
+      ],
+      "source_file_sha256": "fed04f3ee39e493eb68f730b37b3f41a10686ef43bbc2a54e72d83eb52b97680",
+      "raw_array_sha256": "dec9d7d549b235f140075fe31dc857874d1b4abe699c21c8472bbf0b1a02e705",
+      "equal": true,
+      "network_payload_bytes": 0
+    },
+    {
+      "source_item": "MCD64A1.A2003182.h28v06.061.2021308094731",
+      "asset": "QA",
+      "window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "shape": [
+        25,
+        46
+      ],
+      "source_file_sha256": "bc2b8c243976bd2626b5d366616488785c7cc166fdf35ab611ded5e1c9b83c6c",
+      "raw_array_sha256": "4e373f3e9c21d578967572b0f5f1a2b857260d75e1e25410d869154de902d413",
+      "equal": true,
+      "network_payload_bytes": 0
+    },
+    {
+      "source_item": "MCD64A1.A2010182.h28v06.061.2021309001502",
+      "asset": "Burn_Date",
+      "window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "shape": [
+        25,
+        46
+      ],
+      "source_file_sha256": "a59f604af861eb224e5e02a2da9cfd6da4d11b851524e92169494e2aefb8b969",
+      "raw_array_sha256": "dec9d7d549b235f140075fe31dc857874d1b4abe699c21c8472bbf0b1a02e705",
+      "equal": true,
+      "network_payload_bytes": 0
+    },
+    {
+      "source_item": "MCD64A1.A2010182.h28v06.061.2021309001502",
+      "asset": "QA",
+      "window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "shape": [
+        25,
+        46
+      ],
+      "source_file_sha256": "7a851f66d2925369bf6512a0c1aa2592c0467993d44712f83af9be2380f921c6",
+      "raw_array_sha256": "0a4c62ec6b5e44a333588485220ef25c870f05738bcb7dcb3578bea8768f6bef",
+      "equal": true,
+      "network_payload_bytes": 0
+    },
+    {
+      "source_item": "MCD64A1.A2018182.h28v06.061.2021359083916",
+      "asset": "Burn_Date",
+      "window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "shape": [
+        25,
+        46
+      ],
+      "source_file_sha256": "b632d6da654251a5217d3b1175b5c593aa3271bb66c28457f008c493a9e70342",
+      "raw_array_sha256": "dec9d7d549b235f140075fe31dc857874d1b4abe699c21c8472bbf0b1a02e705",
+      "equal": true,
+      "network_payload_bytes": 0
+    },
+    {
+      "source_item": "MCD64A1.A2018182.h28v06.061.2021359083916",
+      "asset": "QA",
+      "window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "shape": [
+        25,
+        46
+      ],
+      "source_file_sha256": "8b85d2270dbccbf5f09a5b45ad65962420c78598a46ea9d9adfcf7d780257c43",
+      "raw_array_sha256": "dbbe37ec40b9a8b5c0a4fe922871f4574bec118f0bcc70bc09827f3a9efc2a7c",
+      "equal": true,
+      "network_payload_bytes": 0
+    },
+    {
+      "source_item": "MCD64A1.A2020183.h28v06.061.2021309111838",
+      "asset": "Burn_Date",
+      "window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "shape": [
+        25,
+        46
+      ],
+      "source_file_sha256": "4b757079d8b99f4a5af9339c5b8c73c9f2396c0ea91f20e58d64f43acb880d77",
+      "raw_array_sha256": "dec9d7d549b235f140075fe31dc857874d1b4abe699c21c8472bbf0b1a02e705",
+      "equal": true,
+      "network_payload_bytes": 0
+    },
+    {
+      "source_item": "MCD64A1.A2020183.h28v06.061.2021309111838",
+      "asset": "QA",
+      "window": [
+        1010,
+        323,
+        46,
+        25
+      ],
+      "shape": [
+        25,
+        46
+      ],
+      "source_file_sha256": "1a9d2002a7d649c7b13aae2aca1e4ac88134aba29253a972d8d6069e6b56dff6",
+      "raw_array_sha256": "5908e197b286ae7501100bc18074afc84c5b590a3129d0cfc519434b42c92229",
+      "equal": true,
+      "network_payload_bytes": 0
+    }
+  ],
+  "source_years": [
+    2003,
+    2010,
+    2018,
+    2020
+  ],
+  "scientific_revision_unchanged": "0f86a49a15ae6c1fc08d81ac826f0e2903f4d6f4839407f0fe8e7f2032856015",
+  "native_arrays_and_geometry_exactly_equal": true,
+  "remote_requests": 0,
+  "reader_sha256": "a76f4b33ebfd1f58cc7cfa1f3c0d8f61bca46f1d2beef3991226fb4ba9637a7f",
+  "execution_adapter_sha256": "e1f49d277333cf41bad672b9ab2f6b4e1d4908e1bac9e296ea5efd2db5b82332"
+}

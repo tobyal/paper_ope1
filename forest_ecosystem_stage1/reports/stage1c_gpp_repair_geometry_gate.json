@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "native_plan_sha256": "44fdca49f05cc4a3c373445a13a4d34dcf7ee7897fac742b1999778547d601a4",
+  "geometry_code_sha256": "69c344a85867d8c2fcff2164cc9316b2e244361447c8ba70d77d400a0245d40d",
+  "blocks": 174,
+  "forest_map_year": 2010,
+  "reused_D6_exact_weight_blocks": 174,
+  "maximum_GEE_area_error_m2": 4.792213439941406e-05,
+  "maximum_common_footprint_excluded_area_m2": 2.6891488283872604,
+  "maximum_relative_common_footprint_excluded_area": 1.6526716383540922e-07,
+  "common_support_tolerance": "max(1 m2, 1e-6 of target); actual excluded areas retained per forest group",
+  "no_resampling": true,
+  "QA_unchanged": true
+}

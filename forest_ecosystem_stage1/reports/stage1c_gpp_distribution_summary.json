@@ -1,0 +1,191 @@
+{
+  "status": "COMPLETE",
+  "comparison_report_sha256": "17a4869220565f7d030628babd5d8856d35ac2d899e1d4cd28705d09dc409a4d",
+  "windows": 20,
+  "controls_2013_2015": [
+    {
+      "region": "northeast",
+      "date": "2013-01-01",
+      "GPP_identical": true,
+      "QA_identical": true,
+      "PC_valid": 2,
+      "GEE_valid": 2,
+      "max_numeric_DN_difference": 0
+    },
+    {
+      "region": "northeast",
+      "date": "2015-01-01",
+      "GPP_identical": true,
+      "QA_identical": true,
+      "PC_valid": 23,
+      "GEE_valid": 23,
+      "max_numeric_DN_difference": 0
+    },
+    {
+      "region": "southeast",
+      "date": "2013-01-01",
+      "GPP_identical": true,
+      "QA_identical": true,
+      "PC_valid": 116,
+      "GEE_valid": 116,
+      "max_numeric_DN_difference": 0
+    },
+    {
+      "region": "southeast",
+      "date": "2015-01-01",
+      "GPP_identical": true,
+      "QA_identical": true,
+      "PC_valid": 249,
+      "GEE_valid": 249,
+      "max_numeric_DN_difference": 0
+    },
+    {
+      "region": "southwest",
+      "date": "2013-01-01",
+      "GPP_identical": true,
+      "QA_identical": true,
+      "PC_valid": 199,
+      "GEE_valid": 199,
+      "max_numeric_DN_difference": 0
+    },
+    {
+      "region": "southwest",
+      "date": "2015-01-01",
+      "GPP_identical": true,
+      "QA_identical": true,
+      "PC_valid": 200,
+      "GEE_valid": 200,
+      "max_numeric_DN_difference": 0
+    },
+    {
+      "region": "central",
+      "date": "2013-01-01",
+      "GPP_identical": false,
+      "QA_identical": false,
+      "PC_valid": 32,
+      "GEE_valid": 32,
+      "max_numeric_DN_difference": 0
+    },
+    {
+      "region": "central",
+      "date": "2015-01-01",
+      "GPP_identical": false,
+      "QA_identical": false,
+      "PC_valid": 227,
+      "GEE_valid": 227,
+      "max_numeric_DN_difference": 0
+    },
+    {
+      "region": "northwest",
+      "date": "2013-01-01",
+      "GPP_identical": false,
+      "QA_identical": false,
+      "PC_valid": 112,
+      "GEE_valid": 112,
+      "max_numeric_DN_difference": 0
+    },
+    {
+      "region": "northwest",
+      "date": "2015-01-01",
+      "GPP_identical": false,
+      "QA_identical": false,
+      "PC_valid": 101,
+      "GEE_valid": 101,
+      "max_numeric_DN_difference": 0
+    }
+  ],
+  "year_2014": [
+    {
+      "region": "northeast",
+      "date": "2014-01-01",
+      "PC_valid": 0,
+      "GEE_valid": 191,
+      "raw_GPP_identical": true,
+      "raw_QA_identical": false,
+      "max_DN_difference": 0
+    },
+    {
+      "region": "northeast",
+      "date": "2014-07-12",
+      "PC_valid": 0,
+      "GEE_valid": 36,
+      "raw_GPP_identical": false,
+      "raw_QA_identical": false,
+      "max_DN_difference": 446
+    },
+    {
+      "region": "southeast",
+      "date": "2014-01-01",
+      "PC_valid": 0,
+      "GEE_valid": 253,
+      "raw_GPP_identical": false,
+      "raw_QA_identical": false,
+      "max_DN_difference": 231
+    },
+    {
+      "region": "southeast",
+      "date": "2014-07-12",
+      "PC_valid": 0,
+      "GEE_valid": 112,
+      "raw_GPP_identical": false,
+      "raw_QA_identical": false,
+      "max_DN_difference": 313
+    },
+    {
+      "region": "southwest",
+      "date": "2014-01-01",
+      "PC_valid": 0,
+      "GEE_valid": 190,
+      "raw_GPP_identical": false,
+      "raw_QA_identical": false,
+      "max_DN_difference": 100
+    },
+    {
+      "region": "southwest",
+      "date": "2014-07-12",
+      "PC_valid": 0,
+      "GEE_valid": 168,
+      "raw_GPP_identical": false,
+      "raw_QA_identical": false,
+      "max_DN_difference": 416
+    },
+    {
+      "region": "central",
+      "date": "2014-01-01",
+      "PC_valid": 0,
+      "GEE_valid": 198,
+      "raw_GPP_identical": false,
+      "raw_QA_identical": false,
+      "max_DN_difference": 144
+    },
+    {
+      "region": "central",
+      "date": "2014-07-12",
+      "PC_valid": 0,
+      "GEE_valid": 247,
+      "raw_GPP_identical": false,
+      "raw_QA_identical": false,
+      "max_DN_difference": 187
+    },
+    {
+      "region": "northwest",
+      "date": "2014-01-01",
+      "PC_valid": 0,
+      "GEE_valid": 106,
+      "raw_GPP_identical": false,
+      "raw_QA_identical": false,
+      "max_DN_difference": 0
+    },
+    {
+      "region": "northwest",
+      "date": "2014-07-12",
+      "PC_valid": 0,
+      "GEE_valid": 253,
+      "raw_GPP_identical": false,
+      "raw_QA_identical": false,
+      "max_DN_difference": 274
+    }
+  ],
+  "same_original_HDF_production_batch_verified": false,
+  "conclusion": "Same official MOD17A2HGF.061 distributions differ for tested 2014 native pixels. Exact HDF batch equivalence remains unverified; do not attribute a specific conversion defect."
+}

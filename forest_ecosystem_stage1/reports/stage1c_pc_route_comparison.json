@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-05T19:44:11.495051+00:00",
+  "start_epoch": 1796499408.2259257,
+  "end_epoch": 1796499851.3597012,
+  "duration_seconds": 443.133775472641,
+  "routes": {
+    "direct_fallback": {
+      "attempts": 103,
+      "success_rate": 1.0,
+      "retry_attempt_rate": 0.0,
+      "successful_bytes": 10531830,
+      "mean_success_seconds": 0.5170887881003826,
+      "p95_success_seconds": 1.1326639894396067,
+      "successful_bytes_per_request_second": 197743.17109962003,
+      "http_429": 0,
+      "errors": {}
+    },
+    "direct_production": {
+      "attempts": 1661,
+      "success_rate": 1.0,
+      "retry_attempt_rate": 0.0,
+      "successful_bytes": 312597281,
+      "mean_success_seconds": 0.6425459200604934,
+      "p95_success_seconds": 1.3500242326408625,
+      "successful_bytes_per_request_second": 292894.6192782713,
+      "http_429": 0,
+      "errors": {}
+    },
+    "verified_server_forward": {
+      "attempts": 2428,
+      "success_rate": 0.7977759472817133,
+      "retry_attempt_rate": 0.15238879736408567,
+      "successful_bytes": 378307478,
+      "mean_success_seconds": 0.9983554975565756,
+      "p95_success_seconds": 2.4387798868119717,
+      "successful_bytes_per_request_second": 188047.96751283653,
+      "http_429": 0,
+      "errors": {
+        "ConnectionError": 491
+      }
+    }
+  },
+  "selected": "direct",
+  "fallback": "verified_server_forward",
+  "scope": "Actual new production ranges, hash-assigned when new bridge starts; old forward-only bridges overlap. Different bytes and source blocks, not identical-work randomized benchmark.",
+  "reason": "Direct route has >=99% success and higher observed reliability; no verified source was re-downloaded for this comparison.",
+  "GEE_route_unchanged": true
+}

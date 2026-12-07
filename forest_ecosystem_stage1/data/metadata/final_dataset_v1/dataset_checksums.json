@@ -1,0 +1,994 @@
+{
+  "status": "FINAL_HASH_INVENTORY_VERIFIED",
+  "algorithm": "SHA-256",
+  "file_inventory": "frozen_file_inventory.jsonl",
+  "file_inventory_sha256": "16feaec2cf41ea2acb7260f2a41e20581890d1009629485104d8d6ada31f260a",
+  "metadata": [
+    {
+      "path": "data/metadata/final_dataset_v1/D10_processing_semantics.json",
+      "sha256": "5d87d3547d6f438a40b1acd794c3ee7576a382d6493a34fe85d40d50f2903cc2",
+      "bytes": 72895
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/D2_systematic_source_gaps.csv",
+      "sha256": "2881d37ac47366647971f509582e035a8baa7b14233ad720474f160b2f26c67e",
+      "bytes": 10586
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/D4_source_repair_execution.json",
+      "sha256": "b3396a5989f609c432e4587c0ff1c7502d3ddff57f6afa0c5f529fd3ac9309c8",
+      "bytes": 1847
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/D4_source_repair_preparation.json",
+      "sha256": "a366b3d10c29f2c9122899e11192ee3cf2b9283fcb06cc11d45d8e7210eac844",
+      "bytes": 61886
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/D5_final_decision.json",
+      "sha256": "fcbb38c207f3403ffd5f722a41d4c5cef9e80a87348b1f9517c89b0fb6032afa",
+      "bytes": 946
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/D5_official_folder_recheck.html",
+      "sha256": "99147126334bbc8541e8880789768a7c85615e3da3fa198df0a85dcc39acbd3a",
+      "bytes": 727288
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/D5_official_version5_recheck.json",
+      "sha256": "3474bba80b1cbfaf4689ecbdca1d1df543deb94dd52a5b6da9af15cb99bd9aa6",
+      "bytes": 7466
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/auxiliary_coverage.csv",
+      "sha256": "d1a75c5162917bf964267e249a718fb2910db98e80ac2eac53e8373e84a4d9b7",
+      "bytes": 58248
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/auxiliary_coverage_D6_D7_D9.csv",
+      "sha256": "dd544e1097d54ecc0460c5caec230bfbd741f1cf72d6c4c9f853f4614f68bf49",
+      "bytes": 9823
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/availability_acceptance.json",
+      "sha256": "69113a405d8515d04a06d24a4a8575e0b3de2293b059cbb3da82c94bdfb732d9",
+      "bytes": 8475
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/availability_review_region_temporal_support.csv",
+      "sha256": "3278a95af2e504bec1dace0bba71fbcb639348355d17b18dd990a06f92c9dd1a",
+      "bytes": 40484
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/availability_review_required.json",
+      "sha256": "703a8fa14d5f0dd3bd94052694b5b0b105e7bf22e39ddbca07627c073f388bad",
+      "bytes": 794
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/availability_review_spatial_block_support.csv",
+      "sha256": "c1ddfd7fa31ea70cc8ba08879f8f01dabdca4f1ba27871c12548621ad45199f8",
+      "bytes": 2851
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/data_availability_assessment.json",
+      "sha256": "d66f804650c5727468b1a2bef293a94feb5d8cc96850f0a251d9d60c8b6dab18",
+      "bytes": 6308
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/data_availability_review_metrics.json",
+      "sha256": "edf95f9e6624ca14c621e50946581199be49e5ad3921d1f07dd494cd4a132c79",
+      "bytes": 18348
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/data_quality_summary.csv",
+      "sha256": "cd21433e70e249bb56a48546a7d2bd351608a0070a6298c78fe73960c7fc8229",
+      "bytes": 691
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/dataset_registry.yaml",
+      "sha256": "6c906ec0dd6633c62c9311cf9d57522d402da4bc2a5fc28ee756515cb7e7b719",
+      "bytes": 2742
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/ecological_missing_run_distribution.csv",
+      "sha256": "8954c116b653600429127f173d1e8dacfbd4c5c4fadd0e924c17cf4d01df2379",
+      "bytes": 61316
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/final_acceptance_audit.json",
+      "sha256": "1db2fe41e30779f7be3e40094f0559306eede99cde098101c2a72180dc759088",
+      "bytes": 580
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/forest_group_registry.parquet",
+      "sha256": "df0113be752b14fc705ff9590d5f3d7bb878442b1843f39326ceb83bdb0a43bf",
+      "bytes": 348428
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/forest_sif_key_audit.json",
+      "sha256": "af0b26ff2431b789d8289fc6c9044e07d5632230029c87705adfdd22207cc618",
+      "bytes": 103
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/frozen_code_and_configuration.tar.gz",
+      "sha256": "24c42f938b39b356c6869bb30761870a58e697a174ce7aa60da210644845fa3b",
+      "bytes": 318586
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/frozen_execution_environment.json",
+      "sha256": "195bbb8cff48962b4cf044d2242294d31a09511ef8f6315577c7b80c6368c66a",
+      "bytes": 2097
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/frozen_file_inventory.jsonl",
+      "sha256": "16feaec2cf41ea2acb7260f2a41e20581890d1009629485104d8d6ada31f260a",
+      "bytes": 94246931
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/frozen_report_inventory.json",
+      "sha256": "ad47ea9899b551178eb19f214f386ceb4446cbe44b748bd61b9305366411c7c1",
+      "bytes": 10101
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/frozen_reports.tar.gz",
+      "sha256": "5005ac06c6ff8006dacca557ec60fff07589135c385c9127c89c1865c100d208",
+      "bytes": 3298349
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/geographic_reporting_regions.parquet",
+      "sha256": "360d381546243dba8ca4354292842f08c67d62810c27a0edbc37cfbf83991cbb",
+      "bytes": 234509
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1981.parquet",
+      "sha256": "f0ce614a2e589d5c67196960184ced35f3e01eb56ea80cb172ef70d282474f16",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1982.parquet",
+      "sha256": "0908f5bf169b9d22097effe297c84a2449c1f4f11f229bf04443a31920b3c129",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1983.parquet",
+      "sha256": "296a32c03b23ed0412fae6025cdf96315c89e6479853b3f1874a414a130f86ee",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1984.parquet",
+      "sha256": "a8ed8eef24bb9227951554f250c6044a868358d5197539638f7f84a15dfedeec",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1985.parquet",
+      "sha256": "2d141a451cc54a464198f9639ca0cd66d2f4225ab4754647f0df6f8c693b1211",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1986.parquet",
+      "sha256": "77f2c8c35c59696c03c9970a58c41dcc15935d2c6b6e145090ac6a19699393cb",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1987.parquet",
+      "sha256": "054ae6cbd42774354f08e26c45872ff65369619f0647ce9a23c186c172899417",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1988.parquet",
+      "sha256": "5469e88fe052ce405bd709bebd26b794b79423c273004a37553ae5d121436a9e",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1989.parquet",
+      "sha256": "538a82039aeb029346bad2b93f573e22ea8186df080aa43d93648d41125baf41",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1990.parquet",
+      "sha256": "a4a54fb772b3631edf6a9a8eddba51411c71b228fff5d5d658baf9a0b137d2d1",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1991.parquet",
+      "sha256": "b91f47569b86fbdceb9212d824cfd426f16e2c5f55f41348d44cfbba8fd5fa95",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1992.parquet",
+      "sha256": "09d6789be87c7b6e1389b3b4711e6d5d5a9de8c0f7212f16106e2493481fa66f",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1993.parquet",
+      "sha256": "a2766a9dd037d2d36f76017f7f51b3059606183fe2881710343644306c3c9a80",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1994.parquet",
+      "sha256": "43e497ff7af432e98048e6b6aeeb840f251f0f01e43bdc53f025877468b95518",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1995.parquet",
+      "sha256": "daeadb7414f988e71ab62ae872b84d049a3f62d67a7e5e0fd40e6f5145f3b778",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1996.parquet",
+      "sha256": "2ff0453290a9a70a05602e5657cb9f4be2e76d35ccdf72ddb216c5724612d16f",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1997.parquet",
+      "sha256": "869b93da16e3b5f1e7a2111db331918287e6a0014fac5b79dce8d6f86120f6cb",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1998.parquet",
+      "sha256": "efe723683e3afaf42b93921bcbc92caef732a669a7ce7930f807b37f4388bb1f",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/1999.parquet",
+      "sha256": "2a44710faa4f8d9363dbda98f532f3c211ea6031305d596f9a955a7590430d42",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2000.parquet",
+      "sha256": "467a0903c082b7bb87f322c2257c9c77cbc1b7dda9434428efed05ec04f9659e",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2001.parquet",
+      "sha256": "7b4bd9b0b191afb29866decaa80f584c7c97a12ddd51fb16bb338a3968aa43d5",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2002.parquet",
+      "sha256": "1d51dd17647caf4f53714443a728e6789d3cd468cda0465a12dbc6d8828d7250",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2003.parquet",
+      "sha256": "7d5b61eb560507180f80f5460263852e6ef1cdeee04b8ae7cefc9f347314fbd5",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2004.parquet",
+      "sha256": "e1343c72047c06dd075f240703a2a311b4259a6a99dd8ca870a15222769e39d7",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2005.parquet",
+      "sha256": "acb033989d227d936ddca2d98cb8c450713db636aa4211369b0bcddcc9a1bd8c",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2006.parquet",
+      "sha256": "267a9c0ddb44f45aa4816b35c43e2a352b9a48780df84baa187b58c7d137365b",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2007.parquet",
+      "sha256": "82ad33c147832a0f5219e5bd82a721457863a60ac0ffd6c7d74d68804c136750",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2008.parquet",
+      "sha256": "5b5ffcd46b2b1d6e2426ee335a16a7523919ea1080c0cb04d29f48fed245277a",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2009.parquet",
+      "sha256": "d412a30ed043243c78318d734003479228f0c5825a2861519f986f004d154c99",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2010.parquet",
+      "sha256": "417bf965f4ac27b5d103ee396787a13be831ef50bfc9dec65a1e1468184dd5da",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2011.parquet",
+      "sha256": "1bcfa78383317b402585d4023c4077c8047ebef3f59dd7f4b465ff0578b5e3e4",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2012.parquet",
+      "sha256": "e5fb8768d30c3d7775f8c71525cdb98ea0dfb1588f8d45bcbca7d801e536e28d",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2013.parquet",
+      "sha256": "d19e3b2d6bdb06984324633c4d6e8a070efea82dcfb3edf727c23f347872dbea",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2014.parquet",
+      "sha256": "7bb83b426b373637a208c235ed65d14bbaea86f9c565cd01586acb9fc9e54b4e",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2015.parquet",
+      "sha256": "f0fcd0c59ef42cca6231a96c8a2c9bde3f99d3ce3c920b24d6414e72a187fd0c",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2016.parquet",
+      "sha256": "57be8dbda76c2906fc1b8dbb5a4d5777d079969f187b2fb53f3364c9d13902fe",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2017.parquet",
+      "sha256": "9c35904a7add357c74779f70ea0f80434147eca1ea3b6e8a4049d4f50d72c11f",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2018.parquet",
+      "sha256": "3899753611355926c519fd856a9c3a5878e7b79ec1d2a19471fb6256ef521d62",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2019.parquet",
+      "sha256": "b6dd037144675a349051ded26f3553ca74c7fe5f2de209b7c800162d3d0ea547",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/climate/2020.parquet",
+      "sha256": "240bee607b07c4ffc74ce5cdaf2e27892754cdc095c59fdaa8016c62122ec9fd",
+      "bytes": 106508
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2003.parquet",
+      "sha256": "4cef8d209a96079a4a6ac9b0c655678e93934da72cd74db7109836733edb8793",
+      "bytes": 514160
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2004.parquet",
+      "sha256": "8868633c37c4fe8e86cba11522c5f744bcdbf96cdaa4cf73ac49bc625245c41e",
+      "bytes": 511489
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2005.parquet",
+      "sha256": "ff44e32c6958097868f477d1fc7ce68601bd6fae411b29193b1741beba9a896e",
+      "bytes": 512825
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2006.parquet",
+      "sha256": "7ff232b9983103261ca7104a9a35d6d36c133e81447979d54e87fcf92fbfe0a0",
+      "bytes": 513906
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2007.parquet",
+      "sha256": "d43c5e4f6a0c572d4d1994d464b2bb3b4b9d0a95dd8bcd74657496171530e27c",
+      "bytes": 514453
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2008.parquet",
+      "sha256": "bb5dd1e35048b9e8d1e9b8116e7fdd4d7727ae0a25157f75a2d71597059cbaeb",
+      "bytes": 512643
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2009.parquet",
+      "sha256": "7dc3cdbca1c0b404ed35a48293b5710caf2577249fa7bd0379455ffcd83898b7",
+      "bytes": 512467
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2010.parquet",
+      "sha256": "acd1713d1d85b5bb235f5f63965444d04414cf17d7fbc827cbb9e37146199cad",
+      "bytes": 513334
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2011.parquet",
+      "sha256": "0a3c85c996e36555e11e272f4c961aa77a3c9ee8d9fa2d60eff55e314046990d",
+      "bytes": 511164
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2012.parquet",
+      "sha256": "aa7f28de499ab8f3b259f8d1e37ab5d4c23a131bd02297b1e9d15c5ebf1f1b14",
+      "bytes": 510662
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2013.parquet",
+      "sha256": "12be80be4574f3c8bcbfac0102dab7f15ac594c2b123edb19a5a4d42a05f6783",
+      "bytes": 509762
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2014.parquet",
+      "sha256": "81226cae4d6d7a2ff612d3c1114ce2aad935ad163e663da1be4f66a4d4ad8e6e",
+      "bytes": 510310
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2015.parquet",
+      "sha256": "56182e249c22cc46be1a88444178e23f602c6e7480a75651c5889f7e596742b0",
+      "bytes": 509851
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2016.parquet",
+      "sha256": "922ded0f766c6e250d4c6f17621c330dd4eba9821df2adc60b5a069317b95748",
+      "bytes": 507998
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2017.parquet",
+      "sha256": "13b004bec59fbfc91b4f011f71e8125d43dc2123cff2d05a353695de7e02196e",
+      "bytes": 507816
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2018.parquet",
+      "sha256": "b4a78d14b0e503e56c81241f2aaf0a75059a6f032f384ce1c99b8f2b56a18f7b",
+      "bytes": 509408
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2019.parquet",
+      "sha256": "137a7be92a4854c14414185d140f898bbd360b1006d94856ac5ecc8433b30e17",
+      "bytes": 509120
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/2020.parquet",
+      "sha256": "ac5d2af44cbcf613d38debb81299ceb80cfe277c219c0dccd7d4bec891590269",
+      "bytes": 509524
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/full_calendar_below_half_valid_area.parquet",
+      "sha256": "bb5d918a4a165d8ccaa6198fcd052bb9a646e0c05ea0bd94e6f4ca6884e405f7",
+      "bytes": 444807
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/evi/full_calendar_source_or_QA_missing.parquet",
+      "sha256": "58d93aff5d42789af19c6f54ce90875a8b80f8f9ee520eb1a1af336b397d7871",
+      "bytes": 408517
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2003.parquet",
+      "sha256": "737766e7c9ab32980ce9d60f068c234fd6b1b988894024aecae6e26070d72c2b",
+      "bytes": 491992
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2004.parquet",
+      "sha256": "254a4db5bd4ce9030be7765b79a85b7a1cb1fa28406a04e9edc248094475e585",
+      "bytes": 489448
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2005.parquet",
+      "sha256": "98a51807dc0bdfeb20389af8389a174605dbc612b105350cf1dc9c9a593a8a0a",
+      "bytes": 492884
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2006.parquet",
+      "sha256": "41ae53137f34f025451e76ac7b4e1e7ad06ef3deb6a8d912481b6f8d58326438",
+      "bytes": 491155
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2007.parquet",
+      "sha256": "3203cf09ae3c6e740b72c510f18c7718934e1527e6fac2d30cc1ec39d60fe714",
+      "bytes": 492159
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2008.parquet",
+      "sha256": "d8e362a62dd359ce5c9f9f4789ede6d898fad7d922281ce0e0fae82995cc51af",
+      "bytes": 492671
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2009.parquet",
+      "sha256": "958a30f24879444053f29ff182588bfad2ba57273dd7805fe634f460679bc5f1",
+      "bytes": 492758
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2010.parquet",
+      "sha256": "28651ee074fe87c9680006627da48269e10093bba84900620fe68226fe6affc6",
+      "bytes": 495368
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2011.parquet",
+      "sha256": "e19c9b720c6ae977d681286f839d81f71e91a88497f43f3cca2a3ce99ad93616",
+      "bytes": 490488
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2012.parquet",
+      "sha256": "ce8a238ebfc293f9b7a6dd55b75ac6cb58caeade1b1fcdb3ef02a2763c5eb84d",
+      "bytes": 492085
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2013.parquet",
+      "sha256": "f288f5edef10916aeb15b6f581ad27536c4d8622cd747a4dbe53a184ceb6a4d1",
+      "bytes": 489550
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2014.parquet",
+      "sha256": "bccdfaca803deefd059f02d08ed58241a2ff1d8512bf455efac98b3ebdef0582",
+      "bytes": 488140
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2015.parquet",
+      "sha256": "9132336ab8548d98a36fc174e154970eb3f6aecfcc4cee27dc199607fac03979",
+      "bytes": 491054
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2016.parquet",
+      "sha256": "469b2a72c25dd9afa432bb67b90ef3d5d574cc94c8cc1a8768b843dae7beda5f",
+      "bytes": 488654
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2017.parquet",
+      "sha256": "bed5ecfcdd8560a26a16542193e69bb4287cc16e31382bd6e87112d7f4e272f9",
+      "bytes": 489528
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2018.parquet",
+      "sha256": "fa2938556b6e1c4163c75f2713db3f9e951c807a7e11864822409c0226937fb1",
+      "bytes": 487849
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2019.parquet",
+      "sha256": "f3837761c3b29319caf10672c3e156271c53c161f389b1c541ed8f72bf3c49cc",
+      "bytes": 489194
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/2020.parquet",
+      "sha256": "9d2408236b2745eaa44afa15e3be0e4e1d790ef7f64a4935fd9b9585d648e2df",
+      "bytes": 489393
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/full_calendar_below_half_valid_area.parquet",
+      "sha256": "bc7854ed4ab9e06d18473353dbdee7f0b44fa303b850f0d1192e2c2491447450",
+      "bytes": 422030
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/gpp/full_calendar_source_or_QA_missing.parquet",
+      "sha256": "c1bf9008fde40302679c3169eb92eaa275147d22ec212e54b1216fac94d6da0d",
+      "bytes": 399430
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2003.parquet",
+      "sha256": "db42ee565c5f2b08cea44c25f7da1043a1631b779f580ec0068c79e9f789289a",
+      "bytes": 512817
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2004.parquet",
+      "sha256": "89a92cdc8260d422dd77ebf27d9aa9bf1c9adc79da3a9f280cce39dc259de81f",
+      "bytes": 513035
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2005.parquet",
+      "sha256": "083c41d38d90759b47f72be13f9f8e71d8b1d4a17cd932d29a78c151a7204d49",
+      "bytes": 513349
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2006.parquet",
+      "sha256": "30c9ba975fca988887fb0ee37f56f27dd5e262b23b08cf2f5f3f0f934fcd1eb9",
+      "bytes": 512158
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2007.parquet",
+      "sha256": "bea07ace4e295853965245b80898fc458805a15f163c9e9ad56f7d4b8b791f17",
+      "bytes": 515146
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2008.parquet",
+      "sha256": "7ad2bdd78d84f2df804a22a4e34c66f4cdb5be30bde755ed88bd4d1b1c8a014b",
+      "bytes": 511574
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2009.parquet",
+      "sha256": "4663bf81f8ec688559c25c78ddffa060dc80ee5092507234d70e3f18f1bf6803",
+      "bytes": 512469
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2010.parquet",
+      "sha256": "14be50bf741d9ae1ca8ea488b9b0e4c45e28108e0c5aeb295ab66d558f34c9f6",
+      "bytes": 513070
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2011.parquet",
+      "sha256": "0cc3e610007121500d39dd9d782c2f0fb31861994a48ff3c466274f3f7ca2c62",
+      "bytes": 509905
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2012.parquet",
+      "sha256": "045309ffed04a1d7c144abc2db8beeecb236727a21af176a640806c81fd9b6ee",
+      "bytes": 509989
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2013.parquet",
+      "sha256": "fbd4026aced3990e6b0d3f076c5e356f6950ca33e28d0b354b91b487e2b37d78",
+      "bytes": 510093
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2014.parquet",
+      "sha256": "924636db3ee338137076cd02aec1d2cd04c3b782c699f490629842af1f4d9ea7",
+      "bytes": 509990
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2015.parquet",
+      "sha256": "db7d8a64bba0d9a861ca9b3409e731d92312f88ebad4661af15216534195db13",
+      "bytes": 510421
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2016.parquet",
+      "sha256": "6facf823c397f50d9cc68063ff6babd8814ca34853897ba1e4dd69cee63ffee0",
+      "bytes": 509063
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2017.parquet",
+      "sha256": "dacb564aa6a874088c4cf7d812cd653dcd54fda243864d041fd08ee5db7780cd",
+      "bytes": 508787
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2018.parquet",
+      "sha256": "fe1f3aa9534350db40106fe2895072f85bb5d171ea6e44a07f0ae975e957e49b",
+      "bytes": 507903
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2019.parquet",
+      "sha256": "1361632fad5a5bf08a552a53430510d44e1b6911a3669f7aad6262232ddc5864",
+      "bytes": 510058
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/2020.parquet",
+      "sha256": "c11f2b3123df0e35f39ea336afa46dee4bd2577e988b5a9670c414e8ffbac247",
+      "bytes": 509841
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/full_calendar_below_half_valid_area.parquet",
+      "sha256": "4acdda896427c75f56694134ec68e1fe87138455b4cea1431475d1e651ec84ae",
+      "bytes": 449000
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/grid_coverage/joint/full_calendar_source_or_QA_missing.parquet",
+      "sha256": "d15b40dd3c730b837413bed1fdd2b9837294e868c32afdc059daa01f925c38a3",
+      "bytes": 408784
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/historical_identity_calendar.csv",
+      "sha256": "3fe0debb254eace4f7563689ad57cfb862f8e1462020a5692305cb363f94a5ad",
+      "bytes": 1004
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/missing_observations.csv",
+      "sha256": "0c36a8da1dd30a64a8ef1f808d8e87f7182457f4687177b37a77dd0a4cfce67c",
+      "bytes": 3868
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/national_ecological_availability.csv",
+      "sha256": "583a241b5fa5085d73df4ea478836ab9b9086a1c3648a23b99775a480e2e47cb",
+      "bytes": 10685
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/pentad_key_audit.json",
+      "sha256": "91b89b8d83ea02d3e50af191251d51ce983eeaa78fbde3708db1ead54f7a0f04",
+      "bytes": 4879
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/processing_manifest.jsonl",
+      "sha256": "4c12bce82364e6a67f652384507b5033efd79a400b8910c211f94eacf8341a05",
+      "bytes": 114154851
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/published_partition_inventory.csv",
+      "sha256": "d8c6c683fb8590f3339f1d096e32859758792171f43e91b8131ab0cdff627892",
+      "bytes": 852461
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/receipt_payload_integrity.json",
+      "sha256": "ee92024356dce92c8fe1de73b10ce811a184ef44003aec35890c50835c8b9448",
+      "bytes": 102
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_ecological_availability.csv",
+      "sha256": "492eb1b8c925b6dca8d048ce0ef63fe2ff6c628fed07e52f8b2fffbd3b16bb79",
+      "bytes": 51576
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2003.parquet",
+      "sha256": "bb11215b949e660e306d42240b746bd9fb994e110edc8c66ecabbcc088d70163",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2004.parquet",
+      "sha256": "23c71afa78e460e6d86d3fbd6f855d37036af47a3499fb663c467ad65e8ecd48",
+      "bytes": 9546
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2005.parquet",
+      "sha256": "0a39ddb96ab03817c2bcea2ab3120f3a8f9abde9c3f68692719c63a47e4d8554",
+      "bytes": 9538
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2006.parquet",
+      "sha256": "c3100f0abf3dd7ca68b535c7dc70f2cea29dd84579845f2dba7010f2e90cc9cb",
+      "bytes": 9546
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2007.parquet",
+      "sha256": "f85968afc6cacf9b046174b31667b0a0238e887be6cc5a6618bb77e7ab5d8eb3",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2008.parquet",
+      "sha256": "284ebfdf101bc2ab024940695939ef5d8826850d1659d7c270f4f48678732fb2",
+      "bytes": 9546
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2009.parquet",
+      "sha256": "2bfd1bf94b4e45f8e9a1127f6f8a8bed0570686aada1250c445e8fefd42282ce",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2010.parquet",
+      "sha256": "9d25f6dd945a93c9975a5725f1b24ebe24a0e440f6361d7470f27b63de77cae3",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2011.parquet",
+      "sha256": "1121aa18f46731138c2b91673fca87165985d09bf75dd7577a5b8e7e18a0dead",
+      "bytes": 9546
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2012.parquet",
+      "sha256": "a8a7bd842421eb3bbcf00e5ef49ba28d2c6de39cc3f3d7ace93d997a92ba69af",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2013.parquet",
+      "sha256": "5b3a0b655d3b0309b32c2f528f6611a556247125819240d503bf6236f14fe702",
+      "bytes": 9546
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2014.parquet",
+      "sha256": "fafdab391e622d977d123abfe70436adf97d2b783880af4a81c9d93824b0d81c",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2015.parquet",
+      "sha256": "bc6cf42130f763308fabeb6be5d5d33b4cdc70ca2076466ef4b7c0a5d03ba677",
+      "bytes": 9546
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2016.parquet",
+      "sha256": "3150915b0a6627a13075493199b927adece57d8d54538e93b0ea99fd89da3a74",
+      "bytes": 9534
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2017.parquet",
+      "sha256": "c0d6eacfdbc83ed86e2b1b790d8cfacc058da87f7cc6cd74a0b8e3a56a7af0b6",
+      "bytes": 9538
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2018.parquet",
+      "sha256": "c86dfed306d9b3d2ea67e46dcf723dd4f8f90310bb37887f608cd817331bd565",
+      "bytes": 9538
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2019.parquet",
+      "sha256": "0c0a9542fc0425be1ee8393e8fda40a022dd9fd29cafbc2a05947fe21f6cff08",
+      "bytes": 9538
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/evi/2020.parquet",
+      "sha256": "f73c322765e24eb87d1897c8de4e881296b181d4f6fc9eb083e87711c54a6c6a",
+      "bytes": 9538
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2003.parquet",
+      "sha256": "470d962e262739ee5832c5f8803511adba3e43246e6f0cba4a655830e935e955",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2004.parquet",
+      "sha256": "470d962e262739ee5832c5f8803511adba3e43246e6f0cba4a655830e935e955",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2005.parquet",
+      "sha256": "470d962e262739ee5832c5f8803511adba3e43246e6f0cba4a655830e935e955",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2006.parquet",
+      "sha256": "e5210deb201b90a3a887b657c227ae2970f68fea674d021685ffe50c58b40cd0",
+      "bytes": 9550
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2007.parquet",
+      "sha256": "e5210deb201b90a3a887b657c227ae2970f68fea674d021685ffe50c58b40cd0",
+      "bytes": 9550
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2008.parquet",
+      "sha256": "e5210deb201b90a3a887b657c227ae2970f68fea674d021685ffe50c58b40cd0",
+      "bytes": 9550
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2009.parquet",
+      "sha256": "e5210deb201b90a3a887b657c227ae2970f68fea674d021685ffe50c58b40cd0",
+      "bytes": 9550
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2010.parquet",
+      "sha256": "e5210deb201b90a3a887b657c227ae2970f68fea674d021685ffe50c58b40cd0",
+      "bytes": 9550
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2011.parquet",
+      "sha256": "ff8ceaa5a63309f791a6d4b39fdb705df936a5d362087c0ae3d2866f2abc8e16",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2012.parquet",
+      "sha256": "ff8ceaa5a63309f791a6d4b39fdb705df936a5d362087c0ae3d2866f2abc8e16",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2013.parquet",
+      "sha256": "ff8ceaa5a63309f791a6d4b39fdb705df936a5d362087c0ae3d2866f2abc8e16",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2014.parquet",
+      "sha256": "ff8ceaa5a63309f791a6d4b39fdb705df936a5d362087c0ae3d2866f2abc8e16",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2015.parquet",
+      "sha256": "ff8ceaa5a63309f791a6d4b39fdb705df936a5d362087c0ae3d2866f2abc8e16",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2016.parquet",
+      "sha256": "1377f19680d6ee95e4d4b7af49480bedb6a5ee648704f8766813b52e178a341c",
+      "bytes": 9530
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2017.parquet",
+      "sha256": "1377f19680d6ee95e4d4b7af49480bedb6a5ee648704f8766813b52e178a341c",
+      "bytes": 9530
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2018.parquet",
+      "sha256": "1377f19680d6ee95e4d4b7af49480bedb6a5ee648704f8766813b52e178a341c",
+      "bytes": 9530
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2019.parquet",
+      "sha256": "1377f19680d6ee95e4d4b7af49480bedb6a5ee648704f8766813b52e178a341c",
+      "bytes": 9530
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/gpp/2020.parquet",
+      "sha256": "1377f19680d6ee95e4d4b7af49480bedb6a5ee648704f8766813b52e178a341c",
+      "bytes": 9530
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2003.parquet",
+      "sha256": "b2cc8ee127b2bbb6c5d21944717a5e102029c86d6475fc30df6c82e8c16124d4",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2004.parquet",
+      "sha256": "7b87558b64c2cea2f1488c72b4fce57c2a79db7fb48c5819e94df3197a2d2a00",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2005.parquet",
+      "sha256": "726cbbfb44c72e0aa46a676da4ce831844def6afd6da184f4384e6a772d6736f",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2006.parquet",
+      "sha256": "54d5df69ee43b4e44324980a7265c41da6ebd297d439e71a732aa6d4a40796c6",
+      "bytes": 9538
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2007.parquet",
+      "sha256": "202c19f727938edd5fd5d77588515840f3800061ee819ac149078efcdde179dd",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2008.parquet",
+      "sha256": "a4fe84b4a06accf6f129792099ab49340e4c1fd5d824a8e61b5c552c0eb91fa0",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2009.parquet",
+      "sha256": "b9765c17883810f2cc48c4b57b3cccbf562fc95ec7e51ab063f06788617bccc1",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2010.parquet",
+      "sha256": "22dea2dbf4b5706326eec07cef9da22d919e198dd9fe1e4e1000ca2b98ac239c",
+      "bytes": 9538
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2011.parquet",
+      "sha256": "25d887c823e0e439c2f26a70cc30325c61f4472eee85330829ed2c3bf0232c48",
+      "bytes": 9546
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2012.parquet",
+      "sha256": "2d4ad95ab41c5a3f8819abcfa10af95c3ab2014075634aadfc28b306ba693f40",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2013.parquet",
+      "sha256": "a257f5e1a212da2fecdb41ace6054387bb68cc629f367bdbe98a7cfc6d2cd896",
+      "bytes": 9546
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2014.parquet",
+      "sha256": "2f5603d5c10b5a7e9feb9278bf7f0e3d0811eca66a1a5324b1d1e5e2e69385dd",
+      "bytes": 9546
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2015.parquet",
+      "sha256": "d4890a7ee958b96ba10d732ba29ef4ae5031dde7ff363683d0c8f806d41d4738",
+      "bytes": 9542
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2016.parquet",
+      "sha256": "1e9d81ee3a718c7af485fc715ed7e91cd4284aa9f607e80df039377ad70f9199",
+      "bytes": 9534
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2017.parquet",
+      "sha256": "6c5708f5e0e67c30b50c8482c73288cf4192424404d2b1f4a5882f846367408d",
+      "bytes": 9534
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2018.parquet",
+      "sha256": "e520545a93becb69b3b22d83315000f103261349ea58602820842aea50489d34",
+      "bytes": 9534
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2019.parquet",
+      "sha256": "7f1a3a390085fd2dd0be3f1931386e21c39520850d92dc00cd76d7a2746c9faf",
+      "bytes": 9538
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/regional_quality/joint/2020.parquet",
+      "sha256": "0c0d213a4c7b75aadfce99498a2af25e81a55aec4b8b6e56e151743a78a974ff",
+      "bytes": 9534
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/research_boundary.yaml",
+      "sha256": "7e33d180fa46b0c7ab9e933acbb5e6ccfb5c0031b696ee27fab8f748c4088615",
+      "bytes": 1822
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/source_provenance.jsonl",
+      "sha256": "133d91db8498dfaf1aebcc387a83589baa80e09c15d7229308e000b4e9c6292a",
+      "bytes": 114887437
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/spatial_block_coverage.parquet",
+      "sha256": "385586a3d64d3c77461b4d5a574724a7889ddcf5a207d412f1f221fe23a715bd",
+      "bytes": 7660
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/spatial_coverage.csv",
+      "sha256": "6eaba33809db9276c468148169f4b8ef9de714509c6c59c600efdac33814b80e",
+      "bytes": 646
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/spatial_grid_registry.parquet",
+      "sha256": "724c75ec5495c86119597aedf89e9e8f6f86c5f8cc22a6011d4f5d1c5d06ffcb",
+      "bytes": 269948
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/storage_snapshot.json",
+      "sha256": "de5ec95db4fe892622b7fd5d6f64894a3ec78b66fa473d83e9016c78b1f5dd8d",
+      "bytes": 292
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/temporal_coverage.csv",
+      "sha256": "2f94b2a6525f2d9373f551d4e554b4e1056d83a32e74ed85983ca7e4677aeb20",
+      "bytes": 8751
+    },
+    {
+      "path": "data/metadata/final_dataset_v1/variable_dictionary.yaml",
+      "sha256": "ea11f879af5d10e1ccd9cc0fa12e86ea37ef9c4bf58e48f1982375c0822d8877",
+      "bytes": 98212
+    }
+  ],
+  "final_full_file_rehash_pending": false
+}

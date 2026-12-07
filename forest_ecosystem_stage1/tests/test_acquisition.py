@@ -74,7 +74,7 @@ def test_real_gpp_four_historical_years_and_raw_qc():
     years={int(p['source_item'].split('.A')[1][:4]) for p in proofs}
     assert years=={2003,2010,2018,2020}
     for p in proofs:
-        with rasterio.open(p['path']) as ds:
+        with rasterio.open(common.resolve_historical_path(p['path'])) as ds:
             assert ds.count==1 and ds.width<2400 and ds.height<2400
             if p['source_asset']=='Psn_QC_500m':assert ds.dtypes[0]=='uint8'
         assert common.hash_file(p['path'])==p['sha256'] and p['quality_bits_preserved']
@@ -87,7 +87,7 @@ def test_real_gee_fill_metadata_and_native_arrays_are_explicit():
     for name,fill in [('era5_land',-9999),('modis_landcover',65535)]:
         for path in (common.RAW/name).glob('*.verified.json'):
             proof=json.loads(path.read_text(encoding='utf-8'))
-            with rasterio.open(proof['path']) as ds:assert ds.nodata==fill
+            with rasterio.open(common.resolve_historical_path(proof['path'])) as ds:assert ds.nodata==fill
             assert proof['export_fill_value']==fill and common.hash_file(proof['path'])==proof['sha256']
 
 def test_real_cafa_uses_requested_historical_product():

@@ -1,0 +1,1110 @@
+{
+  "status": "COMPLETE",
+  "results": [
+    {
+      "region": "northeast",
+      "date": "2013-01-01",
+      "PC_item": "MOD17A2HGF.A2013001.h27v04.061.2021320012522",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675225177000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        10234577.908107672,
+        0.0,
+        -463.3127165279167,
+        4896752.100983551
+      ],
+      "PC_GEE_max_corner_difference_m": 8.99285078048706e-06,
+      "network_payload_bytes": 1221,
+      "export_sha256": "0ece0fb2ab62c090a50ee1ed0e227e9e59953272dfe1026cdf3c5e385fbe9306",
+      "PC_valid_pixels": 2,
+      "GEE_valid_pixels": 2,
+      "raw_QA_arrays_identical": true,
+      "raw_GPP_arrays_identical": true,
+      "common_numeric_GPP_pixels": 256,
+      "common_numeric_GPP_max_absolute_DN_difference": 0,
+      "GEE_QA_histogram": {
+        "0": 2,
+        "8": 27,
+        "16": 35,
+        "73": 192
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 0,
+        "qa_rejected": 254,
+        "valid_pixels": 2
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "northeast",
+      "date": "2014-01-01",
+      "PC_item": "MOD17A2HGF.A2014001.h27v04.061.2022077202154",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675249615000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        10234577.908107672,
+        0.0,
+        -463.3127165279167,
+        4896752.100983551
+      ],
+      "PC_GEE_max_corner_difference_m": 8.99285078048706e-06,
+      "network_payload_bytes": 1177,
+      "export_sha256": "5a846c615f7e6547c6a4cda108e267ba52c93db17703cceb25288d81519f3446",
+      "PC_valid_pixels": 0,
+      "GEE_valid_pixels": 191,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": true,
+      "common_numeric_GPP_pixels": 256,
+      "common_numeric_GPP_max_absolute_DN_difference": 0,
+      "GEE_QA_histogram": {
+        "0": 191,
+        "8": 11,
+        "16": 13,
+        "65": 2,
+        "73": 39
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 0,
+        "qa_rejected": 65,
+        "valid_pixels": 191
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "northeast",
+      "date": "2014-07-12",
+      "PC_item": "MOD17A2HGF.A2014193.h27v04.061.2022078103220",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675252238000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        10234577.908107672,
+        0.0,
+        -463.3127165279167,
+        4896752.100983551
+      ],
+      "PC_GEE_max_corner_difference_m": 8.99285078048706e-06,
+      "network_payload_bytes": 1852,
+      "export_sha256": "bb97c012e84ccceca36683333ac2628022056d801808178cad3d6b761f175ecc",
+      "PC_valid_pixels": 0,
+      "GEE_valid_pixels": 36,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 256,
+      "common_numeric_GPP_max_absolute_DN_difference": 446,
+      "GEE_QA_histogram": {
+        "0": 16,
+        "8": 27,
+        "16": 14,
+        "32": 20,
+        "40": 4,
+        "48": 14,
+        "97": 29,
+        "105": 86,
+        "113": 46
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 0,
+        "qa_rejected": 220,
+        "valid_pixels": 36
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "northeast",
+      "date": "2015-01-01",
+      "PC_item": "MOD17A2HGF.A2015001.h27v04.061.2021343193355",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675229933000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        10234577.908107672,
+        0.0,
+        -463.3127165279167,
+        4896752.100983551
+      ],
+      "PC_GEE_max_corner_difference_m": 8.99285078048706e-06,
+      "network_payload_bytes": 1245,
+      "export_sha256": "d0f230908b2eab2db176c998da22e25073a84d0cbc33e2caa53692d80efa2256",
+      "PC_valid_pixels": 23,
+      "GEE_valid_pixels": 23,
+      "raw_QA_arrays_identical": true,
+      "raw_GPP_arrays_identical": true,
+      "common_numeric_GPP_pixels": 256,
+      "common_numeric_GPP_max_absolute_DN_difference": 0,
+      "GEE_QA_histogram": {
+        "0": 23,
+        "8": 49,
+        "16": 21,
+        "73": 163
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 0,
+        "qa_rejected": 233,
+        "valid_pixels": 23
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "southeast",
+      "date": "2013-01-01",
+      "PC_item": "MOD17A2HGF.A2013001.h28v06.061.2021320012654",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675225177000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        11581427.975054324,
+        0.0,
+        -463.3127165279167,
+        3117631.2695163507
+      ],
+      "PC_GEE_max_corner_difference_m": 9.413808584213257e-06,
+      "network_payload_bytes": 1612,
+      "export_sha256": "843524981acc6a99670996dcf197effc130e4d398a816a987fa09a934ea14af6",
+      "PC_valid_pixels": 116,
+      "GEE_valid_pixels": 116,
+      "raw_QA_arrays_identical": true,
+      "raw_GPP_arrays_identical": true,
+      "common_numeric_GPP_pixels": 256,
+      "common_numeric_GPP_max_absolute_DN_difference": 0,
+      "GEE_QA_histogram": {
+        "0": 116,
+        "8": 14,
+        "16": 10,
+        "97": 116
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 0,
+        "qa_rejected": 140,
+        "valid_pixels": 116
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "southeast",
+      "date": "2014-01-01",
+      "PC_item": "MOD17A2HGF.A2014001.h28v06.061.2022077202151",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675249615000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        11581427.975054324,
+        0.0,
+        -463.3127165279167,
+        3117631.2695163507
+      ],
+      "PC_GEE_max_corner_difference_m": 9.413808584213257e-06,
+      "network_payload_bytes": 1667,
+      "export_sha256": "399240a4b7c2cca3f437cf56d154f07f57f13c92667ef125d5db825331dd0d32",
+      "PC_valid_pixels": 0,
+      "GEE_valid_pixels": 253,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 256,
+      "common_numeric_GPP_max_absolute_DN_difference": 231,
+      "GEE_QA_histogram": {
+        "0": 220,
+        "16": 1,
+        "32": 33,
+        "40": 1,
+        "48": 1
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 0,
+        "qa_rejected": 3,
+        "valid_pixels": 253
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "southeast",
+      "date": "2014-07-12",
+      "PC_item": "MOD17A2HGF.A2014193.h28v06.061.2022078103222",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675252238000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        11581427.975054324,
+        0.0,
+        -463.3127165279167,
+        3117631.2695163507
+      ],
+      "PC_GEE_max_corner_difference_m": 9.413808584213257e-06,
+      "network_payload_bytes": 1811,
+      "export_sha256": "588de3bd71bd0f0669b48f79be1bc04500684a5c3ec02691f49ceed4e980ebc8",
+      "PC_valid_pixels": 0,
+      "GEE_valid_pixels": 112,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 256,
+      "common_numeric_GPP_max_absolute_DN_difference": 313,
+      "GEE_QA_histogram": {
+        "0": 21,
+        "8": 12,
+        "16": 14,
+        "32": 91,
+        "48": 2,
+        "97": 89,
+        "105": 1,
+        "113": 26
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 0,
+        "qa_rejected": 144,
+        "valid_pixels": 112
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "southeast",
+      "date": "2015-01-01",
+      "PC_item": "MOD17A2HGF.A2015001.h28v06.061.2021343203054",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675229933000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        11581427.975054324,
+        0.0,
+        -463.3127165279167,
+        3117631.2695163507
+      ],
+      "PC_GEE_max_corner_difference_m": 9.413808584213257e-06,
+      "network_payload_bytes": 1673,
+      "export_sha256": "97c98b3d7ff186376cd7801b825af177ecddb19826e68286eeadcf5aaaa00c0e",
+      "PC_valid_pixels": 249,
+      "GEE_valid_pixels": 249,
+      "raw_QA_arrays_identical": true,
+      "raw_GPP_arrays_identical": true,
+      "common_numeric_GPP_pixels": 256,
+      "common_numeric_GPP_max_absolute_DN_difference": 0,
+      "GEE_QA_histogram": {
+        "0": 245,
+        "8": 1,
+        "16": 2,
+        "32": 4,
+        "97": 4
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 0,
+        "qa_rejected": 7,
+        "valid_pixels": 249
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "southwest",
+      "date": "2013-01-01",
+      "PC_item": "MOD17A2HGF.A2013001.h27v06.061.2021320012656",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675225177000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        10200756.079801131,
+        0.0,
+        -463.3127165279167,
+        3006436.217549651
+      ],
+      "PC_GEE_max_corner_difference_m": 8.99098813533783e-06,
+      "network_payload_bytes": 1634,
+      "export_sha256": "f64fef5e286093874baa5b7ebe6ce1ce205dec3660face580bb95e9b87f37afb",
+      "PC_valid_pixels": 199,
+      "GEE_valid_pixels": 199,
+      "raw_QA_arrays_identical": true,
+      "raw_GPP_arrays_identical": true,
+      "common_numeric_GPP_pixels": 256,
+      "common_numeric_GPP_max_absolute_DN_difference": 0,
+      "GEE_QA_histogram": {
+        "0": 199,
+        "8": 11,
+        "16": 46
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 0,
+        "qa_rejected": 57,
+        "valid_pixels": 199
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "southwest",
+      "date": "2014-01-01",
+      "PC_item": "MOD17A2HGF.A2014001.h27v06.061.2022077202212",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675249615000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        10200756.079801131,
+        0.0,
+        -463.3127165279167,
+        3006436.217549651
+      ],
+      "PC_GEE_max_corner_difference_m": 8.99098813533783e-06,
+      "network_payload_bytes": 1603,
+      "export_sha256": "e2b0a6979f27ee1f07ce7267274e0749f5f142f5c297ceeb555cd9f8eb49a036",
+      "PC_valid_pixels": 0,
+      "GEE_valid_pixels": 190,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 256,
+      "common_numeric_GPP_max_absolute_DN_difference": 100,
+      "GEE_QA_histogram": {
+        "0": 190,
+        "8": 21,
+        "16": 45
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 0,
+        "qa_rejected": 66,
+        "valid_pixels": 190
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "southwest",
+      "date": "2014-07-12",
+      "PC_item": "MOD17A2HGF.A2014193.h27v06.061.2022078103236",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675252238000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        10200756.079801131,
+        0.0,
+        -463.3127165279167,
+        3006436.217549651
+      ],
+      "PC_GEE_max_corner_difference_m": 8.99098813533783e-06,
+      "network_payload_bytes": 1771,
+      "export_sha256": "a6b274f51b72bfc405ccf5d4d32575708ffbd4a9ebb470953ca3e1e0222ce074",
+      "PC_valid_pixels": 0,
+      "GEE_valid_pixels": 168,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 256,
+      "common_numeric_GPP_max_absolute_DN_difference": 416,
+      "GEE_QA_histogram": {
+        "0": 132,
+        "8": 41,
+        "16": 10,
+        "32": 36,
+        "97": 33,
+        "105": 4
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 0,
+        "qa_rejected": 88,
+        "valid_pixels": 168
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "southwest",
+      "date": "2015-01-01",
+      "PC_item": "MOD17A2HGF.A2015001.h27v06.061.2021343200643",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675229933000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        10200756.079801131,
+        0.0,
+        -463.3127165279167,
+        3006436.217549651
+      ],
+      "PC_GEE_max_corner_difference_m": 8.99098813533783e-06,
+      "network_payload_bytes": 1658,
+      "export_sha256": "9dc1ae65de9617bd0e71737ca6836d11ddb8e423894081580808b3d7afff5d14",
+      "PC_valid_pixels": 200,
+      "GEE_valid_pixels": 200,
+      "raw_QA_arrays_identical": true,
+      "raw_GPP_arrays_identical": true,
+      "common_numeric_GPP_pixels": 256,
+      "common_numeric_GPP_max_absolute_DN_difference": 0,
+      "GEE_QA_histogram": {
+        "0": 200,
+        "8": 18,
+        "16": 38
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 0,
+        "qa_rejected": 56,
+        "valid_pixels": 200
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "central",
+      "date": "2013-01-01",
+      "PC_item": "MOD17A2HGF.A2013001.h27v05.061.2021320012659",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675225177000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        10426389.372750226,
+        0.0,
+        -463.3127165279167,
+        3695845.5397431906
+      ],
+      "PC_GEE_max_corner_difference_m": 8.989125490188599e-06,
+      "network_payload_bytes": 1484,
+      "export_sha256": "f4b167d24ccc108793d6fb83a88ff27dfe95a5371a053182685d569e5d6e9593",
+      "PC_valid_pixels": 32,
+      "GEE_valid_pixels": 32,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 254,
+      "common_numeric_GPP_max_absolute_DN_difference": 0,
+      "GEE_QA_histogram": {
+        "-9999": 2,
+        "0": 32,
+        "8": 37,
+        "16": 185
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 2,
+        "qa_rejected": 224,
+        "valid_pixels": 32
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "central",
+      "date": "2014-01-01",
+      "PC_item": "MOD17A2HGF.A2014001.h27v05.061.2022077202211",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675249615000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        10426389.372750226,
+        0.0,
+        -463.3127165279167,
+        3695845.5397431906
+      ],
+      "PC_GEE_max_corner_difference_m": 8.989125490188599e-06,
+      "network_payload_bytes": 1566,
+      "export_sha256": "0e960adfd78c6051c758e8ae03fe97c581b5942f6df33580bdf28dfdd059cbe0",
+      "PC_valid_pixels": 0,
+      "GEE_valid_pixels": 198,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 254,
+      "common_numeric_GPP_max_absolute_DN_difference": 144,
+      "GEE_QA_histogram": {
+        "-9999": 2,
+        "0": 198,
+        "8": 7,
+        "16": 49
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 2,
+        "qa_rejected": 58,
+        "valid_pixels": 198
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "central",
+      "date": "2014-07-12",
+      "PC_item": "MOD17A2HGF.A2014193.h27v05.061.2022078103215",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675252238000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        10426389.372750226,
+        0.0,
+        -463.3127165279167,
+        3695845.5397431906
+      ],
+      "PC_GEE_max_corner_difference_m": 8.989125490188599e-06,
+      "network_payload_bytes": 1726,
+      "export_sha256": "14286c8f2256564fd0eda83654d7834c6ca633aa0e706c0fcabc783f08cb9057",
+      "PC_valid_pixels": 0,
+      "GEE_valid_pixels": 247,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 254,
+      "common_numeric_GPP_max_absolute_DN_difference": 187,
+      "GEE_QA_histogram": {
+        "-9999": 2,
+        "0": 245,
+        "16": 7,
+        "32": 2
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 2,
+        "qa_rejected": 9,
+        "valid_pixels": 247
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "central",
+      "date": "2015-01-01",
+      "PC_item": "MOD17A2HGF.A2015001.h27v05.061.2021343193451",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675229933000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        10426389.372750226,
+        0.0,
+        -463.3127165279167,
+        3695845.5397431906
+      ],
+      "PC_GEE_max_corner_difference_m": 8.989125490188599e-06,
+      "network_payload_bytes": 1567,
+      "export_sha256": "7419ad7a8e29df48f0a623734a0182eccc2273ed41a4ea9fcea01c0c074ae7ff",
+      "PC_valid_pixels": 227,
+      "GEE_valid_pixels": 227,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 254,
+      "common_numeric_GPP_max_absolute_DN_difference": 0,
+      "GEE_QA_histogram": {
+        "-9999": 2,
+        "0": 227,
+        "8": 24,
+        "16": 3
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 2,
+        "qa_rejected": 29,
+        "valid_pixels": 227
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "northwest",
+      "date": "2013-01-01",
+      "PC_item": "MOD17A2HGF.A2013001.h24v04.061.2021320012700",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675225177000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        6830619.379777066,
+        0.0,
+        -463.3127165279167,
+        4885632.595786881
+      ],
+      "PC_GEE_max_corner_difference_m": 7.990747690200806e-06,
+      "network_payload_bytes": 1261,
+      "export_sha256": "9167e57043263fceb752f736b208f0baaf3fdf057d5e6efd46488f9d15db9dc2",
+      "PC_valid_pixels": 112,
+      "GEE_valid_pixels": 112,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 255,
+      "common_numeric_GPP_max_absolute_DN_difference": 0,
+      "GEE_QA_histogram": {
+        "-9999": 1,
+        "0": 112,
+        "8": 23,
+        "16": 22,
+        "65": 58,
+        "73": 15,
+        "81": 14,
+        "97": 2,
+        "105": 9
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 1,
+        "qa_rejected": 144,
+        "valid_pixels": 112
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "northwest",
+      "date": "2014-01-01",
+      "PC_item": "MOD17A2HGF.A2014001.h24v04.061.2022077202153",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675249615000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        6830619.379777066,
+        0.0,
+        -463.3127165279167,
+        4885632.595786881
+      ],
+      "PC_GEE_max_corner_difference_m": 7.990747690200806e-06,
+      "network_payload_bytes": 1246,
+      "export_sha256": "4d370b14bc8fe83d2399ec4dffe4b2fd7bb269d1b0605af9b977b3ce64b1029a",
+      "PC_valid_pixels": 0,
+      "GEE_valid_pixels": 106,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 255,
+      "common_numeric_GPP_max_absolute_DN_difference": 0,
+      "GEE_QA_histogram": {
+        "-9999": 1,
+        "0": 106,
+        "8": 17,
+        "16": 21,
+        "65": 77,
+        "73": 14,
+        "81": 13,
+        "97": 7
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 1,
+        "qa_rejected": 150,
+        "valid_pixels": 106
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "northwest",
+      "date": "2014-07-12",
+      "PC_item": "MOD17A2HGF.A2014193.h24v04.061.2022078103215",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675252238000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        6830619.379777066,
+        0.0,
+        -463.3127165279167,
+        4885632.595786881
+      ],
+      "PC_GEE_max_corner_difference_m": 7.990747690200806e-06,
+      "network_payload_bytes": 1730,
+      "export_sha256": "6f4141baae5b211e3c0c0af403155bf0066e7d756a47cc2d3fc3b28002a5792e",
+      "PC_valid_pixels": 0,
+      "GEE_valid_pixels": 253,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 255,
+      "common_numeric_GPP_max_absolute_DN_difference": 274,
+      "GEE_QA_histogram": {
+        "-9999": 1,
+        "0": 253,
+        "97": 2
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 1,
+        "qa_rejected": 3,
+        "valid_pixels": 253
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    },
+    {
+      "region": "northwest",
+      "date": "2015-01-01",
+      "PC_item": "MOD17A2HGF.A2015001.h24v04.061.2021343174934",
+      "GEE_collection": "MODIS/061/MOD17A2HGF",
+      "GEE_public_source_metadata": {
+        "projection": {
+          "type": "Projection",
+          "crs": "SR-ORG:6974",
+          "transform": [
+            463.3127165279165,
+            0,
+            -20015109.354,
+            0,
+            -463.3127165279167,
+            10007554.677003
+          ]
+        },
+        "properties": {
+          "google:max_source_file_timestamp": 1675229933000,
+          "num_tiles": 290
+        }
+      },
+      "GEE_actual_window_affine": [
+        463.3127165279165,
+        0.0,
+        6830619.379777066,
+        0.0,
+        -463.3127165279167,
+        4885632.595786881
+      ],
+      "PC_GEE_max_corner_difference_m": 7.990747690200806e-06,
+      "network_payload_bytes": 1308,
+      "export_sha256": "73917ff7b3994a8714871ff48075fa9e2ec555dc7d59e99316c32cc98d22e7ab",
+      "PC_valid_pixels": 101,
+      "GEE_valid_pixels": 101,
+      "raw_QA_arrays_identical": false,
+      "raw_GPP_arrays_identical": false,
+      "common_numeric_GPP_pixels": 255,
+      "common_numeric_GPP_max_absolute_DN_difference": 0,
+      "GEE_QA_histogram": {
+        "-9999": 1,
+        "0": 101,
+        "8": 21,
+        "16": 17,
+        "65": 32,
+        "73": 81,
+        "81": 3
+      },
+      "GEE_QA": {
+        "total_pixels": 256,
+        "range_rejected": 1,
+        "qa_rejected": 155,
+        "valid_pixels": 101
+      },
+      "production_batch_equivalence": "GEE metadata does not establish exact original HDF producer batch; retain metadata and pixel comparison separately"
+    }
+  ],
+  "qa_unchanged": true,
+  "source_product_unchanged": true,
+  "no_source_replacement_activated_by_this_probe": true
+}

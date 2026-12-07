@@ -1,0 +1,118 @@
+[
+  {
+    "south": 20,
+    "west": 108,
+    "source_http_status": 404,
+    "required_by_frozen_grid_domain": false,
+    "within_SRTM_latitudinal_coverage": true,
+    "classification": "SRTM_SOURCE_TILE_MISSING_WITH_LAND_IN_HANSEN",
+    "Hansen_native_datamask_histogram": {
+      "1": 36,
+      "2": 15999964
+    },
+    "land_evidence_source_sha256": "59fb6db1b664adce38f8980a1a2630129d04a4cc82632098e7cdefa4c5fbdddc"
+  },
+  {
+    "south": 20,
+    "west": 111,
+    "source_http_status": 404,
+    "required_by_frozen_grid_domain": false,
+    "within_SRTM_latitudinal_coverage": true,
+    "classification": "NO_CONFIRMED_LAND; WATER_OR_HANSEN_NODATA",
+    "Hansen_native_datamask_histogram": {
+      "0": 8276357,
+      "2": 7723643
+    },
+    "land_evidence_source_sha256": "575b3e025d6002142ff5268fae6f7523c3c30a299cc0643b5c7acef298df09ce"
+  },
+  {
+    "south": 22,
+    "west": 119,
+    "source_http_status": 404,
+    "required_by_frozen_grid_domain": false,
+    "within_SRTM_latitudinal_coverage": true,
+    "classification": "NO_CONFIRMED_LAND; WATER_OR_HANSEN_NODATA",
+    "Hansen_native_datamask_histogram": {
+      "0": 5809315,
+      "2": 10190685
+    },
+    "land_evidence_source_sha256": "575b3e025d6002142ff5268fae6f7523c3c30a299cc0643b5c7acef298df09ce"
+  },
+  {
+    "south": 23,
+    "west": 118,
+    "source_http_status": 404,
+    "required_by_frozen_grid_domain": false,
+    "within_SRTM_latitudinal_coverage": true,
+    "classification": "NONLAND_IN_HANSEN_DATAMASK",
+    "Hansen_native_datamask_histogram": {
+      "2": 16000000
+    },
+    "land_evidence_source_sha256": "575b3e025d6002142ff5268fae6f7523c3c30a299cc0643b5c7acef298df09ce"
+  },
+  {
+    "south": 25,
+    "west": 120,
+    "source_http_status": 404,
+    "required_by_frozen_grid_domain": false,
+    "within_SRTM_latitudinal_coverage": true,
+    "classification": "NONLAND_IN_HANSEN_DATAMASK",
+    "Hansen_native_datamask_histogram": {
+      "2": 16000000
+    },
+    "land_evidence_source_sha256": "9a046292d2badb48bf663b8c4b06ea3668f44289ca783d22574d6eb799a10a04"
+  },
+  {
+    "south": 33,
+    "west": 121,
+    "source_http_status": 404,
+    "required_by_frozen_grid_domain": false,
+    "within_SRTM_latitudinal_coverage": true,
+    "classification": "SRTM_SOURCE_TILE_MISSING_WITH_LAND_IN_HANSEN",
+    "Hansen_native_datamask_histogram": {
+      "0": 10654738,
+      "1": 85,
+      "2": 5345177
+    },
+    "land_evidence_source_sha256": "3318b6f7af9fb40576f6d91a5a153e1dd47f155468b56c59b4123f9b3619793e"
+  },
+  {
+    "south": 38,
+    "west": 122,
+    "source_http_status": 404,
+    "required_by_frozen_grid_domain": false,
+    "within_SRTM_latitudinal_coverage": true,
+    "classification": "SRTM_SOURCE_TILE_MISSING_WITH_LAND_IN_HANSEN",
+    "Hansen_native_datamask_histogram": {
+      "1": 30,
+      "2": 15999970
+    },
+    "land_evidence_source_sha256": "3318b6f7af9fb40576f6d91a5a153e1dd47f155468b56c59b4123f9b3619793e"
+  },
+  {
+    "south": 38,
+    "west": 123,
+    "source_http_status": 404,
+    "required_by_frozen_grid_domain": false,
+    "within_SRTM_latitudinal_coverage": true,
+    "classification": "NO_CONFIRMED_LAND; WATER_OR_HANSEN_NODATA",
+    "Hansen_native_datamask_histogram": {
+      "0": 2030284,
+      "2": 13969716
+    },
+    "land_evidence_source_sha256": "3318b6f7af9fb40576f6d91a5a153e1dd47f155468b56c59b4123f9b3619793e"
+  },
+  {
+    "south": 39,
+    "west": 120,
+    "source_http_status": 404,
+    "required_by_frozen_grid_domain": false,
+    "within_SRTM_latitudinal_coverage": true,
+    "classification": "SRTM_SOURCE_TILE_MISSING_WITH_LAND_IN_HANSEN",
+    "Hansen_native_datamask_histogram": {
+      "1": 76,
+      "2": 15999924
+    },
+    "land_evidence_source_sha256": "3318b6f7af9fb40576f6d91a5a153e1dd47f155468b56c59b4123f9b3619793e"
+  }
+]

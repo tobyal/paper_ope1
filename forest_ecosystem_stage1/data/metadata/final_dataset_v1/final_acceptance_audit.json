@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-12-07T06:56:02.295578+00:00",
+  "code_sha256": "31fd7705d76ce7cf8f06b9248f533cca0fd9183a234005229f86a1796a4c7a01",
+  "calendar_complete": true,
+  "auxiliary_group_partitions_verified": 287,
+  "frozen_file_count": 415580,
+  "regional_coverage_warning_count": 54,
+  "source_and_checkpoint_payloads_reverified": 204434,
+  "data_availability_assessment_sha256": "d66f804650c5727468b1a2bef293a94feb5d8cc96850f0a251d9d60c8b6dab18",
+  "scientific_experiments_performed": false,
+  "D5": "NOT_ADOPTED",
+  "no_missing_value_imputation": true
+}

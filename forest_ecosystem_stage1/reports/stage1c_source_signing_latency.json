@@ -1,0 +1,35 @@
+{
+  "source_item": "MOD09A1.A2002361.h24v04.061.2020084094815",
+  "results": [
+    {
+      "attempt": 0,
+      "elapsed_seconds": 0.6715917214751244,
+      "signed_resource_scope": [
+        "c"
+      ],
+      "expiry": [
+        "2026-12-05T18:59:31Z"
+      ]
+    },
+    {
+      "attempt": 1,
+      "elapsed_seconds": 8.339621126651764e-05,
+      "signed_resource_scope": [
+        "c"
+      ],
+      "expiry": [
+        "2026-12-05T18:59:31Z"
+      ]
+    },
+    {
+      "attempt": 2,
+      "elapsed_seconds": 6.862543523311615e-05,
+      "signed_resource_scope": [
+        "c"
+      ],
+      "expiry": [
+        "2026-12-05T18:59:31Z"
+      ]
+    }
+  ]
+}

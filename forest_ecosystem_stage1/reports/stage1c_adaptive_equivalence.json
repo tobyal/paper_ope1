@@ -1,0 +1,1717 @@
+{
+  "status": "PASS",
+  "functions": [
+    {
+      "file": "stage1c_climate.py",
+      "scientific_functions_AST_identical": [
+        "derive",
+        "pentads_reference",
+        "pentads",
+        "budget",
+        "write_partition",
+        "verified"
+      ]
+    },
+    {
+      "file": "stage1c_modis.py",
+      "scientific_functions_AST_identical": [
+        "moments",
+        "source_by_tile",
+        "process_block",
+        "combine",
+        "reuse_legacy_independent",
+        "audit_weight_coverage",
+        "worker_session",
+        "process_tile"
+      ]
+    },
+    {
+      "file": "stage1c_auxiliary.py",
+      "scientific_functions_AST_identical": [
+        "block_weights",
+        "burn_stats",
+        "categorical_stats",
+        "one_burn",
+        "one_landcover",
+        "combine"
+      ]
+    },
+    {
+      "file": "stage1c_landcover.py",
+      "scientific_functions_AST_identical": [
+        "categorical_with_presence"
+      ]
+    },
+    {
+      "file": "stage1c_static_aggregate.py",
+      "scientific_functions_AST_identical": [
+        "verified_file",
+        "source_inputs",
+        "terrain_arrays",
+        "read_sparse",
+        "one_tile",
+        "merge"
+      ]
+    }
+  ],
+  "climate_retained_partitions": [
+    {
+      "identity": "8fceefdc444ca42b15e7cba7a8d970768665199cfd27f20c49f50e32eed48461",
+      "sha256": "44346e90ebefe90d557c9cf82c28560bc73bd52e245193620cd0da63318523dc",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r05_c46/part-000.parquet"
+    },
+    {
+      "identity": "e2c75e5b7edc0f392b925bba0ab3d7c51ee1aee51ec8e2909eab3db19f924351",
+      "sha256": "072d3259a29d44776ea6f802638d02151ad1a3617695f99d0058d920cc7cf42e",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r05_c46/part-128.parquet"
+    },
+    {
+      "identity": "d65db9f14fc9de128db998f647f05d460514209b850149483920fb7a65bcc52d",
+      "sha256": "2f2db1363c12f3082593a837f4125b9590e2d5936d7bb1cf5db9c91ba0c6b090",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r05_c46/part-256.parquet"
+    },
+    {
+      "identity": "738efa0b1d19518857db0e20a075a4b6cdec6f77da3e737c169ebf3e2f733a79",
+      "sha256": "80d53aad06eff5715e1d6f8bf161cf2e64b3c5aeafbddca87b296692f838b908",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r05_c47/part-000.parquet"
+    },
+    {
+      "identity": "dacd3cd7a257d38466ff29835d20e163b9a79cdc6b4d715f9af015c36a7fff71",
+      "sha256": "32a62ae723e916eb19477af4f7b3e039be364296e545c96508016b814ea6210b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r05_c47/part-128.parquet"
+    },
+    {
+      "identity": "6510ff579befbe577e0fa268cbcb536e4fbc426de40bb7211a0709abd73a52a0",
+      "sha256": "2110d50f33578327a8c38945bf4257c1cad414237217c671ce3fa383503afbcb",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r05_c47/part-256.parquet"
+    },
+    {
+      "identity": "cf49a132b08375cfe0e1cb1cdf9d4a5de4d87ecd3577315da641c5d3f4190fbd",
+      "sha256": "62dab708b90229c77f60f37c108f3478cdf814e50b051cc32c056a999ad9fd71",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c41/part-000.parquet"
+    },
+    {
+      "identity": "2e45f1619f028c43dec817c3efe9c2f10b1fb823a423462694deb401caeb00ce",
+      "sha256": "13760a01e9b58378578f69864bf601e52e6f1f93bc9a9e67e24eae3749392e5d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c41/part-128.parquet"
+    },
+    {
+      "identity": "d22451e22d86b7abb7d79e26aeda68440fdc1b58a745cba38e05f2644aeebcec",
+      "sha256": "dc84df0285f0f30f2ad6761b3f8d8f3de5a21bfbfd34a7c1e06159e2a714c597",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c41/part-256.parquet"
+    },
+    {
+      "identity": "e85886b6d341038f7bb370ed1906ae5812a7b475338726f0a3db1893960b0d7c",
+      "sha256": "e58ed3e30ba7e45d39791d71d8d1c8fb386e8b211314a547d1110d98760c5fc0",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c42/part-000.parquet"
+    },
+    {
+      "identity": "6a7604f36bf49d076ffd6ecf7a38bfc3a26d7359642d5fbd30f78c0964757128",
+      "sha256": "7bbc290c4c9006c70e2458d90495d787320e5e46ca74d9c1c8579b97eb56d132",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c42/part-128.parquet"
+    },
+    {
+      "identity": "9011008b0a7ec08f2f60601a8b8d9dffbe4fa1eea678beb6ec4d718843ca1769",
+      "sha256": "4a5b52968e4f84c97087c192ddb0477fe98210aa436cb8662dc51a7409a0a54a",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c42/part-256.parquet"
+    },
+    {
+      "identity": "0ab0d74ed3803ab84bc3bfe6f830ea2eae8f9890614160509b684907b32420de",
+      "sha256": "3d28b58971a73a020608c190f6853125498a92b850d3ce1859d55924b28aa622",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c46/part-000.parquet"
+    },
+    {
+      "identity": "4185de91206cf15012cdc1f95267b2e239305996cb1122cb0926ae4843e3d9ca",
+      "sha256": "6baca4734b833cee10ea860ebd42a2a708276d1ac5d697a06a57091e162f900d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c46/part-128.parquet"
+    },
+    {
+      "identity": "ee003a73ad5695c677a6202e7820078885930bf66298c2e9bdb48d722a07149b",
+      "sha256": "07ccb88cc030adad55cb58c8e812856bb21285fa2bfd4877ab66ab3bfe577f1e",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c46/part-256.parquet"
+    },
+    {
+      "identity": "64214e68f658c7a25efba3dce19cef99e16d1d915ef9ceb9e3483b0254e00945",
+      "sha256": "41bce40ef2a415987c71b39fcc488abd64187afa7531c11e61922ed050280100",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c47/part-000.parquet"
+    },
+    {
+      "identity": "d2a526071b5b7fe17796bcec4e724dc837e3258f70e5bd8dc6bbd5759a593fdc",
+      "sha256": "14fae47c864395554ce585ad2782d14ced834e7bf68ca4cfccc7a7baf8aa3097",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c47/part-128.parquet"
+    },
+    {
+      "identity": "4993e0b7a30194ecb0bd1b351d5f4c5df8125e165dfc85a647cd50e7ef13a504",
+      "sha256": "8dde0f3ffd46e8e10f154f63a78d58d8b4de8037a49c52983bd7a8440836299a",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c47/part-256.parquet"
+    },
+    {
+      "identity": "7afdbe2aa4681d75b0eeedc513aa88d278983775a4ec254477f2ed9261cba8d0",
+      "sha256": "05e91df1cce11b7d35feac442ba44436a42f28fbfbe90b96a1a3f899416e905a",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c48/part-000.parquet"
+    },
+    {
+      "identity": "3147cbc236d654c8c7b67748bc587719dee81bbaf086443df5bc02551ccfcdc3",
+      "sha256": "2f293059ba63e62368594aabb41a1d5d0fbcf9642553b5dab8797f0c30018df4",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c48/part-128.parquet"
+    },
+    {
+      "identity": "e223cfedbefc37480f68836b3435700680693d772abae0d9acf7c7de48e18e47",
+      "sha256": "a4ac2c058ae406e82b267526cf93bb4aa26d8f03ba09e55f4997c268cf95e85b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c48/part-256.parquet"
+    },
+    {
+      "identity": "73bd7476df6e29471216e62217660241ef4b9dcb00aa59ed142c59a575074653",
+      "sha256": "18da21dd3f9caac7c28f3f82379e33af8e0f6b8628f2212738addd835a55b1f9",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c49/part-000.parquet"
+    },
+    {
+      "identity": "9768b7af7474143111f43e65d6685e924adfd23254cac9134bbc2ba88500780b",
+      "sha256": "d00631c71d1f35590392196502c2f51459050617656204bbd5fcb66840592501",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c49/part-128.parquet"
+    },
+    {
+      "identity": "eefed9617049ac26722d14a1028d971a3b9df3ea727dedc5d157498c244bb60f",
+      "sha256": "cc0b2b02246729cdea234e7049b5021e0bf3c3294947868a9dfc9449305ad6b0",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r06_c49/part-256.parquet"
+    },
+    {
+      "identity": "7a218f73279e01be7de7d7d70d63ed129af4fc818a8209c4680e4e921e12e35b",
+      "sha256": "d6b16d779118bb1846dcf4e920bc0dbb1497fda81c303ac834b3836dbf1bf596",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c40/part-000.parquet"
+    },
+    {
+      "identity": "30b7438684ec431f899212f1aece6c73a8f49b8fb47b1357313ef5a57654481b",
+      "sha256": "d800b0fa824ab3f72f447eb7d9ac0fe737b4185530325f92b75f043c91c233e1",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c40/part-128.parquet"
+    },
+    {
+      "identity": "58ff198d97e63ddefa6f43bc67258dd15924cc7a4d08625a6aeb52f6abc7e30b",
+      "sha256": "0f6cad10f92ec069439b7ad05630613838b3d622d383735edd0190932a0fd5a2",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c40/part-256.parquet"
+    },
+    {
+      "identity": "0e7854bcae4894eadc1e9405a9d311c5371113e5e57cca50d24f54e5d38da81e",
+      "sha256": "36fe979759772bd49365d78520928a89dd7130b72821aab47e2b60309b684f54",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c41/part-000.parquet"
+    },
+    {
+      "identity": "0fd62ac95327c4e1e50f36df7f42fb0ab4f143d764eb7b1347e4d4588e747975",
+      "sha256": "33420a953f75a756435825536b7616db4d58f7458ca8a429c407476d45585c1b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c41/part-128.parquet"
+    },
+    {
+      "identity": "04b5a927bc4b4684e8d27dc0ba81e6ef9256a5cf5345a7c87e83a438c401b6e8",
+      "sha256": "2d2391bca781a135523cbc1c5564a2b3ab8c5cb9c6885ad71dcfea5b154e8e1b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c41/part-256.parquet"
+    },
+    {
+      "identity": "7ec5d619f305ba0ae28d56f4c9605d86fc08a136d5e1f6459df86a774963cf47",
+      "sha256": "f571a8976833943acbfccb3a4a3a00b4ff4def4510287787d2ad9a1c48499e65",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c42/part-000.parquet"
+    },
+    {
+      "identity": "ff152cbdea4bcbfaad518de7b15e4c6a7e2b9d4fdd0f83c6a2ca71ead9638fb6",
+      "sha256": "e2b8d4cd3421066b9854b0ff89e5f58c426fbe0dbcd50c654f4af907db3cfcad",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c42/part-128.parquet"
+    },
+    {
+      "identity": "fd9e5dd014d16a742ba501250ac6921493ab12351e6fd494650b22d98e73b0ac",
+      "sha256": "02a955e099712dc48d96626f85624ddd99acaa6ad5b7e46b4e932d022d669270",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c42/part-256.parquet"
+    },
+    {
+      "identity": "e3cdb10e96d2000962224b9b4fcb83ff5876fa84fa9f2d31e70df31201e07358",
+      "sha256": "faa843f3cd1d00402aaf9ff4345ebd9a6d4cdc9835d03a5af1a550737aaae757",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c44/part-000.parquet"
+    },
+    {
+      "identity": "51f20ff711f0d94c58cf02a7e06e60d093958d12011b655cdff2ca72cc38ae6d",
+      "sha256": "3b774378faa242f450bb31c57522be2ffe1e4683dc652882059821e79ebe3ae1",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c44/part-128.parquet"
+    },
+    {
+      "identity": "bba261c236510898d2ee4b88a84d47d73feb27a89e51daed88b268fcf5ce95b7",
+      "sha256": "fc1c9671aec2fcfd3d488c207b39b434ff4b80df5d44bcff0625ae4b8f6d8a9b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c44/part-256.parquet"
+    },
+    {
+      "identity": "047f5d27a1600472bfd7f985d332334c83cd5072dc62a740cd3a6badb9b43687",
+      "sha256": "84fb3272804114f46b965e872b3569ca31a6eaf4d6727224cb3999f678de7de2",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c45/part-000.parquet"
+    },
+    {
+      "identity": "fbcb532cd38b38629b1e6276d5ed93e7f1e5bb2fa6e4fc29adc42a599486e1a9",
+      "sha256": "1d7947829219d970a8e1f9c618bcfc076a68667467030cc79559b536006ddc58",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c45/part-128.parquet"
+    },
+    {
+      "identity": "0aa98772ce1c58ce80b7498337ac0f067f885d1ed2f11e3de6aa67b163256f98",
+      "sha256": "f81f61e230caca1e9654c7360420a9281e8191bbf9408386575bef44712041ba",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c45/part-256.parquet"
+    },
+    {
+      "identity": "1bba1f2aa2cbfd524b10e0cd6f43b7a2a7b9c2fa1f19d1e2c479322d9d0969b4",
+      "sha256": "87c55bcd5dea2a8a3db995c2d8b07e964a272c91412d5fd5218072afbe7fee43",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c46/part-000.parquet"
+    },
+    {
+      "identity": "b7c01f712d19a447689c5f16052bbc4682e2091170e91efc1bfe4a7b774f4aae",
+      "sha256": "aad6c62bbf793826d2cd03bbb4916fc4ce8c4ccc92db00d177e6f639a5c025e0",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c46/part-128.parquet"
+    },
+    {
+      "identity": "46e2f9de2a4e6cbe6293867eed1368b01242a50da47cda9cd26914c9db51b15a",
+      "sha256": "bebbde478632d1e093d007b70b41551b1944584d99cdaf323688e3d717670295",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c46/part-256.parquet"
+    },
+    {
+      "identity": "d7cde64c550dba6df5c7b1bba2ae60270ae7e43ac600de097eba49745785748c",
+      "sha256": "c0e7f3cc3085d06b143da17f5794d2e207ec4cc15d3ba7a653ce70190df95d51",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c47/part-000.parquet"
+    },
+    {
+      "identity": "914eade5796100da258b0ba54973feca4625881465eb0345aaed0b3425fdd73d",
+      "sha256": "1ffe599bf16bd0db4bda7ec2c4ef44850a7a7f3567e5effa86fb05a61b671077",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c47/part-128.parquet"
+    },
+    {
+      "identity": "d2878e9a0095278330e7b5f8a376b3281ca7da2351301cd13cc090754fba8ee0",
+      "sha256": "32a1ea66ef13cc4ea4dbba7e312afcd18b7239390d4f2a46bca0a971e3f43f8b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c47/part-256.parquet"
+    },
+    {
+      "identity": "21aa55b555a90fc04c0d24657a3b0600eb1c4c2f5801e6de4874176314599142",
+      "sha256": "acd10da8b794930c8c20883242c4934e4aab78dc613992328f42588ffddd2023",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c48/part-000.parquet"
+    },
+    {
+      "identity": "7b50efacb528b9f6a054469a7a44977d75d2f0f4660d40d674037be95086306b",
+      "sha256": "e74e065323ebbc1bd3aa57f2c8cde8191bdbf288966a191595b102de9e0dfe5c",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c48/part-128.parquet"
+    },
+    {
+      "identity": "af1516d83727c4f9ab0bef7b717bac329512fb1f66a077fb832eae468fa36201",
+      "sha256": "f7ed5d361e71545c6600488e3ed5237e63bd531f82e23228dcfee44bb635ef9a",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r07_c48/part-256.parquet"
+    },
+    {
+      "identity": "96c0c81abd6a8777919d92d1ca690fc3943feee8a102ef18bdd727182605afcb",
+      "sha256": "e5dceea92d2812445aaa2532067c3cb5fbb4f6a87f3cb0ac54e035c5c2f165be",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c43/part-000.parquet"
+    },
+    {
+      "identity": "15153847bf1142a959a311323c7596b17a19162324dbcc90badfb64b93eb00e4",
+      "sha256": "56c128d94ec205b47e9c7a071991d12de630c3a3a0c4659393321b18dc8e1dc5",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c43/part-128.parquet"
+    },
+    {
+      "identity": "0b9cae1cdf865754d1505d7f79dc2fa4e596fb22e62d8a03ea24bd9378d134e1",
+      "sha256": "de17d1f1a50b8723d6d7119fbf0d54b823c4fbbf511daf4444e19f04bdc3e367",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c43/part-256.parquet"
+    },
+    {
+      "identity": "6d336f15f890354806dd60ef810f084f4b452db17ca7591a133464079c0d1019",
+      "sha256": "859df7b570efca7252df60e099845a4a27f5b80ba71ad8ceb30ead8436b7cfd9",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c44/part-000.parquet"
+    },
+    {
+      "identity": "306d70169ac316322524f5cf574552d766a6f4bb4180fb8e2a3a9822cc0fbf77",
+      "sha256": "e296cd5a4ce02e103b39366e2c8c4c9e3d6192ffbf3efd37dc788a7d8a9619d9",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c44/part-128.parquet"
+    },
+    {
+      "identity": "a35de84163ab7b3aee70ce11206bfac836c0fc6810c38f6e3c0d226fd0b02fe8",
+      "sha256": "12fa630240e2e72b948781cce9d1fb22d67ffa636229841a2530056f763583d3",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c44/part-256.parquet"
+    },
+    {
+      "identity": "bfb1a29511b5626ef1baa9397924a034446cec6148c6faffb9f36f6a21ae1b8a",
+      "sha256": "9afbf3ee8cf69f16c31821c32f0905a1d07a2bbfa7cf11ee54aeb5b891923359",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c45/part-000.parquet"
+    },
+    {
+      "identity": "4384386e5cf1aa8096217f977163a476fed46272e92b7ce43437c73b430c77a7",
+      "sha256": "0da4625b60cbe596929b96d442c1a2352725e280d79a800041c698ff121116f5",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c45/part-128.parquet"
+    },
+    {
+      "identity": "bdaa327b424ad8bd45b27774c2a062ca376671fa9224cdebc5bb67ebd8fa334b",
+      "sha256": "a6f3f82eabe1b2280b22d79ad0c634fa921b55b0a32788c48efef13020f7f578",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c45/part-256.parquet"
+    },
+    {
+      "identity": "d392be28086507eb7b30e6ffa1bea8ab97c0c4eba48f1257a97eb076beb01dd3",
+      "sha256": "99098c8aadbfe00b48b643a846a88bcbe183c6789fbaf1278025d21600beb918",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c46/part-000.parquet"
+    },
+    {
+      "identity": "ac22bce9a94fba593138815f45ce8e1d6906119b32fe13e678dd2090f380f0d3",
+      "sha256": "fe2abaade806e9d01e1dc1d9dcbb57e0eadc24cca942ee45bf5a1633761137be",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c46/part-128.parquet"
+    },
+    {
+      "identity": "7ec7d6cbefdd7ea7a30180d7b18f4d092bb0cbe0fe655210742bb62fbba1113b",
+      "sha256": "ad90b9b745ea3452ac8b344ffd883785edf88964132129f2876121a588ba12e7",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c46/part-256.parquet"
+    },
+    {
+      "identity": "396d46ec55105b4af6ccd05149c7aa321f51b24409a7664a07efa3ef8332c24b",
+      "sha256": "f7174143f4a9918b7f4a88c4fab79ab613e47b596c034a9fd72139cc1dbf719d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c47/part-000.parquet"
+    },
+    {
+      "identity": "d2d1409f5aaffc00809d573d5ec4d3f68d23a2d9195f83b153693aa7d8127c47",
+      "sha256": "1a1fabe76bdcb6aaf168b988500a8c627c6ccff24607c1ee56cca043af6192ab",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c47/part-128.parquet"
+    },
+    {
+      "identity": "d0752ecb4a29fef74cf0a2a76c7e4acc8d278000cd7e669a40f2df6b779ccfc4",
+      "sha256": "f6383f69ae0dac73d8e21a7202790aecc90e0102cb0c29aa8c8ba018abda893b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r08_c47/part-256.parquet"
+    },
+    {
+      "identity": "653719f203be81d0344938e3ba4d90b1ff9d2d83bef40630e47c9ddd4ea9ecb8",
+      "sha256": "17c2ee3cfcd995a2d407466cf12cc9aee484ed6624a67f9ef11655f14c672144",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c41/part-000.parquet"
+    },
+    {
+      "identity": "0277e7c0fab69802a88c9b7b9f409d0eae2d9d5e339c5151f5cd6fa94bc433a1",
+      "sha256": "86f4155d87978b1e465b3e993c878caa5c194c002a35dae7aeecb499e50ee31b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c41/part-128.parquet"
+    },
+    {
+      "identity": "b9d19bb8f01da3739b3aa29ca95e46b9986087a22486d11294415609eb542674",
+      "sha256": "4c059edc9e6dfe6a9996a02ee9b0a18805220c3b1fc12f3397fcb7d0653b7bd7",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c41/part-256.parquet"
+    },
+    {
+      "identity": "ee0c545cc7f8cb1a70c8818d4f2387025c2c162f83c4ddc050411eef2339594b",
+      "sha256": "f682ef0384213a16711b8ed68ef3f01fd6d460bd45adf6b74cd458fe226eeb4e",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c42/part-000.parquet"
+    },
+    {
+      "identity": "56947f64992553910d84b0e61de061230feff20fa1146509caf1ad326eac531f",
+      "sha256": "afd2c4e0db5176be1186bb32946cd5de665decb4767b2b69141b766534ac8b98",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c42/part-128.parquet"
+    },
+    {
+      "identity": "bcd7653800bac4716013752d3fc5832f69bd6ca9d09f6050ad2c04ddc04519a3",
+      "sha256": "191755dbce3e0e698fd3b8b2f852681da23766325fd2ab7014709194688145ab",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c42/part-256.parquet"
+    },
+    {
+      "identity": "4e2e560dec7589a98f3f89c98ceee348826094bb5d5d8a65c3c39c9b67997b74",
+      "sha256": "3912b0ab577255cd46c15cf72cee87f889f430e2bf213685b89b1a827ca57074",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c43/part-000.parquet"
+    },
+    {
+      "identity": "1a7c69280582d5e5b1b00bcdf40ce8a551b03610fcff96ae21223e363fbbe512",
+      "sha256": "cd3d1fb66985330be6ade9c596c4671e6a566206bcbd9d6a9e1f7d4e1d1c8cea",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c43/part-128.parquet"
+    },
+    {
+      "identity": "bd2c575cd6683a3729d78afaec009a2dcf58baba0e978bad52e50ec5cf7ae6c7",
+      "sha256": "1e03c27735fc3afdb00da1ab9a7f878bf8bc8f767033f9a927c6bf3ca98f81e6",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c43/part-256.parquet"
+    },
+    {
+      "identity": "933f1973ed4bd3680ae459e375170d7111cf157597df93d7136b781b9c3bd9c9",
+      "sha256": "335212a63b56aa4e0d43cb3f87b596a92ba991603695b94f563141e8f30b5372",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c44/part-000.parquet"
+    },
+    {
+      "identity": "cff7e6aa7ccc20f0ab8547a4d699ecccbc23bf82bfad1d9904ba8fbb31b3b407",
+      "sha256": "5364ac0fdd6e49fbd104baac36048cbf1316aeb4bc3a766107639e699c22a4b1",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c44/part-128.parquet"
+    },
+    {
+      "identity": "37a9847f68e99e4b20d5e0ac566cfb0926cee49d1e5240e1c85ae41b4f33be62",
+      "sha256": "f1eeb2779387f9a9c1984c1fbfb1b4fa7856e73c49f006c21c74182fa6ce302b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c44/part-256.parquet"
+    },
+    {
+      "identity": "11c5eb69c23d45c11f2a4069b6523813bcbbecc78cdb5dfbc208a95abd145e64",
+      "sha256": "63143be968c06ae6ed6f19315a2c418a66d459b7d6af101ef7ff8de71023aa05",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c45/part-000.parquet"
+    },
+    {
+      "identity": "0e09226a8eb223cc4631b839ad6ce30f693dd89fee238ad8a5030858fcab7e7e",
+      "sha256": "dd9f9768aad9ff33bc67f336784f5632de1e9dc342dd3ec6c2e00b3636527f52",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c45/part-128.parquet"
+    },
+    {
+      "identity": "a958c7aea72db12a95ef78cddb71687b66631f5d4638aebb203977deda7cb2cd",
+      "sha256": "f141046647327623844da33ecbd3d792b43fd2f524a91a09c0abd3c97918b550",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c45/part-256.parquet"
+    },
+    {
+      "identity": "3723efd92f22c7afd0f227fd1992a33d7a01fd52b3927dbcdf6e74434f02b83f",
+      "sha256": "e3d09e4928c5fcd7625abe8161367f799e0fce5a877f789b07f537df649916e5",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c46/part-000.parquet"
+    },
+    {
+      "identity": "03abc318f28cfc8a4155bc26afbaa24b78ccc5bc2884a441f222d864187ea8a7",
+      "sha256": "abb123ff66e52ef3b552f5a9f5f7fefeecbf239095c58045bb540f8114bdf57a",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c46/part-128.parquet"
+    },
+    {
+      "identity": "f5e107c70b384b27cc0a8a6a089d170bf30a5bc2ccd4c103cbcf33b36b2cd50e",
+      "sha256": "f8b61500bd714a3d9a8a66145fedabbbc8b704b2bf86dd456c290e882baf836d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c46/part-256.parquet"
+    },
+    {
+      "identity": "aa2e74c4b91b6a12e9067b708d49bde6b6ea0ea23c968c0dc129da7ecb4ff6b2",
+      "sha256": "3f64d65da337e609caa454243c83f5da9d7000a169a5f9184be8e70756804b06",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c47/part-000.parquet"
+    },
+    {
+      "identity": "0df065a2bd2518f397470a159c89ff6975707e212e1c01837a3cdd124be51a31",
+      "sha256": "8de26c569b0c4a87a36064d104d035451ac1c397f1e31c204a946f3f42a8f44f",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c47/part-128.parquet"
+    },
+    {
+      "identity": "b2226ca3b5abcbbb0f3e8508962d2e50b1afdd0f6fe229002f69dc25cb70bef2",
+      "sha256": "27a6bb16935eb957a73c93a5845b4462f0c62028ec4dc1c198de2f01ab2fee8a",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r09_c47/part-256.parquet"
+    },
+    {
+      "identity": "59fb39d9f9a0f6f18b3314f5862f248ec36a5e6ca53ec3682750ada1a1a2818d",
+      "sha256": "cd62f94d4adb12c6f2031706531429446518005142dc78ee4ee43ef8b3019516",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c43/part-000.parquet"
+    },
+    {
+      "identity": "fd6ea7e9a26b8f782160a2b0d4aadabbc4af5b3645c1bf90b04bdd6fcda227f1",
+      "sha256": "cf755eb93b344f9793163bdc63e2e1201ea4cac0e2b7c9854598991f81021f2c",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c43/part-128.parquet"
+    },
+    {
+      "identity": "7461b927139e5cdf58a69af83df1a951878e9cc081b41cdfeb04454f066931a8",
+      "sha256": "0c522df04dbde296fc96d874821dff27868b24d39f0d53f23b1a58e90e7a9857",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c43/part-256.parquet"
+    },
+    {
+      "identity": "0bb418a9da5941973ba49ea91640fe1f9008ffa38ccdf576e5f4f6ad1afa4bee",
+      "sha256": "bbae265ef6ed9d9618fe51da653bfd037eff7b998bcf72b6838735cf3c5ed91f",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c44/part-000.parquet"
+    },
+    {
+      "identity": "c86f5e28a9d0ee41c39f6885e25bed5c6bbe74c3bd5617e8ecdd8c0151e5de8c",
+      "sha256": "eee11f0eaa1504592be4ea9f168ae853343d366d9087910e37f52d4c5c970773",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c44/part-128.parquet"
+    },
+    {
+      "identity": "0afb92da4c58a7c9110325c3695ff9d87c8603267feea4709d73721f876b1fe9",
+      "sha256": "baa4baa7543dfcbafe4021f4601438f25effec6dcc2cc22ab52d7582d2b43bbe",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c44/part-256.parquet"
+    },
+    {
+      "identity": "b5e5ae92f84758056f0cb734d443ae41cdb0c6e52603846ffe2c77997c277a9d",
+      "sha256": "d8e7304ef1cd50a278396555b6df3ce620401d19ca36d08a5fb5530723db33c7",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c45/part-000.parquet"
+    },
+    {
+      "identity": "a26a2d0a231828de3db4041f41f571b8087a5b50006aac3772936e42e2860eef",
+      "sha256": "b5138d91242772713f8fbbb4551812bd920b937fbd024fcbb9153b0cbf7b588f",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c45/part-128.parquet"
+    },
+    {
+      "identity": "c997a0475c8e9894b869c86ab94cd76fc2ddb6d96a9b4c3cb743fb8b14ce208a",
+      "sha256": "ced43430c990192a2fb0bcd78bba5a98fa814849e0a2fcfb07880598f2914802",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c45/part-256.parquet"
+    },
+    {
+      "identity": "810183d579b2690e33672187c60e4adef7d09be54b79c29df8613a1cac099cbb",
+      "sha256": "421564ec8d13513584bb7e887a6f2a18e3723b0dcd455f04660b9e51da9edf10",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c46/part-000.parquet"
+    },
+    {
+      "identity": "3c4055e8ca33fc993b12630526b00e155fd3b4e24dfb8b769e691031d9a1a79c",
+      "sha256": "e56128f77905c4b73c67016fcae6207bed7a1060510bac5598df7e3f7786194d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c46/part-128.parquet"
+    },
+    {
+      "identity": "3fb30db06daa69b69ae09201d3d51fade89e2e02209328f56537b43ff9aaeee4",
+      "sha256": "e5da328bb8eacf2f5f948bb5b1351ec95ec5735e34a817180717ba730146ffab",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c46/part-256.parquet"
+    },
+    {
+      "identity": "b39c275594feb7543641e92a1bd05b75ce11c09a1386a39fb8f124fdcd206c79",
+      "sha256": "8909fcba50d82d2cfd2a2753bec40a1c26a1c1f1c7156d21724562d264264802",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c47/part-000.parquet"
+    },
+    {
+      "identity": "45a61eb14e7336c96309d07f76feb76fa830057fc681a7763dc13ee964065715",
+      "sha256": "318d9146f0cbf7402ba9b8370f9644e1bbc8b24fc14d98b24110b8f2d3bb7133",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c47/part-128.parquet"
+    },
+    {
+      "identity": "ea64e0136dadae90c3ce788d7df32591eb351088988fe545aef6ffcd54ba0848",
+      "sha256": "68aaaa15aa704c2e4d157c18296d3965d23d6c8d3db0bacc0aa06115936b3271",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r10_c47/part-256.parquet"
+    },
+    {
+      "identity": "6702d07712d706eaa2b2ea34b9e743e66d65a0742c7dde29a3c2ccdca0f5f86f",
+      "sha256": "126a225b04999e3a7e7afbce9b0400ec0e425d6c0ca0da5bc524014c393c0988",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r11_c45/part-000.parquet"
+    },
+    {
+      "identity": "25c6bfbddb06dbbc8835dc371f64bad86fd15420fe29f8e3742b9b7946913a02",
+      "sha256": "51102ac17c38e416e070a920a9f0438c9d5ba472d8ff3d9c36102528b0f3eab0",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r11_c45/part-128.parquet"
+    },
+    {
+      "identity": "e451c6942dbe9b2804fdbaf52d446b6e586a608e2a90687987aa28a72e40213d",
+      "sha256": "e8be5cfbc20e40561e8614e831d9b326a1bdbc5cca11e301935b777bcb002dae",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1981/block=r11_c45/part-256.parquet"
+    },
+    {
+      "identity": "3029bcc2d65e1de233aafa0e3e81489ed21f9bb5d5c5279d7adc72830c60c378",
+      "sha256": "f126d9d30be656cfd8f54142801ca2b8ef0a9e63f6fa2507b62042a107d061cb",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r05_c46/part-000.parquet"
+    },
+    {
+      "identity": "11ca149f68a93d168e8494bc4d9754c17b8748af15bb2dc6ea3f3cc665eca8d7",
+      "sha256": "9e64e3d7f1949dce7e41f1a93ce65c6727e25c1c5cafc7961c130c519fdf59cd",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r05_c46/part-128.parquet"
+    },
+    {
+      "identity": "61afe4dd61cb1187b8215855e0213e3fcbae80d9cd71fb8eb5f6a3f2bd2db90d",
+      "sha256": "cd8440fcfcdf762759d012851d1204ddbf8f1a43ca86fe21294c104539ca9074",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r05_c46/part-256.parquet"
+    },
+    {
+      "identity": "a0d394af6323ca3aa7c5534b34f5e6cb4fa2ce20b7b0b53fbe4b22411d2a15c2",
+      "sha256": "5dc7b2fb9a9324e718a86b4c0488f62f2d6bda1ddffd37b311bfeac732371a25",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r05_c47/part-000.parquet"
+    },
+    {
+      "identity": "76fa35673334d74341d981365c520f208f1c5752415793b3e9ee468c186b45f2",
+      "sha256": "099428527b49c3c4293961e367d591a717ce4349edc911e0e6fb7d7c567f5ed8",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r05_c47/part-128.parquet"
+    },
+    {
+      "identity": "37119b9a223ebab7f77b2e37a93adb088f28345aa80b646f97bf9fede0d26169",
+      "sha256": "c9ba2b06d4f8ba39f99c67e39fd6fe36388eef76a12da9bc1981ceb14c747086",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r05_c47/part-256.parquet"
+    },
+    {
+      "identity": "12ce9499057264ef17cc27d68c29daf3262ce348f64f1c0b391534cc249b02a2",
+      "sha256": "9ca32bb1571a949c9f9caf89c67305d9791a7dc36bec5a7e8dc8e95e03bba8e5",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c41/part-000.parquet"
+    },
+    {
+      "identity": "66e95420f83abaf4881fce5f6bd81158e1abdf0f2637f4b4257c2dc075d28e76",
+      "sha256": "710b4faf918b5031d985395a49aa92f004377a09c47c1ecaaf1ce7b4d018713f",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c41/part-128.parquet"
+    },
+    {
+      "identity": "cc4917056412d354ac3d9afacf995cfd1dc53530c22336383415077df51169ce",
+      "sha256": "4c9bf5af91440e9bf75bd7fec0d35515d7f7ed8a16dbe8a7a1faf5ea1560bb1b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c41/part-256.parquet"
+    },
+    {
+      "identity": "07361c04c0035f1972b052c9392f4a547f1d7f7c063da1328305453d21023a30",
+      "sha256": "2c32d80050dd8162802acebd849a01cf289946456fad81212ae2bb973d8a8cf4",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c42/part-000.parquet"
+    },
+    {
+      "identity": "e356b66c97fa95f092eaaa5d217a146c4654e4dd9509cfd664cea8a1631f5e4d",
+      "sha256": "a22f6b4711ccd82c2f6d3dcb87701dcd66a0f609a4f64b717c40e82f5c114187",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c42/part-128.parquet"
+    },
+    {
+      "identity": "be36d1fd21450ebf24761b8b459263e3c46d9437fcea0c78710484c013dd3c04",
+      "sha256": "254ac20719437064c8c1ed55dbc2c9bb86304032fff37b85a100267cf1a10c36",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c42/part-256.parquet"
+    },
+    {
+      "identity": "e8b5a77c312bc3c878315f377f01a10898e38958c8af8e36348fc2190210f750",
+      "sha256": "accffb32c002c6dc613b14a5bd1184627b829c81c40042aa135e5915c3edf1b2",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c46/part-000.parquet"
+    },
+    {
+      "identity": "0591413a0c0a8a4b51b7ac111a9593aaccf3bc2f24805fcdc5a32d08e7e6acee",
+      "sha256": "18a9ccbb8774ee1f67fa4e3fed537303616d4caba3412be015c33c883d4c5e59",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c46/part-128.parquet"
+    },
+    {
+      "identity": "3f1c105c7838f4c0e2c242c8e6ddf9837a8667b9b2df9bf6981e03915135fe1f",
+      "sha256": "6b39317115a61c54e63804a2448d187fe2e2665cd8d4af02d347466e48c28a3b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c46/part-256.parquet"
+    },
+    {
+      "identity": "63d61e1d30f70ae422a6288cf462bb0bc12803563b5836cc3f9a86f226a59fbb",
+      "sha256": "e8e1eb1ed32e04d6d2071a60fd8a3478e8fc2d071081e42fe2026769c7c428a8",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c47/part-000.parquet"
+    },
+    {
+      "identity": "6f426e48c3cad053d42a14f71fa7974974dfb4068b7c91b8b1d44dfdba928516",
+      "sha256": "74c026b9ab157453c239a0648b09b9b5c1269173547399c27a92be011d6b130c",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c47/part-128.parquet"
+    },
+    {
+      "identity": "aa4567e695971b606b1c6e3c2ddaf30c999da58cc9c9cc7a2736f98b03367a68",
+      "sha256": "75cb43025b3c4b06ffe0a97fbf103dcfca26df10be38315954cb3148673433c2",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c47/part-256.parquet"
+    },
+    {
+      "identity": "c6b57b2c09d1677908062cb7f74c5e3e1995ecc537c1be285b78e6148327846e",
+      "sha256": "12dac04ed60a5ac9f0fb62e2983af19700fa8b62b74fb5895116eb46a4892b6b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c48/part-000.parquet"
+    },
+    {
+      "identity": "adafc04893ec595fdb8e468178cb16b6447b6516a21f41814937fce7dd910611",
+      "sha256": "3af81f857c9255b0bbee4de456dc343b2f1ab5809d026e515eb76142c226b99a",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c48/part-128.parquet"
+    },
+    {
+      "identity": "4422313dafddfd6b3cc51d18072cf6a8488c635671a1dba08ef91baa7b3222e7",
+      "sha256": "2092358473d0ed6ed732c3e379aaf44e4ab6c8d0e09db577eaac3adf9fd92434",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c48/part-256.parquet"
+    },
+    {
+      "identity": "fca457c5bfa4eb6679f2a7b3c99dbd13b9021a3130d8a24ffec298535e788bd4",
+      "sha256": "fb2d5eab4f55f59de4574589213b52ef9dc97ff7d77f8efdfd5e00733133b7c3",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c49/part-000.parquet"
+    },
+    {
+      "identity": "e9d2f3e08848255656e4ff34f9ed33b63ee7223b5dc2b9397e3f13cda50d9c82",
+      "sha256": "f4dd40aa49ba43562560120df7f657c0484a2c5b87bbac4c088621b037450c5f",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c49/part-128.parquet"
+    },
+    {
+      "identity": "9cd2407e3d068ed5660a9494a480e20ebda4a9005de3fc6dc3d9fa6e723c0943",
+      "sha256": "22627b8cdefee64d723be5aebc71b58d3cc7b1e38805eaf11048271c8fcfff91",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r06_c49/part-256.parquet"
+    },
+    {
+      "identity": "1032319b0299bac380a34d60b07ad241e68d06c7e51df44298f3ede3542558f1",
+      "sha256": "181de00bfcfcd8762078c41310873df55016982eb0c9e70b537276343df39901",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c40/part-000.parquet"
+    },
+    {
+      "identity": "86b9d135b306b264fc5f20b44f2c284614a685c9209195b97deda04a15224709",
+      "sha256": "ffb437e6bbe90621787cbf22c7824071d37ad714fcaf7532b2ca1ee44b43f4ac",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c40/part-128.parquet"
+    },
+    {
+      "identity": "8dbd458bf95395f00470bdf78ef49da40b532bf8093fe956ca148eb7955723f7",
+      "sha256": "59e2602daa25c970361a8c9188adcda4557b2ed6ac62303ca1d379dbe36fc471",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c40/part-256.parquet"
+    },
+    {
+      "identity": "20c21988630d15e7c67b53be887c048ae2cd8008deec216e6721af11d91702c4",
+      "sha256": "f2bfdb9970a8815c22cf52c5bcc921ae9fcf499d6abdf7dd369896b85b3263cf",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c41/part-000.parquet"
+    },
+    {
+      "identity": "0e1fc4d4096120b189f5f5118778d2247e271fd9aec521a987d48f1f6e835f67",
+      "sha256": "003f28d5381caad43fcf7e63fb54c26a081e06787dbee7f44547e079075a7a90",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c41/part-128.parquet"
+    },
+    {
+      "identity": "55bb38cd7ff693a420c9de4b6b56f4c62c0f6812132f01ea4d80a11a3b61ddcd",
+      "sha256": "05aefee6f4eb6cf6eac9765d7859b5406c32799f7096f9a4377271089a6bf80d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c41/part-256.parquet"
+    },
+    {
+      "identity": "3c3de485dc2499950c814a7190fecbef0bfd83c57f0bbed9d7aee358f7188e71",
+      "sha256": "b74d7dd5cd86cef112c63c89595fa6b1aeea2f785181a1bfdfe6f5fac6d7b2b1",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c42/part-000.parquet"
+    },
+    {
+      "identity": "7d3ce2cbb73bf11cbf6f6916928f1e8fbb97796cd409bd068a6d36679c4270af",
+      "sha256": "3ae9d71d1e45cab4aa9e890217ff0f16a8528de4440526b2ecd6a0135c36fef2",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c42/part-128.parquet"
+    },
+    {
+      "identity": "790b27d521be18f4d19628c637c90b43761d05730f6ac1bc161e8923ef282d29",
+      "sha256": "ceb55fbca8dccb063fb206106c30043b597f736c16a51ed06a4b78c9e69640ec",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c42/part-256.parquet"
+    },
+    {
+      "identity": "e8f5d74ef0410dee370ed1758954d7e3d5c412b3813ba5cb3eba710729d41d58",
+      "sha256": "6edb46512bcaa6e1527903afa7b80db8a954a873c52f1a5f6e10191ea597e510",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c44/part-000.parquet"
+    },
+    {
+      "identity": "80b5a9c2b134616641601a2a7e847e1a7556b42fa9b970893b00f7b79ffe4d21",
+      "sha256": "c70c93df89cc84a8aea36c5b8910d7f49afc0dbe52b44fa1c64c1e79db26c00d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c44/part-128.parquet"
+    },
+    {
+      "identity": "cd36d168df8952f242bdac9cb80a490b5e675afb4cea0d359e25434bafb90ed4",
+      "sha256": "9dbac5bd8b10b465a696ba08cdfcf1addbdc75a06630ec6325e453d2400a1d54",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c44/part-256.parquet"
+    },
+    {
+      "identity": "cfeb573931c34f9fe2d9a5fc54caef46e772d0b3fdb3cae5c17e07e34f278931",
+      "sha256": "eb71024f9edc460d9bf7d8b165886af062423b242c93c25f71168bdbc4c0ec50",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c45/part-000.parquet"
+    },
+    {
+      "identity": "835620ceae0f0c462543790c56a456fcd92036278ed2349de1a1010fa2539972",
+      "sha256": "5df03efb332b11876a66eec95831e383baed6d78c7736468b78c65787218faeb",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c45/part-128.parquet"
+    },
+    {
+      "identity": "4bfa1a1c982ccf414d23363ced78a7067df4993994aa3803b7cd6a79500ab63b",
+      "sha256": "705ba90e0ff4cac1eb75069d478e6d8db81b0f5ee2504653ea527b6e1ef5ec25",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c45/part-256.parquet"
+    },
+    {
+      "identity": "888a866a8aea70dd1cc63dad0713da76cfeebd2c25622756f772841c0c2d2af2",
+      "sha256": "11d8f09ea09fcec8b5c6c6d0ea5315af75e9f7dee737f9a0a153e6b1d44dab98",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c46/part-000.parquet"
+    },
+    {
+      "identity": "dd90734152faab54aa7d6c581ab88b3422adb9c07e859e6976ac0b3a8644a92d",
+      "sha256": "78e69d485b3f87ec17baef6b49fd6d2fd6ca4d22ce39480ce29971a5b85da842",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c46/part-128.parquet"
+    },
+    {
+      "identity": "632ed153ed858c671045a0c362ea3c09b59c37223fc7182bb67905241b63ffe8",
+      "sha256": "149f5a8f8c86dc2b66d8f0d02dd234d431b6d8f969dac6e497c5bac3dde7e3cb",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c46/part-256.parquet"
+    },
+    {
+      "identity": "b30a32edb988c2685ab61fcfff094544be11dab3d814d4d6b7eb130af260bc6b",
+      "sha256": "515191fdaa58a82b70e3af5256dcbc0fba831fa69d6be1f5ec2a824786e2515b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c47/part-000.parquet"
+    },
+    {
+      "identity": "6579ff91711165aa3dd36cb5f6092adc00dd4d9faa4659878ca497d727083f31",
+      "sha256": "67ccb56c921645f9ea2b4dac9191431142e72679efa07a0825ef3f64ee04d56f",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c47/part-128.parquet"
+    },
+    {
+      "identity": "ac5205fb4fffe0b91b4782927513594afaeb4529aec8abf6f04f31e8b3965a67",
+      "sha256": "74485bab4aa9676b68381b3e54e0f95d5423e9ec8187cc2ac1254abe0f0276e5",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c47/part-256.parquet"
+    },
+    {
+      "identity": "3d5c80d4be94faca23f7a05143381728826a413660082d9f68b9824cc2098044",
+      "sha256": "ff118a744f4c66713db75fe4af271ae558a1a74de29ff8b1f48e593d034ce41a",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c48/part-000.parquet"
+    },
+    {
+      "identity": "82170ced2ed110abcb06b549df0bcce1abf3e31e8888dfd59d8182b46f297112",
+      "sha256": "ea9f791fc44b8baca2c98f34a42a32a6b7709eddb5cf189909c51ac84514a999",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c48/part-128.parquet"
+    },
+    {
+      "identity": "527f3fd88b47470f4127ee8228ed8ec4438d86f3aa45a4d483f3f41d757915d6",
+      "sha256": "0161f35c4a59a1ccc6373244df844c1e7eb9d3aa2c26c75a55e3c5f61e2777ae",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r07_c48/part-256.parquet"
+    },
+    {
+      "identity": "498733b6334abc1641cbfc979475a3b948aaab65fce09c4888bea5c701bad466",
+      "sha256": "187ec336269feb235d0e129f5c266bf50e33f14e7d7a51cf02ecb5c7ede71b09",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c43/part-000.parquet"
+    },
+    {
+      "identity": "7e8f5976927f716bf8fdbf6e3036f7ab6f8b34f17d32958e75676e128ff848ee",
+      "sha256": "bdd8902228d60f4c9cb4255d2cf7272064ee1b36dc8998ceca82e93001036def",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c43/part-128.parquet"
+    },
+    {
+      "identity": "043b716b394be85b35c123c87874c03bdef8b795ec0cb8969956def7cad77487",
+      "sha256": "f27084c183f2dd7de403c8d0d90b3578d751124dbedfcf5f6ea9222a6a83f9c2",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c43/part-256.parquet"
+    },
+    {
+      "identity": "276c06deb23fac0a5a8d5fba43d54af1e68b1607270fd5ea4e4bf260c406f349",
+      "sha256": "06e275a42d7832477e9a4cb0374d9ddb151ce13dd7d1477ffe9c6e04b7f5b5a0",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c44/part-000.parquet"
+    },
+    {
+      "identity": "2df31e866e235f53d9b203fc53480e802c3804e8acd6efeaa982ab9c885a732f",
+      "sha256": "c2e2022f49072ab0060c97db00813590b8e0abeebc6cacf2fb252754a6086fd2",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c44/part-128.parquet"
+    },
+    {
+      "identity": "fd35465a02e6f4054923e8df817e4a06d28b15f93855a1cce8e1cf9f1b32f6cc",
+      "sha256": "61956f68b1e15532af46f125768fa55e0ff34ac1fbde7882696210202f8729a2",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c44/part-256.parquet"
+    },
+    {
+      "identity": "a969522d8ca372acf2b7e215c305b9d69e4d8cc631ef13cd98b171ee49c47c51",
+      "sha256": "f8c968dc8427593cd6e393699f7e0e577c3da98d1d14abfa04d88372982aa73d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c45/part-000.parquet"
+    },
+    {
+      "identity": "967757e3af40566bb7a24e014e896b486c56a7ff73a6df920733dae5628b7d8f",
+      "sha256": "423e413a1756640c4e3ee1f84c4b8d1589b47376f0ede0fdbb91d33ca32442ef",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c45/part-128.parquet"
+    },
+    {
+      "identity": "56550a4bb944146b51cc673d2e1450e3c5236b68c4c475020983f1816fe91262",
+      "sha256": "ff0ae55289f6a2ab4ede8d2fe94b7de5b7fcb9a0302803fcce9a8cd7cb343851",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c45/part-256.parquet"
+    },
+    {
+      "identity": "501c69fab02ac6c9e1b87110dd896e830288a790a9b79f2e54c672130c991874",
+      "sha256": "4d59794dac4957c91f7936cac51eddba8d1680ed94fa7797c198866c7a87c196",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c46/part-000.parquet"
+    },
+    {
+      "identity": "919fc994560854f5bcc42ee7e29ffece993d8377db1fb6f65d16f370fa3f6228",
+      "sha256": "00dacffedfbb3248d6aa1c33f94d07ce5eda44bf504620332033bfd65a85b6c1",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c46/part-128.parquet"
+    },
+    {
+      "identity": "5c56d99c67911afe4830cbbcc68cb8fe1829f66a2f75016214b7798b4c636bc3",
+      "sha256": "e9fdb93f2527534e6fdffc2e9665799e8d419f18f29af681c7b757ab8ef9750d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c46/part-256.parquet"
+    },
+    {
+      "identity": "bf8f451cc0781de717f613a4d29f02278f887e9f12b241b91eb28149f4efc0af",
+      "sha256": "8cd0c892add8df1a078671c8305c458998c12627a1a7a1041c62c226b1c6c665",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c47/part-000.parquet"
+    },
+    {
+      "identity": "b70972811fae1272f0e67fd12faae9b567a4a56358dfdd380daaefb81930f904",
+      "sha256": "54e2aad5b95a5bfe840cc2ae8ddd2f035fbc192e5d0bd9e88d33feec99020ba8",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c47/part-128.parquet"
+    },
+    {
+      "identity": "7c6a61447eadfd55531028986ca7e66f8aa1f44b229c078e3c3f5fd7af63acdc",
+      "sha256": "c7f563d4bdee59eb72d2bf2b8d83b80e775585f75c046d1219da2310b20bc8a6",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r08_c47/part-256.parquet"
+    },
+    {
+      "identity": "5649c3512d070a50e448ae72ab02818ef80641fe98bcdadc082bcf2989344d5f",
+      "sha256": "13805186f04aba4be50e8a611da32e870601a15d8f608d6f179f970898a6dbd1",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c41/part-000.parquet"
+    },
+    {
+      "identity": "a5e2446a7131f0510671d01ed011e62271fe24de802d6101ce0edbfcea7e3026",
+      "sha256": "08fff2593d951597c1585722196a32b30ba41ffa27c9ff622a5f39d0df8d34ff",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c41/part-128.parquet"
+    },
+    {
+      "identity": "a188b6b5c1da5e7c3849f02cc4d57d468b155dd522a61c54966bad32c26515b0",
+      "sha256": "bc5b2670c6abf8164c93cbe107632e9699919f83435dde89a5736e56b3aeb650",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c41/part-256.parquet"
+    },
+    {
+      "identity": "cd85569104c0030f5f8fa0f7810bcbda05a3445018db79f6c721d85ac3b8ae20",
+      "sha256": "1c536ab0a31ce6eb2260c07ba26f8ae010a74970b0cd95665fec45587a09b5ec",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c42/part-000.parquet"
+    },
+    {
+      "identity": "b4e048e9da98aa03c6d67dec9c022128d42db990d1595fc3aa811c2537f8db0c",
+      "sha256": "e5a62b893e14fc040bab6f9157cc7e5b1457538b6d35c7be1cfa695ba9fd56de",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c42/part-128.parquet"
+    },
+    {
+      "identity": "c6159bc6e0683085348bf25a3b5d99abe84fd3299548af512f8b40dbc6e8a820",
+      "sha256": "296063838d828c2b383368b72a5c7f94224d38066f3845669bd416ac87dfbc94",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c42/part-256.parquet"
+    },
+    {
+      "identity": "79ada3ef9a7b1ae55baf1dbed92850d751b22acfcf04f5eceee10399d9ce7bad",
+      "sha256": "659d2e5f3d59bce9c63d078015261b4923c271ad859b1f3212b2d2b8ec27828b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c43/part-000.parquet"
+    },
+    {
+      "identity": "fa8fe3530cd57c0884a533cddb080e1156beabcb6e5379be9c9100398663db76",
+      "sha256": "2afa6ace09f5526e93aceb166d08b7ab767fbbb31b7f4ee329fea65a6762078d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c43/part-128.parquet"
+    },
+    {
+      "identity": "dac804697f33c18c9363ce04a1cbe7fdeec98a95b65a0e4476e550b915b79b74",
+      "sha256": "017c2eada2c49f82b9bfbcd32e32453d1da6453ed1a229a44a414d805acf2957",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c43/part-256.parquet"
+    },
+    {
+      "identity": "48442ca44ff607122e31b6cb31110651221353a7c41fa7e4e1bbb57a7362b8f7",
+      "sha256": "dabd5fb96c80ee5e373fce0a63ea5d328413c7ebaa59d0f7aba4346ecb15d8a4",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c44/part-000.parquet"
+    },
+    {
+      "identity": "c49e82c7b201555af3b4d8320885d6d81a911a54e76b32442d6c7864dd6d9ca9",
+      "sha256": "e17cd73be1dbdc31c5d1584febc9002e571e7f97fe7f49a7a1c5895385e6fccd",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c44/part-128.parquet"
+    },
+    {
+      "identity": "33ef9d152a70cadb941489f91f5125b1d28359d1a63136d17712790f04c4231b",
+      "sha256": "cbc6d6b1b8ae3471d7cd4be8eef3ee763f665416cad462f9a3721931922d578c",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c44/part-256.parquet"
+    },
+    {
+      "identity": "ed2e453633be7c875f58bd25deffc97d4cc8bc76e873047ec7fd0fa586f6996f",
+      "sha256": "946c063679b33273763ec25b37063385f5c67c93f8ebd1cec8ae2a2f38a8fcd6",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c45/part-000.parquet"
+    },
+    {
+      "identity": "777912b287e0abe6bfe2f71ef4d19e0ecd73b5d5438f80404c458bbadc7239af",
+      "sha256": "1bb1b97d0aa6d46e274d3b174ef829a64a4cb97c3d386c1041b97da1053796e6",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c45/part-128.parquet"
+    },
+    {
+      "identity": "18397acf46b1a982e4f50b89a8bf080917189f7e099efbc6041c29f58aeaaf01",
+      "sha256": "f1e98c16cc83ed462fa2549fe0504eea62676e9744384aff09a5177a02fcf067",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c45/part-256.parquet"
+    },
+    {
+      "identity": "3aec1fd046e9adc9ff150943a4367932e0bf4441556d15e2d355a23f3ab24015",
+      "sha256": "ca8fdbe9786fab88c56a415ef8d24c3df8b3026f5b998ba572564e5214306ee8",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c46/part-000.parquet"
+    },
+    {
+      "identity": "ec45a8e6f2360b321b61861dd8b71912e9acaa4aac4319f4808101490e028beb",
+      "sha256": "800e3a9a02df5564724361a7b1c45e117e00164cfb0520ab92e6913ddb67c625",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c46/part-128.parquet"
+    },
+    {
+      "identity": "c76aa2e6849df922bdb52440b69d0be6cdc916d8e50ce729bdec5950779877f9",
+      "sha256": "5e4bba7a94a8ac349c0b9376b43a559e9954ae11122e9589c23870c5bca77a9e",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c46/part-256.parquet"
+    },
+    {
+      "identity": "c64cab909140c26bf48e0715ba4e5ceb981573604b1ca15edbea65356cbc8b20",
+      "sha256": "6904a3e32d1f70710b758165935ca54aa5b1144a2c2054f3a4792f00f0dd1000",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c47/part-000.parquet"
+    },
+    {
+      "identity": "29a6b1309d4c85c5358b85545bb1790223d7f07e0e429485ae5fdd806d88350c",
+      "sha256": "24afc147a8d8077981ff4205eebd4760cb691db7f6f14c7f599d677b3c2e60ea",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c47/part-128.parquet"
+    },
+    {
+      "identity": "dfe0592d9039c26babc0786c6f18913aac52284531c0544be17d3642dcb3ac56",
+      "sha256": "721dd3a8f169f26a7bc8813d10685a75f8636ec808df1327755a80f2eaee6f3c",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r09_c47/part-256.parquet"
+    },
+    {
+      "identity": "1015fd25e7cc3e501c60c2483435d4ad10f5ef34ed963c2bd4a54400dbed5881",
+      "sha256": "4ed055fa521bb94885da831b41fe29438772f983ba00ec65a97acda1b37ca449",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c43/part-000.parquet"
+    },
+    {
+      "identity": "2be582b71fa7d32ab2d6ca890e47c1223335cbb8bbc1fe1d997ee6903c2ad721",
+      "sha256": "d66fb85aa456efa16c8254a19d997fc2be9631db2909e8e63bd16e83aca1fce7",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c43/part-128.parquet"
+    },
+    {
+      "identity": "af11fbf7d8298b0d1c15bbf42c5d749822589c5437d2069fed42a0b9a51f07c6",
+      "sha256": "66206a63ce5b9e750ebfd2099ca6040db36bc1bd0317f1f61f8431adfac2a3ab",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c43/part-256.parquet"
+    },
+    {
+      "identity": "ca1e0105a99e9fb657b74e44a45507a1717f867ffa42e3db632fe08d5213f16b",
+      "sha256": "d629c9a59fbeb595e7f46c17d113c328c6be18d4fa7568728d8e6bbdd36b430a",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c44/part-000.parquet"
+    },
+    {
+      "identity": "0648e04502caf524503b3b304bb1d3a0d24d3064d26ddf822f8d9010e58e1be1",
+      "sha256": "55a49b4b86699e933f109389dabdac311aa9e6ade52dea0fec2c5b008496c9b7",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c44/part-128.parquet"
+    },
+    {
+      "identity": "e60c8ecbfd0a38ef01d8b3acfdaf055f100f2d42a6d6d983e45ce8cc7e7332c4",
+      "sha256": "4b4802c4b4c244ba3515e478bcb28ae52304b73ddbd2932f79b6347058ec837e",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c44/part-256.parquet"
+    },
+    {
+      "identity": "671ae9bd98d3daabdcb9b6e6a6edbb287e856874c7bea0cf51d55b37d7f302f2",
+      "sha256": "5bc93e4c506283266d6a83671cbede1f34b1452c77d0cf00c8c43c2cb2bfbb64",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c45/part-000.parquet"
+    },
+    {
+      "identity": "266dbb24e774234d38c10c057eb2d1eefe253623fe532192b278d56e7ee73731",
+      "sha256": "730221fa9c1574b4edeb8fbaf20ea7b6b96a1f40bfcce14c5701e6da9e35ebdc",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c45/part-128.parquet"
+    },
+    {
+      "identity": "79d555e99479b69325b50c160d8427558a1ab8ae0d12b3b998514339cad21878",
+      "sha256": "574d403e37b27a8a20f60d57945ff2b93db92d6e2e72ef15bb9cd05946d04478",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c45/part-256.parquet"
+    },
+    {
+      "identity": "bcd2af03b857c1229b8fa515ef8b092698918928f970c652ed465008bacbcf2d",
+      "sha256": "847084e3b5c80f9b10a0883508ecbccb37ca26cf5e4a180882978216cc911587",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c46/part-000.parquet"
+    },
+    {
+      "identity": "22a8f5532490d5f597da50f44c834cccd0e020d179e970fdcd95550d99a30f3a",
+      "sha256": "d53f084e95077369f0445821af280f47cfa52ecc97ef77e81e85604368f18ebb",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c46/part-128.parquet"
+    },
+    {
+      "identity": "1fd8956e380853f445f7fe75f032eaba979c0c199540c6c28dc0780a538425f1",
+      "sha256": "76066b89103d31e67b985ff4993ca36888215ca27ac1fc0cd5616298d4484ace",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c46/part-256.parquet"
+    },
+    {
+      "identity": "496a51d5258563602ed1681f21b70c104db5acbbfb9e25515b9bc4d3ae4d616d",
+      "sha256": "7a9e36b2f02df2567ebfb85c18d365817701d479bac96c99449c20a53bce335e",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c47/part-000.parquet"
+    },
+    {
+      "identity": "7c6fc0b806d427634152fc7714e43cc947ad7cdc5eabca62604a377745589dfd",
+      "sha256": "7dd795533325a2d416b442479c8bc2e00737f63515c32f1e396dacef60a43cf3",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c47/part-128.parquet"
+    },
+    {
+      "identity": "b3b1f4504ba1ef6d1cf1480ea1c84e001c4eb4a9c177dbd4084bf12aa69c8668",
+      "sha256": "fe1baf4c09b2be664be55ad9f26b69afc81a6629e555099bd99cc6f4c5e85437",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r10_c47/part-256.parquet"
+    },
+    {
+      "identity": "b763e78b98f964919cc4d95bf5747025fb00197c66e50e34110d5f194a0df346",
+      "sha256": "0bab4f1e43ffdd63479835a58844c15cd2efc509762d35154097d4b0bd1f840c",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r11_c45/part-000.parquet"
+    },
+    {
+      "identity": "f395ad26c1d4bbe30b4f9e656257dc3417187560c19b84ff773e77cf51e547f4",
+      "sha256": "23b4efc6a64ed5831871261cb3aca5ea04b9ce23f2428cdaa5c424df86594095",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r11_c45/part-128.parquet"
+    },
+    {
+      "identity": "9944570bafd1b49e12fc05df287e3c1df81ad73b3f5a5ecb04d4e23eb26b021d",
+      "sha256": "e62961ea484db21ecee90e69b5386da4ffd9755633af1daaaa93e9e026ae59d8",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1982/block=r11_c45/part-256.parquet"
+    },
+    {
+      "identity": "5d91bb700d205fbbf4f99d0d7ab41fc55c32f392b646b8c3f98372ce06e954e2",
+      "sha256": "d752c7a8ca03bc53b71998086509f11c19bdc8d89db5840b4e5e490db8c7d3da",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r05_c46/part-000.parquet"
+    },
+    {
+      "identity": "b15e83c984827a1d90f2dd7cd5640ab176d66398d63ef51ec9a79ed2e6781f05",
+      "sha256": "ccb9f58a6cef879214243fa7dec27a2b3ea893b76160406bc0215161af0953b1",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r05_c46/part-128.parquet"
+    },
+    {
+      "identity": "5ce632c5d3353b5f9448fa288f4332be3416b494e81527c922b33688c46cd7e6",
+      "sha256": "69761457f63531b3548f8f538249c4f7d45709eadd3e91670f3fd0f4974d916b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r05_c46/part-256.parquet"
+    },
+    {
+      "identity": "778f2358232f9f4390371f850ec3eb810356eaae1460fa07b6b1c201999c133d",
+      "sha256": "a8e639a027ca2fd8daaf911554f8cb89af5d0c57f1a81daff317fbca1ab427b1",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r05_c47/part-000.parquet"
+    },
+    {
+      "identity": "087435944020dca04a9f1557016ee76cb2206799ba0c250b63abccf3cc7c06f1",
+      "sha256": "7917b8669c2f8fe05d4ab9d8f1507ac3595fc52babf16bdf525726efd56766c3",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r05_c47/part-128.parquet"
+    },
+    {
+      "identity": "7240194919312e99aead6b3dfafb4b027e4ece6cdc2f336edd261b86e1d35678",
+      "sha256": "132bf2eb63c907c044cd5a927a18528a1cfe33c8ac8456a264873fc8e93630cb",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r05_c47/part-256.parquet"
+    },
+    {
+      "identity": "1a96fd789bb0e04c9ddded5d5700c90b4febaa0cf3e563fabcee388e492e9d65",
+      "sha256": "f66e5879014a497fb8169f0e791f3ac2e0849b7af65fb983cf8adb42efd9db5d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c41/part-000.parquet"
+    },
+    {
+      "identity": "2f6c4aafe36be7352607f011e2aff83b474a6f7325f0bd795c2a42acf72c43c3",
+      "sha256": "41ae29c5354517c6834e5b01fa1b38c146859160e4e85b9ad5c1b3fc184d3fa3",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c41/part-128.parquet"
+    },
+    {
+      "identity": "ab44b0a0611f0fe0f53c6748a5c09e8c546e0b4a1095430c5bef16038163d8aa",
+      "sha256": "b87f917ebd19ef3d98e43210c34a096c262029506bd428555f7e449a953a19be",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c41/part-256.parquet"
+    },
+    {
+      "identity": "f72c076ac0c233685d2556199e78d4f5cdebd039306902ee66419db7b9d51b28",
+      "sha256": "9c861aa813d9266ddfdd035b780855f4ed09e3e193007c22b9c0e407d043d723",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c42/part-000.parquet"
+    },
+    {
+      "identity": "59eb13ca252a20e682a29ca193a93fe3429b360f653098b321e391aa8548fb46",
+      "sha256": "a6fbc727653f2e77db6eeeb274f13b2026369e79ba76b19e29eb29ec153b0f8c",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c42/part-128.parquet"
+    },
+    {
+      "identity": "62e473f29de1bb4cc9a5740f0533222a19a21ed0965b61cee77955fd6da4ab30",
+      "sha256": "c4b8e33e1051f19679c4b2c33abd5eb80ba5305bb5e1e724000af1b00993581f",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c42/part-256.parquet"
+    },
+    {
+      "identity": "12ce548c4aea96d22d317be44bc05768b0b0aed317c5bd1c36fac3f4bebf53a6",
+      "sha256": "bdb7ef2be0affa6ab8b101d27f7d5073baacda8675a07a4cee2a009e9e3b8276",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c46/part-000.parquet"
+    },
+    {
+      "identity": "e38cf21394d905e390cfb1896b9ba55b9c789044474eda0a5671de0a3add23c7",
+      "sha256": "fd2ea4b3c75dab359ee4f8a19f4437cafa23fd5d37788aaad2a2c21f86c5ddec",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c46/part-128.parquet"
+    },
+    {
+      "identity": "c257cdc190911aafd8f613a5f6a8d2071c83698fe31f11d81578f0d67ff3bf81",
+      "sha256": "7701f5bc649605fb5989634cbaa7f19bd01dfd5c3b1b019085c6d89123568a26",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c46/part-256.parquet"
+    },
+    {
+      "identity": "4f0a986a6f979f850e2320a609d5c6a9c379e1b5071209e13fa45e01d8d559c8",
+      "sha256": "d5136bf1622cd65a63e59e6d31554af4d4c239696816d34da8c35ecc891f0da7",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c47/part-000.parquet"
+    },
+    {
+      "identity": "50f64487ba231cbef414924383750899f1f5295fe8b53c1095768e3c2cf2fa73",
+      "sha256": "c5ae65cafb36e645125c453117d6cfdffb8fbc4f4d7009c2a661c2ebb09d738e",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c47/part-128.parquet"
+    },
+    {
+      "identity": "63a79d36d8e91ff5d40c7dffb707acdcf2a95e503664fe449bb6c4688365c5b9",
+      "sha256": "b64e5fbff0eba60bbbc7fda94627276e77d44b82c6719bb7c6c66517f51c3bf1",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c47/part-256.parquet"
+    },
+    {
+      "identity": "413ff57aa2dbb407337ea80f3c13b0eaa4168bbe4ba95efb323cc37df5bd3ef8",
+      "sha256": "e5d044221a8b68397a04dc1db0caa4e44af9e64806fd28a237c938456e325046",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c48/part-000.parquet"
+    },
+    {
+      "identity": "e0d8f68d576b2d08babc8deb9f17f32abd9841205a55d00a4af631fef6dadb51",
+      "sha256": "f958e0f3fc9fae2645b7700db6ecfe42e0de3e645a94faa8ef8007631ded8324",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c48/part-128.parquet"
+    },
+    {
+      "identity": "e69b90451e1290d5f0a2992df4f4a6c162a2126d288235f0e45ed264069fee7c",
+      "sha256": "97ebc45e6950c256a160127b18f28fb9f350f415300cd07331398aa8175622c7",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c48/part-256.parquet"
+    },
+    {
+      "identity": "a0370a827487243565c4ac809cf240912882d1194d4a3842180ea1001ae36201",
+      "sha256": "ca8a32e413d972bc289500f0879f4aad42c6458df875245615f5eb31d49897b0",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c49/part-000.parquet"
+    },
+    {
+      "identity": "01adaa086abdab4cad5139539738a876e386a049fb695272302c4f965ad2702d",
+      "sha256": "eff2030140e6ee44e696367d67c76906e9631e193bad31e94b7f3d123a20673d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c49/part-128.parquet"
+    },
+    {
+      "identity": "ec02c2af72c016067469f6a92cedf971767850b519eecf2554b942be3beec50f",
+      "sha256": "df5be510adf6ed58d24d11ceaa2659d2278c473dff8e84196245aa64b0e28887",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r06_c49/part-256.parquet"
+    },
+    {
+      "identity": "cd9bce16bd0d64d7517d705174c0669f317dfba5f39148ca4b0008d0f4e0482b",
+      "sha256": "f890432f5b14ae708362d91e13c4ecfff4d3ee9fca7e537630759cb86fb51380",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c40/part-000.parquet"
+    },
+    {
+      "identity": "870f97a65016a62f69d3195b732188d79a632d7bcdc79c3e71ca4bdb0353007e",
+      "sha256": "0ee913f9dd6dcebf74c5f36796e568216bb63ec6e1174efa08c8819a1f9ad250",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c40/part-128.parquet"
+    },
+    {
+      "identity": "4e4fb85c58b6af40104a0e172f892843c79a9e7135343a11b8cb7867e3c5cf40",
+      "sha256": "657becfe4827a6dfe6a60f304bb73d29ae4d59f35d6ebe0b7ae90b4ff75af0fc",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c40/part-256.parquet"
+    },
+    {
+      "identity": "e0a05cd8bd85f10a5f3f5608fd589a68011d93ce2ba68ff2279e615d35e9b833",
+      "sha256": "75b65a144724e65be03b9bf2d49adac2f38e27bdbf585edf9d7d782f62c7666e",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c41/part-000.parquet"
+    },
+    {
+      "identity": "1df882edca0a7ebd5edbb29c95b1a27728647ba191c395080cbe2e6d2d0dc914",
+      "sha256": "8e79fbeb6f41bbb65c8ee8a3867da75335425e0638b8552cbb64761517d81617",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c41/part-128.parquet"
+    },
+    {
+      "identity": "444d743c07817746ef3feda2e4601bb510705a631bf4703ae08b0d5e16a50228",
+      "sha256": "31f8301979d8b814c4c8ea70523ccb2ae2e77d53b42e1e6bfa49f005f3f0302b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c41/part-256.parquet"
+    },
+    {
+      "identity": "1c288981af0cd34ebf1c6262bf9dbccd68d981f1adc69cd4d2af459990657305",
+      "sha256": "a811b99eb419e326d69e019977c7b121c40470c65a8a041b4539b58cc932e970",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c42/part-000.parquet"
+    },
+    {
+      "identity": "724ba37eff41bd328682a8de61bfc481635347a85c8bd8126c1c39ec7bf55a78",
+      "sha256": "44f8f7dbba46a2982e3b8093cf15512b3bb008dfa2e958ba2b652ec89d099d0d",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c42/part-128.parquet"
+    },
+    {
+      "identity": "319d21068e0fcd6bbe8bc704c41b961b52fb6148770c95e308323aee65d164f3",
+      "sha256": "6d409267e9e2c93d6f43e5a5c5a123d276a35fbe0a90c4f088d0b32ee6d8fe92",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c42/part-256.parquet"
+    },
+    {
+      "identity": "de960579e92d8043eb411770fe92dc84f692b96ecee8db9ae21cac688855d508",
+      "sha256": "a30709c2d0c980870c77219f1a8057c01f254afb7ff5eb9e3b18e57d5b16a6bb",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c44/part-000.parquet"
+    },
+    {
+      "identity": "d25891c8da9f6ddb399b7d376912842d939951c9fc15eb685a9d8dbb096858bc",
+      "sha256": "605c63c4750bc9f945a65ab31616a7bd1a45c2976cd10a7ba338060108384a07",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c44/part-128.parquet"
+    },
+    {
+      "identity": "eb7aac6d95e941679d62710e6c30ef8e6e38f00606aa2e3ec81143ccbceff55f",
+      "sha256": "b5cbaf3641b12f3878966651aefabed2a7c461d87e53812de2cd928bc1090971",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c44/part-256.parquet"
+    },
+    {
+      "identity": "f5cf6b7c34b7630b774eaf49ad9ebd36c253d6c26f1d6c1c0ae623deef02d143",
+      "sha256": "ecc3224f365589bcd892bd14796364126ffa310eef1e195d75fe132d60140c91",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c45/part-000.parquet"
+    },
+    {
+      "identity": "29f3f20210303d552ce408e957c8b818ade618a79ac22f61179b06f6c886f0d0",
+      "sha256": "0f01580b556e3e4e328ccd57964bd89100c43c7dbc02cb8c2463494c102777a1",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c45/part-128.parquet"
+    },
+    {
+      "identity": "fdcefc71047a103ac23897c74e3cc8eebd0231fb04ddfb1442774fa8cdb21fd7",
+      "sha256": "ee6d07573cedc534371842e84df152562c18f807ebc98a74807881ce0e46fc33",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c45/part-256.parquet"
+    },
+    {
+      "identity": "50867690b98fee86848ac85f8760c22036ec10410bc8109c776fcf377660d69d",
+      "sha256": "f729730806e841fc38662b388d61802666827d4e854bcc813ca32f0432bc16d6",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c46/part-000.parquet"
+    },
+    {
+      "identity": "81beb004c7337d94ace57c74424af8563681d440a840172f5f02b719e9037bfa",
+      "sha256": "0d5a2ed83cae99ba5e42b245e102f3228063f7261bf6a66d821f6869d44e00f7",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c46/part-128.parquet"
+    },
+    {
+      "identity": "d0c56a17cd29f7c5746064000f796c68fc3e3df0b7db559eaadf2f600588c60f",
+      "sha256": "1f355db39fd6f81cf930527de37ff5e81c1a8ff27e35e91f4b292c515380802b",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c46/part-256.parquet"
+    },
+    {
+      "identity": "fc908bcb10e98892a710bd21cbb44eec1a43e8397104800475b4242e1ad9e155",
+      "sha256": "98b21d7f594be4ddf8290be78816797f5ed210cc1a48fdb6d280b001a52c1c53",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c47/part-000.parquet"
+    },
+    {
+      "identity": "922f86edee5d616453d88ad540205f98dde1a972e98822c11272d47bf5a65d88",
+      "sha256": "07dfea4585bf7d6140278ab5ebb2a7914aabebabadec2d8e25c215e4df808aa0",
+      "path": "data/processed/final_research_dataset_v1/climate_daily/year=1983/block=r07_c47/part-128.parquet"
+    },
+    {
+      "identity": "7a289fa8321fec8fded3772431a3bffbfb20972db4fea2c1aba6011799a1c57e",
+      "sha256": "2b2cf80164c59d96146e6824d9aeca4798d10599cff0b8da14edb500b70c0414",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r05_c46.parquet"
+    },
+    {
+      "identity": "181a706a6b645090e2fd3a780a6df0b9e3c03288fd1ec9cb3843fc3d610bf853",
+      "sha256": "846171976a8a7b4f52247ef5f8c1de7737f38c3f476386cd41ac3b8f0e1ee3e6",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r05_c47.parquet"
+    },
+    {
+      "identity": "f1aa853c5527563bee31ddaba0f7071365c85307124557604187ba5d4e7fe00b",
+      "sha256": "3912b3050020a3facf41c3faa0e04b9475dd9265b7bd2498b60ea45f15d953d6",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r06_c41.parquet"
+    },
+    {
+      "identity": "023138ae22d3b7c9882f23d55b47419e54956fcb0a30cfda0027a0fb71023114",
+      "sha256": "a92b1c70e98c138d539c16aac0af4ebdf4f6ce4ebeb5d0f82ba7f0506dab99e0",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r06_c42.parquet"
+    },
+    {
+      "identity": "51b742b566debd5f93f3a3d8c53a58f5d8fdfdb70f3ba4934b0b3de96351e63a",
+      "sha256": "96f8646940f955eba89d5664b6761003f616a4ffb5176bd9432a764368bf968b",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r06_c46.parquet"
+    },
+    {
+      "identity": "84001360d925d09097800b5f7816ec655c87e1234690332775b3b73e9331a65d",
+      "sha256": "c34969d4cfb1fcc99fca97c7bff2e62d4fbbf6739f860e1946834b72fce7773e",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r06_c47.parquet"
+    },
+    {
+      "identity": "f39266d5b66132cafd9749acec7af12ecb813eba562c8c15472e9904663fcf07",
+      "sha256": "a455d632a68e1ac485216ee4390a3ef8838769201a697360383b3b247a7649da",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r06_c48.parquet"
+    },
+    {
+      "identity": "ce47dde2361105dae2e866f74c3fe492c87ca42c01558b08e4b67275d30e25a2",
+      "sha256": "9f7835a0b80b2589da9aab93dd3d102e1605626db792db8a4ef898973b2951e2",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r06_c49.parquet"
+    },
+    {
+      "identity": "1587b5d5c597ccc5295c4d393a8f12861248be7bf223a5cb7d0e6f800c4fd74d",
+      "sha256": "2704d6654472bd27fab2d17f8b52ea7d647539c9010a5521824274c422a9b412",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r07_c40.parquet"
+    },
+    {
+      "identity": "e53ff76b39637791d5126e83d702d69318aec3f6ddd3e7e65ecb618e88c2193e",
+      "sha256": "6a9e6096aaf0ff93b872a55598d7ee5d6df0a6ad4da41a156d84e8e29493baa6",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r07_c41.parquet"
+    },
+    {
+      "identity": "2589a8d350c7ebea19945bf34f310eef10db2c6b970c9384f52cbaa86803b52d",
+      "sha256": "6da7a60f23e4a843db40c12b9892a813582a58679980dbf305dbe1c41246907a",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r07_c42.parquet"
+    },
+    {
+      "identity": "92c928d443b9abc062edde3632322d9a901545b291ff3bd89f5c7377eca7b72e",
+      "sha256": "aead2954abb9904bfff16e06bba6a6083271860812bf3377e0a5e5ecf01615b9",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r07_c44.parquet"
+    },
+    {
+      "identity": "56a43afba633766d60fd9b26db1a052f3d1cd1f84b59bec7c3e1a7ebf59b1f8a",
+      "sha256": "f04baffba19af97a5b03928f780adebd0e29ba3bf24054c69351333cbc06d60a",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r07_c45.parquet"
+    },
+    {
+      "identity": "72b66855431fd6b54d6846f22c773ed88bb2e587590f673e66b49e9877bcfb84",
+      "sha256": "32e6f344b749148139a15d0eb334f20ec8b7aefa8c9bebadd62761792f24009f",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r07_c46.parquet"
+    },
+    {
+      "identity": "7cc3b05afc11e0508954587b0e5cc44b5dc3d8c4aa4872f097edfdd7589435ce",
+      "sha256": "6f7f57e77f712a3f1c3c3c64fa516dfd2e2341f14709e5d25e8b4f22f05ffbdb",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r07_c47.parquet"
+    },
+    {
+      "identity": "b140d2fabde6d0640c296fb94852316d9421560848c4ecc69e381546fcec094a",
+      "sha256": "cf2fe2571c6e8163695f50265eba838d18ace8ec2032b36c6016a92518d170a7",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r07_c48.parquet"
+    },
+    {
+      "identity": "30938cf3fbf808f58ad3807daa6dacda453f25af93a5dbfd8ec13ee7d0b09401",
+      "sha256": "1b2377679e7e15af8adc787251a0d7f65104bc7767a8a122894b68bc13dc7d2b",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r08_c43.parquet"
+    },
+    {
+      "identity": "190d1c678eaab6d35a442506ca656d42307d45f156fd59bada16310750adbfe0",
+      "sha256": "6947fe44697971127525f908adb8b9b01294b4cbc763198465eb07cd99734143",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r08_c44.parquet"
+    },
+    {
+      "identity": "b1a865d94b44ca594fe69cc4115fa3b84c092180e6e7e439c7253bb0eb806a63",
+      "sha256": "7a890e6d5c18cb66e612d2309a4f54aecf6e03575d133a9b95906bf8cec548a5",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r08_c45.parquet"
+    },
+    {
+      "identity": "633ce60bf08a30149299a0c8eae7006a99f713204b527b3c283bf871c0200b1b",
+      "sha256": "ea260bda51c263eacd57bdbd3d26d5d7f588bda15a6bdbc7b3ff6385b90d0754",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r08_c46.parquet"
+    },
+    {
+      "identity": "0af7ccd39143e4d835b23e7f2debab34450fac7205b42aafa140f5a1923ff665",
+      "sha256": "c4e6702338c5823cabf3ce8f73b6ccbc199cdb7a17a6294fee11bd037c89ea0b",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r08_c47.parquet"
+    },
+    {
+      "identity": "c098ae43b55ddd657da25dd05dd9c17d7a0f0183622bd757d9eaed93abe172f7",
+      "sha256": "1c7baa21fa3de8e7af673a13b55d27e60a96deb341fffd3f6952e8b6cb53d9de",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r09_c41.parquet"
+    },
+    {
+      "identity": "2f5dd8af07ee78dd7bdb152e4b641e06076dcb41f4923f9dfdc0116b09d4402c",
+      "sha256": "7106eca1b6bfde7c042be8644da245fe1f377559067902caede9584337851cd0",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r09_c42.parquet"
+    },
+    {
+      "identity": "c689545ffe3bddf4cc565b0c61205956d0b5d0c3b82692c85fcdb93373b22db0",
+      "sha256": "441e6bdbff821f7bacc9c56db87b77c0d0ad9c6992c742b4abd0a503104a3cfa",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r09_c43.parquet"
+    },
+    {
+      "identity": "a21826c14e04e0e00a7854e5aedad6a8b060fef3751617bf2b4a521df6d666a4",
+      "sha256": "86fcf4f80d9b4945e2f3302bc0692a50bfc00c30f035b6b32713736a912fd418",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r09_c44.parquet"
+    },
+    {
+      "identity": "801f061dbe3ab1c15cc98fd6e8a142cb32a6387fd3f19732ee6e85aceed6bd5c",
+      "sha256": "a7ac6de4d3e65d0eab36efff724aa526ca0f48e1df5f9b17f6583744cdc7f135",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r09_c45.parquet"
+    },
+    {
+      "identity": "dccf0b14627003289a9c0330488d6ded2f875dfac5cf00cb7e653c74a775085a",
+      "sha256": "2484428b8da9bcaf0b082df3a769b5ee20c6215c3f19b34dc47b220abed27b3d",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r09_c46.parquet"
+    },
+    {
+      "identity": "e8b0006c7871fa0fb79cf089d988f60b89925464dbae40e3181a923a1abbcbe4",
+      "sha256": "39a1e3404ef91a5843f0a5db0797482ca02e5bfdd3abb47af4c3c67195f72cdf",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r09_c47.parquet"
+    },
+    {
+      "identity": "e4cd71cb311875cca296226a9c933f857928da6a38da7d392aafce76d0d908e5",
+      "sha256": "67c42f8727e808f3ef095d7d8d9fd2500ad3f693075c177510eb04b43be14f39",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r10_c43.parquet"
+    },
+    {
+      "identity": "4332588f3414977ab3716236fc075b119a0dbc45bb3df75f8e304080e169a890",
+      "sha256": "11a3e2be9754a0672d835a2ade59657881b266867aa80762a49c6d93f7fcef4b",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r10_c44.parquet"
+    },
+    {
+      "identity": "4fadfcea40685b21dd01a9360f53e1f355d393b7b28e81a25e35f1dc0fd9028b",
+      "sha256": "87f5480794c388f350f723288bc0563be04051f63768ad2b2bd6ea1a8e02f86d",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r10_c45.parquet"
+    },
+    {
+      "identity": "c2a9bed18ae229f2601cf1de19c876938f9191aca4decb09f356a6ea480057b6",
+      "sha256": "82089b9dd38d89b831a76e16d847394552651f446ad312db94cd403960038ce5",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r10_c46.parquet"
+    },
+    {
+      "identity": "3d2e3147254895ab7242769053cd7d53097fd507144f7d8f6f58ad439b6b3821",
+      "sha256": "44b435eb80079aaf64c7e8b49c655d03760bd60bb060e5e384adf3ccfe08f1f3",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r10_c47.parquet"
+    },
+    {
+      "identity": "a1ec627b197dc76513d7272ee1acf0d800fdc84a60114066793770972f9773c5",
+      "sha256": "665423c121d5a6ebf879c58674c4e6f41101ef9270ff7eb195b1d770ccb52f57",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r11_c45.parquet"
+    },
+    {
+      "identity": "f16af9d26a9eafcad95dda12b30e088edc1549f79b29d76fd963d81fc48c072c",
+      "sha256": "527ccc5f7e8a0729e9ac09ff0a10d379726bb9c270845ca818519b94260159ed",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r05_c46.parquet"
+    },
+    {
+      "identity": "3a01639738377304a9f73f7f33d6cebe2ff37b1709285ef12593b430697d3473",
+      "sha256": "c1708ab6136ef374a9ba48cb30e9d7ac738410dfb4f560dc72d8744c20fd1c04",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r05_c47.parquet"
+    },
+    {
+      "identity": "4b7a6db6dd8c7b3a5cb4f91881476ebad506f616274b56523ec52ca7396054af",
+      "sha256": "79bf2479364d4f18bafa94f6dd5f8e0cc326fa450ac91a025fc42f26e5171a68",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r06_c41.parquet"
+    },
+    {
+      "identity": "8df497d91f77ec11b17e918e1444bf180ac6c28b598bceee2dfb72cdfb2fa4e0",
+      "sha256": "888e6325755224ae7d61666b6ea5da05e26d0d1d0d49090337a6a2a5caac5f29",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r06_c42.parquet"
+    },
+    {
+      "identity": "388e43062d0ea3c146d8a8441fd5d974c891485dc5a0903c25defa4af5f9bce6",
+      "sha256": "e96a65092cab66852778c0794289bfc3d6ece8c3804b5fa6e28f3e1e6d47d8cf",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r06_c46.parquet"
+    },
+    {
+      "identity": "d96d0d77bf5251c25d3b3c01932e3896001dd414afaf59bd18214d0d13442fa3",
+      "sha256": "a3e06627e0a3761d9e211c436b49bb3ce081761f408ac0a624e75fa5639dfc84",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r06_c47.parquet"
+    },
+    {
+      "identity": "93a4bcce16cc880401ed7b0a4bd673b8bcec8f3ba350841fc6b3f42dd473dc04",
+      "sha256": "4c8c6c92b4bd53fad4d72839093bdaf26910aa820fbd5d724367e9b888aa8351",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r06_c48.parquet"
+    },
+    {
+      "identity": "39433276e26ab5e69a31aff66e029f05169e21253b92f21b1e4ec67bbb05ee35",
+      "sha256": "4431c3fd49eda03a87808d9e14538a92daf08e5962c79e461a43d48a4aa38be2",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r06_c49.parquet"
+    },
+    {
+      "identity": "e6b0b9bfeba38c51c5c7883554d6a6ab58e4cd1bc82031fbac9645f1830adcee",
+      "sha256": "5bb6291a2d1c675b19370774200bb14cb68b43767a5052e499503ddf6397a731",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r07_c40.parquet"
+    },
+    {
+      "identity": "b7aa44d687ddbec4a54bbeab2130122a8a0f9224ab03d8955142184022b33b77",
+      "sha256": "90aaf77800ba33a49cd7db8828c32968571e7ea1640d775269154d8c17f83259",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r07_c41.parquet"
+    },
+    {
+      "identity": "2ec37e115e5b7c7f2bd7d159e90d217e9f0f4e7f3e2acb7f93a1bd3b56083f23",
+      "sha256": "6bf7c90b8cc0f4b11f058d2f0a103019f4036179387e31a64865a88a3ccf3c17",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r07_c42.parquet"
+    },
+    {
+      "identity": "a0775af949f84013c5e67c1b095b312058f4a43e06ef0c154f1cbb0960b611fb",
+      "sha256": "2c234e00217a68c16703af2597bcbd6052b8e73b98f25cc41390a3e7d1663067",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r07_c44.parquet"
+    },
+    {
+      "identity": "688274748f44a71b45e3e73814c1a6952ccc828e6c513f25c60e95463717a946",
+      "sha256": "c7cd0dea26b19571d0282e00c751a51d2b2397041274075dbf18ccb7e9ce698c",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r07_c45.parquet"
+    },
+    {
+      "identity": "05a99413256eb230e538498609684927dc82abd2299d81f154b455f610f6ea9d",
+      "sha256": "191af05d3fd8070a21fee43d1c2a2bf0c802f5507bae1d604735972e0c112258",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r07_c46.parquet"
+    },
+    {
+      "identity": "50ef5cd493aa6554070543e687a875af0abe9b7bee590a1674b5f5698461b299",
+      "sha256": "857c1e64e3b543804527da8ae165930cf06e1cd74c84175fda2daf45e1d63705",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r07_c47.parquet"
+    },
+    {
+      "identity": "d94e7b98b5acec1cc6cf96b6d79132d04dc5057ca98d3f04a201a5672be2db50",
+      "sha256": "faa3146bc556202118cfcdfd8b938035bb80aa7b16cca8a1659d16c901729139",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r07_c48.parquet"
+    },
+    {
+      "identity": "309f8e51c80049be142c05f1f302f805329513a7e58b1ebfb9fd1acc4bcde0ad",
+      "sha256": "4346d86ab9001183e51212d74dcde51711ff657137e18a14247976e2c468c555",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r08_c43.parquet"
+    },
+    {
+      "identity": "0739f1df27154a67fa7d5bf761ba28358cf746cc409fec50d3928c3a26e48e4e",
+      "sha256": "7b50c3124ac11393d1ce6be1e76874a1427d54c4481ebe10e69ca052c8c04e28",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r08_c44.parquet"
+    },
+    {
+      "identity": "8e4644b112892ba741623aa3f18efde2726b833239e3cad0663d6c7dffe83656",
+      "sha256": "e78eb5f4b01e7edc73cb77e84945f2ad242953c2823e40ececd98fba634b8b41",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r08_c45.parquet"
+    },
+    {
+      "identity": "7c50e3951c3f2fcc1a1257d7f28ba0452a4c9826c1e1d292af04d7fb5cb636c7",
+      "sha256": "ed7ba49df8eeab5910966ce9888b01d4521d1201bcb6095dc8f2f72ac407d1b3",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r08_c46.parquet"
+    },
+    {
+      "identity": "e8c11e5e3e8fc7ba3bd3e6eeec6082e8983b616aac9bf2013bc8c4fb79252fc2",
+      "sha256": "37102afbe6a3089bb7b223d3f83add0ef48eeb40433129d8aff066f511636fbf",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r08_c47.parquet"
+    },
+    {
+      "identity": "6c0c61b54d1398d0acea690c04e9e54cd21970abd1408e9e7f90eebc8ea92ed8",
+      "sha256": "bb457a443c86fa0fd420813c3b5c8c43e1127199d749834fbb614f83a0f733ca",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r09_c41.parquet"
+    },
+    {
+      "identity": "89de26e26e51b73a50ad321a5c5bc7783afb9bd0a933368be75b73bf7d9af28d",
+      "sha256": "ba7fed8cb13a149ab6868fec64ab481d468cff8532ea72e095c0c97bf9f61a45",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r09_c42.parquet"
+    },
+    {
+      "identity": "123c71b0034dfd072f67cbbdda4a51937223eb2026350d11a7d56f60a9b8c4cf",
+      "sha256": "060d8fac7ea7d6410dcd1a4f8df580e9a34a0bf94ef82675a8c9d02bdb70a21c",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r09_c43.parquet"
+    },
+    {
+      "identity": "c80944178d3e1a21149c99814c619ef85e42021eda6a5453e80466aedb924727",
+      "sha256": "f617cf8918d29d40453c846052644dc8291caae95fe1d9df048864e67e336531",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r09_c44.parquet"
+    },
+    {
+      "identity": "4994563afcf97aa1b047ad2a3140c60c389342494a1c5fb5f54e6da035b48cc4",
+      "sha256": "7eb3cf933d4546b4aec90444fa98b32e963fcae8e1e976aa43ee131bc970ca5d",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r09_c45.parquet"
+    },
+    {
+      "identity": "6e282e8d392e54c61485425c690886280dc9083f5e112d1b5d02b0ea85f83bb9",
+      "sha256": "3f0f71e93d740b0ee902b90a17d22e61cc28bcbc1047f94529a7fc68effbc2a3",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r09_c46.parquet"
+    },
+    {
+      "identity": "e79d3b0b049ddf490acb09a727fa3ec71f1035433eff7e5d72faf4e2cd64fbeb",
+      "sha256": "3d2fcd58f88978ccae3fd4384662336f1cc1452d157bf4f71803dc362207032d",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r09_c47.parquet"
+    },
+    {
+      "identity": "ad6663cfb85553b238a808f3143ae7af65cda730dabdcee7ebdeb6c234efd435",
+      "sha256": "9ff5c936f43b311192b1de7c097fcf63dc5865ed01981087ffb94b614d5b6b33",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r10_c43.parquet"
+    },
+    {
+      "identity": "4b6c67ce15703eef52851da9f730d4c4599938d0252845178ecf018cd754f8d2",
+      "sha256": "4b9ca43f4ce9c69c7f54909dc0336b145cacc6de43b3811841687ca406d38ff5",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r10_c44.parquet"
+    },
+    {
+      "identity": "7417a96ea212534c6198513dbfa72cde5d9e407f08eb51b09b682b27ca170746",
+      "sha256": "b7c5be9d063526a5fc5d4584554a8310c8faa4c657243e6d271bf612379f1837",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r10_c45.parquet"
+    },
+    {
+      "identity": "6bdf1156d0f75eb08c42ebd08dd17d0c8317a0b19b71db0448b680ef109f5bce",
+      "sha256": "3bba46550c82931137e5c631cd32b26a18f87eddc0d374b7fcc6a167bbd149a9",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r10_c46.parquet"
+    },
+    {
+      "identity": "d3e539646b1877f9f7427c871a4e8e66e9f0cda9ed79753b894d43e9ba7d9fb0",
+      "sha256": "2f4614916a0eb7b20ef7993556d35c768c8f27e47a4e9fad4c5e0a3dbbcc34f9",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r10_c47.parquet"
+    },
+    {
+      "identity": "5c84315ed43133b71d75bd4a7a7de12e0e573bbe15e5422e54e613a0dd3439a5",
+      "sha256": "0f31f1f9d36d34727cc36d09e48a9bf3ab0bb5c3c7f88c659465db7eb90a768e",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1982/r11_c45.parquet"
+    },
+    {
+      "identity": "592301e510b853c110e2a04958ff8ecc29a70a850da9a72934cd0dc321388afc",
+      "sha256": "d3966bd8c08b0bb72aba1af20c825914b4fd66f3334f727dc82282ca0dff21b7",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r05_c46.parquet"
+    },
+    {
+      "identity": "bd54014546f0495ee52c6aa0773709814e6e59e0aa6156408fe23cfa5d97dff7",
+      "sha256": "284b7b2bce72d57637ed5e4a59e76aed5f6a9c3c6bf5cfc85537dd8ad7bf4d2c",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r05_c47.parquet"
+    },
+    {
+      "identity": "d08f89484f810018423a1ecb9ac01f4a3c7fde5e4974d890a43548249b7f26ae",
+      "sha256": "73402f9f7eb34f971a7f50cdc6043610091595beff4f0d36c58b5478fb18b79f",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r06_c41.parquet"
+    },
+    {
+      "identity": "5d132fdfed07849c1cca8d83be5e6fd5e2bcbefc0f629953c12dade626b80328",
+      "sha256": "caf2e1b2d1ec0b416736c21754a2de30dde8bd798c681ecf05fab46ba76b11d4",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r06_c42.parquet"
+    },
+    {
+      "identity": "e3fd1b8c9c1ee5fcc9fc7ace5f2ff4cef453dc72fe161a0a312803bf72a7581f",
+      "sha256": "9b3a2bfa802cb87339e68d603c48921bd3091d533b13705b266776142757a427",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r06_c46.parquet"
+    },
+    {
+      "identity": "c5a059ae67b517a4adae4983da9c9086d56a67a105a804133dcf2a2f2e4f5ef5",
+      "sha256": "b83545c13fcdf0872d20283aca0c6df559b1120a58dc2c0276b078df65eefd7b",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r06_c47.parquet"
+    },
+    {
+      "identity": "ab63abbaea30f845a8ddd075b82fdfb84cb61fda154aeb3953fb094d232cd2d8",
+      "sha256": "3e1e80cec5607f0e6adf73dfdcec2bef23040b8ca80d0e7f61c2336b68e52135",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r06_c48.parquet"
+    },
+    {
+      "identity": "d6ab8a791ed1cdf5a53e644485293f9ed10c96b68141f6127b962d226b86bb83",
+      "sha256": "988da6cd5155ec3fc006047c7e546e0f938929875a3e0a366cc780fac7328b38",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r06_c49.parquet"
+    },
+    {
+      "identity": "09fc687fded5799f04788476656c7140a1af1f58f6693013b810f8ba993ffdad",
+      "sha256": "5946dc3d61bffb23c9c182eb0eebf5bfaa6948c509f828e92cd45ac7d3f5b2e2",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r07_c40.parquet"
+    },
+    {
+      "identity": "beb3b774b5df2ab3460c91472bb44c87fb8783ebd7f5d8ba27aff44252d99675",
+      "sha256": "d30429ae6f828867d2cc14ed39d3883bdd04ddee4a207d0ef2bdff912f09e772",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r07_c41.parquet"
+    },
+    {
+      "identity": "db14dffe367277d4229acf8356a963992fd0b226af9c55cd07da3d807a9bcba2",
+      "sha256": "0b9c5f6586fff1302243804e48de5e9f65d4948d16de08dcb68bda58c9e0dccc",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r07_c42.parquet"
+    },
+    {
+      "identity": "ffa43d1a6d217da973e112e8adddcc86ed892fd6a041ef4f0c55fafb5ad3e607",
+      "sha256": "74c39f890b1d910c54866c749afaeb2fd3459a6253a7e07dcebec5243ae5d789",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r07_c44.parquet"
+    },
+    {
+      "identity": "267a47f386b8c8553fb8cac5bbfda87c95b4786454f7d05a42bb82d68ce44eeb",
+      "sha256": "48044b9196ae6e47d7d99f4d2ea978c97ab4e9b792699e2b5ce4deb7d37055c9",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r07_c45.parquet"
+    },
+    {
+      "identity": "6e2b25492876fd3221bf7b0dc0065c99abe05a72e3d2a448455dd8aa186a25b3",
+      "sha256": "1afb83bdec688663b8a85cf2fb2f2296e9802f7b2f02b80e8267728ddfc92a13",
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1983/r07_c46.parquet"
+    }
+  ],
+  "actual_derived_rows": 1095,
+  "actual_pentad_rows": 219,
+  "numerical_tolerance": {
+    "derived_rtol": 0,
+    "derived_atol": 0,
+    "pentad_rtol": 1e-12,
+    "pentad_atol": 1e-10
+  }
+}

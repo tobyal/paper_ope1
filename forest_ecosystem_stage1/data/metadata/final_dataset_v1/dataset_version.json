@@ -1,0 +1,26 @@
+{
+  "generated_utc": "2026-12-07T06:56:02.295578+00:00",
+  "status": "FINAL_DATASET_READY",
+  "frozen": true,
+  "scientific_experiments_allowed": true,
+  "selected_acquisition_grids": 31837,
+  "forest_groups_historical_union": 47539,
+  "published_rows": {
+    "forest_grid_attributes": 441917,
+    "climate_daily": 465138570,
+    "hydrology_pentad": 92964040,
+    "ecological_timeseries": 39362292,
+    "forest_annual_attributes": 1188475,
+    "disturbance_history": 12455218,
+    "sif_validation": 3915951
+  },
+  "ecological_dates_published": 828,
+  "fire_months_published": 242,
+  "landcover_years_published": 18,
+  "D5": "NOT_ADOPTED",
+  "D10_calendar_complete": true,
+  "final_acceptance_audit_complete": true,
+  "reason": "Complete national calendars, per-grid/type/year QA, immutable source/code inventory and final acceptance passed.",
+  "acceptance_audit_sha256": "1db2fe41e30779f7be3e40094f0559306eede99cde098101c2a72180dc759088",
+  "dataset_checksums_sha256": "9ae85afc3cf0e1a08be9bb5a832b14b84dc025d39d005075b1918e0f82bc9275"
+}

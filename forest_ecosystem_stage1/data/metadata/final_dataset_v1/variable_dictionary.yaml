@@ -1,0 +1,2351 @@
+version_state: FROZEN
+source_code_sha256: 93a12a1c747e18aa5769060ec69ee272054de7c818b2460b32a4448b50f04508
+tables:
+  forest_grid_attributes:
+    published_schema_available: true
+    physical_directory: data/processed/final_research_dataset_v1/forest_grid_attributes
+    fields:
+      grid_row:
+        storage_type: int64
+        units: integer identifier/index
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      grid_col:
+        storage_type: int64
+        units: integer identifier/index
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      grid_id:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      longitude:
+        storage_type: double
+        units: degree east
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      latitude:
+        storage_type: double
+        units: degree north
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_map_year:
+        storage_type: int64
+        units: calendar year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      previous_forest_map_year:
+        storage_type: double
+        units: calendar year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      total_grid_area:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      grid_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      natural_mapped_area:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      planted_mapped_area:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      total_mapped_forest_area:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      unknown_or_nodata_area:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      mapped_forest_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      natural_share_of_mapped_forest:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      planted_share_of_mapped_forest:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      area_method:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      grid_version:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_identity_uncertainty:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      natural_same_type_overlap_area:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      natural_historical_stability_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      natural_target_fraction_of_grid:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      natural_eligible:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      natural_exclusion_reasons:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      planted_same_type_overlap_area:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      planted_historical_stability_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      planted_target_fraction_of_grid:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      planted_eligible:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      planted_exclusion_reasons:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+    logical_filter: grid_id in frozen spatial_grid_registry; per-year scientific use
+      additionally requires eligible_at_map_year where applicable
+  climate_daily:
+    published_schema_available: true
+    physical_directory: data/processed/final_research_dataset_v1/climate_daily
+    fields:
+      temperature_2m:
+        storage_type: double
+        units: K
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      dewpoint_temperature_2m:
+        storage_type: double
+        units: K
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      total_precipitation_sum:
+        storage_type: double
+        units: m per day
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      surface_solar_radiation_downwards_sum:
+        storage_type: double
+        units: J m-2 per day
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      volumetric_soil_water_layer_1:
+        storage_type: double
+        units: m3 m-3
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      volumetric_soil_water_layer_2:
+        storage_type: double
+        units: m3 m-3
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      volumetric_soil_water_layer_3:
+        storage_type: double
+        units: m3 m-3
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      grid_id:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      date:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_reuse:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      temperature_c:
+        storage_type: double
+        units: degree C
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      precipitation_mm:
+        storage_type: double
+        units: mm per source day
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      solar_radiation_mj:
+        storage_type: double
+        units: MJ m-2 per source day
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      vpd_kpa:
+        storage_type: double
+        units: kPa
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      rootzone_soil_moisture:
+        storage_type: double
+        units: m3 m-3
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_values_complete:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+    logical_filter: grid_id in frozen spatial_grid_registry; per-year scientific use
+      additionally requires eligible_at_map_year where applicable
+  hydrology_pentad:
+    published_schema_available: true
+    physical_directory: data/processed/final_research_dataset_v1/hydrology_pentad
+    fields:
+      grid_id:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      date:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_start:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_end:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      pentad:
+        storage_type: int64
+        units: calendar pentad index 1..73
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      observed_calendar_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      calendar_complete:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      temperature_2m_valid_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      temperature_2m_mean:
+        storage_type: double
+        units: K
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      dewpoint_temperature_2m_valid_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      dewpoint_temperature_2m_mean:
+        storage_type: double
+        units: K
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      total_precipitation_sum_valid_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      total_precipitation_sum_mean:
+        storage_type: double
+        units: m per day
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      surface_solar_radiation_downwards_sum_valid_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      surface_solar_radiation_downwards_sum_mean:
+        storage_type: double
+        units: J m-2 per day
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      volumetric_soil_water_layer_1_valid_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      volumetric_soil_water_layer_1_mean:
+        storage_type: double
+        units: m3 m-3
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      volumetric_soil_water_layer_2_valid_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      volumetric_soil_water_layer_2_mean:
+        storage_type: double
+        units: m3 m-3
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      volumetric_soil_water_layer_3_valid_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      volumetric_soil_water_layer_3_mean:
+        storage_type: double
+        units: m3 m-3
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      temperature_c_valid_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      temperature_c_mean:
+        storage_type: double
+        units: degree C
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      precipitation_mm_valid_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      precipitation_mm_mean:
+        storage_type: double
+        units: mm per source day
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      solar_radiation_mj_valid_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      solar_radiation_mj_mean:
+        storage_type: double
+        units: MJ m-2 per source day
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      vpd_kpa_valid_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      vpd_kpa_mean:
+        storage_type: double
+        units: kPa
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      rootzone_soil_moisture_valid_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      rootzone_soil_moisture_mean:
+        storage_type: double
+        units: m3 m-3
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      precipitation_mm_sum:
+        storage_type: double
+        units: mm per pentad
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      solar_radiation_mj_sum:
+        storage_type: double
+        units: MJ m-2 per pentad
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+    logical_filter: grid_id in frozen spatial_grid_registry; per-year scientific use
+      additionally requires eligible_at_map_year where applicable
+  ecological_timeseries:
+    published_schema_available: true
+    physical_directory: data/processed/final_research_dataset_v1/ecological_timeseries
+    fields:
+      grid_id:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_type:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      group_index:
+        storage_type: int32
+        units: integer identifier/index
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_map_year:
+        storage_type: int64
+        units: calendar year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      target_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      eligible_at_map_year:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      historical_stability_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      previous_forest_map_year:
+        storage_type: double
+        units: calendar year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      mapped_forest_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_weight_sum:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_weighted_sum:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_weighted_sum_of_squares:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_valid_pixel_count:
+        storage_type: double
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_qa_rejected_pixel_count:
+        storage_type: double
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_source_supported_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_observation_doy_min:
+        storage_type: double
+        units: day of year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_observation_doy_max:
+        storage_type: double
+        units: day of year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_observation_doy_weighted_sum:
+        storage_type: double
+        units: day of year * m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_weight_sum:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_weighted_sum:
+        storage_type: double
+        units: kg C per source composite
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_weighted_sum_of_squares:
+        storage_type: double
+        units: kg2 C2 m-2 per source-composite squared
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_valid_pixel_count:
+        storage_type: double
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_qa_rejected_pixel_count:
+        storage_type: double
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_source_supported_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_weight_sum:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_weighted_sum:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_weighted_sum_of_squares:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_valid_pixel_count:
+        storage_type: double
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_qa_rejected_pixel_count:
+        storage_type: double
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_source_supported_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_observation_doy_min:
+        storage_type: double
+        units: day of year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_observation_doy_max:
+        storage_type: double
+        units: day of year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_observation_doy_weighted_sum:
+        storage_type: double
+        units: day of year * m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_gpp_weight_sum:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_gpp_weighted_sum:
+        storage_type: double
+        units: kg C per source composite
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_gpp_weighted_sum_of_squares:
+        storage_type: double
+        units: kg2 C2 m-2 per source-composite squared
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_gpp_valid_pixel_count:
+        storage_type: double
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_gpp_qa_rejected_pixel_count:
+        storage_type: double
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_gpp_source_supported_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_source_present_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_source_present_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_weighted_mean:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_weighted_std:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_valid_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_valid_area_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_sufficient_valid_forest_area:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_observation_doy_mean:
+        storage_type: double
+        units: day of year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_weighted_mean:
+        storage_type: double
+        units: kg C m-2 per source composite
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_weighted_std:
+        storage_type: double
+        units: kg C m-2 per source composite
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_valid_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_valid_area_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_sufficient_valid_forest_area:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_weighted_mean:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_weighted_std:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_valid_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_valid_area_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_sufficient_valid_forest_area:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_evi_observation_doy_mean:
+        storage_type: double
+        units: day of year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_gpp_weighted_mean:
+        storage_type: double
+        units: kg C m-2 per source composite
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_gpp_weighted_std:
+        storage_type: double
+        units: kg C m-2 per source composite
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_gpp_valid_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_gpp_valid_area_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_gpp_sufficient_valid_forest_area:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      date:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_start:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_source_period_end:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_source_period_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_analysis_period_end:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_period_end:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_period_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_end:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_daily_mean:
+        storage_type: double
+        units: kg C m-2 day-1 (composite rate)
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_gpp_daily_mean:
+        storage_type: double
+        units: kg C m-2 day-1 (composite rate)
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_units:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_daily_mean_units:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_units:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_map_age_years:
+        storage_type: int64
+        units: year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_identity_uncertainty:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_period_crosses_calendar_year:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_period_crosses_forest_map_switch:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      qa_version:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      processing_calendar_complete:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_source_observation_present:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_source_observation_present:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      observation_status:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      evi_reused_stage1b_processing_id:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_reused_stage1b_processing_id:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_distribution:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_source_repair_revision:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      joint_coordinate_precision_support_policy:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+    logical_filter: grid_id in frozen spatial_grid_registry; per-year scientific use
+      additionally requires eligible_at_map_year where applicable
+  forest_annual_attributes:
+    published_schema_available: true
+    physical_directory: data/processed/final_research_dataset_v1/forest_annual_attributes
+    fields:
+      grid_id:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_type:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      group_index:
+        storage_type: int32
+        units: integer identifier/index
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_map_year:
+        storage_type: int64
+        units: calendar year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      target_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      eligible_at_map_year:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      historical_stability_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      previous_forest_map_year:
+        storage_type: double
+        units: calendar year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      mapped_forest_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_supported_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      elevation_valid_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      elevation_weighted_sum:
+        storage_type: double
+        units: variable unit * m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      elevation_weighted_sum_of_squares:
+        storage_type: double
+        units: variable unit squared * m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      slope_valid_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      slope_weighted_sum:
+        storage_type: double
+        units: variable unit * m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      slope_weighted_sum_of_squares:
+        storage_type: double
+        units: variable unit squared * m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      native_area_numerical_excess_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      unsupported_source_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      processing_calendar_complete:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      geometry_precision_relative_tolerance:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      elevation_mean:
+        storage_type: double
+        units: m
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      elevation_std:
+        storage_type: double
+        units: m
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      elevation_valid_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      elevation_unknown_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      slope_mean:
+        storage_type: double
+        units: degree
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      slope_std:
+        storage_type: double
+        units: degree
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      slope_valid_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      slope_unknown_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      elevation_units:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      slope_units:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      terrain_temporal_support:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      classified_valid_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      valid_pixel_count:
+        storage_type: double
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_1_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_2_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_3_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_4_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_5_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_6_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_7_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_8_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_9_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_10_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_11_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_12_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_13_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_14_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_15_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_16_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_17_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      classification_value_present_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      unknown_classification_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      classified_valid_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_1_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_2_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_3_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_4_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_5_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_6_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_7_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_8_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_9_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_10_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_11_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_12_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_13_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_14_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_15_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_16_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      lc_17_share_of_valid_area:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_end:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_age_status:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      landcover_temporal_caveat:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      date:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_start:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_map_age_years:
+        storage_type: int64
+        units: year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_observation_present:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      classification_value_present_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      classification_QA_rejected_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+    logical_filter: grid_id in frozen spatial_grid_registry; per-year scientific use
+      additionally requires eligible_at_map_year where applicable
+  disturbance_history:
+    published_schema_available: true
+    physical_directory: data/processed/final_research_dataset_v1/disturbance_history
+    fields:
+      grid_id:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_type:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      group_index:
+        storage_type: int32
+        units: integer identifier/index
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_map_year:
+        storage_type: int64
+        units: calendar year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      target_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      eligible_at_map_year:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      historical_stability_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      previous_forest_map_year:
+        storage_type: double
+        units: calendar year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      mapped_forest_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_supported_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      valid_observed_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      burned_area_sum_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      valid_pixel_count:
+        storage_type: double
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      qa_rejected_pixel_count:
+        storage_type: double
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      burn_doy_min:
+        storage_type: double
+        units: day of year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      burn_doy_max:
+        storage_type: double
+        units: day of year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      burn_doy_area_weighted_sum:
+        storage_type: double
+        units: day of year * m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_present_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      burned_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      burned_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      unobserved_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      valid_observed_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      burn_doy_mean:
+        storage_type: double
+        units: day of year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_end:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      disturbance_kind:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      burn_date_information:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_observation_present:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      date:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_start:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_map_age_years:
+        storage_type: int64
+        units: year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      processing_calendar_complete:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      valid_land_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      known_water_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      loss_code_0_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_1_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_2_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_3_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_4_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_5_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_6_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_7_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_8_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_9_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_10_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_11_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_12_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_13_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_14_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_15_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_16_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_17_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_18_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_19_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_20_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original static source classification; only use loss years
+          no later than the observation date. Use annual_loss_area_m2 for the matching
+          annual event.
+      loss_code_21_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original source evidence only; exclude from all 1990-2020
+          predictors, controls and sample selection because it describes future loss.
+      loss_code_22_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original source evidence only; exclude from all 1990-2020
+          predictors, controls and sample selection because it describes future loss.
+      loss_code_23_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original source evidence only; exclude from all 1990-2020
+          predictors, controls and sample selection because it describes future loss.
+      loss_code_24_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original source evidence only; exclude from all 1990-2020
+          predictors, controls and sample selection because it describes future loss.
+      loss_code_25_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original source evidence only; exclude from all 1990-2020
+          predictors, controls and sample selection because it describes future loss.
+      native_area_numerical_excess_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      unsupported_source_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      geometry_precision_relative_tolerance:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      unknown_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      post_2020_loss_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+        temporal_usage: Original source evidence only; exclude from all 1990-2020
+          predictors, controls and sample selection because it describes future loss.
+      annual_loss_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      annual_loss_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      disturbance_date_uncertainty:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+    logical_filter: grid_id in frozen spatial_grid_registry; per-year scientific use
+      additionally requires eligible_at_map_year where applicable
+  sif_validation:
+    published_schema_available: true
+    physical_directory: data/processed/final_research_dataset_v1/sif_validation
+    fields:
+      grid_id:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      longitude:
+        storage_type: double
+        units: degree east
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      latitude:
+        storage_type: double
+        units: degree north
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      total_grid_area:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      date:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_start:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      period_end:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_nominal_period_end:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_nominal_period_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      analysis_period_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      year_end_source_bound_not_explicit:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      temporal_support_status:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      eligible_within_2020_without_future_support_assumption:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_map_year:
+        storage_type: int64
+        units: calendar year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_map_age_years:
+        storage_type: int64
+        units: year
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      mapped_forest_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      natural_share_of_mapped_forest:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      planted_share_of_mapped_forest:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      forest_specific_observation:
+        storage_type: bool
+        units: boolean flag
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      sif_dc_area_weighted_mean:
+        storage_type: double
+        units: mW/m2/nm/sr
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      sif_dc_between_native_cell_std:
+        storage_type: double
+        units: mW/m2/nm/sr
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      sif_dc_valid_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      sif_dc_valid_area_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      sif_dc_contributing_native_cells:
+        storage_type: int64
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      cloud_fraction_area_weighted_mean:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      cloud_fraction_between_native_cell_std:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      cloud_fraction_valid_area_m2:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      cloud_fraction_valid_area_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      cloud_fraction_contributing_native_cells:
+        storage_type: int64
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      n_area_weighted_mean:
+        storage_type: double
+        units: source oversampling mean pixel count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      n_between_native_cell_std:
+        storage_type: double
+        units: source oversampling mean pixel count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      n_valid_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      n_valid_area_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      n_contributing_native_cells:
+        storage_type: int64
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      observation_count_area_allocated:
+        storage_type: double
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      sif_dc_std_area_weighted_mean:
+        storage_type: double
+        units: mW/m2/nm/sr
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      sif_dc_std_between_native_cell_std:
+        storage_type: double
+        units: mW/m2/nm/sr
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      sif_dc_std_valid_area_m2:
+        storage_type: double
+        units: m2
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      sif_dc_std_valid_area_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      sif_dc_std_contributing_native_cells:
+        storage_type: int64
+        units: count; area-allocated observations may be fractional
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      cloud_fraction_std_area_weighted_mean:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      cloud_fraction_std_between_native_cell_std:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      cloud_fraction_std_valid_area_m2:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      cloud_fraction_std_valid_area_fraction:
+        storage_type: double
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      cloud_fraction_std_contributing_native_cells:
+        storage_type: int64
+        units: '1'
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      sif_units:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_file:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      source_sha256:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      ecological_period_start:
+        storage_type: string
+        units: text or ISO-8601 date; see temporal semantics
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+      gpp_period_overlap_days:
+        storage_type: int64
+        units: day count
+        nullable: true
+        missing_semantics: NaN/null retains no valid support or unknown value; processing
+          absence is tracked separately.
+    logical_filter: grid_id in frozen spatial_grid_registry; per-year scientific use
+      additionally requires eligible_at_map_year where applicable
+unreviewed_numeric_fields: []
+forest_identity: Strictly earlier CVP map; acquisition union does not define past
+  annual samples; 1990 identity unavailable.
+QA: Original Stage1B strict native masks; no response-based sample filtering or missing-value
+  imputation.
+derived_formulas:
+  temperature_c: temperature_2m - 273.15
+  precipitation_mm: total_precipitation_sum * 1000
+  solar_radiation_mj: surface_solar_radiation_downwards_sum / 1e6
+  vpd_kpa: 0.6108 exp(17.27 T/(T+237.3)) - 0.6108 exp(17.27 Td/(Td+237.3)); T,Td in
+    Celsius; daily-mean nonlinear approximation
+  rootzone_soil_moisture: 0.07 layer1 + 0.21 layer2 + 0.72 layer3
+  gpp_daily_mean: source composite total / actual 5,6,8-day period; not independent
+    daily measurements
+pentad_rule: 73 bins per calendar year, last bin 5 or 6 days; a variable aggregate
+  is null if any expected day or value is missing.
+VPD_source: https://www.fao.org/4/x0490e/x0490e07.htm
+SIF_source_units: mW/m2/nm/sr
+SIF_semantics_file: D10_processing_semantics.json
+shared_SIF: One coarse mixed observation per grid/date; never independent planted/natural
+  measurements.
+D5: NOT_ADOPTED; absent age values must not be replaced with V2 data or fabricated
+  age.

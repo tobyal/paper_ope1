@@ -1,0 +1,22 @@
+# Host-specific overrides only. The Stage 1B configuration and provenance stay intact.
+mode: stage1c_national
+raw_storage_root: /mnt/sda/ubuntu/lkx/papers/paper_ope1_stage1c/forest_ecosystem_stage1/data/raw
+existing_project_root: /mnt/sda/ubuntu/lkx/papers/paper_ope1
+python_runtime: /mnt/sda/ubuntu/lkx/papers/paper_ope1_stage1c/.venv_stage1c_py312/bin/python
+seven_zip: /usr/bin/7z
+http_proxy: http://127.0.0.1:17892
+proxy_domains: [googleapis.com, google.com, googleusercontent.com, figshare.com]
+# 17892 is an inspected and tested SSH reverse forward on the SERVER.
+# STAC, Hansen and Zenodo use direct networking. COG/SRTM may explicitly use
+# the verified forward through FOREST_COG_PROXY / FOREST_STATIC_PROXY.
+gee_project: myproject-516718
+google_console_authuser: 1
+project_storage_budget_gib: 250
+minimum_free_gib: 40
+workers: 8
+max_retries: 2
+minimum_request_interval_seconds: 0.35
+connect_timeout_seconds: 20
+read_timeout_seconds: 120
+automatic_national_modis_download: true
+adaptive_execution_control: data/metadata/performance/control.json
