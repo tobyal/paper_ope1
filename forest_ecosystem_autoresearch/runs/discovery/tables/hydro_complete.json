@@ -1,0 +1,9 @@
+{
+  "stage": "discovery",
+  "grids": 26112,
+  "confirmation_rows_used": 0,
+  "hydro_years": [
+    1981,
+    2014
+  ]
+}

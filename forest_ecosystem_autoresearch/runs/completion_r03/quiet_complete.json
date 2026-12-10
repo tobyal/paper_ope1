@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "exploratory_after_confirmation": true,
+  "target_events": 1591,
+  "events_with_quiet_candidate": 364,
+  "matched_events": 122,
+  "matched_distinct_grids": 111,
+  "quiet_event_year_pairs": 127,
+  "code_sha256": "b65dd72d3a68b0a1afc42a0fe7612c70f46d9bc26ad24ac058b628cdc59351f9"
+}

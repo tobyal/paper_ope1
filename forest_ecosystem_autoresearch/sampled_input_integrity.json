@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": "data/processed/final_research_dataset_v1/forest_grid_attributes/block=0000/part.parquet",
+      "bytes": 76408,
+      "sha256": "345b665d6d3589e399a646b5aa177a8df950401181033362ae4959501a19c36e"
+    },
+    {
+      "path": "data/processed/final_research_dataset_v1/forest_grid_attributes/block=0123/part.parquet",
+      "bytes": 96839,
+      "sha256": "0b604a9d23e6e4959b36f8198aa37eccaf4b348d3520e4bdb60fdf34a83a971b"
+    },
+    {
+      "path": "data/processed/final_research_dataset_v1/forest_grid_attributes/block=0246/part.parquet",
+      "bytes": 94843,
+      "sha256": "b433c6c18afbd2e1196898113f4be6b566a47b9b38347e218cc09226031f7945"
+    },
+    {
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1981/r05_c46.parquet",
+      "bytes": 355656,
+      "sha256": "2b2cf80164c59d96146e6824d9aeca4798d10599cff0b8da14edb500b70c0414"
+    },
+    {
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=1998/r05_c46.parquet",
+      "bytes": 360092,
+      "sha256": "bb51043ddf67d3c98d2c662fc371f09f55aba7be6b459dd4b046ac70c140c95a"
+    },
+    {
+      "path": "data/processed/final_research_dataset_v1/hydrology_pentad/year=2014/r11_c45.parquet",
+      "bytes": 1725340,
+      "sha256": "37b8c6c33a5f4ef4a8cc01767bf8f9dc8bf8df8b680ca53a3d5cd9fb9b208dd4"
+    },
+    {
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2003/2003-01-01.parquet",
+      "bytes": 12185511,
+      "sha256": "d40207b6ef1ecff052b74beab3c57d0314dfd9e8586a68578e7236fe4036fcb9"
+    },
+    {
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2009/2009-01-01.parquet",
+      "bytes": 12784954,
+      "sha256": "f4d8abf35c731dc4c5cd6a69297ea02b766d2df1384b036de7e81b4f9f8444a7"
+    },
+    {
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2014/2014-12-27.parquet",
+      "bytes": 15195771,
+      "sha256": "4ad2f2339ac425f38712de692b280bb64b6879075b13401a57e30394efcecc94"
+    }
+  ]
+}

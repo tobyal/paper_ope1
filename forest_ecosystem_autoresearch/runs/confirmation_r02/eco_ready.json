@@ -1,0 +1,24 @@
+{
+  "historical_reference_years": [
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014
+  ],
+  "target_time_years": [
+    2017,
+    2018,
+    2019,
+    2020
+  ],
+  "internal_outcomes_read": false,
+  "source_code_sha256": "e6132db0303fb012bd1756f900931997ad3a8dfc7dd076ba13b573442e46639d"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "transfer_test_used_for_tuning": false,
+  "previously_opened_arms": [
+    "temporal",
+    "space_calibrated",
+    "joint_calibrated"
+  ],
+  "n_model_comparisons": 30,
+  "training_complete_cases": 7093,
+  "code_sha256": "cfb9de09a550e8bec626c84a91ddeff4585bf2c6be9be0bbffe766677e5cf843"
+}

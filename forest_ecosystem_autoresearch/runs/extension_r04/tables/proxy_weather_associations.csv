@@ -1,0 +1,85 @@
+feature,estimate,lo95,hi95,feature_within_grid_sd,events,grids,blocks,sample,target,block,unit
+speed_pp_per_pentad,0.021657343542134524,-0.04216319272839344,0.08181934203937777,2.7729221395011576,1393,566,60,common_evi_gpp_discovery,evi,block_2,target SD per predictor within-grid SD
+dry_pentads,-0.0670333347907292,-0.1690668464605117,-0.003772269913303471,3.059689934148421,1393,566,60,common_evi_gpp_discovery,evi,block_2,target SD per predictor within-grid SD
+first_minimum_percentile,-0.05177166835114802,-0.13775801027707785,0.011403985826709078,3.415172596558113,1393,566,60,common_evi_gpp_discovery,evi,block_2,target SD per predictor within-grid SD
+dry_vpd_kpa,0.005728331579926443,-0.09223846655790804,0.07720068665727349,0.16745288290295926,1393,566,60,common_evi_gpp_discovery,evi,block_2,target SD per predictor within-grid SD
+dry_temperature_c,0.021085167534848032,-0.046722236803819796,0.11063801625385707,2.0656731600863236,1393,566,60,common_evi_gpp_discovery,evi,block_2,target SD per predictor within-grid SD
+dry_precipitation_mm_day,0.00666826642351018,-0.0862729674036368,0.10048583777090465,0.8990000910929545,1393,566,60,common_evi_gpp_discovery,evi,block_2,target SD per predictor within-grid SD
+days_since_previous_recovery_capped,0.03033771851480848,-0.026287966584255265,0.09293995435944612,98.78133502883286,1393,566,60,common_evi_gpp_discovery,evi,block_2,target SD per predictor within-grid SD
+speed_pp_per_pentad,0.03597725546781312,-0.027196250859153615,0.09409747579880229,2.7729221395011576,1393,566,60,common_evi_gpp_discovery,gpp,block_2,target SD per predictor within-grid SD
+dry_pentads,0.048051722711712284,-0.04887101704571154,0.1399068713856896,3.059689934148421,1393,566,60,common_evi_gpp_discovery,gpp,block_2,target SD per predictor within-grid SD
+first_minimum_percentile,0.035418138318838395,-0.03397140589975068,0.09549671576145288,3.415172596558113,1393,566,60,common_evi_gpp_discovery,gpp,block_2,target SD per predictor within-grid SD
+dry_vpd_kpa,-0.0721781189021099,-0.16398820482848755,0.010388582902000943,0.16745288290295926,1393,566,60,common_evi_gpp_discovery,gpp,block_2,target SD per predictor within-grid SD
+dry_temperature_c,-0.019845903766631257,-0.09520950535589444,0.062309380208365114,2.0656731600863236,1393,566,60,common_evi_gpp_discovery,gpp,block_2,target SD per predictor within-grid SD
+dry_precipitation_mm_day,-0.0381841012620027,-0.13597139385705465,0.045028488910956864,0.8990000910929545,1393,566,60,common_evi_gpp_discovery,gpp,block_2,target SD per predictor within-grid SD
+days_since_previous_recovery_capped,-0.009513043632780391,-0.10894240747266677,0.05169220042715714,98.78133502883286,1393,566,60,common_evi_gpp_discovery,gpp,block_2,target SD per predictor within-grid SD
+speed_pp_per_pentad,-0.005485418859871813,-0.017093247874009506,0.0049509120894577485,3.566759554941369,5344,1891,97,discovery,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_pentads,0.009505159488866518,-0.0005561860766277561,0.019482460952106487,3.5082966974575407,5344,1891,97,discovery,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+first_minimum_percentile,0.00028051265840928007,-0.008588223176549368,0.009413220161239248,3.4952820967934026,5344,1891,97,discovery,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_vpd_kpa,-0.0055231297539422766,-0.015628479232224456,0.0050888529869108235,0.17201583321869796,5344,1891,97,discovery,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_temperature_c,-0.013870842956408164,-0.022763301250747544,-0.003606775575499295,2.008787652367571,5344,1891,97,discovery,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_precipitation_mm_day,0.004558986284364956,-0.00730923949577944,0.015296557667471762,1.2056309014346427,5344,1891,97,discovery,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+days_since_previous_recovery_capped,-0.0019574935972476934,-0.012441167955092581,0.005869537207743581,91.6344906277209,5344,1891,97,discovery,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+speed_pp_per_pentad,0.030957315459420567,,,2.9123215427593334,164,65,12,joint_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_pentads,0.008903808457498238,,,3.1816125030647777,164,65,12,joint_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+first_minimum_percentile,-0.03590335090789591,,,3.620546463910088,164,65,12,joint_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_vpd_kpa,0.00018636661765881918,,,0.204407488272694,164,65,12,joint_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_temperature_c,0.02098901048277867,,,2.250573587143586,164,65,12,joint_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_precipitation_mm_day,-0.017401581032508703,,,0.9052710837923902,164,65,12,joint_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+days_since_previous_recovery_capped,0.015002552095619973,,,89.53118713658091,164,65,12,joint_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+speed_pp_per_pentad,0.006267972721354714,-0.011144085767183063,0.02568564466513336,3.762695100917664,1267,489,23,space_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_pentads,-0.00946924594082796,-0.03483273588993829,0.0047406838055695615,3.0261261074779195,1267,489,23,space_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+first_minimum_percentile,-0.00043174310864406375,-0.01463121633989309,0.014207193802595431,3.471335550783746,1267,489,23,space_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_vpd_kpa,-0.013361565369980295,-0.02649607844985693,0.007674876569992076,0.2142708429865626,1267,489,23,space_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_temperature_c,0.010055857388377377,-0.012553437558001963,0.028179775410412375,2.409191204459084,1267,489,23,space_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_precipitation_mm_day,-0.012331897808756716,-0.03149294394771241,0.008475030880721001,1.232662690522972,1267,489,23,space_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+days_since_previous_recovery_capped,-0.005285014200566946,-0.01769546779369577,0.008026963906716054,80.74754825781281,1267,489,23,space_calibrated,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+speed_pp_per_pentad,0.015392480250619194,-0.008429662860311903,0.040532908811960436,2.7634172761184956,590,263,58,temporal,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_pentads,0.008413434593797094,-0.023941840695389977,0.03548062231983076,3.641320536752161,590,263,58,temporal,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+first_minimum_percentile,0.019373307932428484,-0.004352904800820001,0.041444737986815146,2.905866276317847,590,263,58,temporal,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_vpd_kpa,-0.015632574014771326,-0.04620205219142688,0.018035720792739768,0.1525107571537635,590,263,58,temporal,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_temperature_c,-0.045279938409800394,-0.0865363434408379,-0.006422710298654572,1.764835847631087,590,263,58,temporal,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+dry_precipitation_mm_day,0.0013483013926123416,-0.02443916915506201,0.030599098071240078,0.833909730483367,590,263,58,temporal,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+days_since_previous_recovery_capped,0.004237602491194371,-0.026294465990199748,0.02641213983972075,87.90537307552427,590,263,58,temporal,gpp,block_2,g C m-2 day-1 per predictor within-grid SD
+speed_pp_per_pentad,0.021657343542134545,-0.05665027368328294,0.08648264323111116,2.7729221395011576,1393,566,30,common_evi_gpp_discovery,evi,block_4,target SD per predictor within-grid SD
+dry_pentads,-0.06703333479072916,-0.20337992896009088,0.0009203386342161127,3.059689934148421,1393,566,30,common_evi_gpp_discovery,evi,block_4,target SD per predictor within-grid SD
+first_minimum_percentile,-0.051771668351148,-0.14759165877300007,0.008389761813967781,3.415172596558113,1393,566,30,common_evi_gpp_discovery,evi,block_4,target SD per predictor within-grid SD
+dry_vpd_kpa,0.005728331579926452,-0.13465009604510686,0.07636881708475528,0.16745288290295926,1393,566,30,common_evi_gpp_discovery,evi,block_4,target SD per predictor within-grid SD
+dry_temperature_c,0.02108516753484802,-0.0387200572057924,0.14669743254182457,2.0656731600863236,1393,566,30,common_evi_gpp_discovery,evi,block_4,target SD per predictor within-grid SD
+dry_precipitation_mm_day,0.006668266423510178,-0.08157177331265189,0.07993980368732181,0.8990000910929545,1393,566,30,common_evi_gpp_discovery,evi,block_4,target SD per predictor within-grid SD
+days_since_previous_recovery_capped,0.030337718514808466,-0.03182410180861872,0.11381217514970655,98.78133502883286,1393,566,30,common_evi_gpp_discovery,evi,block_4,target SD per predictor within-grid SD
+speed_pp_per_pentad,0.03597725546781313,-0.04260071962903324,0.09536815741633735,2.7729221395011576,1393,566,30,common_evi_gpp_discovery,gpp,block_4,target SD per predictor within-grid SD
+dry_pentads,0.04805172271171225,-0.06495736289436987,0.16901900627475422,3.059689934148421,1393,566,30,common_evi_gpp_discovery,gpp,block_4,target SD per predictor within-grid SD
+first_minimum_percentile,0.0354181383188384,-0.031664150905893536,0.10237548313223777,3.415172596558113,1393,566,30,common_evi_gpp_discovery,gpp,block_4,target SD per predictor within-grid SD
+dry_vpd_kpa,-0.07217811890210987,-0.14489055195706965,0.0009578769163504808,0.16745288290295926,1393,566,30,common_evi_gpp_discovery,gpp,block_4,target SD per predictor within-grid SD
+dry_temperature_c,-0.019845903766631222,-0.10590456888723825,0.07297965110381888,2.0656731600863236,1393,566,30,common_evi_gpp_discovery,gpp,block_4,target SD per predictor within-grid SD
+dry_precipitation_mm_day,-0.03818410126200272,-0.1364084197647821,0.03407889481136739,0.8990000910929545,1393,566,30,common_evi_gpp_discovery,gpp,block_4,target SD per predictor within-grid SD
+days_since_previous_recovery_capped,-0.009513043632780386,-0.15542536052458292,0.05656124503562487,98.78133502883286,1393,566,30,common_evi_gpp_discovery,gpp,block_4,target SD per predictor within-grid SD
+speed_pp_per_pentad,-0.005485418859871807,-0.018302652451862866,0.004683034183814353,3.566759554941369,5344,1891,42,discovery,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_pentads,0.009505159488866523,0.0001766959593128818,0.020344403413785985,3.5082966974575407,5344,1891,42,discovery,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+first_minimum_percentile,0.00028051265840927937,-0.009425991996361226,0.010502446082455265,3.4952820967934026,5344,1891,42,discovery,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_vpd_kpa,-0.005523129753942282,-0.01659135835255784,0.00550581276169141,0.17201583321869796,5344,1891,42,discovery,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_temperature_c,-0.013870842956408166,-0.02203235114179444,-0.0027394997461776707,2.008787652367571,5344,1891,42,discovery,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_precipitation_mm_day,0.0045589862843649475,-0.005865936586346799,0.013885909709937442,1.2056309014346427,5344,1891,42,discovery,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+days_since_previous_recovery_capped,-0.001957493597247697,-0.017274598244764447,0.008230734742355342,91.6344906277209,5344,1891,42,discovery,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+speed_pp_per_pentad,0.03095731545942056,,,2.9123215427593334,164,65,10,joint_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_pentads,0.008903808457498226,,,3.1816125030647777,164,65,10,joint_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+first_minimum_percentile,-0.03590335090789591,,,3.620546463910088,164,65,10,joint_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_vpd_kpa,0.00018636661765882763,,,0.204407488272694,164,65,10,joint_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_temperature_c,0.02098901048277866,,,2.250573587143586,164,65,10,joint_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_precipitation_mm_day,-0.017401581032508693,,,0.9052710837923902,164,65,10,joint_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+days_since_previous_recovery_capped,0.015002552095619981,,,89.53118713658091,164,65,10,joint_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+speed_pp_per_pentad,0.006267972721354716,-0.010989682439639839,0.02638346784804386,3.762695100917664,1267,489,20,space_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_pentads,-0.009469245940827951,-0.032989495852575906,0.0030857440358851933,3.0261261074779195,1267,489,20,space_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+first_minimum_percentile,-0.00043174310864406185,-0.01135062729973337,0.020249019216787973,3.471335550783746,1267,489,20,space_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_vpd_kpa,-0.013361565369980273,-0.026350151490485852,0.014170751664740197,0.2142708429865626,1267,489,20,space_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_temperature_c,0.01005585738837735,-0.014145602251885452,0.03489314417405933,2.409191204459084,1267,489,20,space_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_precipitation_mm_day,-0.012331897808756695,-0.029253965274539988,0.01366028583710438,1.232662690522972,1267,489,20,space_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+days_since_previous_recovery_capped,-0.005285014200566944,-0.01857765248580907,0.008607126464372646,80.74754825781281,1267,489,20,space_calibrated,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+speed_pp_per_pentad,0.015392480250619197,-0.011457092029722674,0.03867722460962159,2.7634172761184956,590,263,32,temporal,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_pentads,0.008413434593797108,-0.02431183766468247,0.03954729980124498,3.641320536752161,590,263,32,temporal,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+first_minimum_percentile,0.019373307932428474,-0.0014142146384931193,0.04487824871071992,2.905866276317847,590,263,32,temporal,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_vpd_kpa,-0.015632574014771337,-0.04943378305660893,0.02424535454023564,0.1525107571537635,590,263,32,temporal,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_temperature_c,-0.0452799384098004,-0.09503185833754983,0.0007360838875186113,1.764835847631087,590,263,32,temporal,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+dry_precipitation_mm_day,0.0013483013926123414,-0.025659138290057767,0.03281957862712113,0.833909730483367,590,263,32,temporal,gpp,block_4,g C m-2 day-1 per predictor within-grid SD
+days_since_previous_recovery_capped,0.004237602491194386,-0.02653122897684231,0.02724963055849485,87.90537307552427,590,263,32,temporal,gpp,block_4,g C m-2 day-1 per predictor within-grid SD

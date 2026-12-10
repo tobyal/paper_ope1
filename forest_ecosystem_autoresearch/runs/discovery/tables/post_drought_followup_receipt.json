@@ -1,0 +1,11 @@
+{
+  "stage": "discovery",
+  "registered_after_pilot": true,
+  "utc": "2026-12-10T15:33:42.868269+00:00",
+  "command": "python followup.py discovery",
+  "code_sha256": "6844101c1511f9fae989d5caf884e101ddc14951e16d1b0aee0437e258fbe35f",
+  "main_report_sha256": "fa546548abea986aa54cf85ae3b6339a87ac58cd108c16ca11eee96f44519d48",
+  "n_contrasts": 100,
+  "report_sha256": "0c21a34053af354ee665b82847e274687f2c9ccdb77f146bf5975beb2f55c97e",
+  "confirmation_outcomes_used": false
+}

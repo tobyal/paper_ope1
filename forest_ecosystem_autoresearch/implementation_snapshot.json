@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-10T15:05:44.858990+00:00",
+  "packages": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "pyarrow": "18.1.0",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2"
+  },
+  "versions": {
+    "common.py": "2021d02547f9721e57b4fcf8c5a6c469607349c204760e75020018005fe72035",
+    "ecology.py": "db3540c671df7e42f556cfbe27d4c869d0987e2329e544a3bb38476ff22aea3a",
+    "test_protocol.py": "18cf29bca020c7f19ac8cfbbe5646e06f21257d5f25a9ffd1b1d5217cb71ddbb",
+    "launch.py": "bfcbda4c72eaa510d4158076789c578d005b23d17d9d6d6feda1e49355f58923",
+    "report.py": "da186e2c26f7d377ce23e614b72217e824e0748aa295a4b3de55f953618b193c",
+    "hydro.py": "08184adc3b026868fdc20f81b787d478719988b0dbdc93ee1ac35d8c98c85e98",
+    "summarize.py": "a1b6f147e27375e684c3fbb076a558585b38baabc648cad799ded5688323718a"
+  },
+  "seed": 281240,
+  "protocol_sha256": "6fd06a27a7a6030b58e6c061abe570b10ae53c08b8bec6f23c2e6b383b8c20d1"
+}

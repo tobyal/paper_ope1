@@ -1,0 +1,25 @@
+{
+  "id": "forest-autoresearch-r02-confirmation",
+  "registration": "After discovery; before viewing held-out scientific outcomes",
+  "hypothesis": "In the prespecified dry phase, the within-event PF-minus-NF difference in GPP seasonal anomalies becomes more negative than in the pre-drought phase.",
+  "primary": "Grid-equally-weighted average of within-event (PF-NF)_dry minus (PF-NF)_pre, in g C m-2 day-1. Same event and same matched composites within each phase, at least two paired composites in both phases.",
+  "minimum_effect_g_c_m2_day": 0.01,
+  "minimum_effect_rationale": "A rounded research prioritization threshold anchored in the discovery-stage estimate of -0.01426. It is not a known biological minimum and was chosen without held-out outcomes.",
+  "primary_split": "2017-2020 in the original discovery blocks; per-grid/type existing 2003-2014 paired-season median baselines",
+  "additional_splits": {
+    "space_calibrated": "2003-2014 in the original reserved 2-degree blocks; per-grid/type leave-target-year-out historical normalization in these blocks. Independent of discovery; not zero-shot.",
+    "joint_calibrated": "2017-2020 in the original reserved 2-degree blocks; per-grid/type 2003-2014 normalization in these blocks. Independent of discovery in both dimensions; not zero-shot.",
+    "internal_contract": "2015-2016 used only for schema/date/partition/eligibility availability checks, without ecological outcome values."
+  },
+  "support_and_pass": "Require at least 10 resampled spatial blocks and 100 grids. A split replicates at the screening magnitude if the estimate is <= -0.01 and the two-sided 95% interval upper limit is < 0. If its upper limit is <= -0.01, the magnitude is supported at that confidence level. Separately report smaller same-direction, unresolved and opposite-direction estimates, with no redesign after results. Only temporal is primary; spatial/joint are transfer checks.",
+  "inference": "Use 3000 seeded percentile cluster-bootstrap replicates on 2-degree cells; report 4-degree clusters, yearly and leave-one-year-out values. This quantifies geographic dependence conditional on observed years, not a sample of independent years or causal inference.",
+  "controls": [
+    "Dry-only GPP and pre-window placebo on the same pre/dry cohort.",
+    "Exclude events whose preceding dry run intersects the pre-window. Check the paired clean-pre placebo separately.",
+    "Joint EVI/GPP native area and actual dates, with common calendar phase support.",
+    "Use a GPP baseline that excludes the 2014 source repair year; for the calibrated spatial test, also exclude 2014 target events.",
+    "Report separate FD/SD, dry persistence >=4 pentads, 4-degree clusters, and yearly direction as sensitivities only."
+  ],
+  "comparability": "Reuse R01 thresholds, same frozen domain, native QA, strict prior CVP, event phases, physical units, and at least four paired reference years. Process historical baselines per grid and forest type within each arm; no 2015-2020 outcome enters any baseline or feature. No Bayesian or model selection, no external data and no new EVI hypothesis.",
+  "reporting": "The discovery clean-pre difference was less precise and the pre-window itself showed a difference. A successful statistical replication establishes a same-grid conditional association in the observed cohort. It does not isolate forest type or establish different recovery times."
+}

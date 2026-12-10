@@ -1,0 +1,23 @@
+{
+  "protocol_id": "forest-autoresearch-r01",
+  "registered_before_scientific_outputs": "2026-12-10",
+  "seed": 281240,
+  "fixed_hydro_reference": [1981, 2002],
+  "historical_hydro_reference": [1990, 2014],
+  "historical_target": [1991, 2014],
+  "discovery": [2003, 2014],
+  "internal_validation_reserved": [2015, 2016],
+  "temporal_confirmation_reserved": [2017, 2020],
+  "spatial_confirmation_fraction": 0.2,
+  "spatial_confirmation_rule": "SHA256(seed:confirmation:2-degree-block) uniform < 0.20; block is integer floor(lon/2), floor(lat/2)",
+  "pilot_fraction": 0.1,
+  "pilot_rule": "SHA256(seed:pilot:2-degree-block) uniform < 0.10 within discovery blocks; pipeline checks only",
+  "rootzone": "Frozen depth-weighted ERA5-Land layers 0-7,7-28,28-100 cm; strictly full pentad support",
+  "percentile": "Midrank empirical CDF within grid x numbered calendar pentad, at least 85% of reference years",
+  "event": "From nearest prior >40 to first <=20; no missing crossing. First local minimum at/after <=20 (flat plateaus keep first minimum). Flash >=5 percentage points per pentad from 40 to minimum. Recovery first >20; dry and total durations exclude the recovery bin, which is retained as an interval. Require >=4 onset-to-end bins; additional sensitivity requires >=4 observed dry bins. A gap or dataset end censors the event; unknown approach and short events remain in the candidate ledger. No wet-season or freeze exclusion for historical hydro.",
+  "baseline": "Other 2003-2014 discovery years at same 8-day source slot, computed separately for each grid/type/metric. Baseline uses the years when both types meet the same QA, at least four other years. Primary median, sensitivity mean and all 2014 removed from baseline and events. Retrospective only.",
+  "ecology_enrollment": "Unique qualifying fixed-reference hydro event, dry crossing May-September, whole 24-day pre-window and 48-day potential follow-up within event year, paired source-period IDs, strict prior CVP identity. Pre = 24 days before onset; dry = first up to 32 days from crossing ending before recovery; post = up to 48 days from recovery, truncated at next hydro onset. Direct comparison on periods wholly within phase with native QA and >=0.5 valid forest area for both groups. EVI min/max DOY must be within phase; rate GPP uses actual period start/end. Require >=2 paired periods per phase.",
+  "endpoints": "Absolute anomaly under dry, PF-NF; pre-window placebo and dry-minus-pre on same events; mean post-recovery anomaly under shared support; observed EVI/GPP minimum anomalies; sum signed GPP anomaly only over observed supported composite days. No full-window imputation. Recovery proxy requires two consecutive eligible composites at or above seasonal baseline after hydro recovery among negative dry-mean events, record interval bounds and censor at absent confirmation, gap, repeat, or 48 days.",
+  "sensitivity": "Mean and no-2014 median references, joint EVI/GPP support (require both metrics eligible for same period), >=4 dry pentads, paired pre anomaly and paired dry-minus-pre, leave-one-region-out, 4-degree cluster resampling, view regions and formation speed",
+  "inference": "Equal grid weight after averaging matched events in each contrast. Seeded 2-degree block bootstrap, 1500 replicates, percentile 95% marginal intervals. Restrict region/subgroup estimates to >=10 blocks, report selection counts. Two primary exploratory contrasts EVI/GPP; report 97.5% marginal intervals as a simple familywise adjustment. No threshold search, population-level causal claims or confirmation reads."
+}

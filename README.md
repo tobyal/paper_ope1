@@ -1,3 +1,16 @@
+# paper_ope1：森林生态 AutoResearch
+
+已完成基于 Stage 1C v1 冻结数据的全国水文暴露分析、生态配对探索、独立时空确认和自主敏感性实验。GPP 差异保留为候选，独立确认未达到预登记标准。
+
+- [AutoResearch 项目入口](forest_ecosystem_autoresearch/README.md)
+- [最终研究报告](forest_ecosystem_autoresearch/runs/completion_r03/reports/autoresearch_report.md)
+- [论文依据与实验取舍](forest_ecosystem_autoresearch/runs/extension_r04/reports/literature_to_experiment.md)
+- [Stage 1C 冻结数据交付](forest_ecosystem_stage1/README.md)
+
+以下为已完成的数据建设及既往研究阶段记录。
+
+---
+
 # paper_ope1 — 当前成果：Stage 1C 全国森林生态数据集
 
 Stage 1C 已于 **2026-12-07 14:56（北京时间）**完成最终验收并冻结：`FINAL_DATASET_READY`。本阶段完成真实数据建设与质量验收，未开展新的模型训练或生态科学实验。

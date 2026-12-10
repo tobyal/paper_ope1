@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "comparison_arms": 3,
+  "design_registration_sha256": "61070d96c152ec49e693977347691bed02838631a76b62e673cf6ac9c57aec02",
+  "source_code_sha256": "e6132db0303fb012bd1756f900931997ad3a8dfc7dd076ba13b573442e46639d"
+}

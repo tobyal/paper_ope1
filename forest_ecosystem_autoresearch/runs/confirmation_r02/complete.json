@@ -1,0 +1,13 @@
+{
+  "status": "PASS",
+  "completed_utc": "2026-12-10T15:44:59.455651+00:00",
+  "protocol_sha256": "46a3d8d435c697d5dc9156460e388da76388839c8d0df0617f6b666db8f71f41",
+  "report_code_sha256": "0e88856f55580c808b4f4ad80fb7442f14aa3145326fda6ec363a03358ba5a4c",
+  "evidence": {
+    "reports/confirmation_report.md": "ce6bbf191acc6f619e226d08a2687aa34959bcdb209b89ee9245992ed5c709b6",
+    "tables/confirmation_effects.csv": "05e46ddee3ffd7190471c5319d276f1f30df365486c7f772f7790b87ede0c911",
+    "tables/qa_support_flow.csv": "d477f7f04d2c08c1db650990cbaf230d5a5e343b90e17c7e45dd29393f77cc0c",
+    "tables/enrollment_counts.csv": "8f88c9f77491e032df94186cc943662dbed791bbadc0c93a07e7d4d41ca868c5",
+    "figures/gpp_confirmation.png": "884b2ba98463aaf6b09c680739c409344425f27c01560dabbf901050ec637fba"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "arithmetic_tolerance_g_c_m2_day": 2e-06,
+  "events": [
+    {
+      "split": "temporal",
+      "year": 2017,
+      "event_id": "era5_r0367_c3027:17342",
+      "absolute_difference": 5.820766091346741e-08
+    },
+    {
+      "split": "temporal",
+      "year": 2017,
+      "event_id": "era5_r0553_c2878:17342",
+      "absolute_difference": 7.761021453278616e-08
+    },
+    {
+      "split": "temporal",
+      "year": 2017,
+      "event_id": "era5_r0669_c3009:17427",
+      "absolute_difference": 1.1641532182693481e-07
+    },
+    {
+      "split": "space_calibrated",
+      "year": 2009,
+      "event_id": "era5_r0384_c3005:14375",
+      "absolute_difference": 1.3096723705530167e-07
+    },
+    {
+      "split": "space_calibrated",
+      "year": 2009,
+      "event_id": "era5_r0611_c2948:14365",
+      "absolute_difference": 1.5522042917659462e-07
+    },
+    {
+      "split": "space_calibrated",
+      "year": 2009,
+      "event_id": "era5_r0672_c2949:14370",
+      "absolute_difference": 1.1641532182693481e-07
+    },
+    {
+      "split": "joint_calibrated",
+      "year": 2017,
+      "event_id": "era5_r0382_c3018:17322",
+      "absolute_difference": 1.1641532182693481e-07
+    },
+    {
+      "split": "joint_calibrated",
+      "year": 2017,
+      "event_id": "era5_r0508_c2949:17422",
+      "absolute_difference": 1.552204290933279e-07
+    },
+    {
+      "split": "joint_calibrated",
+      "year": 2017,
+      "event_id": "era5_r0662_c2973:17422",
+      "absolute_difference": 0.0
+    }
+  ]
+}

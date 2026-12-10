@@ -1,0 +1,38 @@
+{
+  "registered_utc": "2026-12-10T14:56:00.659875+00:00",
+  "protocol_sha256": "6fd06a27a7a6030b58e6c061abe570b10ae53c08b8bec6f23c2e6b383b8c20d1",
+  "source_brief_sha256": "8bab5668f6dbb42e61ce4c66b707b892d3941a3d006008b93fbebdddddc503b2",
+  "version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+  "frozen_version": {
+    "generated_utc": "2026-12-07T06:56:02.295578+00:00",
+    "status": "FINAL_DATASET_READY",
+    "frozen": true,
+    "scientific_experiments_allowed": true,
+    "selected_acquisition_grids": 31837,
+    "forest_groups_historical_union": 47539,
+    "published_rows": {
+      "forest_grid_attributes": 441917,
+      "climate_daily": 465138570,
+      "hydrology_pentad": 92964040,
+      "ecological_timeseries": 39362292,
+      "forest_annual_attributes": 1188475,
+      "disturbance_history": 12455218,
+      "sif_validation": 3915951
+    },
+    "ecological_dates_published": 828,
+    "fire_months_published": 242,
+    "landcover_years_published": 18,
+    "D5": "NOT_ADOPTED",
+    "D10_calendar_complete": true,
+    "final_acceptance_audit_complete": true,
+    "reason": "Complete national calendars, per-grid/type/year QA, immutable source/code inventory and final acceptance passed.",
+    "acceptance_audit_sha256": "1db2fe41e30779f7be3e40094f0559306eede99cde098101c2a72180dc759088",
+    "dataset_checksums_sha256": "9ae85afc3cf0e1a08be9bb5a832b14b84dc025d39d005075b1918e0f82bc9275"
+  },
+  "python": "3.12.16 (main, Dec  1 2026, 15:53:36) [Clang 23.1.3 ]",
+  "code_sha256": {
+    "common.py": "0867d133441be014a13a6ea93e754f37a8d673b0d16b4cb88ae06d0129c3ee49",
+    "hydro.py": "08184adc3b026868fdc20f81b787d478719988b0dbdc93ee1ac35d8c98c85e98"
+  },
+  "command": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_stage1c/.venv_stage1c_py312/bin/python -u hydro.py pilot"
+}

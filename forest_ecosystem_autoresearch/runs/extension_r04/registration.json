@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-10T15:59:02.172068+00:00",
+  "hashes": {
+    "protocol_sha256": "daf7b64e3eba60eb5ec2535bd6ddba41285a2c98b314647fccae925f859f63f6",
+    "confirmation_sha256": "b5721d54a716f4e892dc61e2840ab46ccd4be379eaaca2bd5281653c1e780f30",
+    "source_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "hydro_sha256": "e531e19a01bc9741412a37d5d90b32307b44f81deb8f60e8bf00fdc23848996a"
+  },
+  "confirmation_previously_opened": true,
+  "scope": "exploratory_transfer"
+}

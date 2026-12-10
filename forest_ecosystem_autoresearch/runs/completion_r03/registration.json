@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-10T15:50:31.989267+00:00",
+  "status": "after_r02_unblinding",
+  "hashes": {
+    "completion_protocol": "f4a0982aa1fdfe2f5f9cd2c8ff3eadf4e1a38ded3aff1fd828f5acbc26329037",
+    "discovery_protocol": "6fd06a27a7a6030b58e6c061abe570b10ae53c08b8bec6f23c2e6b383b8c20d1",
+    "confirmation_receipt": "b5721d54a716f4e892dc61e2840ab46ccd4be379eaaca2bd5281653c1e780f30",
+    "dataset_version": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac"
+  }
+}

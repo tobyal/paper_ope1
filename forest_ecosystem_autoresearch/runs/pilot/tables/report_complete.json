@@ -1,0 +1,11 @@
+{
+  "generated_utc": "2026-12-10T15:12:16.470174+00:00",
+  "stage": "pilot",
+  "reports": {
+    "autoresearch_report.md": "c24b300c841e5a9e3ee3cc3fc59206604deff16d35da2abc84b3584d7d1be15d",
+    "seed_paper_adapted_replication.md": "9d2524fc6ddfe6af900f17a35fae59e7c52d97ced54ef53ee0ac711aaa4ca9a8",
+    "data_readiness_and_cohorts.md": "0594f23c75a8cac873238e0a1f22e24f4c54a82fe3d077e5116cc9d8d254995b",
+    "experiment_log.md": "4d6b9a17ff73e7c58809f20c1431dacd14e17d692f1b493f34325f6d045c5736"
+  },
+  "confirmation_outcomes_used": false
+}

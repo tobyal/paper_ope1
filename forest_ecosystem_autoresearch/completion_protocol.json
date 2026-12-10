@@ -1,0 +1,19 @@
+{
+  "id": "forest-autoresearch-r03-closeout",
+  "stage": "Exploratory and descriptive follow-up after the R02 confirmation was opened. R02 verdict remains the independent test.",
+  "hydrology": {
+    "grids": "All 31837 frozen Stage 1C acquisition grids",
+    "period": [1991, 2020],
+    "reference_periods": {"fixed":[1981,2002],"historical":[1990,2020]},
+    "definition": "Use R01 onset, minimum, duration and recovery rule. Separately keep accepted, short, unanchored and censored candidates. Event phases use actual pentad support.",
+    "summary": "Strictly earlier maps, eligible complete grid-year denominator, full monthly event-day overlaps, equal-grid and forest-area weighting. Pooled MPDD is identified event days per complete grid-day; monthly MPDD remains separate. Whole-domain, subregion, five-year and both-forest-eligible identical-grid strata.",
+    "inference": "Equal defining support within an eligible grid-year. Descriptive contrast between forest-area distributions; co-located equal-grid contrasts must be exactly zero. Geographic 2-degree blocks resampled jointly for both forest types, conditional on years."
+  },
+  "quiet_year_comparator": {
+    "source": "R02 already-open temporal arm target events with adequate dry and pre GPP support, 2017-2020",
+    "choice": "For each target event test all other 2017-2020 years at the same grid and calendar composite slot IDs. Require complete percentile coverage and >20 in every pentad intersecting the entire pre-to-dry window, identical matched slot IDs, and both forest types passing native QA and full phase containment. Average equally over all qualifying alternative years before any inference.",
+    "estimate": "Within event GPP PF-minus-NF dry-phase minus pre-phase change, then contrast this with the corresponding change in quiet years. Fixed same-slot historical normalizations cancel between event and quiet comparator. Grid-equal estimates and 2-degree block bootstrap. Report attrition, target and comparator separately, clean-prior sensitivity and 4-degree blocks.",
+    "limitations": "This is post-confirmation exploratory evidence. Year-specific weather, phenology, land-cover changes and shared MODIS inputs remain possible explanations. Quiet windows are a practical comparator, not an unconfounded counterfactual."
+  },
+  "completion": "Collect all attempted and completed rounds, full evidence indices, explicit failed and null results, limitations, reproducible entry points, figures and a consolidated research decision. No automatic escalation to deep learning or causal attribution."
+}

@@ -1,0 +1,101 @@
+variant,metric,stratum,endpoint,block,events,grids,blocks,estimate,lo95,hi95,lo97_5,hi97_5,status,unit
+median,evi,all_with_dry_and_post,post_minus_dry,block_2,260,175,13,-0.0031557259469160016,-0.006214941642404358,-0.0013619588774033005,-0.006762799865620273,-0.0011828664824010192,post_pilot_exploratory,EVI units
+median,evi,all_with_dry_and_post,post_minus_dry,block_4,260,175,11,-0.0031557259469160016,-0.006853565468872639,-0.001127085531694486,-0.007460760923513855,-0.0009723022619411247,post_pilot_exploratory,EVI units
+median,evi,exclude_overlap_with_preceding_drought,post_minus_dry,block_2,171,123,12,-0.0024851906968931838,-0.009147448825464442,0.0015926701120180997,-0.010018509697175128,0.002053527254688734,post_pilot_exploratory,EVI units
+median,evi,exclude_overlap_with_preceding_drought,post_minus_dry,block_4,171,123,10,-0.0024851906968931838,-0.010149161607635066,0.0017965068357101584,-0.010986134931301437,0.0020089120077852896,post_pilot_exploratory,EVI units
+median,evi,all_three_phases,post_minus_pre,block_2,126,91,9,-0.003684407792830787,,,,,post_pilot_exploratory,EVI units
+median,evi,all_three_phases,post_minus_pre,block_4,126,91,7,-0.003684407792830787,,,,,post_pilot_exploratory,EVI units
+median,evi,all_three_phases,post_minus_dry,block_2,126,91,9,-0.0038244632292215937,,,,,post_pilot_exploratory,EVI units
+median,evi,all_three_phases,post_minus_dry,block_4,126,91,7,-0.0038244632292215937,,,,,post_pilot_exploratory,EVI units
+median,evi,FD,post_minus_dry,block_2,237,167,13,-0.003088901647325068,-0.006267759337413413,-0.001033173289676368,-0.006945144621749412,-0.0006853174731397849,post_pilot_exploratory,EVI units
+median,evi,FD,post_minus_dry,block_4,237,167,11,-0.003088901647325068,-0.006948633758510123,-0.0008865280670361064,-0.007642006463044476,-0.0005232920051716876,post_pilot_exploratory,EVI units
+median,evi,SD,post_minus_dry,block_2,23,20,7,-0.0031562748489280543,,,,,post_pilot_exploratory,EVI units
+median,evi,SD,post_minus_dry,block_4,23,20,6,-0.0031562748489280543,,,,,post_pilot_exploratory,EVI units
+median,evi,exclude_region:CENTRAL_BOX,post_minus_dry,block_2,212,130,9,-0.0018359922123356506,,,,,post_pilot_exploratory,EVI units
+median,evi,exclude_region:CENTRAL_BOX,post_minus_dry,block_4,212,130,8,-0.0018359922123356506,,,,,post_pilot_exploratory,EVI units
+median,evi,exclude_region:EAST_BOX,post_minus_dry,block_2,256,171,13,-0.0032398750466343606,-0.006581003129629191,-0.0014093422206824962,-0.007078616925119436,-0.0012132157845705324,post_pilot_exploratory,EVI units
+median,evi,exclude_region:EAST_BOX,post_minus_dry,block_4,256,171,11,-0.0032398750466343606,-0.007323042775332149,-0.0011736174783189368,-0.007837532235612852,-0.0010029757570046446,post_pilot_exploratory,EVI units
+median,evi,exclude_region:NORTHEAST_BOX,post_minus_dry,block_2,130,95,9,-0.004352183719301783,,,,,post_pilot_exploratory,EVI units
+median,evi,exclude_region:NORTHEAST_BOX,post_minus_dry,block_4,130,95,8,-0.004352183719301783,,,,,post_pilot_exploratory,EVI units
+median,evi,exclude_region:NORTHWEST_BOX,post_minus_dry,block_2,260,175,13,-0.0031557259469160016,-0.006214941642404358,-0.0013619588774033005,-0.006762799865620273,-0.0011828664824010192,post_pilot_exploratory,EVI units
+median,evi,exclude_region:NORTHWEST_BOX,post_minus_dry,block_4,260,175,11,-0.0031557259469160016,-0.006853565468872639,-0.001127085531694486,-0.007460760923513855,-0.0009723022619411247,post_pilot_exploratory,EVI units
+median,evi,exclude_region:NORTH_CENTRAL_BOX,post_minus_dry,block_2,242,166,12,-0.003028776106104215,-0.006207275100849688,-0.0011535117868711998,-0.00689931979492968,-0.0009517284200007549,post_pilot_exploratory,EVI units
+median,evi,exclude_region:NORTH_CENTRAL_BOX,post_minus_dry,block_4,242,166,10,-0.003028776106104215,-0.007019609333754676,-0.0009002293289631415,-0.007409747103648539,-0.0006941772294350015,post_pilot_exploratory,EVI units
+median,evi,exclude_region:SOUTHWEST_BOX,post_minus_dry,block_2,237,159,12,-0.0033498841914485628,-0.006834197267755002,-0.0016716763903793978,-0.007431737328142084,-0.001385039585347086,post_pilot_exploratory,EVI units
+median,evi,exclude_region:SOUTHWEST_BOX,post_minus_dry,block_4,237,159,10,-0.0033498841914485628,-0.007625898164855883,-0.001522661223181157,-0.008143434285128705,-0.0013415264902781742,post_pilot_exploratory,EVI units
+median,evi,exclude_region:SOUTH_BOX,post_minus_dry,block_2,223,154,12,-0.003374653958351302,-0.00683830347121391,-0.001357245616953034,-0.007133248122414735,-0.0010860970429992897,post_pilot_exploratory,EVI units
+median,evi,exclude_region:SOUTH_BOX,post_minus_dry,block_4,223,154,10,-0.003374653958351302,-0.007630522792070816,-0.0010008866780504126,-0.00792061036166643,-0.0007966117886387707,post_pilot_exploratory,EVI units
+median,gpp,all_with_dry_and_post,post_minus_dry,block_2,702,462,14,-0.011533011411157774,-0.04422707219959062,0.019127625330071837,-0.04928831044139049,0.02493127203045253,post_pilot_exploratory,g C m-2 day-1
+median,gpp,all_with_dry_and_post,post_minus_dry,block_4,702,462,12,-0.011533011411157774,-0.038039079186105315,0.010163218447583345,-0.042676963150368605,0.012891674137969976,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_overlap_with_preceding_drought,post_minus_dry,block_2,344,267,13,-0.021012768626833763,-0.07022337385039781,0.024807262364448694,-0.07667333753235439,0.02963829600519533,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_overlap_with_preceding_drought,post_minus_dry,block_4,344,267,11,-0.021012768626833763,-0.06483745066840226,0.01266257178185726,-0.07095785159909693,0.01803540963573971,post_pilot_exploratory,g C m-2 day-1
+median,gpp,all_three_phases,post_minus_pre,block_2,280,210,12,0.01717712965059536,-0.027427514235731875,0.08023780334596498,-0.03405924722552906,0.09079145645653834,post_pilot_exploratory,g C m-2 day-1
+median,gpp,all_three_phases,post_minus_pre,block_4,280,210,10,0.01717712965059536,-0.034694187449728256,0.06822291676563956,-0.04131367742978156,0.08089018893645569,post_pilot_exploratory,g C m-2 day-1
+median,gpp,all_three_phases,post_minus_dry,block_2,280,210,12,-0.0177187208343336,-0.0667808642253457,0.024630079531253186,-0.07434540479913072,0.029710774566469512,post_pilot_exploratory,g C m-2 day-1
+median,gpp,all_three_phases,post_minus_dry,block_4,280,210,10,-0.0177187208343336,-0.05715633571913962,0.008528348322374436,-0.0645492790915804,0.010824076813552774,post_pilot_exploratory,g C m-2 day-1
+median,gpp,FD,post_minus_dry,block_2,671,450,14,-0.00955435106701276,-0.04074006434643817,0.021207693428207636,-0.044063699783068525,0.026039756985677856,post_pilot_exploratory,g C m-2 day-1
+median,gpp,FD,post_minus_dry,block_4,671,450,12,-0.00955435106701276,-0.036290227940967874,0.014566632317487862,-0.04117658952897116,0.01888098060944525,post_pilot_exploratory,g C m-2 day-1
+median,gpp,SD,post_minus_dry,block_2,31,28,9,0.002665442729093717,,,,,post_pilot_exploratory,g C m-2 day-1
+median,gpp,SD,post_minus_dry,block_4,31,28,7,0.002665442729093717,,,,,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:CENTRAL_BOX,post_minus_dry,block_2,353,219,10,-0.016986847698069744,-0.0737855754238995,0.020583998657172156,-0.08240448589154444,0.026118739208901214,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:CENTRAL_BOX,post_minus_dry,block_4,353,219,9,-0.016986847698069744,,,,,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:EAST_BOX,post_minus_dry,block_2,628,416,14,-0.01411257738690103,-0.04899901996522277,0.02011000638844238,-0.05276553850947806,0.026299061066771687,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:EAST_BOX,post_minus_dry,block_4,628,416,12,-0.01411257738690103,-0.043371253178754635,0.010055128344148146,-0.05049354457725768,0.013410974657779635,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:NORTHEAST_BOX,post_minus_dry,block_2,584,379,10,-0.009366523984062007,-0.04373990524342972,0.027800746148331657,-0.05113704546471959,0.03450905072714154,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:NORTHEAST_BOX,post_minus_dry,block_4,584,379,9,-0.009366523984062007,,,,,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:NORTHWEST_BOX,post_minus_dry,block_2,702,462,14,-0.011533011411157774,-0.04422707219959062,0.019127625330071837,-0.04928831044139049,0.02493127203045253,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:NORTHWEST_BOX,post_minus_dry,block_4,702,462,12,-0.011533011411157774,-0.038039079186105315,0.010163218447583345,-0.042676963150368605,0.012891674137969976,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:NORTH_CENTRAL_BOX,post_minus_dry,block_2,683,452,13,-0.010997502559949019,-0.04804799682105495,0.020605801784397696,-0.052051141670252106,0.025513491601131984,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:NORTH_CENTRAL_BOX,post_minus_dry,block_4,683,452,11,-0.010997502559949019,-0.038955905661764746,0.011394945485710524,-0.04576020386881813,0.014050385436122177,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:SOUTHWEST_BOX,post_minus_dry,block_2,619,415,12,-0.012052442667063122,-0.04175592394144194,0.015074420397766733,-0.04852399933750088,0.019276351413605,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:SOUTHWEST_BOX,post_minus_dry,block_4,619,415,10,-0.012052442667063122,-0.03258475197238061,0.008855451452022267,-0.0365134682660255,0.010742364718602774,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:SOUTH_BOX,post_minus_dry,block_2,643,429,14,-0.008223209946523776,-0.042503670511194754,0.02390022499427881,-0.04827490766702765,0.030018889311423276,post_pilot_exploratory,g C m-2 day-1
+median,gpp,exclude_region:SOUTH_BOX,post_minus_dry,block_4,643,429,12,-0.008223209946523776,-0.03629147557953985,0.013736447891514545,-0.04025271616992448,0.017460106092836804,post_pilot_exploratory,g C m-2 day-1
+mean,evi,all_with_dry_and_post,post_minus_dry,block_2,260,175,13,-0.003091253472285139,-0.0064497448364497665,-0.0010926992308646897,-0.006830962024623836,-0.0008900643022218555,post_pilot_exploratory,EVI units
+mean,evi,all_with_dry_and_post,post_minus_dry,block_4,260,175,11,-0.003091253472285139,-0.007141361764597126,-0.0007440013212449548,-0.00768691977559759,-0.000594743075603874,post_pilot_exploratory,EVI units
+mean,evi,exclude_overlap_with_preceding_drought,post_minus_dry,block_2,171,123,12,-0.002313933999874135,-0.008905090440293646,0.001756401643972664,-0.009635795085277843,0.0021898096370589542,post_pilot_exploratory,EVI units
+mean,evi,exclude_overlap_with_preceding_drought,post_minus_dry,block_4,171,123,10,-0.002313933999874135,-0.010222616917072977,0.002256442091827764,-0.010700066752082696,0.0026033966624949404,post_pilot_exploratory,EVI units
+mean,evi,all_three_phases,post_minus_pre,block_2,126,91,9,-0.001425985070866543,,,,,post_pilot_exploratory,EVI units
+mean,evi,all_three_phases,post_minus_pre,block_4,126,91,7,-0.001425985070866543,,,,,post_pilot_exploratory,EVI units
+mean,evi,all_three_phases,post_minus_dry,block_2,126,91,9,-0.003032006015398417,,,,,post_pilot_exploratory,EVI units
+mean,evi,all_three_phases,post_minus_dry,block_4,126,91,7,-0.003032006015398417,,,,,post_pilot_exploratory,EVI units
+mean,gpp,all_with_dry_and_post,post_minus_dry,block_2,702,462,14,-0.0036476518200613036,-0.03192579254364487,0.02203549610388744,-0.035149472509295815,0.026043915874099117,post_pilot_exploratory,g C m-2 day-1
+mean,gpp,all_with_dry_and_post,post_minus_dry,block_4,702,462,12,-0.0036476518200613036,-0.02763126159799307,0.014500789643115585,-0.033077301087860785,0.017413911488748185,post_pilot_exploratory,g C m-2 day-1
+mean,gpp,exclude_overlap_with_preceding_drought,post_minus_dry,block_2,344,267,13,-0.014846091097764413,-0.05552965891867989,0.021201235195314787,-0.06219746908082894,0.026206870296556963,post_pilot_exploratory,g C m-2 day-1
+mean,gpp,exclude_overlap_with_preceding_drought,post_minus_dry,block_4,344,267,11,-0.014846091097764413,-0.052317866033262835,0.01127502013777664,-0.056818449423066575,0.014286382603552288,post_pilot_exploratory,g C m-2 day-1
+mean,gpp,all_three_phases,post_minus_pre,block_2,280,210,12,0.02805294472608015,-0.012012359739380151,0.08560209891139803,-0.018024622287931655,0.09827074964912418,post_pilot_exploratory,g C m-2 day-1
+mean,gpp,all_three_phases,post_minus_pre,block_4,280,210,10,0.02805294472608015,-0.01678043848515159,0.07973955715051648,-0.02294199269370578,0.08984830074457922,post_pilot_exploratory,g C m-2 day-1
+mean,gpp,all_three_phases,post_minus_dry,block_2,280,210,12,0.001971660515245895,-0.04275544678711674,0.03657990067550537,-0.04844346919957267,0.04162216495894046,post_pilot_exploratory,g C m-2 day-1
+mean,gpp,all_three_phases,post_minus_dry,block_4,280,210,10,0.001971660515245895,-0.03802985227108069,0.022936258803992356,-0.042844915993452096,0.02457429464125073,post_pilot_exploratory,g C m-2 day-1
+no2014,evi,all_with_dry_and_post,post_minus_dry,block_2,216,147,12,-0.0019552172220066383,-0.004901878582951736,0.0008705814058616097,-0.0053583419540960235,0.0015653589438380756,post_pilot_exploratory,EVI units
+no2014,evi,all_with_dry_and_post,post_minus_dry,block_4,216,147,10,-0.0019552172220066383,-0.005251579449173812,0.0007098845116291939,-0.0055801072840796434,0.0014236207714697134,post_pilot_exploratory,EVI units
+no2014,evi,exclude_overlap_with_preceding_drought,post_minus_dry,block_2,145,101,10,-0.0012904804894583845,-0.007928345043303538,0.002000836866230527,-0.009312604341340666,0.0023532492196432666,post_pilot_exploratory,EVI units
+no2014,evi,exclude_overlap_with_preceding_drought,post_minus_dry,block_4,145,101,8,-0.0012904804894583845,,,,,post_pilot_exploratory,EVI units
+no2014,evi,all_three_phases,post_minus_pre,block_2,114,85,9,-0.003694075121988658,,,,,post_pilot_exploratory,EVI units
+no2014,evi,all_three_phases,post_minus_pre,block_4,114,85,7,-0.003694075121988658,,,,,post_pilot_exploratory,EVI units
+no2014,evi,all_three_phases,post_minus_dry,block_2,114,85,9,-0.003845698931832719,,,,,post_pilot_exploratory,EVI units
+no2014,evi,all_three_phases,post_minus_dry,block_4,114,85,7,-0.003845698931832719,,,,,post_pilot_exploratory,EVI units
+no2014,gpp,all_with_dry_and_post,post_minus_dry,block_2,625,411,14,-0.02012276913901376,-0.05170819147071853,0.01039376282136222,-0.05754724673303533,0.014999612916741602,post_pilot_exploratory,g C m-2 day-1
+no2014,gpp,all_with_dry_and_post,post_minus_dry,block_4,625,411,12,-0.02012276913901376,-0.04579467207792922,0.0005095678398559906,-0.05232965824378676,0.0031435865898764292,post_pilot_exploratory,g C m-2 day-1
+no2014,gpp,exclude_overlap_with_preceding_drought,post_minus_dry,block_2,305,239,13,-0.025274410442382742,-0.07748682802059736,0.024032957866707977,-0.08387863785535786,0.029827914844720253,post_pilot_exploratory,g C m-2 day-1
+no2014,gpp,exclude_overlap_with_preceding_drought,post_minus_dry,block_4,305,239,11,-0.025274410442382742,-0.07058916520856025,0.010838774579380435,-0.07565906332301439,0.014593693958451196,post_pilot_exploratory,g C m-2 day-1
+no2014,gpp,all_three_phases,post_minus_pre,block_2,264,201,12,0.020859172742356206,-0.02487483791882934,0.09062450433981968,-0.027897076487164506,0.10632643281236784,post_pilot_exploratory,g C m-2 day-1
+no2014,gpp,all_three_phases,post_minus_pre,block_4,264,201,10,0.020859172742356206,-0.03165019985997519,0.08184571808151371,-0.0393429373807821,0.09367827378375507,post_pilot_exploratory,g C m-2 day-1
+no2014,gpp,all_three_phases,post_minus_dry,block_2,264,201,12,-0.015332154206458396,-0.06668312813130028,0.027665693953133435,-0.0768670085081358,0.03206952862325537,post_pilot_exploratory,g C m-2 day-1
+no2014,gpp,all_three_phases,post_minus_dry,block_4,264,201,10,-0.015332154206458396,-0.0599678299105205,0.014137542700365099,-0.07024905458753315,0.01628720344228182,post_pilot_exploratory,g C m-2 day-1
+joint,evi,all_with_dry_and_post,post_minus_dry,block_2,142,103,11,-0.001763989990567055,-0.005821618488867228,0.0019888495347252714,-0.00663926470570475,0.0027364252732197604,post_pilot_exploratory,EVI units
+joint,evi,all_with_dry_and_post,post_minus_dry,block_4,142,103,9,-0.001763989990567055,,,,,post_pilot_exploratory,EVI units
+joint,evi,exclude_overlap_with_preceding_drought,post_minus_dry,block_2,94,75,10,-0.0009487595381560147,-0.008730273710496412,0.003484115278820577,-0.010735744921199924,0.0037969855788892192,post_pilot_exploratory,EVI units
+joint,evi,exclude_overlap_with_preceding_drought,post_minus_dry,block_4,94,75,8,-0.0009487595381560147,,,,,post_pilot_exploratory,EVI units
+joint,evi,all_three_phases,post_minus_pre,block_2,55,42,7,-0.004451352155831441,,,,,post_pilot_exploratory,EVI units
+joint,evi,all_three_phases,post_minus_pre,block_4,55,42,5,-0.004451352155831441,,,,,post_pilot_exploratory,EVI units
+joint,evi,all_three_phases,post_minus_dry,block_2,55,42,7,-0.006968064193254111,,,,,post_pilot_exploratory,EVI units
+joint,evi,all_three_phases,post_minus_dry,block_4,55,42,5,-0.006968064193254111,,,,,post_pilot_exploratory,EVI units
+joint,gpp,all_with_dry_and_post,post_minus_dry,block_2,142,103,11,0.014302551256051671,-0.024981616432606036,0.05404411092788068,-0.03169126241801532,0.06079700219891227,post_pilot_exploratory,g C m-2 day-1
+joint,gpp,all_with_dry_and_post,post_minus_dry,block_4,142,103,9,0.014302551256051671,,,,,post_pilot_exploratory,g C m-2 day-1
+joint,gpp,exclude_overlap_with_preceding_drought,post_minus_dry,block_2,94,75,10,0.019498123879168782,-0.04561019518659323,0.07491841446621579,-0.0582414963762418,0.08348660851009128,post_pilot_exploratory,g C m-2 day-1
+joint,gpp,exclude_overlap_with_preceding_drought,post_minus_dry,block_4,94,75,8,0.019498123879168782,,,,,post_pilot_exploratory,g C m-2 day-1
+joint,gpp,all_three_phases,post_minus_pre,block_2,55,42,7,0.09820757483274585,,,,,post_pilot_exploratory,g C m-2 day-1
+joint,gpp,all_three_phases,post_minus_pre,block_4,55,42,5,0.09820757483274585,,,,,post_pilot_exploratory,g C m-2 day-1
+joint,gpp,all_three_phases,post_minus_dry,block_2,55,42,7,0.02511735217118623,,,,,post_pilot_exploratory,g C m-2 day-1
+joint,gpp,all_three_phases,post_minus_dry,block_4,55,42,5,0.02511735217118623,,,,,post_pilot_exploratory,g C m-2 day-1

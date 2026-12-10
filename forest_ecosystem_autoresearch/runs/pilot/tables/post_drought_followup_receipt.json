@@ -1,0 +1,11 @@
+{
+  "stage": "pilot",
+  "registered_after_pilot": true,
+  "utc": "2026-12-10T15:15:00.555394+00:00",
+  "command": "python followup.py pilot",
+  "code_sha256": "6844101c1511f9fae989d5caf884e101ddc14951e16d1b0aee0437e258fbe35f",
+  "main_report_sha256": "6e2c9662c1651489da7a58b8c07136a83430c4c3b536b94491a021a07e8d11ae",
+  "n_contrasts": 100,
+  "report_sha256": "8d40fa8991af947a2b3e3649641f3f2d5b57d91d9f854b6fb099c25343ce5a05",
+  "confirmation_outcomes_used": false
+}

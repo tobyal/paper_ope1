@@ -1,0 +1,10 @@
+{
+  "stage": "discovery",
+  "hydro_events_considered": 610765,
+  "enrolled_events": 286079,
+  "confirmation_outcomes_read": 0,
+  "eco_years": [
+    2003,
+    2014
+  ]
+}

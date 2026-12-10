@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-10T16:02:07.940670+00:00",
+  "code_sha256": "dad729fe32c8302a5be0df73af0ccd6dad23a8c9e94413fe6e03bd86e3cee32e",
+  "criterion": "Conservative subset of original FD: strict decline to <=20 within <=5 pentads, actual first crossing slope >=10 pp per pentad, 6-18 pentads onset-to-recovery, >20 again in the next recovery pentad.",
+  "scope": "O & Park inspired, retains frozen R01 0-1 m midrank climatology and original segmentation; not an O & Park reimplementation.",
+  "previous_R02_outcomes_opened": true
+}

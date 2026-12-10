@@ -1,0 +1,14 @@
+[
+  {
+    "year": 2015,
+    "partitions": 46,
+    "schema": "PASS",
+    "outcome_values_loaded": false
+  },
+  {
+    "year": 2016,
+    "partitions": 46,
+    "schema": "PASS",
+    "outcome_values_loaded": false
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "rows": 11024,
+  "counts": {
+    "discovery": 7093,
+    "space_calibrated": 1864,
+    "temporal": 1591,
+    "joint_calibrated": 476
+  },
+  "feature_code_sha256": "aca07728db47a2d08cab30940e075ee9ad86382a4d5541ce8bf7c9ef4f844699"
+}

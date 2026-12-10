@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-10T15:39:50.223985+00:00",
+  "hashes": {
+    "confirmation_protocol": "46a3d8d435c697d5dc9156460e388da76388839c8d0df0617f6b666db8f71f41",
+    "discovery_protocol": "6fd06a27a7a6030b58e6c061abe570b10ae53c08b8bec6f23c2e6b383b8c20d1",
+    "dataset_version": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "split_registry": "8b4491305addc193414608b435f196699776299c4d5b465cb91b62c18026d981",
+    "discovery_report_receipt": "fa546548abea986aa54cf85ae3b6339a87ac58cd108c16ca11eee96f44519d48"
+  },
+  "holdout_outcomes_read_by_r02_at_registration": false,
+  "code": {
+    "confirmation_hydro.py": "f87669c32d4345038d00db3d85a86f03d34e7686c1a8314141c1e88747c29a07",
+    "hydro.py": "08184adc3b026868fdc20f81b787d478719988b0dbdc93ee1ac35d8c98c85e98",
+    "common.py": "2021d02547f9721e57b4fcf8c5a6c469607349c204760e75020018005fe72035"
+  }
+}

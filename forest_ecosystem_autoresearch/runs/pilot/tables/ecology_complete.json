@@ -1,0 +1,10 @@
+{
+  "stage": "pilot",
+  "hydro_events_considered": 88671,
+  "enrolled_events": 39400,
+  "confirmation_outcomes_read": 0,
+  "eco_years": [
+    2003,
+    2014
+  ]
+}

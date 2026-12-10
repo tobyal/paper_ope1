@@ -1,0 +1,10 @@
+{
+  "accepted_bridge_matches": 518501,
+  "candidate_records": 2168252,
+  "dataset_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+  "status": "PASS",
+  "hydro_calendar": [
+    1981,
+    2020
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "exploratory_after_unblinding": true,
+  "completed_utc": "2026-12-10T15:46:48.542738+00:00",
+  "evidence": {
+    "reports/confirmation_diagnostics.md": "401fe0df0ae5e24eb0dff95d6b26f5fa15f21fcf9541f98e65ffaef9d2cf4982",
+    "tables/diagnostic_funnel.csv": "1f5825d54457011a3e3cf670327fc70a70ce8bb456cd74c8b69067b2447d0cae",
+    "tables/diagnostic_selection.csv": "26e64925e8f06cb68394e457cbda72253e8c6ee28806e3a290c387e803393230",
+    "tables/diagnostic_baseline_decomposition.csv": "777a1abbe5d2e1b51f585fcc72eedb65bce1bc6e0931422452a1494357704696"
+  }
+}

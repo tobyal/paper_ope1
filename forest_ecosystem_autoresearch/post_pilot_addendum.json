@@ -1,0 +1,8 @@
+{
+  "registered_utc": "2026-12-10T15:14:47.231298+00:00",
+  "trigger": "Pilot EVI post-water-recovery contrast was negative, with a smaller observed follow-up cohort.",
+  "change": "Same-event post-minus-dry and post-minus-pre exploratory contrasts; include three-phase observed cohort, repeat history and 2/4-degree cluster checks.",
+  "status": "Post-pilot exploratory, no confirmation outcomes opened",
+  "main_protocol_sha256": "6fd06a27a7a6030b58e6c061abe570b10ae53c08b8bec6f23c2e6b383b8c20d1",
+  "followup_sha256": "6844101c1511f9fae989d5caf884e101ddc14951e16d1b0aee0437e258fbe35f"
+}

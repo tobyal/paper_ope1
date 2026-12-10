@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "utc": "2026-12-10T16:06:31.600654+00:00",
+  "code_sha256": "79da189457b6a8755444597b81eb9e7788a346ed0e827657723d6535f2a2a69b",
+  "evidence": {
+    "tables/event_phase_trajectories.csv": "e455c86cf9ba7cefcf2a58cb9a178ae307f65b646adbe288b3dc7b8e0697fe15",
+    "tables/model_cohort_flow.csv": "6823c0b0201d71e492f394b1a84b5f2df467684fea87f103fd9c07a3fa63cad3",
+    "tables/model_features.parquet": "8f0ffd10944cececdf19a1599c7c15392be3ee5418fbb6fb992ccf23d9fcaed3",
+    "tables/model_predictions.parquet": "a781d039083ba1279d0c0552ee20dca936bb138f7498d0bb4b6a32d64b2bbed7",
+    "tables/model_transfer.csv": "d9b6bdd35f87b68b2d5f2230ea3b6d0161fa91a3343f6df5e393872bb155f0c2",
+    "tables/prior_disturbance_sensitivity.csv": "c8d8e8a3abc58b18f46c70c307ed85bb79bf2f7b150340bfbcce1caf609abd98",
+    "tables/proxy_weather_associations.csv": "ce36ac387d7c3705aa7cb11fbd9e38d4d7e30aabc019147c003df147a033fd4f",
+    "tables/recovery_bound_events.parquet": "5a79f496a9fe58e45877b2147c20c08e433906cd03e2752b8bcb245028a809ca",
+    "tables/recovery_bounds.csv": "9d7cd89fae6cc1d03b78eb0c8eb3569b82d6089f84f16bd3a195ba2904867b02",
+    "tables/recovery_wetness_bounds.csv": "9e8a718e33fb009db73f33834efc37e41e25e9a85905c9d46f230bc1b3391ea7",
+    "tables/strict_definition_coverage.csv": "a6a031af6450caee103d425be0f974bd6eebc296f9703c0f3e981e152ea966dc",
+    "tables/strict_definition_gpp.csv": "ee28db83d1ccc24d63c98051f87e9b0878da4701e1aab9195fa8bf7afec87a2c",
+    "tables/strict_fd_events.parquet": "874c7870201cdad14873a8c23ae127cc13689f9822436ad7401175b1244f7037",
+    "tables/within_grid_associations.csv": "bfcdb8779bc37c45899977885b40e12e2eb5cf785c6510f3cb6a6f170bedc4a1",
+    "reports/extension_report.md": "ffbe44bfee8566383adaad5e95800b3c4e0e22abd694909a05c4c4bca0550ef9",
+    "reports/literature_to_experiment.md": "1775f7920d44c4387e1d34dd3c5d7772dff69a5eb98b82700fd60bc794350c06",
+    "figures/event_phase_trajectories.png": "87db63eb038f5facc4ee9e28008e0a235e83ff408339fa243bd8287b467513fa",
+    "figures/model_transfer.png": "be2ece5018f7b33177784a6d9799c921324b7f13d7acb6139d1a9844549f851f"
+  }
+}

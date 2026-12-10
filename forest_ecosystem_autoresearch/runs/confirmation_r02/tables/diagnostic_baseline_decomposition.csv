@@ -1,0 +1,10 @@
+scope,term,events,grids,blocks,estimate,lo95,hi95
+all,raw_change,1591,1264,97,-0.005904864348488785,-0.035494105463686136,0.020297583127077596
+all,expected_seasonal_change,1591,1264,97,0.0051330670796460596,-0.02604019277308685,0.03230515968616184
+all,effect,1591,1264,97,-0.011037931428134843,-0.031797099310131256,0.00930053340661427
+both_stability_ge_0.8,raw_change,44,40,21,0.037976269353142314,,
+both_stability_ge_0.8,expected_seasonal_change,44,40,21,-0.004260269815858914,,
+both_stability_ge_0.8,effect,44,40,21,0.04223653916900123,,
+both_stability_ge_0.95,raw_change,0,0,0,,,
+both_stability_ge_0.95,expected_seasonal_change,0,0,0,,,
+both_stability_ge_0.95,effect,0,0,0,,,

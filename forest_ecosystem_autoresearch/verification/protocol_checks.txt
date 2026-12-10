@@ -1,0 +1,22 @@
+test_baseline_is_paired_leave_year_out (test_protocol.ProtocolTests.test_baseline_is_paired_leave_year_out) ... ok
+test_composite_always_contained_even_if_observation_is_inside (test_protocol.ProtocolTests.test_composite_always_contained_even_if_observation_is_inside) ... ok
+test_cvp_never_uses_same_year (test_protocol.ProtocolTests.test_cvp_never_uses_same_year) ... ok
+test_dry_run_no_anchor_reuse_and_gap (test_protocol.ProtocolTests.test_dry_run_no_anchor_reuse_and_gap) ... ok
+test_midrank_independent_calendar_slot (test_protocol.ProtocolTests.test_midrank_independent_calendar_slot) ... ok
+test_recovery_and_support_gap (test_protocol.ProtocolTests.test_recovery_and_support_gap) ... ok
+test_threshold_tie_and_first_local_minimum (test_protocol.ProtocolTests.test_threshold_tie_and_first_local_minimum) ... ok
+test_diff_of_diffs_uses_same_slots_and_requires_both_phases (test_confirmation.ConfirmationChecks.test_diff_of_diffs_uses_same_slots_and_requires_both_phases) ... ok
+test_held_year_and_2014_never_enter_excluded_reference (test_confirmation.ConfirmationChecks.test_held_year_and_2014_never_enter_excluded_reference) ... ok
+test_point_and_interval_magnitude_are_different_claims (test_confirmation.ConfirmationChecks.test_point_and_interval_magnitude_are_different_claims) ... ok
+test_rank_uses_historical_values_only_and_counts_calendar_slot (test_confirmation.ConfirmationChecks.test_rank_uses_historical_values_only_and_counts_calendar_slot) ... ok
+test_comparator_uses_only_target_composite_slots (test_completion.CloseoutChecks.test_comparator_uses_only_target_composite_slots) ... ok
+test_month_overlap_uses_half_open_boundaries (test_completion.CloseoutChecks.test_month_overlap_uses_half_open_boundaries) ... ok
+test_quiet_interval_rejects_bad_pentad_only_in_window (test_completion.CloseoutChecks.test_quiet_interval_rejects_bad_pentad_only_in_window) ... ok
+test_gap_never_recoded_as_no_recovery (test_extension.ExtensionTests.test_gap_never_recoded_as_no_recovery) ... ok
+test_intercept_weights_grids_equally (test_extension.ExtensionTests.test_intercept_weights_grids_equally) ... ok
+test_strict_definition_needs_sustained_rewetting_and_monotone_onset (test_extension.ExtensionTests.test_strict_definition_needs_sustained_rewetting_and_monotone_onset) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.128s
+
+OK

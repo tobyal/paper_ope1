@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "years": [
+    1991,
+    2020
+  ],
+  "grids": 31837,
+  "equal_grid_colocation_zero": "PASS",
+  "reference_code_sha256": "3016f8b3b9ee00e78bd5ddda6947d7d53d5058591dfa8cdf31a5113818e23753"
+}
