@@ -1,0 +1,10 @@
+# Python 3.12.16, Linux x86_64
+# Package versions measured in the server environment.
+numpy==1.26.4
+pandas==2.2.3
+PyYAML==6.0.4
+pyarrow==18.1.0
+scipy==1.14.1
+matplotlib==3.11.2
+# numba unavailable in this runtime
+# llvmlite unavailable in this runtime

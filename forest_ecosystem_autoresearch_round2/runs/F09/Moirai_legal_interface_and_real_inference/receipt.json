@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "rows": 13385,
+  "query_windows": 1025,
+  "protocol_scope": "Real official checkpoint, one T2 development subdomain; no claim of nationwide or confirmed fitness.",
+  "torch": "2.8.0+cu128",
+  "uni2ts": "2.0.0",
+  "weights_revision": "0c24ab99db2c1a70ea2a0fc03bf113329772ac64",
+  "weights_sha256": "cc46831272ea07e99d78fe05c09e730c7c76a1b272cddbdaf5173dae371cb238",
+  "static_context": "Repeated known channels with observed mask",
+  "input_support": "Past observed ecology mask, legal T2 weather, frozen prior forest context, and known calendar.",
+  "prior_training_overlap": "Unknown; model is evaluated as pretrained diagnostic.",
+  "embargoed_targets_read": false,
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "src/moirai_real.py": "1355c55a92be452851530516f082062b8833e77e54dcfef6551e54065dd54f64"
+    },
+    "utc": "2026-12-10T17:39:15.748140+00:00"
+  }
+}

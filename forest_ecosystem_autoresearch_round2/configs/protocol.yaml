@@ -1,0 +1,51 @@
+protocol_id: forest-ecosystems-autoresearch-round2
+seed: 281240
+model_seeds: [42, 2026, 3407]
+sources:
+  stage1c: /mnt/sda/ubuntu/lkx/papers/paper_ope1_stage1c/forest_ecosystem_stage1
+  round1: /mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_20261210
+  repo: https://github.com/tobyal/paper_ope1
+  prior_commit: 59a23355af55a0d1d6b7b90c5308ee8257a47b30
+splits:
+  discovery: [2003, 2014]
+  temporal_development:
+    - {id: dev_time_1, train: [2003, 2010], validation: [2011, 2012]}
+    - {id: dev_time_2, train: [2003, 2012], validation: [2013, 2014]}
+  spatial_development_folds: 3
+  inherited_transfer_years: [2017, 2020]
+  embargo_ecological_years: [2015, 2016]
+  opened_transfer_roles: [temporal, spatial_local_calibration, spatial_no_calibration, joint_local_calibration, joint_no_calibration]
+water:
+  reference_fixed: [1981, 2002]
+  reference_historical: [1990, 2020]
+  layers: [layer1, layer2, layer3, rootzone, shallow_0_28cm]
+  shallow_weights: [0.25, 0.75]
+  layer_thickness_cm: [7, 21, 72]
+  speed_sensitivity_pp_pentad: [4, 5, 6]
+  dry_percentile: 20
+  hot_vpd_percentile: 90
+  sensitivity_hot_vpd_percentile: 80
+  history_days: [30, 90, 180, 365]
+  definitions: [r01, r04_strict_subset, independent_two_pentad_recovery]
+ecology:
+  windows_days: [8, 16, 32, 64]
+  post_windows_days: [16, 32, 64]
+  anchors: [onset, first_low, hydrological_recovery]
+  baselines: [median_leave_year_out, mean_leave_year_out, periodic_harmonic]
+  minimum_reference_years: 4
+  original_valid_fraction: 0.5
+  history_slots: [4, 12, 24, 46]
+  forecast_horizons: [1, 4, 8]
+  association_support: {minimum_grids: 100, minimum_2deg_blocks: 10, bootstrap_replicates: 1500}
+training:
+  maximum_epochs: 40
+  minimum_epochs_before_early_stop: 10
+  patience: 6
+  batch_size_initial: 512
+  learning_rates: [0.0003, 0.001]
+  hidden_widths: [64, 128]
+  main_history_slots: 24
+  sensitivity_history_slots: [12, 46]
+  gpu_minimum_free_mib: 16000
+  gpu_maximum_initial_utilization_percent: 25
+  confirm_set_mode: sealed

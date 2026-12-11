@@ -1,0 +1,96 @@
+{
+  "status": "PASS",
+  "rows": 4320,
+  "audit_scope": "history_and_context_interactions",
+  "evidence": [
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/event/evi/individual/receipt.json",
+      "bytes": 914,
+      "sha256": "647e8a92bd52e8bfcd3de90143c027d75a27900c6ae2af7bbe28e47aa6282096"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/event/evi/pair/receipt.json",
+      "bytes": 908,
+      "sha256": "d7f7a6c2a853b14bd382e0afb3b67cd53e95f6baccc2f445063d237a0ff4e074"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/event/gpp/individual/receipt.json",
+      "bytes": 914,
+      "sha256": "85f57c33706b127b2284ae9706b8bd499ed9516f53275a1b8444d6ecb82c626d"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/event/gpp/pair/receipt.json",
+      "bytes": 908,
+      "sha256": "50b712892b1ce6195582f0b98cec4566e6f71f9119d1117edc9c94ebc48da243"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/panel/evi/individual/receipt.json",
+      "bytes": 913,
+      "sha256": "3d66f56c33573edfd2333073df70a781c96a976fdc1574dccc2d53af832d3b24"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/panel/evi/pair/receipt.json",
+      "bytes": 907,
+      "sha256": "f2aa63aa51a66404b9af5cc2bb6b89bdfad44f57fa391eba4762e0434339f654"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/panel/gpp/individual/receipt.json",
+      "bytes": 913,
+      "sha256": "1beaa66b0f776ce3c564d7b36e1df5afa004e3b145ee65c1e29de29b7b96f8a9"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/panel/gpp/pair/receipt.json",
+      "bytes": 907,
+      "sha256": "3c9532b21180cd831482a94c8afbb367c4423285d124f147403bcf17ffd552e5"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/event/evi/individual/joint_support.csv",
+      "bytes": 63413,
+      "sha256": "5618ddeb690709de43580b7259aaea9b6c48d55a1a797a79c481d79fc53cadc2"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/event/evi/pair/joint_support.csv",
+      "bytes": 90848,
+      "sha256": "30c774a9a42115954bb866cd7f80774703cd069f1719480ce6d26871c6a29c15"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/event/gpp/individual/joint_support.csv",
+      "bytes": 64819,
+      "sha256": "392e06e0b3cb686d6b405d126e0ef9f6c3efe95bb25ff7ddb8e38c26bc7b0411"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/event/gpp/pair/joint_support.csv",
+      "bytes": 91679,
+      "sha256": "1bfe3d8345ce0a8f04c555fe2ad169fad22a00d68a58f7d8e1c682de0a264fc2"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/panel/evi/individual/joint_support.csv",
+      "bytes": 49466,
+      "sha256": "69199761d44050b0f1a4f023ed3f11416a62050638912962e08544dfab659167"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/panel/evi/pair/joint_support.csv",
+      "bytes": 70765,
+      "sha256": "1302fe7cc2dc2d6ca150aef531442c59314870e7f532f6eac46d46cda0cd8581"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/panel/gpp/individual/joint_support.csv",
+      "bytes": 49408,
+      "sha256": "657c09a8e4ea06ecb458b0372142b205c8544c674405a889950aba01bd09531c"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/panel/gpp/pair/joint_support.csv",
+      "bytes": 70141,
+      "sha256": "2513781db3b1364baa8a45bf35af65554e2f1fb80d3b0daf0bd3d9be42aac5ee"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "scripts/itemized_resume_audit.py": "1ba85bce9bbc15c6d3ebd47313d1649e620afd091516bba369c96648f309bea9"
+    },
+    "utc": "2026-12-11T03:29:10.927131+00:00"
+  }
+}

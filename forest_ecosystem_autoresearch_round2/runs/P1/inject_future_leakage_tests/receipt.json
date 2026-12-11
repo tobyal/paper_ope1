@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "tests": 5,
+  "log": "logs/P1_leakage_guards.log",
+  "scope": "No real embargoed targets read."
+}

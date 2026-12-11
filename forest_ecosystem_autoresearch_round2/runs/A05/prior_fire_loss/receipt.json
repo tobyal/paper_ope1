@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "rows": 1518497,
+  "coverage": [
+    {
+      "year": 2003,
+      "rows": 89633,
+      "valid_loss": 87024,
+      "valid_fire": 63632
+    },
+    {
+      "year": 2004,
+      "rows": 88947,
+      "valid_loss": 86221,
+      "valid_fire": 69674
+    },
+    {
+      "year": 2005,
+      "rows": 99833,
+      "valid_loss": 96637,
+      "valid_fire": 81305
+    },
+    {
+      "year": 2006,
+      "rows": 100128,
+      "valid_loss": 96770,
+      "valid_fire": 69542
+    },
+    {
+      "year": 2007,
+      "rows": 113014,
+      "valid_loss": 109992,
+      "valid_fire": 98704
+    },
+    {
+      "year": 2008,
+      "rows": 94094,
+      "valid_loss": 91597,
+      "valid_fire": 80283
+    },
+    {
+      "year": 2009,
+      "rows": 93618,
+      "valid_loss": 91006,
+      "valid_fire": 69863
+    },
+    {
+      "year": 2010,
+      "rows": 95974,
+      "valid_loss": 93138,
+      "valid_fire": 73835
+    },
+    {
+      "year": 2011,
+      "rows": 94730,
+      "valid_loss": 91898,
+      "valid_fire": 61562
+    },
+    {
+      "year": 2012,
+      "rows": 89986,
+      "valid_loss": 89900,
+      "valid_fire": 78921
+    },
+    {
+      "year": 2013,
+      "rows": 100029,
+      "valid_loss": 99934,
+      "valid_fire": 65680
+    },
+    {
+      "year": 2014,
+      "rows": 99713,
+      "valid_loss": 99619,
+      "valid_fire": 84930
+    },
+    {
+      "year": 2017,
+      "rows": 101029,
+      "valid_loss": 100896,
+      "valid_fire": 85811
+    },
+    {
+      "year": 2018,
+      "rows": 88126,
+      "valid_loss": 88015,
+      "valid_fire": 73128
+    },
+    {
+      "year": 2019,
+      "rows": 86183,
+      "valid_loss": 86071,
+      "valid_fire": 68454
+    },
+    {
+      "year": 2020,
+      "rows": 83460,
+      "valid_loss": 83358,
+      "valid_fire": 61671
+    }
+  ],
+  "semantics": "Previous calendar year only; June–September valid fire fractions and annual loss. Absent or unaccepted support remains missing.",
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "src/exposure_history.py": "e5c8b9e847879b16e05008ef4b3dd20bc8d3dddf5659678ee34554ba4123cec1"
+    },
+    "utc": "2026-12-10T17:12:46.302082+00:00"
+  }
+}

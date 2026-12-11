@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "rows": 15,
+  "source": "Yang, Duan and Song (2026), publisher text, §§2.2–2.4 and 3.1",
+  "exact_original_processing": "inapplicable where original censoring/day convention is not documented",
+  "checks": [
+    "tables/adapted_replication_base_comparison.csv",
+    "tables/hydro_forest_dominance_comparison.csv",
+    "runs/P0/independent_20_source_recomputations/receipt.json",
+    "data_derived/V1_HYDRO/events_compiled/compiled_validation.json"
+  ],
+  "independent_real_event_checks": 27,
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "src/hydro_resume.py": "29242eb1d0e9d0efa4b48bcc178daaa5f8b55d037df826bd43e3ebdc11615d23"
+    },
+    "utc": "2026-12-11T03:06:48.242664+00:00"
+  }
+}

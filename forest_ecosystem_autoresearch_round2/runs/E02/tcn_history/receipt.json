@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "rows": 240000,
+  "audit_scope": "tcn_history",
+  "evidence": [
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tcn_all_joint_current_h24_eco24/receipt.json",
+      "bytes": 873,
+      "sha256": "720e4ef098d43193f721e111273a5622c5a544358c89f6fd7aaf93647e910c7c"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tcn_all_joint_short_water_h24_eco24/receipt.json",
+      "bytes": 877,
+      "sha256": "a89ad21676e3b9cf95b1254e3ca3517fabc7db1cf2e6db33fa1be6b085f874fa"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tcn_all_joint_long_water_h24_eco24/receipt.json",
+      "bytes": 876,
+      "sha256": "c1dd0ebbeeac0d8d6e749f75d57fc5e51ea23c868a1f93fa002fdd68cdf194f5"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tcn_all_joint_ecology_h24_eco24/receipt.json",
+      "bytes": 873,
+      "sha256": "28950d051db93faba8229c3206251ef817107e84b5840d87d88972f61824babf"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tcn_all_joint_disturbance_h24_eco24/receipt.json",
+      "bytes": 877,
+      "sha256": "d648f4bd1c2817a039f0bb77f3684a10ecfe3e7ef48dc27abee431d8595a90ff"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tcn_all_joint_shuffle_h24_eco24/receipt.json",
+      "bytes": 873,
+      "sha256": "7d3da1eb6e5cd4d6cc1715c29600f7333efc0b24e004d5afb6ea878f47f4a403"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tcn_all_joint_current_h24_eco24/receipt.json",
+      "bytes": 870,
+      "sha256": "ee352c921ee524a6372e789d505c78c1bfb33d341705ce3510ca02be209f78a3"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tcn_all_joint_short_water_h24_eco24/receipt.json",
+      "bytes": 874,
+      "sha256": "67ace335e6e98f8b63943f0e51420254b286e1dbf6f7660b4c7fe22e422ed5ca"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tcn_all_joint_long_water_h24_eco24/receipt.json",
+      "bytes": 873,
+      "sha256": "dee34cf19a9de8aa3902cc248064e19359907d9f52084bcf019340e27f3d29a1"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tcn_all_joint_ecology_h24_eco24/receipt.json",
+      "bytes": 870,
+      "sha256": "fb99226529ca6e5c23a35de4e81d7999688d55dabd7fbfa5459e004eb5bfe8a5"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tcn_all_joint_disturbance_h24_eco24/receipt.json",
+      "bytes": 874,
+      "sha256": "46f73e3ce6234ab02c9008c68749d334de14efb5da7cb89aecaf924bbf00d0d6"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tcn_all_joint_shuffle_h24_eco24/receipt.json",
+      "bytes": 869,
+      "sha256": "200c14d6172d7a40aafc80947e6ea7158237634edd5f12ee62df5c53aecaa2a3"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "scripts/itemized_resume_audit.py": "0ddfe3252713da27f00e411e0a03ad74b2266acb99b0948a524507555ecbd1a3"
+    },
+    "utc": "2026-12-11T04:08:04.321006+00:00"
+  }
+}

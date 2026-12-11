@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "rows": 3915951,
+  "periods": 123,
+  "years": [
+    2018,
+    2019,
+    2020
+  ],
+  "native_sif_units": "mW m-2 nm-1 sr-1",
+  "same_calendar_only": true,
+  "forest_specific_sif": false,
+  "mixed_ecology_support": "At least 80% eligible mapped forest area and at least 50% observed mapped forest area. Weights use actual valid forest area.",
+  "estimator": "Same grid, slot and metric across adjacent observed years; direction and Pearson of first differences, 599 2° block bootstrap resamples. Short record is an auxiliary agreement check.",
+  "embargoed_targets_read": false,
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "src/sif_audit.py": "f6a1edf90c4aa2db560e848cf2bf01b20b303077ff5e5b8c3038163d0c4fe402"
+    },
+    "utc": "2026-12-10T17:04:34.220385+00:00"
+  }
+}

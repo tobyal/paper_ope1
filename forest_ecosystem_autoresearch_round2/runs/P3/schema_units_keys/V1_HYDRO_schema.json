@@ -1,0 +1,259 @@
+{
+  "view": "V1_HYDRO",
+  "key": [
+    "grid_id",
+    "year (partition)",
+    "pentad"
+  ],
+  "file_glob": "year=*/pentads.parquet",
+  "calendar": "Actual half-open pentad; leap/short final pentad preserved.",
+  "identity": "One hydrological grid, regardless of forest type.",
+  "units": {
+    "rootzone": "m3 m-3",
+    "layer1": "m3 m-3",
+    "layer2": "m3 m-3",
+    "layer3": "m3 m-3",
+    "shallow_0_28cm": "m3 m-3",
+    "temperature_c": "deg C",
+    "vpd_kpa": "kPa",
+    "precipitation_mm": "mm per pentad",
+    "radiation_mj": "MJ m-2 per pentad",
+    "dewpoint_k": "K"
+  },
+  "producer": [
+    "src/hydro.py"
+  ],
+  "source": [
+    "hydrology_pentad"
+  ],
+  "arrow_columns_first_partition": {
+    "grid_id": "string",
+    "pentad": "int8",
+    "period_start": "timestamp[ms]",
+    "period_end_exclusive": "timestamp[ms]",
+    "days": "int8",
+    "layer1": "double",
+    "layer2": "double",
+    "layer3": "double",
+    "rootzone": "double",
+    "temperature_c": "double",
+    "vpd_kpa": "double",
+    "precipitation_mm": "double",
+    "radiation_mj": "double",
+    "dewpoint_k": "double",
+    "shallow_0_28cm": "double",
+    "layer1_percentile_fixed": "float",
+    "layer2_percentile_fixed": "float",
+    "layer3_percentile_fixed": "float",
+    "rootzone_percentile_fixed": "float",
+    "shallow_0_28cm_percentile_fixed": "float",
+    "temperature_c_percentile_fixed": "float",
+    "vpd_kpa_percentile_fixed": "float",
+    "precipitation_mm_percentile_fixed": "float",
+    "rootzone_percentile_historical": "float"
+  },
+  "rows": 92964040,
+  "view_identity_sha256": "8b1b5451d1056c1b381c6d538e3763982e780935fe07d3f5d0397b5581900e95",
+  "partitions": [
+    {
+      "path": "data_derived/V1_HYDRO/year=1981/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 169111409
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1982/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168565251
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1983/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168443897
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1984/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 169191955
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1985/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168348521
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1986/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168389345
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1987/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168417765
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1988/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 169033195
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1989/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168807119
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1990/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168093724
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1991/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168419870
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1992/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 169208777
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1993/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168122793
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1994/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168446992
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1995/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168572347
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1996/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168664097
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1997/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168622520
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1998/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168400104
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=1999/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168362068
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2000/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 169171198
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2001/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168445451
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2002/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168332011
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2003/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168859789
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2004/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 169562728
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2005/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 169283218
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2006/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168676165
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2007/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168371913
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2008/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168639310
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2009/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168484802
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2010/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168264363
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2011/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 169031833
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2012/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 169106398
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2013/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168620870
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2014/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168660339
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2015/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168918212
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2016/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 169210511
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2017/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168571803
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2018/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168286061
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2019/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 168397120
+    },
+    {
+      "path": "data_derived/V1_HYDRO/year=2020/pentads.parquet",
+      "rows": 2324101,
+      "bytes": 169606001
+    }
+  ]
+}

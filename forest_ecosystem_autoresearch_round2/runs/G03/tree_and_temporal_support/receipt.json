@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "rows": 20,
+  "audit_scope": "tree_and_temporal_support",
+  "evidence": [
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/tree_and_sequence_scenarios/receipt.json",
+      "bytes": 928,
+      "sha256": "6919acf647dae4951729f59936bc782486a2698456e1aaddfde3f4d6a6f6135a"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/tree_and_sequence_scenarios/scenario_coverage.csv",
+      "bytes": 697,
+      "sha256": "96349f34917acd1864b68c7ab91e35cf4eacd80cb2f8c18dfe5c76c6523e3d1b"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/tree_and_sequence_scenarios/scenario_manifest.parquet",
+      "bytes": 463823,
+      "sha256": "af742f4aec67b20467a1f8cd4b5d9c02db2b90e4b183ec572b5d1bf54ac07d70"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "scripts/itemized_resume_audit.py": "1ba85bce9bbc15c6d3ebd47313d1649e620afd091516bba369c96648f309bea9"
+    },
+    "utc": "2026-12-11T03:29:11.744318+00:00"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "jobs": [
+    [
+      "pilot_T2_gru_dt2_s42_w64",
+      0
+    ],
+    [
+      "pilot_T3_lstm_dt2_s42_w64",
+      0
+    ],
+    [
+      "pilot_T2_bigru_attn_dt2_s42_w64",
+      0
+    ],
+    [
+      "pilot_T2_tcn_dt2_s42_w64",
+      0
+    ],
+    [
+      "pilot_T3_patch_dt2_s42_w64",
+      0
+    ],
+    [
+      "pilot_T3_grud_dt2_s42_w64",
+      0
+    ]
+  ],
+  "scope": "Real stratified pilot; excludes full F completion."
+}

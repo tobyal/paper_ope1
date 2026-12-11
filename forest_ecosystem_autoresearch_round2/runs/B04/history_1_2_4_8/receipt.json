@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "rows": 45486097,
+  "eligible_metric_rows": 91126368,
+  "anomaly_fit": "2003–2014 except current evaluated year; scientific retrospective, not forecast",
+  "source_drought_phase": "Round 1 fixed accepted ledger; composite must remain within entire phase; mixed retained separately",
+  "physical_units": [
+    "EVI",
+    "kg C m-2 day-1"
+  ],
+  "artifacts": [
+    "tables/continuous_ecological_response.csv",
+    "tables/ecological_support_comparison.csv"
+  ],
+  "embargoed_targets_read": false,
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "src/ecology_stats.py": "eb7b14fd1f64ad0d14517b4032f000ed03f73205a48d585a219d83f027cc63f6"
+    },
+    "utc": "2026-12-10T17:37:12.034799+00:00"
+  },
+  "comparison": "history_1_2_4_8"
+}

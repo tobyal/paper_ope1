@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "tests": 17,
+  "command": [
+    "/mnt/sda/ubuntu/lkx/papers/paper_ope1_stage1c/.venv_stage1c_py312/bin/python",
+    "-m",
+    "unittest",
+    "-v",
+    "test_protocol",
+    "test_confirmation",
+    "test_completion",
+    "test_extension"
+  ],
+  "log": "runs/P0/prior_17_tests/tests.log"
+}

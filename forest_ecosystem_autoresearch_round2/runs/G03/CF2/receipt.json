@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "rows": 24,
+  "audit_scope": "CF2",
+  "evidence": [
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/tree_and_sequence_scenarios/CF2_matched_predictor_deltas.npz",
+      "bytes": 735973,
+      "sha256": "dbcd914a4f1956314023251eaeedd1d3f9d38a5a64030508d0625ed9499df367"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/tree_and_sequence_scenarios/conditional_deltas.csv",
+      "bytes": 18983,
+      "sha256": "49251b1ba76a94ff4f02f56043314a4decdbcb2efed8f57ca6892b601eb3f532"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "scripts/itemized_resume_audit.py": "1ba85bce9bbc15c6d3ebd47313d1649e620afd091516bba369c96648f309bea9"
+    },
+    "utc": "2026-12-11T03:29:11.783748+00:00"
+  }
+}

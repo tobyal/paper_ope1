@@ -1,0 +1,136 @@
+{
+  "status": "PASS",
+  "rows": 480000,
+  "audit_scope": "gam_xgb_history",
+  "evidence": [
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tabular_current/GAM_receipt.json",
+      "bytes": 582,
+      "sha256": "a2959c23bb661a3c03dc0965b62ddbfb1d820b8642e7230f0c83d579b501c0d1"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tabular_current/XGB_receipt.json",
+      "bytes": 582,
+      "sha256": "cfb57d3dda05a5da17085c92f28926efe51c55ae6e938a223a8fd76ac2e1023f"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tabular_short_water/GAM_receipt.json",
+      "bytes": 586,
+      "sha256": "7ab8feda1e8d0ce0bf86e6ebed2c8523fb963a55778c9e557eed2fd22bf89d1d"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tabular_short_water/XGB_receipt.json",
+      "bytes": 586,
+      "sha256": "52bffccc49fe7845461906e95c4206d98542c2930e7ca43bb33069d53860d80a"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tabular_long_water/GAM_receipt.json",
+      "bytes": 585,
+      "sha256": "543882661311a7aad4def12fbe1869fea7d0cefa8adffbe668979a4015507b50"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tabular_long_water/XGB_receipt.json",
+      "bytes": 585,
+      "sha256": "56d7a894e9d96b60defff3c1c61fabdb139a95966c579ddd84246de232195c6b"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tabular_ecology/GAM_receipt.json",
+      "bytes": 582,
+      "sha256": "29f9336f23612efcd6cf45d126ad3ac87b83155a54d8ab61113cc6c29854eb40"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tabular_ecology/XGB_receipt.json",
+      "bytes": 582,
+      "sha256": "6118acbd65832243b9b21a4b13cfd56e0c8a285f5c4c6325d437f13ca8c69136"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tabular_disturbance/GAM_receipt.json",
+      "bytes": 586,
+      "sha256": "afdc2799a6ab2913c8af3b496760cbe626a1ae3dc5cc56a902e863d02336ed42"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tabular_disturbance/XGB_receipt.json",
+      "bytes": 586,
+      "sha256": "e73001c512d905180191ea0f1ac57f5f9e9cab7c589b1c38ab692a12e07265e4"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tabular_shuffle/GAM_receipt.json",
+      "bytes": 582,
+      "sha256": "ca4d27d2621fa524418f57faf2c94b9813543f4fe858e4803b1c6d8c995aeb60"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T2/tabular_shuffle/XGB_receipt.json",
+      "bytes": 582,
+      "sha256": "ddae7ca6eeafcb77003fe8ae00b2feb1d83be23d1428723cb217dfb5b5d645f9"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tabular_current/GAM_receipt.json",
+      "bytes": 582,
+      "sha256": "a66d2619c53e7da1c5d7528a2f1d5c7ab75226af344d3c74af10c8c31f9ed70a"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tabular_current/XGB_receipt.json",
+      "bytes": 582,
+      "sha256": "f734b40f830b6e48192e8b0b6c4e5a8e702375e25f8522a47152bc1f7663dd24"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tabular_short_water/GAM_receipt.json",
+      "bytes": 586,
+      "sha256": "bd7daa237a8106e35fb596f675b5d9829ace2cc875d904331eb3d1cdbc5be9b6"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tabular_short_water/XGB_receipt.json",
+      "bytes": 586,
+      "sha256": "c1333a3220f506d309a2dc69bb84cc7831cbd9a032f89dfd1aa80559040e144c"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tabular_long_water/GAM_receipt.json",
+      "bytes": 585,
+      "sha256": "18d423887c8a05dee852c6f95b643cad7c9a14e1635c8888f0ae33593a0f97d8"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tabular_long_water/XGB_receipt.json",
+      "bytes": 585,
+      "sha256": "8e0b3751c387568ce3816cf8420ed739627fc737e60d4a43a477b67d7f3b5c56"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tabular_ecology/GAM_receipt.json",
+      "bytes": 582,
+      "sha256": "aa23c174b13a70d99ed9050bebcf6a3afbe8f0c002b2d5a0288e214a435f8f9f"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tabular_ecology/XGB_receipt.json",
+      "bytes": 582,
+      "sha256": "5321e9e338e1b513cd27581cf0cf496950674969206afa37fcdb8c30de51766f"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tabular_disturbance/GAM_receipt.json",
+      "bytes": 586,
+      "sha256": "8a595d58f7ec80013374c345a8bf8d640dc049874ca65bf8c678b62b0dae9732"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tabular_disturbance/XGB_receipt.json",
+      "bytes": 586,
+      "sha256": "4dfca6836670d258fb64327451e055e5539901e5cd52ecf5ceffc0351d44c719"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tabular_shuffle/GAM_receipt.json",
+      "bytes": 582,
+      "sha256": "7663aa00f9c7072170d2473ad629f625fe1eaef705e03ad38faa770214ec86f7"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/E02_F08_history/T3/tabular_shuffle/XGB_receipt.json",
+      "bytes": 582,
+      "sha256": "17e2dc626ccbe27fd6dc126a1982c7611790535d8fc0175e6d96ef3479f7e2c4"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "scripts/itemized_resume_audit.py": "1ba85bce9bbc15c6d3ebd47313d1649e620afd091516bba369c96648f309bea9"
+    },
+    "utc": "2026-12-11T03:29:11.136875+00:00"
+  }
+}

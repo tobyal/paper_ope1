@@ -1,0 +1,68 @@
+{
+  "status": "PASS",
+  "task": "T3",
+  "family": "neural",
+  "role": "spatial_no_calibration",
+  "count_origins": 1764541,
+  "common_support_sha256": "5a6df3278a939ca0aafccbfbff40e5ff520ad206a872d6a2c0471ac6d4d15ab1",
+  "models": {
+    "mlp": {
+      "artifact": "runs/sequence/development_T3_mlp_dt2_s42_w64/best_weights.pt",
+      "sha256": "1722aa3c516db3fb9b4a6f2b483facaa1d85936b85f1204751ca5ba12795f68d"
+    },
+    "gru": {
+      "artifact": "runs/sequence/development_T3_gru_dt2_s42_w64/best_weights.pt",
+      "sha256": "cd20a7d28bdc7bcfb944c973f1ceb2f0654de3f3da8ca33993a90ead4c2e7731"
+    },
+    "lstm": {
+      "artifact": "runs/sequence/development_T3_lstm_dt2_s42_w64/best_weights.pt",
+      "sha256": "6869399998295a8ef6378d3b9d57803eb785015dd6f0028aa157e849195aa5e7"
+    },
+    "tcn": {
+      "artifact": "runs/sequence/development_T3_tcn_dt2_s42_w64/best_weights.pt",
+      "sha256": "8f1f5478327def0b38d17581f85eeceec92f0a7242fcbe84b9b5c8ee8df2b8ad"
+    },
+    "patch": {
+      "artifact": "runs/sequence/development_T3_patch_dt2_s42_w64/best_weights.pt",
+      "sha256": "bcbdddfdd05c7825dd5148385dbe8667b1ace681cc895c2a89fcd137b3472e91"
+    },
+    "grud": {
+      "artifact": "runs/sequence/development_T3_grud_dt2_s42_w64/best_weights.pt",
+      "sha256": "c0a54f843ecfa135b2022d998affe0ee8444c831c98c63e52c9b79f5b69fcc67"
+    }
+  },
+  "shared_labels_across_models": true,
+  "trained_using_dev_time_2_only": true,
+  "local_ecological_history": false,
+  "frozen_years_opened": false,
+  "targets": {
+    "1_EVI_NF": 703444,
+    "1_GPP_NF": 972240,
+    "1_EVI_PF": 384183,
+    "1_GPP_PF": 543499,
+    "1_EVI_PF_minus_NF": 288350,
+    "1_GPP_PF_minus_NF": 409461,
+    "4_EVI_NF": 736861,
+    "4_GPP_NF": 1008082,
+    "4_EVI_PF": 402249,
+    "4_GPP_PF": 563976,
+    "4_EVI_PF_minus_NF": 302996,
+    "4_GPP_PF_minus_NF": 426045,
+    "8_EVI_NF": 764288,
+    "8_GPP_NF": 1029080,
+    "8_EVI_PF": 420752,
+    "8_GPP_PF": 577452,
+    "8_EVI_PF_minus_NF": 317425,
+    "8_GPP_PF_minus_NF": 436556
+  },
+  "seconds": 111.1274171937257,
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "src/common_transfer.py": "538b7a74b4116f28db2c89a85bcfdaacb060cdf1bdded7e4b880fd6d6e70de2d"
+    },
+    "utc": "2026-12-11T03:23:24.444933+00:00"
+  }
+}

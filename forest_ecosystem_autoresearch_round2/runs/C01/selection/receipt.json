@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "rows": 576,
+  "audit_scope": "selection",
+  "evidence": [
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/observation_resume/C01_event_and_slot/results.csv",
+      "bytes": 82668,
+      "sha256": "a0028b48aeaa48de6d9c0b8a449a577187a9e23d15fe87c86db7c190c2cd2adc"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/observation_resume/C01_event_and_slot/covariate_selection.csv",
+      "bytes": 279548,
+      "sha256": "fd47499411bb4183c86c88295dae86faeea89cbd0d7832bb013e37138fad5de8"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "scripts/itemized_resume_audit.py": "ea5c96412c21f167375c6e5b8f9adb5c0f4f5588b59727ea5c1786a338bcba5b"
+    },
+    "utc": "2026-12-11T03:12:19.570559+00:00"
+  }
+}

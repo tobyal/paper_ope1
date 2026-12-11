@@ -1,0 +1,56 @@
+{
+  "status": "PASS",
+  "rows": 128008,
+  "audit_scope": "temporal_occlusion",
+  "evidence": [
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/temporal_ablation/all/receipt.json",
+      "bytes": 715,
+      "sha256": "7a2f097b60b7ffa2593a14c22393602ac609066811bb5b882f02fbfcd3c78e16"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/temporal_ablation/season_location/receipt.json",
+      "bytes": 727,
+      "sha256": "7ef25f5ca374ddb1d5ed01d33cff0d33d5b961baec6ccdf41acb2a2f2d9fb92f"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/temporal_ablation/current_soil/receipt.json",
+      "bytes": 724,
+      "sha256": "d43846ac3e146266abd9949997eada4ada2beb850a461609d8414a69d78ba86c"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/temporal_ablation/current_weather/receipt.json",
+      "bytes": 727,
+      "sha256": "e342f966a825f5bfe15c06f22fbe0e8fd13653f92b37b40fdc7a93fb436f9836"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/temporal_ablation/static_forest_terrain/receipt.json",
+      "bytes": 733,
+      "sha256": "10882a2568f3e3177b17054a94d09a731dd7572dfabb32b67ee5bf610137d9b2"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/temporal_ablation/past_weather_and_disturbance/receipt.json",
+      "bytes": 740,
+      "sha256": "020e07a9702817abe740be2b67f14d271eb57bcefe8c63e03a509bc68023349f"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/temporal_ablation/past_ecology/receipt.json",
+      "bytes": 724,
+      "sha256": "583d195066df90972828c4a20e4fa1c0ecc68630758f722a8a63ef9155809e10"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/G_resume/temporal_ablation/location_only/receipt.json",
+      "bytes": 725,
+      "sha256": "08ebaa8987c7fa137492ccf45298b2b24a8f471ad0ca7384b3e60351972e0012"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "scripts/itemized_resume_audit.py": "1ba85bce9bbc15c6d3ebd47313d1649e620afd091516bba369c96648f309bea9"
+    },
+    "utc": "2026-12-11T03:29:11.723370+00:00"
+  }
+}

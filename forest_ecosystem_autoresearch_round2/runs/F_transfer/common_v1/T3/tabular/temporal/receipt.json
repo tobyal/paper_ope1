@@ -1,0 +1,60 @@
+{
+  "status": "PASS",
+  "task": "T3",
+  "family": "tabular",
+  "role": "temporal",
+  "count_origins": 3611263,
+  "common_support_sha256": "d2136fdbec23729d06807634788237d761d0d85017446c1a6ae70e950475cc59",
+  "models": {
+    "seasonal": {
+      "artifact": "runs/sequence_baselines/T3_seasonal_dev_time_2_s42/parameters.joblib",
+      "sha256": "24a51d0d4c87057b3faf5b0b148013f13f69988cb5e37ae65fe8b128d1f2fae1"
+    },
+    "persistence": {
+      "artifact": "runs/sequence_baselines/T3_persistence_dev_time_2_s42/parameters.joblib",
+      "sha256": "24a51d0d4c87057b3faf5b0b148013f13f69988cb5e37ae65fe8b128d1f2fae1"
+    },
+    "ridge": {
+      "artifact": "runs/sequence_baselines/T3_ridge_dev_time_2_s42/parameters.joblib",
+      "sha256": "c9feebd4a60a4e5750abae163fd26b31b66546df18dbc9a9eba26b1458cd025e"
+    },
+    "xgb6": {
+      "artifact": "runs/sequence_baselines/T3_xgb6_dev_time_2_s42/parameters.joblib",
+      "sha256": "d7cb53c9d3d07c5dd6de8bfb8443373c11efceb4978ff671caad8c7d7d24292e"
+    }
+  },
+  "shared_labels_across_models": true,
+  "trained_using_dev_time_2_only": true,
+  "local_ecological_history": true,
+  "frozen_years_opened": false,
+  "targets": {
+    "1_EVI_NF": 1538601,
+    "1_GPP_NF": 2000639,
+    "1_EVI_PF": 854399,
+    "1_GPP_PF": 1126984,
+    "1_EVI_PF_minus_NF": 623042,
+    "1_GPP_PF_minus_NF": 827870,
+    "4_EVI_NF": 1589675,
+    "4_GPP_NF": 2055649,
+    "4_EVI_PF": 888571,
+    "4_GPP_PF": 1162448,
+    "4_EVI_PF_minus_NF": 648856,
+    "4_GPP_PF_minus_NF": 855525,
+    "8_EVI_NF": 1611130,
+    "8_GPP_NF": 2067545,
+    "8_EVI_PF": 907891,
+    "8_GPP_PF": 1174234,
+    "8_EVI_PF_minus_NF": 662509,
+    "8_GPP_PF_minus_NF": 863718
+  },
+  "seconds": 449.69841701723635,
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "src/common_transfer.py": "538b7a74b4116f28db2c89a85bcfdaacb060cdf1bdded7e4b880fd6d6e70de2d"
+    },
+    "utc": "2026-12-11T03:10:02.836126+00:00"
+  }
+}

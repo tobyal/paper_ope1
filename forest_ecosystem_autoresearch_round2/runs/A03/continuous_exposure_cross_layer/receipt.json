@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "rows": 960,
+  "crosswalks": 4,
+  "match": "Nearest accepted low crossing in the same grid within four native pentads; ties choose earlier, nonunique donor reuse explicit.",
+  "continuous_scope": "1991–2020, pairwise finite ranks at actual pentads; state agreement and deficit weighted by actual pentad days.",
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "src/cross_depth.py": "9dc3ad9bedee587b5559137f3093a160457677429fcaddba4c724cb2e5df069c"
+    },
+    "utc": "2026-12-10T17:40:33.543772+00:00"
+  }
+}

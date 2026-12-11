@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "rows": 7981704,
+  "audit_scope": "T4_BiGRU_Attention",
+  "evidence": [
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/T4/bigru_dev_time_1_s42/receipt.json",
+      "bytes": 889,
+      "sha256": "5fc0e7828925a4a716860c76516119285c9b5611d717ea51d02bb6e3088ac140"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/T4/bigru_dev_time_2_s42/receipt.json",
+      "bytes": 889,
+      "sha256": "4ee00f3c0d7e5ffba009db7004a2a2dd6d20a4c7d196e103144087be352d3d94"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/T4/bigru_dev_space_0_s42/receipt.json",
+      "bytes": 891,
+      "sha256": "542079843e9e78e6f2ae2a8efa83fb8ca50ac46f35f7873ec55843d3f91a18f2"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/T4/bigru_dev_space_1_s42/receipt.json",
+      "bytes": 891,
+      "sha256": "df892b7dcf8f4830ec9be3cfbd494a1564cbdfa93d3e2711dec9c311de0298a2"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/T4/bigru_dev_space_2_s42/receipt.json",
+      "bytes": 890,
+      "sha256": "7ac4e9b684b057910ee4a4176002ad6dec69b42edf4a85cb27fd3416ad38143b"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/T4/bigru_temporal_s42/receipt.json",
+      "bytes": 874,
+      "sha256": "a02ce9d786e3b1b727476cd066ee10fe271ab43c23b0b82ced54c1199af33b37"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/T4/bigru_spatial_s42/receipt.json",
+      "bytes": 872,
+      "sha256": "e6db9b20c4df3f678d70bc8da5121a1fbbba21eb0779aaa37013c6d1cc6c4e3d"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/T4/bigru_joint_s42/receipt.json",
+      "bytes": 870,
+      "sha256": "50b8fd5c93e6e1b69c3746ccdb2afbd3fb7b17a88429187861a5fcd98c6aa333"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/T4/bigru4_dev_time_2_s42/receipt.json",
+      "bytes": 890,
+      "sha256": "82e44edbea790498f54a53020b7dd273ba872f4029bd96843381589aff93766e"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "scripts/itemized_resume_audit.py": "19ddb0dfcfa9dcb9810bf92ee0e4e5335ebe3731c368066dae1d66ceeaa486b5"
+    },
+    "utc": "2026-12-11T03:50:29.379548+00:00"
+  }
+}

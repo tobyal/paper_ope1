@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "rows": 14,
+  "audit_scope": "knn_1",
+  "evidence": [
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/cross_grid_hydro/dominance_70_K1.parquet",
+      "bytes": 95454,
+      "sha256": "bec821e9c7ec3a721c0ba338bce16352e3e9698ec54b695a2383fee9cacc6d73"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/cross_grid_hydro/dominance_80_K1.parquet",
+      "bytes": 68220,
+      "sha256": "a427d2bc1bf0a773f20f2dda9aca835e9dab53c28ef0d136108ff8de553c1909"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/C02/ecology_matched_exposure/ecology_70_K1.parquet",
+      "bytes": 7532283,
+      "sha256": "9d100b595e20050aadaf0d92a7e4629df151fc8b45875c402692f0ce5d339a63"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/C02/ecology_matched_exposure/ecology_80_K1.parquet",
+      "bytes": 4984406,
+      "sha256": "90ed4d0cec8e10e8f90de7ac438eebadd9c84e4995423d384cde523feed6a027"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/condition_resume/C02_design_support/results.csv",
+      "bytes": 3131,
+      "sha256": "c6841839f407efcfaf6af0f4f81641f5e1896ea770993a25528ab538da916849"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/C02/ecology_matched_exposure/coverage.csv",
+      "bytes": 552,
+      "sha256": "cc3b3440a5673ed6a110549a6f76459b16e47fc3b444684a6d2522e765b0ad49"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "scripts/itemized_resume_audit.py": "ea5c96412c21f167375c6e5b8f9adb5c0f4f5588b59727ea5c1786a338bcba5b"
+    },
+    "utc": "2026-12-11T03:12:19.676891+00:00"
+  }
+}

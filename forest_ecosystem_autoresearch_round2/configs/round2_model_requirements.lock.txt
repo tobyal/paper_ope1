@@ -1,0 +1,14 @@
+# Python 3.10.12, Linux x86_64
+# Package versions measured in the server environment.
+# CUDA 12.8, cuDNN 91002
+numpy==1.26.4
+pandas==2.2.3
+PyYAML==6.0.3
+pyarrow==19.0.1
+scipy==1.11.4
+joblib==1.5.2
+scikit-learn==1.5.2
+xgboost==2.1.4
+torch==2.8.0
+numba==0.61.2
+llvmlite==0.44.0

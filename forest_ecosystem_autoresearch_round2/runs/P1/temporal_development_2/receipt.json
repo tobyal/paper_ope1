@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "split": [
+    {
+      "id": "dev_time_1",
+      "train": [
+        2003,
+        2010
+      ],
+      "validation": [
+        2011,
+        2012
+      ]
+    },
+    {
+      "id": "dev_time_2",
+      "train": [
+        2003,
+        2012
+      ],
+      "validation": [
+        2013,
+        2014
+      ]
+    }
+  ]
+}

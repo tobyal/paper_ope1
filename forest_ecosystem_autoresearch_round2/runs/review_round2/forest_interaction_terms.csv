@@ -1,0 +1,9 @@
+benchmark,outcome,term,weight,held_fold,shared_bins_ge100_grids,min_shared_ge100
+event,evi,is_planted__water,-9.417100302382045e-06,dev_time_2,3,943
+event,evi,is_planted__speed,-4.480971945386991e-05,dev_time_2,5,956
+event,evi,is_planted__duration,-3.317199323400251e-06,dev_time_2,5,743
+event,gpp,is_planted__water,1.2277562507745443e-06,dev_time_2,3,1842
+event,gpp,is_planted__speed,1.3931792548547788e-06,dev_time_2,5,1802
+event,gpp,is_planted__duration,1.8108391344549858e-07,dev_time_2,5,1513
+panel,evi,is_planted__water,4.445870233674639e-05,dev_time_2,5,3543
+panel,gpp,is_planted__water,-2.857794031227094e-07,dev_time_2,5,4185

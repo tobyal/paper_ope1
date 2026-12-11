@@ -1,0 +1,16 @@
+method_step,comparison,source_summary,round2_contract,section,primary_source
+rootzone,VERIFIED,ERA5-Land 0–1 m thickness-weighted,"0–7/7–28/28–100 cm, weights 0.07/0.21/0.72",2.1,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+pentads,VERIFIED,Same-season pentad means ranked against a same-pentad reference,Exact native calendar grouping with source-day checks,2.3,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+reference_years,DIFFERENT,1990–2024 climatology and assessment period,Fixed 1981–2002 and historical 1990–2020; comparison 1991–2020,2.3 and 3.1,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+onset,VERIFIED,Transition from >40th percentile to the 20th,Prior wet anchor beyond 40 and first entry at or below 20,2.3,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+crossing_ties,AMBIGUOUS,No precision/tie convention stated,Frozen threshold uses <=20,2.3,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+rate_end,VERIFIED,40th percentile to first minimum; threshold five percentile points per pentad,First local minimum and explicit clock span as in audited R01,2.3,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+first_vs_global,VERIFIED,First minimum for type and recovery clock,First and global minima retained separately in newly derived ledgers,2.3,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+recovery_threshold,AMBIGUOUS,Recovery to the 20th percentile is described; exact equality and termination-day counting unspecified,First subsequent value >20; calendar excludes the observed recovery pentad as a drought interval,2.3,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+minimum_length,VERIFIED,A minimum event length of four pentads,Minimum four from onset to recovery boundary; stricter variant kept separate,2.3,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+maximum_intensification,AMBIGUOUS,No cap described in the definition section,R01 has no additional cap; alternative segmentation runs separately,2.3,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+calendar_boundaries,AMBIGUOUS,Cross-year and boundary handling unspecified,R01 native calendar continuity and terminal-censoring explicit,2.3,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+missing_events,AMBIGUOUS,Missing-data interruption and censoring rules unspecified,Unknown and unsupported candidates preserved; no silent zero,2.3,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+mpdd,VERIFIED,Monthly ratio of drought days to total days,"Exact monthly overlap of open drought window, no double count by forest label",2.4,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+forest_and_regions,DIFFERENT,"Paper extent, forest composition, and climate-regional strata","Seven registered reporting regions, legitimate area weighting and co-grid equality",2.2 and 3.1,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462
+training_information,DIFFERENT,Original feature sources and random pixel split,Round 2 exclusions and grouped development/transfer tests,2.4,https://www.sciopen.com/article/10.1016/j.fecs.2026.100462

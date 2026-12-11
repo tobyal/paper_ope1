@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "task": "T2",
+  "family": "neural",
+  "role": "spatial_no_calibration",
+  "count_origins": 1764541,
+  "common_support_sha256": "5a6df3278a939ca0aafccbfbff40e5ff520ad206a872d6a2c0471ac6d4d15ab1",
+  "models": {
+    "mlp": {
+      "artifact": "runs/sequence/development_T2_mlp_dt2_s42_w64/best_weights.pt",
+      "sha256": "c4acf67f9c1e131a53092f4d70589493d4e21bbd4f422398c2f28fbef68c4055"
+    },
+    "gru": {
+      "artifact": "runs/sequence/development_T2_gru_dt2_s42_w64/best_weights.pt",
+      "sha256": "063ed2a8c9595e67a7301ddcb9a143989e798b5e49e6b62e89cc7e8ed3d1947b"
+    },
+    "lstm": {
+      "artifact": "runs/sequence/development_T2_lstm_dt2_s42_w64/best_weights.pt",
+      "sha256": "5f7e580eca384fb851ee1aa1622e5991174fc018a46667817b96614ad55f6f0b"
+    },
+    "bigru_attn": {
+      "artifact": "runs/sequence/development_T2_bigru_attn_dt2_s42_w64/best_weights.pt",
+      "sha256": "49345e66a208a1ad480b688fdc98a83b99419c93ecc47f455d2527923a6d5047"
+    },
+    "tcn": {
+      "artifact": "runs/sequence/development_T2_tcn_dt2_s42_w64/best_weights.pt",
+      "sha256": "5495e21c3be40cdf02bffc95ba3cd9e341ed02066a65946e4193a8fb1597fa20"
+    },
+    "patch": {
+      "artifact": "runs/sequence/development_T2_patch_dt2_s42_w64/best_weights.pt",
+      "sha256": "2be415ccda188ce85d9bbbb30584910cad1f3d9355a78dad3e3621e6d8f92584"
+    },
+    "grud": {
+      "artifact": "runs/sequence/development_T2_grud_dt2_s42_w64/best_weights.pt",
+      "sha256": "d43ba0471ffd31b49687e5a9cf838da8f4dadc3472e0c5c85e38dbb1d83b17a9"
+    }
+  },
+  "shared_labels_across_models": true,
+  "trained_using_dev_time_2_only": true,
+  "local_ecological_history": false,
+  "frozen_years_opened": false,
+  "targets": {
+    "1_EVI_NF": 703444,
+    "1_GPP_NF": 972240,
+    "1_EVI_PF": 384183,
+    "1_GPP_PF": 543499,
+    "1_EVI_PF_minus_NF": 288350,
+    "1_GPP_PF_minus_NF": 409461,
+    "4_EVI_NF": 736861,
+    "4_GPP_NF": 1008082,
+    "4_EVI_PF": 402249,
+    "4_GPP_PF": 563976,
+    "4_EVI_PF_minus_NF": 302996,
+    "4_GPP_PF_minus_NF": 426045,
+    "8_EVI_NF": 764288,
+    "8_GPP_NF": 1029080,
+    "8_EVI_PF": 420752,
+    "8_GPP_PF": 577452,
+    "8_EVI_PF_minus_NF": 317425,
+    "8_GPP_PF_minus_NF": 436556
+  },
+  "seconds": 147.0922219734639,
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "src/common_transfer.py": "538b7a74b4116f28db2c89a85bcfdaacb060cdf1bdded7e4b880fd6d6e70de2d"
+    },
+    "utc": "2026-12-11T03:10:11.599600+00:00"
+  }
+}

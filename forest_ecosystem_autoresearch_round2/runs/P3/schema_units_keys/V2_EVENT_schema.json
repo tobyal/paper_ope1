@@ -1,0 +1,515 @@
+{
+  "view": "V2_EVENT",
+  "key": [
+    "hydro_event_id",
+    "forest_type",
+    "metric",
+    "definition"
+  ],
+  "file_glob": "definition=*/year=*/events.parquet",
+  "calendar": "Three hydrology anchors and nominal windows at native ecological support. Windows encoded in columns.",
+  "identity": "Separate mapped forest groups with a shared hydrological event key. 2015–2016 sealed.",
+  "units": {
+    "evi": "unitless EVI",
+    "gpp": "kg C m-2 day-1",
+    "gpp_integral": "kg C m-2 of supported days"
+  },
+  "producer": [
+    "src/event_view.py",
+    "src/events.py",
+    "src/sequence_data.py"
+  ],
+  "source": [
+    "V1_HYDRO",
+    "V3_PANEL",
+    "old event ledger"
+  ],
+  "arrow_columns_first_partition": {
+    "hydro_event_id": "string",
+    "grid_id": "string",
+    "region": "string",
+    "block_2": "string",
+    "year": "int64",
+    "drought_type": "string",
+    "dry_pentads": "int64",
+    "definition": "string",
+    "forest_type": "string",
+    "metric": "string",
+    "unit": "string",
+    "hydro_dry_onset": "int64",
+    "hydro_recovery_period_end_exclusive": "int64",
+    "source_scope": "string",
+    "pre_8_individual_observed": "int64",
+    "pre_8_individual_raw_mean": "float",
+    "pre_8_pair_count": "int64",
+    "pre_8_pair_raw_mean": "float",
+    "pre_8_pair_mask": "uint64",
+    "pre_8_median_anomaly": "float",
+    "pre_8_median_least_anomaly": "float",
+    "pre_8_standardized": "float",
+    "pre_8_observed_days": "int64",
+    "pre_8_covered_horizon_days": "int64",
+    "pre_8_mean_same": "float",
+    "pre_8_mean_same_n": "int64",
+    "pre_8_median_on_mean_same": "float",
+    "pre_8_mean_natural_n": "int64",
+    "pre_8_harmonic_same": "float",
+    "pre_8_harmonic_same_n": "int64",
+    "pre_8_median_on_harmonic_same": "float",
+    "pre_8_harmonic_natural_n": "int64",
+    "dry_8_individual_observed": "int64",
+    "dry_8_individual_raw_mean": "float",
+    "dry_8_pair_count": "int64",
+    "dry_8_pair_raw_mean": "float",
+    "dry_8_pair_mask": "uint64",
+    "dry_8_median_anomaly": "float",
+    "dry_8_median_least_anomaly": "float",
+    "dry_8_standardized": "float",
+    "dry_8_observed_days": "int64",
+    "dry_8_covered_horizon_days": "int64",
+    "dry_8_mean_same": "float",
+    "dry_8_mean_same_n": "int64",
+    "dry_8_median_on_mean_same": "float",
+    "dry_8_mean_natural_n": "int64",
+    "dry_8_harmonic_same": "float",
+    "dry_8_harmonic_same_n": "int64",
+    "dry_8_median_on_harmonic_same": "float",
+    "dry_8_harmonic_natural_n": "int64",
+    "post_8_individual_observed": "int64",
+    "post_8_individual_raw_mean": "float",
+    "post_8_pair_count": "int64",
+    "post_8_pair_raw_mean": "float",
+    "post_8_pair_mask": "uint64",
+    "post_8_median_anomaly": "float",
+    "post_8_median_least_anomaly": "float",
+    "post_8_standardized": "float",
+    "post_8_observed_days": "int64",
+    "post_8_covered_horizon_days": "int64",
+    "post_8_mean_same": "float",
+    "post_8_mean_same_n": "int64",
+    "post_8_median_on_mean_same": "float",
+    "post_8_mean_natural_n": "int64",
+    "post_8_harmonic_same": "float",
+    "post_8_harmonic_same_n": "int64",
+    "post_8_median_on_harmonic_same": "float",
+    "post_8_harmonic_natural_n": "int64",
+    "pre_16_individual_observed": "int64",
+    "pre_16_individual_raw_mean": "float",
+    "pre_16_pair_count": "int64",
+    "pre_16_pair_raw_mean": "float",
+    "pre_16_pair_mask": "uint64",
+    "pre_16_median_anomaly": "float",
+    "pre_16_median_least_anomaly": "float",
+    "pre_16_standardized": "float",
+    "pre_16_observed_days": "int64",
+    "pre_16_covered_horizon_days": "int64",
+    "pre_16_mean_same": "float",
+    "pre_16_mean_same_n": "int64",
+    "pre_16_median_on_mean_same": "float",
+    "pre_16_mean_natural_n": "int64",
+    "pre_16_harmonic_same": "float",
+    "pre_16_harmonic_same_n": "int64",
+    "pre_16_median_on_harmonic_same": "float",
+    "pre_16_harmonic_natural_n": "int64",
+    "dry_16_individual_observed": "int64",
+    "dry_16_individual_raw_mean": "float",
+    "dry_16_pair_count": "int64",
+    "dry_16_pair_raw_mean": "float",
+    "dry_16_pair_mask": "uint64",
+    "dry_16_median_anomaly": "float",
+    "dry_16_median_least_anomaly": "float",
+    "dry_16_standardized": "float",
+    "dry_16_observed_days": "int64",
+    "dry_16_covered_horizon_days": "int64",
+    "dry_16_mean_same": "float",
+    "dry_16_mean_same_n": "int64",
+    "dry_16_median_on_mean_same": "float",
+    "dry_16_mean_natural_n": "int64",
+    "dry_16_harmonic_same": "float",
+    "dry_16_harmonic_same_n": "int64",
+    "dry_16_median_on_harmonic_same": "float",
+    "dry_16_harmonic_natural_n": "int64",
+    "post_16_individual_observed": "int64",
+    "post_16_individual_raw_mean": "float",
+    "post_16_pair_count": "int64",
+    "post_16_pair_raw_mean": "float",
+    "post_16_pair_mask": "uint64",
+    "post_16_median_anomaly": "float",
+    "post_16_median_least_anomaly": "float",
+    "post_16_standardized": "float",
+    "post_16_observed_days": "int64",
+    "post_16_covered_horizon_days": "int64",
+    "post_16_mean_same": "float",
+    "post_16_mean_same_n": "int64",
+    "post_16_median_on_mean_same": "float",
+    "post_16_mean_natural_n": "int64",
+    "post_16_harmonic_same": "float",
+    "post_16_harmonic_same_n": "int64",
+    "post_16_median_on_harmonic_same": "float",
+    "post_16_harmonic_natural_n": "int64",
+    "pre_32_individual_observed": "int64",
+    "pre_32_individual_raw_mean": "float",
+    "pre_32_pair_count": "int64",
+    "pre_32_pair_raw_mean": "float",
+    "pre_32_pair_mask": "uint64",
+    "pre_32_median_anomaly": "float",
+    "pre_32_median_least_anomaly": "float",
+    "pre_32_standardized": "float",
+    "pre_32_observed_days": "int64",
+    "pre_32_covered_horizon_days": "int64",
+    "pre_32_mean_same": "float",
+    "pre_32_mean_same_n": "int64",
+    "pre_32_median_on_mean_same": "float",
+    "pre_32_mean_natural_n": "int64",
+    "pre_32_harmonic_same": "float",
+    "pre_32_harmonic_same_n": "int64",
+    "pre_32_median_on_harmonic_same": "float",
+    "pre_32_harmonic_natural_n": "int64",
+    "dry_32_individual_observed": "int64",
+    "dry_32_individual_raw_mean": "float",
+    "dry_32_pair_count": "int64",
+    "dry_32_pair_raw_mean": "float",
+    "dry_32_pair_mask": "uint64",
+    "dry_32_median_anomaly": "float",
+    "dry_32_median_least_anomaly": "float",
+    "dry_32_standardized": "float",
+    "dry_32_observed_days": "int64",
+    "dry_32_covered_horizon_days": "int64",
+    "dry_32_mean_same": "float",
+    "dry_32_mean_same_n": "int64",
+    "dry_32_median_on_mean_same": "float",
+    "dry_32_mean_natural_n": "int64",
+    "dry_32_harmonic_same": "float",
+    "dry_32_harmonic_same_n": "int64",
+    "dry_32_median_on_harmonic_same": "float",
+    "dry_32_harmonic_natural_n": "int64",
+    "post_32_individual_observed": "int64",
+    "post_32_individual_raw_mean": "float",
+    "post_32_pair_count": "int64",
+    "post_32_pair_raw_mean": "float",
+    "post_32_pair_mask": "uint64",
+    "post_32_median_anomaly": "float",
+    "post_32_median_least_anomaly": "float",
+    "post_32_standardized": "float",
+    "post_32_observed_days": "int64",
+    "post_32_covered_horizon_days": "int64",
+    "post_32_mean_same": "float",
+    "post_32_mean_same_n": "int64",
+    "post_32_median_on_mean_same": "float",
+    "post_32_mean_natural_n": "int64",
+    "post_32_harmonic_same": "float",
+    "post_32_harmonic_same_n": "int64",
+    "post_32_median_on_harmonic_same": "float",
+    "post_32_harmonic_natural_n": "int64",
+    "pre_64_individual_observed": "int64",
+    "pre_64_individual_raw_mean": "float",
+    "pre_64_pair_count": "int64",
+    "pre_64_pair_raw_mean": "float",
+    "pre_64_pair_mask": "uint64",
+    "pre_64_median_anomaly": "float",
+    "pre_64_median_least_anomaly": "float",
+    "pre_64_standardized": "float",
+    "pre_64_observed_days": "int64",
+    "pre_64_covered_horizon_days": "int64",
+    "pre_64_mean_same": "float",
+    "pre_64_mean_same_n": "int64",
+    "pre_64_median_on_mean_same": "float",
+    "pre_64_mean_natural_n": "int64",
+    "pre_64_harmonic_same": "float",
+    "pre_64_harmonic_same_n": "int64",
+    "pre_64_median_on_harmonic_same": "float",
+    "pre_64_harmonic_natural_n": "int64",
+    "dry_64_individual_observed": "int64",
+    "dry_64_individual_raw_mean": "float",
+    "dry_64_pair_count": "int64",
+    "dry_64_pair_raw_mean": "float",
+    "dry_64_pair_mask": "uint64",
+    "dry_64_median_anomaly": "float",
+    "dry_64_median_least_anomaly": "float",
+    "dry_64_standardized": "float",
+    "dry_64_observed_days": "int64",
+    "dry_64_covered_horizon_days": "int64",
+    "dry_64_mean_same": "float",
+    "dry_64_mean_same_n": "int64",
+    "dry_64_median_on_mean_same": "float",
+    "dry_64_mean_natural_n": "int64",
+    "dry_64_harmonic_same": "float",
+    "dry_64_harmonic_same_n": "int64",
+    "dry_64_median_on_harmonic_same": "float",
+    "dry_64_harmonic_natural_n": "int64",
+    "post_64_individual_observed": "int64",
+    "post_64_individual_raw_mean": "float",
+    "post_64_pair_count": "int64",
+    "post_64_pair_raw_mean": "float",
+    "post_64_pair_mask": "uint64",
+    "post_64_median_anomaly": "float",
+    "post_64_median_least_anomaly": "float",
+    "post_64_standardized": "float",
+    "post_64_observed_days": "int64",
+    "post_64_covered_horizon_days": "int64",
+    "post_64_mean_same": "float",
+    "post_64_mean_same_n": "int64",
+    "post_64_median_on_mean_same": "float",
+    "post_64_mean_natural_n": "int64",
+    "post_64_harmonic_same": "float",
+    "post_64_harmonic_same_n": "int64",
+    "post_64_median_on_harmonic_same": "float",
+    "post_64_harmonic_natural_n": "int64",
+    "pre_8_observed_gpp_integral": "double",
+    "dry_8_observed_gpp_integral": "double",
+    "post_8_observed_gpp_integral": "double",
+    "pre_16_observed_gpp_integral": "double",
+    "dry_16_observed_gpp_integral": "double",
+    "post_16_observed_gpp_integral": "double",
+    "pre_32_observed_gpp_integral": "double",
+    "dry_32_observed_gpp_integral": "double",
+    "post_32_observed_gpp_integral": "double",
+    "pre_64_observed_gpp_integral": "double",
+    "dry_64_observed_gpp_integral": "double",
+    "post_64_observed_gpp_integral": "double"
+  },
+  "rows": 7716520,
+  "view_identity_sha256": "3d8804a3cffaf3de125faaf4907709a31f67c0a31a1dc71c4f44d817f183afca",
+  "partitions": [
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2003/events.parquet",
+      "rows": 166072,
+      "bytes": 19402070
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2004/events.parquet",
+      "rows": 165676,
+      "bytes": 21229143
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2005/events.parquet",
+      "rows": 186260,
+      "bytes": 20492766
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2006/events.parquet",
+      "rows": 182912,
+      "bytes": 21622972
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2007/events.parquet",
+      "rows": 193496,
+      "bytes": 23422821
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2008/events.parquet",
+      "rows": 179500,
+      "bytes": 21903198
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2009/events.parquet",
+      "rows": 158920,
+      "bytes": 17693454
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2010/events.parquet",
+      "rows": 163432,
+      "bytes": 19487279
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2011/events.parquet",
+      "rows": 177064,
+      "bytes": 18890986
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2012/events.parquet",
+      "rows": 160448,
+      "bytes": 18498593
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2013/events.parquet",
+      "rows": 177468,
+      "bytes": 21308280
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2014/events.parquet",
+      "rows": 173760,
+      "bytes": 19016261
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2017/events.parquet",
+      "rows": 185468,
+      "bytes": 21343309
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2018/events.parquet",
+      "rows": 163276,
+      "bytes": 18585030
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2019/events.parquet",
+      "rows": 147616,
+      "bytes": 14941739
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=independent/year=2020/events.parquet",
+      "rows": 152388,
+      "bytes": 18394133
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2003/events.parquet",
+      "rows": 231036,
+      "bytes": 25741806
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2004/events.parquet",
+      "rows": 233208,
+      "bytes": 28429625
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2005/events.parquet",
+      "rows": 261100,
+      "bytes": 27312132
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2006/events.parquet",
+      "rows": 263004,
+      "bytes": 29154569
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2007/events.parquet",
+      "rows": 294588,
+      "bytes": 32140809
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2008/events.parquet",
+      "rows": 242324,
+      "bytes": 27177701
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2009/events.parquet",
+      "rows": 250316,
+      "bytes": 26299725
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2010/events.parquet",
+      "rows": 248580,
+      "bytes": 27102628
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2011/events.parquet",
+      "rows": 247740,
+      "bytes": 24032268
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2012/events.parquet",
+      "rows": 236732,
+      "bytes": 24353420
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2013/events.parquet",
+      "rows": 262344,
+      "bytes": 29168599
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2014/events.parquet",
+      "rows": 263452,
+      "bytes": 27523374
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2017/events.parquet",
+      "rows": 267140,
+      "bytes": 28341957
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2018/events.parquet",
+      "rows": 234204,
+      "bytes": 24779607
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2019/events.parquet",
+      "rows": 232356,
+      "bytes": 23162860
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=r01/year=2020/events.parquet",
+      "rows": 217188,
+      "bytes": 24153786
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2003/events.parquet",
+      "rows": 71168,
+      "bytes": 8659758
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2004/events.parquet",
+      "rows": 50636,
+      "bytes": 7005745
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2005/events.parquet",
+      "rows": 62488,
+      "bytes": 7328558
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2006/events.parquet",
+      "rows": 59480,
+      "bytes": 7383046
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2007/events.parquet",
+      "rows": 79468,
+      "bytes": 9399292
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2008/events.parquet",
+      "rows": 45984,
+      "bytes": 5938302
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2009/events.parquet",
+      "rows": 57996,
+      "bytes": 6823607
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2010/events.parquet",
+      "rows": 62380,
+      "bytes": 7542872
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2011/events.parquet",
+      "rows": 58888,
+      "bytes": 5917227
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2012/events.parquet",
+      "rows": 57896,
+      "bytes": 7487848
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2013/events.parquet",
+      "rows": 67164,
+      "bytes": 8343391
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2014/events.parquet",
+      "rows": 70972,
+      "bytes": 7442035
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2017/events.parquet",
+      "rows": 63916,
+      "bytes": 7230167
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2018/events.parquet",
+      "rows": 64572,
+      "bytes": 7308991
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2019/events.parquet",
+      "rows": 56672,
+      "bytes": 5661284
+    },
+    {
+      "path": "data_derived/V2_EVENT/definition=strict/year=2020/events.parquet",
+      "rows": 67772,
+      "bytes": 8015676
+    }
+  ]
+}

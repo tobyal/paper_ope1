@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "rows": 12672,
+  "audit_scope": "Fixed matched cohort covers six central bins, with all 16 nominal bins shown for naturally available support.",
+  "evidence": [
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/tables/event_trajectory_time_bins.csv",
+      "bytes": 1793179,
+      "sha256": "004e0f7f4ddde6a4565a7c2342b60a077968a64532d9efff105a4b65dfc38ee2"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "scripts/itemized_resume_audit.py": "ea5c96412c21f167375c6e5b8f9adb5c0f4f5588b59727ea5c1786a338bcba5b"
+    },
+    "utc": "2026-12-11T03:12:18.809230+00:00"
+  }
+}

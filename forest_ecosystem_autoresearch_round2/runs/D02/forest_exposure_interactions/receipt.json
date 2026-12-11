@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "rows": 8,
+  "audit_scope": "forest_exposure_interactions",
+  "evidence": [
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/review_round2/forest_interaction_terms.csv",
+      "bytes": 635,
+      "sha256": "ea80bdae55bc9ea5124bd29b32b1d77dba20c07c9f2b9fa4f2238f6b2d0706a2"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/event/evi/individual/receipt.json",
+      "bytes": 914,
+      "sha256": "647e8a92bd52e8bfcd3de90143c027d75a27900c6ae2af7bbe28e47aa6282096"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/event/evi/pair/receipt.json",
+      "bytes": 908,
+      "sha256": "d7f7a6c2a853b14bd382e0afb3b67cd53e95f6baccc2f445063d237a0ff4e074"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/event/gpp/individual/receipt.json",
+      "bytes": 914,
+      "sha256": "85f57c33706b127b2284ae9706b8bd499ed9516f53275a1b8444d6ecb82c626d"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/event/gpp/pair/receipt.json",
+      "bytes": 908,
+      "sha256": "50b712892b1ce6195582f0b98cec4566e6f71f9119d1117edc9c94ebc48da243"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/panel/evi/individual/receipt.json",
+      "bytes": 913,
+      "sha256": "3d66f56c33573edfd2333073df70a781c96a976fdc1574dccc2d53af832d3b24"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/panel/evi/pair/receipt.json",
+      "bytes": 907,
+      "sha256": "f2aa63aa51a66404b9af5cc2bb6b89bdfad44f57fa391eba4762e0434339f654"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/panel/gpp/individual/receipt.json",
+      "bytes": 913,
+      "sha256": "1beaa66b0f776ce3c564d7b36e1df5afa004e3b145ee65c1e29de29b7b96f8a9"
+    },
+    {
+      "path": "/mnt/sda/ubuntu/lkx/papers/paper_ope1_forest_autoresearch_round2/runs/D_resume/panel/gpp/pair/receipt.json",
+      "bytes": 907,
+      "sha256": "3c9532b21180cd831482a94c8afbb367c4423285d124f147403bcf17ffd552e5"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "scripts/itemized_resume_audit.py": "1ba85bce9bbc15c6d3ebd47313d1649e620afd091516bba369c96648f309bea9"
+    },
+    "utc": "2026-12-11T03:29:10.856979+00:00"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "view": "V4_PAIR",
+  "key": [
+    "grid_id",
+    "year",
+    "slot"
+  ],
+  "file_glob": "year=*/pairs.parquet",
+  "calendar": "Same native composite key and end fields; EVI observation-day ranges remain explicit.",
+  "identity": "Natural and planted eligible groups in same grid.",
+  "units": {
+    "individual_evi_pf_minus_nf": "unitless EVI",
+    "individual_gpp_pf_minus_nf": "kg C m-2 day-1"
+  },
+  "producer": [
+    "src/panel.py",
+    "src/common.py"
+  ],
+  "source": [
+    "V3_PANEL"
+  ],
+  "arrow_columns_first_partition": {
+    "grid_id": "string",
+    "year": "int64",
+    "slot": "int64",
+    "period_start_day": "int64",
+    "gpp_period_end_exclusive": "int64",
+    "evi_period_end_exclusive": "int64",
+    "region": "string",
+    "block_2": "string",
+    "block_4": "string",
+    "space_reserved": "bool",
+    "development_fold": "int8",
+    "forest_map_year": "int64",
+    "evi_rootzone_mean": "float",
+    "gpp_rootzone_mean": "float",
+    "individual_evi_nf": "float",
+    "individual_gpp_nf": "float",
+    "joint_evi_nf": "float",
+    "joint_gpp_nf": "float",
+    "evi_observation_doy_min_nf": "double",
+    "evi_observation_doy_max_nf": "double",
+    "evi_valid_area_fraction_nf": "double",
+    "gpp_valid_area_fraction_nf": "double",
+    "target_area_m2_nf": "double",
+    "elevation_mean_nf": "float",
+    "slope_mean_nf": "float",
+    "historical_stability_fraction_nf": "double",
+    "prior_loss_fraction_nf": "float",
+    "prior_jun_sep_fire_monthly_fraction_sum_nf": "float",
+    "individual_evi_pf": "float",
+    "individual_gpp_pf": "float",
+    "joint_evi_pf": "float",
+    "joint_gpp_pf": "float",
+    "evi_observation_doy_min_pf": "double",
+    "evi_observation_doy_max_pf": "double",
+    "evi_valid_area_fraction_pf": "double",
+    "gpp_valid_area_fraction_pf": "double",
+    "target_area_m2_pf": "double",
+    "elevation_mean_pf": "float",
+    "slope_mean_pf": "float",
+    "historical_stability_fraction_pf": "double",
+    "prior_loss_fraction_pf": "float",
+    "prior_jun_sep_fire_monthly_fraction_sum_pf": "float",
+    "individual_evi_pf_minus_nf": "float",
+    "individual_gpp_pf_minus_nf": "float",
+    "joint_evi_pf_minus_nf": "float",
+    "joint_gpp_pf_minus_nf": "float"
+  },
+  "rows": 7939002,
+  "view_identity_sha256": "6ef8648228b489dc1b3d6b452bb89c87c3adb818384d6aed4f41f66872090455",
+  "partitions": [
+    {
+      "path": "data_derived/V4_PAIR/year=2003/pairs.parquet",
+      "rows": 443716,
+      "bytes": 32202816
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2004/pairs.parquet",
+      "rows": 443716,
+      "bytes": 33047936
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2005/pairs.parquet",
+      "rows": 443716,
+      "bytes": 29824744
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2006/pairs.parquet",
+      "rows": 452686,
+      "bytes": 31552727
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2007/pairs.parquet",
+      "rows": 452686,
+      "bytes": 31875545
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2008/pairs.parquet",
+      "rows": 452686,
+      "bytes": 32215854
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2009/pairs.parquet",
+      "rows": 452686,
+      "bytes": 32730993
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2010/pairs.parquet",
+      "rows": 452686,
+      "bytes": 30806787
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2011/pairs.parquet",
+      "rows": 545008,
+      "bytes": 35992077
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2012/pairs.parquet",
+      "rows": 545008,
+      "bytes": 33748453
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2013/pairs.parquet",
+      "rows": 545008,
+      "bytes": 37551511
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2014/pairs.parquet",
+      "rows": 545008,
+      "bytes": 36314784
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2017/pairs.parquet",
+      "rows": 541098,
+      "bytes": 37864970
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2018/pairs.parquet",
+      "rows": 541098,
+      "bytes": 37754792
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2019/pairs.parquet",
+      "rows": 541098,
+      "bytes": 38209929
+    },
+    {
+      "path": "data_derived/V4_PAIR/year=2020/pairs.parquet",
+      "rows": 541098,
+      "bytes": 36065060
+    }
+  ]
+}

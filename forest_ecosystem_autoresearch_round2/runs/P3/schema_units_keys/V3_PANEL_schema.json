@@ -1,0 +1,214 @@
+{
+  "view": "V3_PANEL",
+  "key": [
+    "grid_id",
+    "forest_type",
+    "year",
+    "slot"
+  ],
+  "file_glob": "year=*/panel.parquet",
+  "calendar": "Native composite; distinct real EVI and GPP support end, no daily ecological expansion.",
+  "identity": "Most recent strictly prior forest map. Eligibility and period-boundary checks apply.",
+  "units": {
+    "individual_evi": "unitless EVI",
+    "individual_gpp": "kg C m-2 day-1",
+    "target_area_m2": "m2"
+  },
+  "producer": [
+    "src/panel.py",
+    "src/common.py",
+    "src/hydro.py"
+  ],
+  "source": [
+    "ecological_timeseries",
+    "forest_annual_attributes",
+    "disturbance_history",
+    "V1_HYDRO"
+  ],
+  "arrow_columns_first_partition": {
+    "group_index": "int32",
+    "grid_id": "string",
+    "forest_type": "string",
+    "forest_map_year": "int64",
+    "eligible_at_map_year": "bool",
+    "target_area_m2": "double",
+    "historical_stability_fraction": "double",
+    "mapped_forest_fraction": "double",
+    "period_start": "string",
+    "period_end": "string",
+    "gpp_period_end": "string",
+    "gpp_period_days": "int64",
+    "evi_analysis_period_end": "string",
+    "evi_source_period_end": "string",
+    "evi_observation_doy_min": "double",
+    "evi_observation_doy_max": "double",
+    "joint_evi_observation_doy_min": "double",
+    "joint_evi_observation_doy_max": "double",
+    "source_period_crosses_forest_map_switch": "bool",
+    "source_period_crosses_calendar_year": "bool",
+    "processing_calendar_complete": "bool",
+    "evi_weighted_mean": "double",
+    "gpp_daily_mean": "double",
+    "joint_evi_weighted_mean": "double",
+    "joint_gpp_daily_mean": "double",
+    "joint_evi_sufficient_valid_forest_area": "bool",
+    "joint_gpp_sufficient_valid_forest_area": "bool",
+    "evi_sufficient_valid_forest_area": "bool",
+    "gpp_sufficient_valid_forest_area": "bool",
+    "evi_valid_area_fraction": "double",
+    "gpp_valid_area_fraction": "double",
+    "joint_evi_valid_area_fraction": "double",
+    "joint_gpp_valid_area_fraction": "double",
+    "evi_source_observation_present": "bool",
+    "gpp_source_observation_present": "bool",
+    "year": "int64",
+    "slot": "int64",
+    "period_start_day": "int64",
+    "period_end_exclusive": "int64",
+    "evi_period_end_exclusive": "int64",
+    "gpp_period_end_exclusive": "int64",
+    "evi_layer1_mean": "float",
+    "evi_layer2_mean": "float",
+    "evi_layer3_mean": "float",
+    "evi_rootzone_mean": "float",
+    "evi_temperature_c_mean": "float",
+    "evi_vpd_kpa_mean": "float",
+    "evi_precipitation_mm_sum": "float",
+    "evi_radiation_mj_sum": "float",
+    "evi_dewpoint_k_mean": "float",
+    "evi_shallow_0_28cm_mean": "float",
+    "evi_overlap_pentads": "int64",
+    "evi_partial_pentad_overlap": "bool",
+    "gpp_layer1_mean": "float",
+    "gpp_layer2_mean": "float",
+    "gpp_layer3_mean": "float",
+    "gpp_rootzone_mean": "float",
+    "gpp_temperature_c_mean": "float",
+    "gpp_vpd_kpa_mean": "float",
+    "gpp_precipitation_mm_sum": "float",
+    "gpp_radiation_mj_sum": "float",
+    "gpp_dewpoint_k_mean": "float",
+    "gpp_shallow_0_28cm_mean": "float",
+    "gpp_overlap_pentads": "int64",
+    "gpp_partial_pentad_overlap": "bool",
+    "individual_evi": "float",
+    "individual_evi_observed": "bool",
+    "history_evi_1slots": "float",
+    "history_evi_2slots": "float",
+    "history_evi_4slots": "float",
+    "history_evi_8slots": "float",
+    "history_evi_days_since_last_available": "float",
+    "individual_gpp": "float",
+    "individual_gpp_observed": "bool",
+    "history_gpp_1slots": "float",
+    "history_gpp_2slots": "float",
+    "history_gpp_4slots": "float",
+    "history_gpp_8slots": "float",
+    "history_gpp_days_since_last_available": "float",
+    "joint_evi": "float",
+    "joint_evi_observed": "bool",
+    "joint_gpp": "float",
+    "joint_gpp_observed": "bool",
+    "elevation_mean": "float",
+    "slope_mean": "float",
+    "elevation_valid_fraction": "float",
+    "slope_valid_fraction": "float",
+    "prior_lc_1_share_of_valid_area": "float",
+    "prior_lc_2_share_of_valid_area": "float",
+    "prior_lc_3_share_of_valid_area": "float",
+    "prior_lc_4_share_of_valid_area": "float",
+    "prior_lc_5_share_of_valid_area": "float",
+    "prior_classified_valid_fraction": "float",
+    "prior_loss_fraction": "float",
+    "prior_jun_sep_fire_monthly_fraction_sum": "float",
+    "region": "string",
+    "block_2": "string",
+    "block_4": "string",
+    "space_reserved": "bool",
+    "development_fold": "int8"
+  },
+  "rows": 29685180,
+  "view_identity_sha256": "1e2ededc33c4f012cc6c6273e886854e5f5743883e485083cf7c2f7de0cb46ec",
+  "partitions": [
+    {
+      "path": "data_derived/V3_PANEL/year=2003/panel.parquet",
+      "rows": 1785674,
+      "bytes": 291800667
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2004/panel.parquet",
+      "rows": 1785674,
+      "bytes": 298558366
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2005/panel.parquet",
+      "rows": 1785674,
+      "bytes": 287963848
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2006/panel.parquet",
+      "rows": 1806926,
+      "bytes": 293695242
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2007/panel.parquet",
+      "rows": 1806926,
+      "bytes": 295547626
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2008/panel.parquet",
+      "rows": 1806926,
+      "bytes": 296084614
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2009/panel.parquet",
+      "rows": 1806926,
+      "bytes": 297577172
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2010/panel.parquet",
+      "rows": 1806926,
+      "bytes": 290573162
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2011/panel.parquet",
+      "rows": 1910150,
+      "bytes": 306694060
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2012/panel.parquet",
+      "rows": 1910150,
+      "bytes": 297265861
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2013/panel.parquet",
+      "rows": 1910150,
+      "bytes": 311569452
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2014/panel.parquet",
+      "rows": 1910150,
+      "bytes": 308454099
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2017/panel.parquet",
+      "rows": 1913232,
+      "bytes": 301602594
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2018/panel.parquet",
+      "rows": 1913232,
+      "bytes": 304453696
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2019/panel.parquet",
+      "rows": 1913232,
+      "bytes": 304925262
+    },
+    {
+      "path": "data_derived/V3_PANEL/year=2020/panel.parquet",
+      "rows": 1913232,
+      "bytes": 296906891
+    }
+  ]
+}

@@ -1,0 +1,1958 @@
+{
+  "audit_utc": "2026-12-11T04:18:12.299459+00:00",
+  "status": "FULL_MATRIX_EXECUTED",
+  "registered_major_tasks": 48,
+  "registered_subtasks": 200,
+  "registered_states": {
+    "EXECUTED": 200
+  },
+  "task_specific_pass_receipts": [
+    {
+      "experiment": "P0",
+      "subtask": "prior_files_hashes",
+      "file": "runs/P0/prior_files_hashes/receipt.json",
+      "status": "PASS",
+      "sha256": "51b6453eddace615679823312e787508502c10ab60fa19493ad2d77f6c9f6e59"
+    },
+    {
+      "experiment": "P0",
+      "subtask": "prior_17_tests",
+      "file": "runs/P0/prior_17_tests/receipt.json",
+      "status": "PASS",
+      "sha256": "46f574a838d2446e600da0a77611bd551d5f25945e788a3421a833b0d490bce7"
+    },
+    {
+      "experiment": "P0",
+      "subtask": "independent_20_source_recomputations",
+      "file": "runs/P0/independent_20_source_recomputations/receipt.json",
+      "status": "PASS",
+      "sha256": "dae23b9f6aa68db6a01aff0bb7474ffb78c4e59901550e25318d28fc9a217b82"
+    },
+    {
+      "experiment": "P1",
+      "subtask": "provenance_embargo",
+      "file": "runs/P1/provenance_embargo/receipt.json",
+      "status": "PASS_POLICY_GUARD",
+      "sha256": "b00f9da88d937a5027af734b8920c494355f2f3cfa4befe7f4b146d03172edf0"
+    },
+    {
+      "experiment": "P1",
+      "subtask": "temporal_development_2",
+      "file": "runs/P1/temporal_development_2/receipt.json",
+      "status": "PASS",
+      "sha256": "d13961e0e06dd4a86edfb62e0bf6e93e43f9e01c77e5cd852c299fb7224bb88e"
+    },
+    {
+      "experiment": "P1",
+      "subtask": "spatial_development_3",
+      "file": "runs/P1/spatial_development_3/receipt.json",
+      "status": "PASS",
+      "sha256": "b08f7ba6c8b700047b01a86df71998fdf485b67ee527143ce9d565e4c9bafc6c"
+    },
+    {
+      "experiment": "P1",
+      "subtask": "inject_future_leakage_tests",
+      "file": "runs/P1/inject_future_leakage_tests/receipt.json",
+      "status": "PASS",
+      "sha256": "dfed43cce80419a3e5a4aeca64d471292b196ad54f5f8e54e77d314d648f6e64"
+    },
+    {
+      "experiment": "P2",
+      "subtask": "V1_HYDRO",
+      "file": "runs/P2/V1_HYDRO/receipt.json",
+      "status": "PASS",
+      "sha256": "80974f40dc410a16bdb532be27db9ac85b33a6747589e44930a77e88bfe8b05f"
+    },
+    {
+      "experiment": "P2",
+      "subtask": "V2_EVENT",
+      "file": "runs/P2/V2_EVENT/receipt.json",
+      "status": "PASS",
+      "sha256": "c7d8f090a481e570cca4cbd1d1c8d988f24a8b6e69ff52d6df28651a0282d442"
+    },
+    {
+      "experiment": "P2",
+      "subtask": "V3_PANEL",
+      "file": "runs/P2/V3_PANEL/receipt.json",
+      "status": "PASS",
+      "sha256": "85d93c6bc88122462b2e09f9b3af0e4406a151676db35666f7cf318578572947"
+    },
+    {
+      "experiment": "P2",
+      "subtask": "V4_PAIR",
+      "file": "runs/P2/V4_PAIR/receipt.json",
+      "status": "PASS",
+      "sha256": "65629ab104d7d9b6e447e2f128a7b3935da5d91b7bbebf49dd3fa8ab3c8d3230"
+    },
+    {
+      "experiment": "P2",
+      "subtask": "national_cohort_and_short_event_support",
+      "file": "runs/P2/national_cohort_and_short_event_support/receipt.json",
+      "status": "PASS",
+      "sha256": "485eb5e05101727eb99322e3972661d1dea606614ec68fbc578a6d03ff976ff2"
+    },
+    {
+      "experiment": "P3",
+      "subtask": "schema_units_keys",
+      "file": "runs/P3/schema_units_keys/receipt.json",
+      "status": "PASS",
+      "sha256": "ca0c162132949d730453ffdb7b2466d25a2623c1255ba3d4cfbdbbad25f3bcc8"
+    },
+    {
+      "experiment": "P3",
+      "subtask": "cache_and_resume",
+      "file": "runs/P3/cache_and_resume/receipt.json",
+      "status": "PASS",
+      "sha256": "240f9cfe94b43f4d995888b87a7c684295f65ec9c1a52004b76328db34c9a24c"
+    },
+    {
+      "experiment": "P3",
+      "subtask": "stratified_real_pilot",
+      "file": "runs/P3/stratified_real_pilot/receipt.json",
+      "status": "PASS",
+      "sha256": "a7b734e7a52492d79eaf2f8df97be4bdf4d38594b83b077cbf4c5f746b4bf679"
+    },
+    {
+      "experiment": "A01",
+      "subtask": "paper_differences",
+      "file": "runs/A01/paper_differences/receipt.json",
+      "status": "PASS",
+      "sha256": "55593a5c0e0c1ee42dee36464c7a237bc3ad46588795098aca566553bbb3aaa5"
+    },
+    {
+      "experiment": "A01",
+      "subtask": "independent_boundary_check",
+      "file": "runs/A01/independent_boundary_check/receipt.json",
+      "status": "PASS",
+      "sha256": "d14edd39bafaa4f96341825dc6cec17fb923b36cabb37dfcfefd0767b5e76b07"
+    },
+    {
+      "experiment": "A01",
+      "subtask": "primary_and_historical_reference",
+      "file": "runs/A01/primary_and_historical_reference/receipt.json",
+      "status": "PASS",
+      "sha256": "d4f462833297d3d8928b810817ec833edfd1fce35ee9881ab561bfc15ee77175"
+    },
+    {
+      "experiment": "A01",
+      "subtask": "national_regions",
+      "file": "runs/A01/national_regions/receipt.json",
+      "status": "PASS",
+      "sha256": "c459121880123fc02dac2ac3699d3f55dea50de263f1baa458a120a803f697b2"
+    },
+    {
+      "experiment": "A02",
+      "subtask": "r01",
+      "file": "runs/A02/r01/receipt.json",
+      "status": "PASS",
+      "sha256": "2d6111625069719bdba250ab3ef67aa731d1da3b06dd5353980fa4be65f41f4c"
+    },
+    {
+      "experiment": "A02",
+      "subtask": "r04_subset",
+      "file": "runs/A02/r04_subset/receipt.json",
+      "status": "PASS",
+      "sha256": "b5bf643c8725a5d70af21469ddf16a5072b2b7a2be7bb4f0f9f2ee594aa8f32d"
+    },
+    {
+      "experiment": "A02",
+      "subtask": "independent_segmentation",
+      "file": "runs/A02/independent_segmentation/receipt.json",
+      "status": "PASS",
+      "sha256": "288c3afc2f7e14d8685e2b300096db333eb8d7cca63bbe163b69422c3cb99eff"
+    },
+    {
+      "experiment": "A02",
+      "subtask": "speed_4_5_6",
+      "file": "runs/A02/speed_4_5_6/receipt.json",
+      "status": "PASS",
+      "sha256": "595703d0263955f8802d3e3e1e67c39a6ae021fc701d45e8858fc35db777b6ec"
+    },
+    {
+      "experiment": "A02",
+      "subtask": "event_overlap_and_migration",
+      "file": "runs/A02/event_overlap_and_migration/receipt.json",
+      "status": "PASS",
+      "sha256": "98931888e596bdd172fc6753a1123759e579a97d7b7df43768d45c28a2fabade"
+    },
+    {
+      "experiment": "A03",
+      "subtask": "layer1",
+      "file": "runs/A03/layer1/receipt.json",
+      "status": "PASS",
+      "sha256": "ba404eb7118ef15e6d58d38c4fd0b59576c463825466f9a2f31053fec2258a56"
+    },
+    {
+      "experiment": "A03",
+      "subtask": "layer2",
+      "file": "runs/A03/layer2/receipt.json",
+      "status": "PASS",
+      "sha256": "02d8949e6eb7cb78562c14043aed97cb90710cf7a1e4a86d8b7311a007aeb4ed"
+    },
+    {
+      "experiment": "A03",
+      "subtask": "layer3",
+      "file": "runs/A03/layer3/receipt.json",
+      "status": "PASS",
+      "sha256": "35ae92d313c23e91f589f88c2ecde20298ff4ea82ed0038a50b92836db9d9ffa"
+    },
+    {
+      "experiment": "A03",
+      "subtask": "rootzone",
+      "file": "runs/A03/rootzone/receipt.json",
+      "status": "PASS",
+      "sha256": "08b8e4ec5c05f967ffd70fd76f80aa1b5ff8fcb9af5dccc91ac814a96bc33aee"
+    },
+    {
+      "experiment": "A03",
+      "subtask": "shallow_0_28cm",
+      "file": "runs/A03/shallow_0_28cm/receipt.json",
+      "status": "PASS",
+      "sha256": "0d56bb09536fb3ca3a1af35da60ed87bd8284758f2d78da065d487862e1530cd"
+    },
+    {
+      "experiment": "A03",
+      "subtask": "continuous_exposure_cross_layer",
+      "file": "runs/A03/continuous_exposure_cross_layer/receipt.json",
+      "status": "PASS",
+      "sha256": "80f29a5e0c6288ba4804f72bd43f3700d07439b4fe4af567c3bc59004bb0e757"
+    },
+    {
+      "experiment": "A04",
+      "subtask": "soil_vpd",
+      "file": "runs/A04/soil_vpd/receipt.json",
+      "status": "PASS",
+      "sha256": "024aa8025441fa86bff56e20926d03ac34c2b87ea6a9c58bf807cd1edc2c6851"
+    },
+    {
+      "experiment": "A04",
+      "subtask": "soil_heat",
+      "file": "runs/A04/soil_heat/receipt.json",
+      "status": "PASS",
+      "sha256": "e0c755bf80c15822318a7e7eac16df7143d29311f440268eefc1173dfaa66762"
+    },
+    {
+      "experiment": "A04",
+      "subtask": "rain_vpd",
+      "file": "runs/A04/rain_vpd/receipt.json",
+      "status": "PASS",
+      "sha256": "43923fd8ef6800f9847234f33d1c350a25e93adcfbc70efc8106d0c680bea5ea"
+    },
+    {
+      "experiment": "A04",
+      "subtask": "four_quadrants",
+      "file": "runs/A04/four_quadrants/receipt.json",
+      "status": "PASS",
+      "sha256": "a869a443dfe4442d38ace5a29d8419b96e9cb17b339b50b5a3a196a7542bc40b"
+    },
+    {
+      "experiment": "A04",
+      "subtask": "p80_sensitivity",
+      "file": "runs/A04/p80_sensitivity/receipt.json",
+      "status": "PASS",
+      "sha256": "d44e5b276018db5108aa3759ad22d09ca05bf2b3ef7d5620e1aaf06e3999731f"
+    },
+    {
+      "experiment": "A05",
+      "subtask": "water_30_90_180_365",
+      "file": "runs/A05/water_30_90_180_365/receipt.json",
+      "status": "PASS",
+      "sha256": "c6ab00d9e404b73a4e20ca60d4b4784c2455794b8ff91a105ef75e8a2536d10b"
+    },
+    {
+      "experiment": "A05",
+      "subtask": "previous_events",
+      "file": "runs/A05/previous_events/receipt.json",
+      "status": "PASS",
+      "sha256": "71e1850b14a42059876b4e0c7a585b2f66f2d5d84313c936d883e2f7a5e297c2"
+    },
+    {
+      "experiment": "A05",
+      "subtask": "prior_fire_loss",
+      "file": "runs/A05/prior_fire_loss/receipt.json",
+      "status": "PASS",
+      "sha256": "7c0e4ae1403b18130ae8df5b89f409a768b1d54f11706df6d30b9564faf52e5e"
+    },
+    {
+      "experiment": "A05",
+      "subtask": "repeated_events",
+      "file": "runs/A05/repeated_events/receipt.json",
+      "status": "PASS",
+      "sha256": "3e7724e108f95256d86a767433411610e7a0505a1d21da6043bca84169025a56"
+    },
+    {
+      "experiment": "A06",
+      "subtask": "dual_grid",
+      "file": "runs/A06/dual_grid/receipt.json",
+      "status": "PASS",
+      "sha256": "5af63e45ca5c972099032c0ede14969249821afd2e75c747990368cde0d2124e"
+    },
+    {
+      "experiment": "A06",
+      "subtask": "dominant_80_70",
+      "file": "runs/A06/dominant_80_70/receipt.json",
+      "status": "PASS",
+      "sha256": "422eb8dbc28fb963cc27221a87a0a87e3a0742169ac6e0d6303472d22b483551"
+    },
+    {
+      "experiment": "A06",
+      "subtask": "area_weight",
+      "file": "runs/A06/area_weight/receipt.json",
+      "status": "PASS",
+      "sha256": "03c4575e36323a4cf6f3fa042de4254288e28edbca59b2e8904e1cc4eedbb688"
+    },
+    {
+      "experiment": "A06",
+      "subtask": "background_standardized",
+      "file": "runs/A06/background_standardized/receipt.json",
+      "status": "PASS",
+      "sha256": "e8f88268d03ac52b4a1a96408fc7d9c1064a611f35ad30e552ae07a82f40f27e"
+    },
+    {
+      "experiment": "B01",
+      "subtask": "median",
+      "file": "runs/B01/median/receipt.json",
+      "status": "PASS",
+      "sha256": "17162273796568354d240af50e4ced53689ebf30139b7c420630c624933bd092"
+    },
+    {
+      "experiment": "B01",
+      "subtask": "mean",
+      "file": "runs/B01/mean/receipt.json",
+      "status": "PASS",
+      "sha256": "3ef9e0c2bdfa8b31e87da34dfc96cb86060d23da7cfe019660249c131a4cca62"
+    },
+    {
+      "experiment": "B01",
+      "subtask": "harmonic",
+      "file": "runs/B01/harmonic/receipt.json",
+      "status": "PASS",
+      "sha256": "b8f682906998e6a982a1049e0ea5f69f7a3e6953332b7572052e766c3fd902ed"
+    },
+    {
+      "experiment": "B01",
+      "subtask": "dry_reference_exclusion",
+      "file": "runs/B01/dry_reference_exclusion/receipt.json",
+      "status": "PASS",
+      "sha256": "405beabd386be9c13f29df41429d94bf433545d048daa0657bd3828fc6a9bf23"
+    },
+    {
+      "experiment": "B01",
+      "subtask": "common_vs_natural_coverage",
+      "file": "runs/B01/common_vs_natural_coverage/receipt.json",
+      "status": "PASS",
+      "sha256": "8266d6370c9c2175c6cd637f2cf6088fd0abd689eba8895f5c07a2472dd8eded"
+    },
+    {
+      "experiment": "B02",
+      "subtask": "onset_64_days",
+      "file": "runs/B02/onset_64_days/receipt.json",
+      "status": "PASS",
+      "sha256": "6b7fcf6451a9b7d2f14e83d341630979381feab0780e4c1e4f43a06d153731cc"
+    },
+    {
+      "experiment": "B02",
+      "subtask": "first_low_64_days",
+      "file": "runs/B02/first_low_64_days/receipt.json",
+      "status": "PASS",
+      "sha256": "ee663f8e55f9134024a1bd770e3bcd983a42da161f1ddc907a51323814ee45d8"
+    },
+    {
+      "experiment": "B02",
+      "subtask": "rewetting_64_days",
+      "file": "runs/B02/rewetting_64_days/receipt.json",
+      "status": "PASS",
+      "sha256": "dafcfabfc144b94c94b231ecd04d6a0b5e974923df173600beead68616d95352"
+    },
+    {
+      "experiment": "B02",
+      "subtask": "phase_trajectories",
+      "file": "runs/B02/phase_trajectories/receipt.json",
+      "status": "PASS",
+      "sha256": "0914eb5184a1c5518dcafa2dac8990a1fb0cdb5332d9b8e9d3d1ef8e816d2632"
+    },
+    {
+      "experiment": "B02",
+      "subtask": "fixed_vs_available_cohort",
+      "file": "runs/B02/fixed_vs_available_cohort/receipt.json",
+      "status": "PASS",
+      "sha256": "4438d15f2dd2b09e9ff806ac46adbea929230054822ec2da84e14c324e241a98"
+    },
+    {
+      "experiment": "B03",
+      "subtask": "window_8",
+      "file": "runs/B03/window_8/receipt.json",
+      "status": "PASS",
+      "sha256": "f5a5020ef0456c911a10e54feb9d32257c79b32ac24a0590cc76e6a6c46d3d4d"
+    },
+    {
+      "experiment": "B03",
+      "subtask": "window_16",
+      "file": "runs/B03/window_16/receipt.json",
+      "status": "PASS",
+      "sha256": "c200378c38fae2512c5bcfe331b0e083392f689333a24fe568eeef53e55573bb"
+    },
+    {
+      "experiment": "B03",
+      "subtask": "window_32",
+      "file": "runs/B03/window_32/receipt.json",
+      "status": "PASS",
+      "sha256": "2b2a14fedeb0eba403ba13f4574071bc64e022629ed4315cafc9afec7b596368"
+    },
+    {
+      "experiment": "B03",
+      "subtask": "window_64",
+      "file": "runs/B03/window_64/receipt.json",
+      "status": "PASS",
+      "sha256": "df6fe471eb253eca9d82b22de01eb43d5fde593de3855a6447a726a00be12274"
+    },
+    {
+      "experiment": "B03",
+      "subtask": "one_vs_two_periods",
+      "file": "runs/B03/one_vs_two_periods/receipt.json",
+      "status": "PASS",
+      "sha256": "7cf478f5f2624f2760ed083d3a52fa7a3d237b8d31290840ca778eb2c5e37756"
+    },
+    {
+      "experiment": "B03",
+      "subtask": "gpp_observed_integral",
+      "file": "runs/B03/gpp_observed_integral/receipt.json",
+      "status": "PASS",
+      "sha256": "ba0a3baef0b47a7cd603190f2e3b1eedf9db5a35e88aa0c5296f6fb26c4614cc"
+    },
+    {
+      "experiment": "B04",
+      "subtask": "full_individual_panel",
+      "file": "runs/B04/full_individual_panel/receipt.json",
+      "status": "PASS",
+      "sha256": "608de4e53059b49fc1ac14bd5b061ba9dae7fcab309bae36f207870dedb8590a"
+    },
+    {
+      "experiment": "B04",
+      "subtask": "paired_panel",
+      "file": "runs/B04/paired_panel/receipt.json",
+      "status": "PASS",
+      "sha256": "079db7f68127db03130caab61a85a372ccb4ff58397fce0a2e6bceb766b6af86"
+    },
+    {
+      "experiment": "B04",
+      "subtask": "history_1_2_4_8",
+      "file": "runs/B04/history_1_2_4_8/receipt.json",
+      "status": "PASS",
+      "sha256": "4f5c55d7a34ecfc754bb1c9106f71f591b673aadef547f6dad0d95e8e04b033d"
+    },
+    {
+      "experiment": "B04",
+      "subtask": "event_vs_non_event",
+      "file": "runs/B04/event_vs_non_event/receipt.json",
+      "status": "PASS",
+      "sha256": "4de71ac0bcb32a4d2ebee266657bd500d19160cb97f5c10fc2988e29311551b7"
+    },
+    {
+      "experiment": "B05",
+      "subtask": "evi_gpp_common_native_support",
+      "file": "runs/B05/evi_gpp_common_native_support/receipt.json",
+      "status": "PASS",
+      "sha256": "77996186c9eb7ec5c68af5b16122d96cff4b2783319b56a8299bf09c2c5d390c"
+    },
+    {
+      "experiment": "B05",
+      "subtask": "paired_metric_difference",
+      "file": "runs/B05/paired_metric_difference/receipt.json",
+      "status": "PASS",
+      "sha256": "826a9e086aa270429dd52228e8ab355a890ddad2d833c33a0bdc5ccffb19eab9"
+    },
+    {
+      "experiment": "B05",
+      "subtask": "lagged_peak_direction",
+      "file": "runs/B05/lagged_peak_direction/receipt.json",
+      "status": "PASS",
+      "sha256": "452a0a3d15c65caee87fdba323ec2f8e6faef5d1b21b974eb2d6be9ef3f9b462"
+    },
+    {
+      "experiment": "B05",
+      "subtask": "sif_grid_support_and_comparison",
+      "file": "runs/B05/sif_grid_support_and_comparison/receipt.json",
+      "status": "PASS",
+      "sha256": "8c11e6458a2d61941b192d729d189689ef87653211197c297b834343f8919ec5"
+    },
+    {
+      "experiment": "B06",
+      "subtask": "interval_recovery",
+      "file": "runs/B06/interval_recovery/receipt.json",
+      "status": "PASS",
+      "sha256": "479a5df4a0b8ff2cd60945c0e144c942b997a7fb61669a3d39e92ad2585bc16c"
+    },
+    {
+      "experiment": "B06",
+      "subtask": "post_16_32_64",
+      "file": "runs/B06/post_16_32_64/receipt.json",
+      "status": "PASS",
+      "sha256": "1ab50af8e88283b1f0a2afa605192b0e003df4c6d1ed6287eba7c93b6e9c948a"
+    },
+    {
+      "experiment": "B06",
+      "subtask": "right_censor_bounds",
+      "file": "runs/B06/right_censor_bounds/receipt.json",
+      "status": "PASS",
+      "sha256": "1b7b8bbf112a0de3def22ca40aec519803125ccce673e4daf0fe0c19c9bab602"
+    },
+    {
+      "experiment": "B06",
+      "subtask": "repeat_drought",
+      "file": "runs/B06/repeat_drought/receipt.json",
+      "status": "PASS",
+      "sha256": "97f1490657efbfc71682f9d9457787613eac369bc14becc03393c1668ad4c4cf"
+    },
+    {
+      "experiment": "C01",
+      "subtask": "event_pair",
+      "file": "runs/C01/event_pair/receipt.json",
+      "status": "PASS",
+      "sha256": "795decdc098a8aedd243283fd0a94b192feda4feb20b0c96dbe602fff6eb8fb7"
+    },
+    {
+      "experiment": "C01",
+      "subtask": "calendar_pair",
+      "file": "runs/C01/calendar_pair/receipt.json",
+      "status": "PASS",
+      "sha256": "336773ff85218da8d1d96146e1f02ab08e71da20c005757a34e1d988c926d5fd"
+    },
+    {
+      "experiment": "C01",
+      "subtask": "equal_grid_vs_area",
+      "file": "runs/C01/equal_grid_vs_area/receipt.json",
+      "status": "PASS",
+      "sha256": "ae235bba5fb0c4995b3fbbf02c7fea90b83907e2b215fa9399c5d1a9dc5c74f4"
+    },
+    {
+      "experiment": "C01",
+      "subtask": "selection",
+      "file": "runs/C01/selection/receipt.json",
+      "status": "PASS",
+      "sha256": "d1df8dfe4e96065364040915f0ceaab251785cdd572375398804fa0a42fb8ca3"
+    },
+    {
+      "experiment": "C02",
+      "subtask": "knn_1",
+      "file": "runs/C02/knn_1/receipt.json",
+      "status": "PASS",
+      "sha256": "643fefe09b1949fb92a39bff30ff59f34189c1a6e0bdfa490d42dec787982b60"
+    },
+    {
+      "experiment": "C02",
+      "subtask": "knn_5",
+      "file": "runs/C02/knn_5/receipt.json",
+      "status": "PASS",
+      "sha256": "e87eae97d5c3f12c008cfae324cb2f0621bcaa2532a96bbc7d81fb8ca548d10c"
+    },
+    {
+      "experiment": "C02",
+      "subtask": "dominance_sensitivity",
+      "file": "runs/C02/dominance_sensitivity/receipt.json",
+      "status": "PASS",
+      "sha256": "336ee2645e115f81a82758f0bcf2aca96c27f9c7a7b83cf7fb3ce4bbbfdc86a5"
+    },
+    {
+      "experiment": "C02",
+      "subtask": "smd_support_ess",
+      "file": "runs/C02/smd_support_ess/receipt.json",
+      "status": "PASS",
+      "sha256": "9b536d309554fc88f0bac4313b23c5c95411db8908556cd6cb509f4563f82746"
+    },
+    {
+      "experiment": "C03",
+      "subtask": "paired_time_fe",
+      "file": "runs/C03/paired_time_fe/receipt.json",
+      "status": "PASS",
+      "sha256": "6c5604953227a75a06d3ffbb211d987b5c2cb861b025bc3e6bfb09fe9ff8ad44"
+    },
+    {
+      "experiment": "C03",
+      "subtask": "grid_forest_season_fe",
+      "file": "runs/C03/grid_forest_season_fe/receipt.json",
+      "status": "PASS",
+      "sha256": "3faa94ffc30041a1ee5d3856369fcbc0f71f96ba6d18aad58a00befed1c5336e"
+    },
+    {
+      "experiment": "C03",
+      "subtask": "regional_partial_pooling",
+      "file": "runs/C03/regional_partial_pooling/receipt.json",
+      "status": "PASS",
+      "sha256": "833fe4c91c06c01b67d5adc3547b9abb20aaebb0437aee3f6c9d7504ebf0500a"
+    },
+    {
+      "experiment": "C04",
+      "subtask": "logit_propensity_overlap",
+      "file": "runs/C04/logit_propensity_overlap/receipt.json",
+      "status": "PASS",
+      "sha256": "1e2bad38d02363a0671ff54e76991d7ac2ebe15286aa33b8d8b4bdfb11c0d011"
+    },
+    {
+      "experiment": "C04",
+      "subtask": "tree_propensity_overlap",
+      "file": "runs/C04/tree_propensity_overlap/receipt.json",
+      "status": "PASS",
+      "sha256": "00e6c58d84a1e772ce17b16a157c9c6c7fd23b8a4c8c3727d49ca6cf73737437"
+    },
+    {
+      "experiment": "C04",
+      "subtask": "balance_and_effect",
+      "file": "runs/C04/balance_and_effect/receipt.json",
+      "status": "PASS",
+      "sha256": "2986ea6c30bd24124da5baf71426883c15010cdc127796bbb607016617cf8b92"
+    },
+    {
+      "experiment": "D01",
+      "subtask": "quantile_bins",
+      "file": "runs/D01/quantile_bins/receipt.json",
+      "status": "PASS",
+      "sha256": "89eac2df1933d302ed6fd2f51fe9db585082f957ebc4323913ba2e87c16163d3"
+    },
+    {
+      "experiment": "D01",
+      "subtask": "splines",
+      "file": "runs/D01/splines/receipt.json",
+      "status": "PASS",
+      "sha256": "ae5ca1dce42a0fc32ef2f1930f02ec8f40fe83800e8a91b818e6227c9258f64e"
+    },
+    {
+      "experiment": "D01",
+      "subtask": "gam",
+      "file": "runs/D01/gam/receipt.json",
+      "status": "PASS",
+      "sha256": "9ca9de756ee52c4a8610dc0db2b54c76f6032e8835d454a404e1c94ea0ea8ecf"
+    },
+    {
+      "experiment": "D01",
+      "subtask": "individual_and_paired_metrics",
+      "file": "runs/D01/individual_and_paired_metrics/receipt.json",
+      "status": "PASS",
+      "sha256": "39c49599177cadcaf978731cd5e97fc34639617a78d3974e39d5a414849a2c3f"
+    },
+    {
+      "experiment": "D02",
+      "subtask": "forest_exposure_interactions",
+      "file": "runs/D02/forest_exposure_interactions/receipt.json",
+      "status": "PASS",
+      "sha256": "2f021f0165a2464c9ab6427afad5abd4b8d11405adde0e6d9658cc69c1b137f4"
+    },
+    {
+      "experiment": "D02",
+      "subtask": "weather_exposure_interactions",
+      "file": "runs/D02/weather_exposure_interactions/receipt.json",
+      "status": "PASS",
+      "sha256": "d872740dee38be8e92e79c35f62b5a695f64627b3ee801dedbd756dd22be31d1"
+    },
+    {
+      "experiment": "D02",
+      "subtask": "history_and_context_interactions",
+      "file": "runs/D02/history_and_context_interactions/receipt.json",
+      "status": "PASS",
+      "sha256": "95459211a26e6090ca8e6f2cd21d6ce182779aa27d7bca21c7285a536ce5b4b6"
+    },
+    {
+      "experiment": "D02",
+      "subtask": "joint_support",
+      "file": "runs/D02/joint_support/receipt.json",
+      "status": "PASS",
+      "sha256": "95d05a3dec9a26c14726af0aed7f51f353def9c5239b4c7e4c5401a499d24009"
+    },
+    {
+      "experiment": "D03",
+      "subtask": "event_rf_xgb",
+      "file": "runs/D03/event_rf_xgb/receipt.json",
+      "status": "PASS",
+      "sha256": "cec3bc0b1b7d1c64c8f3e8bb706f73b65a269c499e006688629959ad7c5b2185"
+    },
+    {
+      "experiment": "D03",
+      "subtask": "panel_rf_xgb",
+      "file": "runs/D03/panel_rf_xgb/receipt.json",
+      "status": "PASS",
+      "sha256": "0c4a2851009f6e83a22ec76881eea8a38ef145782f46910f904356f1e7b2b766"
+    },
+    {
+      "experiment": "D03",
+      "subtask": "conditional_means",
+      "file": "runs/D03/conditional_means/receipt.json",
+      "status": "PASS",
+      "sha256": "f835ad2fa4ee3a3cb6b5cd8ee675f820c1e33a46048da1ec068596b2390b590a"
+    },
+    {
+      "experiment": "D03",
+      "subtask": "holdout_residuals",
+      "file": "runs/D03/holdout_residuals/receipt.json",
+      "status": "PASS",
+      "sha256": "99a6d897d664a3a99a034db0cb00ec95107f8cd0349323aa7841fe77cf198565"
+    },
+    {
+      "experiment": "D04",
+      "subtask": "seven_regions",
+      "file": "runs/D04/seven_regions/receipt.json",
+      "status": "PASS",
+      "sha256": "8ab485c208aca7ecf1c4d826df605a7687b1eddef34892c92d5a619292d8f3b7"
+    },
+    {
+      "experiment": "D04",
+      "subtask": "season_background",
+      "file": "runs/D04/season_background/receipt.json",
+      "status": "PASS",
+      "sha256": "b02983fc2e4146b1e055b663cacae34cfa427e7e40bc63a15f77bfc146b05a4f"
+    },
+    {
+      "experiment": "D04",
+      "subtask": "terrain_area_cover_stability",
+      "file": "runs/D04/terrain_area_cover_stability/receipt.json",
+      "status": "PASS",
+      "sha256": "3049979846ee0d49156f5c6b0829d79913942a9962561214174ad44366b916f3"
+    },
+    {
+      "experiment": "D04",
+      "subtask": "leave_region_out",
+      "file": "runs/D04/leave_region_out/receipt.json",
+      "status": "PASS",
+      "sha256": "ba6bed0ecf95806d354276bd42c66e0ace9b8df865cc860590015eace2de8228"
+    },
+    {
+      "experiment": "D05",
+      "subtask": "candidates_and_counterexamples",
+      "file": "runs/D05/candidates_and_counterexamples/receipt.json",
+      "status": "PASS",
+      "sha256": "55c94738878069a3f39b7874f4cb443f899727532d6c550ddf1ff672310b9d0e"
+    },
+    {
+      "experiment": "E01",
+      "subtask": "linear_dlm",
+      "file": "runs/E01/linear_dlm/receipt.json",
+      "status": "PASS",
+      "sha256": "07201a6dba9c7fb82a47e34832a5d9bccbe9f3ae5f8908be8a4b93458bc4e112"
+    },
+    {
+      "experiment": "E01",
+      "subtask": "nonlinear_crossbasis",
+      "file": "runs/E01/nonlinear_crossbasis/receipt.json",
+      "status": "PASS",
+      "sha256": "7fab9f62a43ca697132978e9edd17a26039a8a6eeccbbe6b26c7ae7d9e5ca364"
+    },
+    {
+      "experiment": "E01",
+      "subtask": "evi_gpp_pair_lag_0_16",
+      "file": "runs/E01/evi_gpp_pair_lag_0_16/receipt.json",
+      "status": "PASS",
+      "sha256": "0df102f9efa0388a8e9d74f4181a5928da187fcb1dc3d4702392371a9e98c65f"
+    },
+    {
+      "experiment": "E02",
+      "subtask": "water_history_30_90_180_365",
+      "file": "runs/E02/water_history_30_90_180_365/receipt.json",
+      "status": "PASS",
+      "sha256": "feb3371177d8cd48e55612a47a520f1df84848e61ffc453c60f94e08302fb358"
+    },
+    {
+      "experiment": "E02",
+      "subtask": "eco_4_12_24_46",
+      "file": "runs/E02/eco_4_12_24_46/receipt.json",
+      "status": "PASS",
+      "sha256": "6a20e853841dc135c2b0344c58a4814764faa4de873418a0719a2fdc7b690591"
+    },
+    {
+      "experiment": "E02",
+      "subtask": "gam_xgb_history",
+      "file": "runs/E02/gam_xgb_history/receipt.json",
+      "status": "PASS",
+      "sha256": "646f008631831c8fc0bc8b7cce27f8e71e4ed94e48951d1b1ac1e34096b76a7d"
+    },
+    {
+      "experiment": "E02",
+      "subtask": "gru_history",
+      "file": "runs/E02/gru_history/receipt.json",
+      "status": "PASS",
+      "sha256": "7f27e706d342ac9075ac062f69b1d1d40c281613733cf5854429911a9d3ea073"
+    },
+    {
+      "experiment": "E02",
+      "subtask": "tcn_history",
+      "file": "runs/E02/tcn_history/receipt.json",
+      "status": "PASS",
+      "sha256": "51387836b4e65bfa13a8476e914a36710ed0fb70f1bfde3bdce112dda6a2d8b2"
+    },
+    {
+      "experiment": "E02",
+      "subtask": "legal_shuffle",
+      "file": "runs/E02/legal_shuffle/receipt.json",
+      "status": "PASS",
+      "sha256": "56af6ca0c68b1279fe4d90ef5d64ad36160be1bfac9ebe585166e68471bcf803"
+    },
+    {
+      "experiment": "E03",
+      "subtask": "interval_30_90_180",
+      "file": "runs/E03/interval_30_90_180/receipt.json",
+      "status": "PASS",
+      "sha256": "a1c84c113e0a6eeaadbf6ed5bc2718f27dc9a4ab430f0b15a61c5c58872c0754"
+    },
+    {
+      "experiment": "E03",
+      "subtask": "matched_current_dose",
+      "file": "runs/E03/matched_current_dose/receipt.json",
+      "status": "PASS",
+      "sha256": "5a2463feb5d91d9373123e02a13e24f2dbd94b841e3c100867e8ad15ac25f449"
+    },
+    {
+      "experiment": "E03",
+      "subtask": "prior_state_and_disturbance",
+      "file": "runs/E03/prior_state_and_disturbance/receipt.json",
+      "status": "PASS",
+      "sha256": "a545741db04617242a7063daee13f94f96c5b726e1dc2253c3fb7d7c61b14ead"
+    },
+    {
+      "experiment": "E04",
+      "subtask": "development_validation",
+      "file": "runs/E04/development_validation/receipt.json",
+      "status": "PASS",
+      "sha256": "a41c6af0a3f774c28ccd27cf61376bcd1a982996ecb024b52296b3b342586dce"
+    },
+    {
+      "experiment": "E04",
+      "subtask": "previously_opened_transfer",
+      "file": "runs/E04/previously_opened_transfer/receipt.json",
+      "status": "PASS",
+      "sha256": "600143e99d9c1d20fc5817c9bf12eb339670975cc0765167e78ee173fcb0316e"
+    },
+    {
+      "experiment": "E04",
+      "subtask": "model_vs_observation",
+      "file": "runs/E04/model_vs_observation/receipt.json",
+      "status": "PASS",
+      "sha256": "b7b6fef28cc3819e24483af49b4b3f251e7f3c333fd9a2b2a8474879516d5b0a"
+    },
+    {
+      "experiment": "F01",
+      "subtask": "T1_R04_mean_ridge_quadratic",
+      "file": "runs/F01/T1_R04_mean_ridge_quadratic/receipt.json",
+      "status": "PASS",
+      "sha256": "ab4ad08a471103cf8398d96305fd05e84d0cc09ab0b065d55de1ba0a32362e2a"
+    },
+    {
+      "experiment": "F01",
+      "subtask": "T2_zero_persistence_ridge",
+      "file": "runs/F01/T2_zero_persistence_ridge/receipt.json",
+      "status": "PASS",
+      "sha256": "7a4feb1d2f3b8a63826549dfbb7c744d20df1ea14cae8530d6636a0ac9d8e484"
+    },
+    {
+      "experiment": "F01",
+      "subtask": "T3_zero_persistence_ridge",
+      "file": "runs/F01/T3_zero_persistence_ridge/receipt.json",
+      "status": "PASS",
+      "sha256": "70e8abe7d86c6120350332719add0b98a288139946b823d9730c107933ba9aec"
+    },
+    {
+      "experiment": "F01",
+      "subtask": "T4_climatology_ridge",
+      "file": "runs/F01/T4_climatology_ridge/receipt.json",
+      "status": "PASS",
+      "sha256": "38418786606a97874104fd8b9bc650d59fa24887a72d476a6002f4f70bcce269"
+    },
+    {
+      "experiment": "F02",
+      "subtask": "T1_GAM",
+      "file": "runs/F02/T1_GAM/receipt.json",
+      "status": "PASS",
+      "sha256": "1dffb726422e312f4bf3b390b59e21fb458746f41c92b616f9a8a3bce2f7af9e"
+    },
+    {
+      "experiment": "F02",
+      "subtask": "T1_RF",
+      "file": "runs/F02/T1_RF/receipt.json",
+      "status": "PASS",
+      "sha256": "621e630ef3836fe72e8e3127207a1cb9294e13f3b59d4657f95a2c08536f910a"
+    },
+    {
+      "experiment": "F02",
+      "subtask": "T1_XGB",
+      "file": "runs/F02/T1_XGB/receipt.json",
+      "status": "PASS",
+      "sha256": "eed3836c3591ec91e732e3ec416e78ced50a26d416ebcd412e427c7b9502009f"
+    },
+    {
+      "experiment": "F02",
+      "subtask": "T2_GAM",
+      "file": "runs/F02/T2_GAM/receipt.json",
+      "status": "PASS",
+      "sha256": "054f7e4b248f121c97e8a66c75fe831775b7b7c20f5dddc7e2bccbbc45dc2214"
+    },
+    {
+      "experiment": "F02",
+      "subtask": "T2_RF",
+      "file": "runs/F02/T2_RF/receipt.json",
+      "status": "PASS",
+      "sha256": "054f7e4b248f121c97e8a66c75fe831775b7b7c20f5dddc7e2bccbbc45dc2214"
+    },
+    {
+      "experiment": "F02",
+      "subtask": "T2_XGB",
+      "file": "runs/F02/T2_XGB/receipt.json",
+      "status": "PASS",
+      "sha256": "054f7e4b248f121c97e8a66c75fe831775b7b7c20f5dddc7e2bccbbc45dc2214"
+    },
+    {
+      "experiment": "F02",
+      "subtask": "T3_XGB",
+      "file": "runs/F02/T3_XGB/receipt.json",
+      "status": "PASS",
+      "sha256": "b38da74bbcb56ba2b1a66b7ad69287fc2b83ef3ba758f98daf4e69090b799354"
+    },
+    {
+      "experiment": "F02",
+      "subtask": "T4_XGB",
+      "file": "runs/F02/T4_XGB/receipt.json",
+      "status": "PASS",
+      "sha256": "ad72b0ad5a1b3d4f5dce4e34cad236293b97e8e638e28a927895a2b89c0cec1d"
+    },
+    {
+      "experiment": "F03",
+      "subtask": "T1_MLP",
+      "file": "runs/F03/T1_MLP/receipt.json",
+      "status": "PASS",
+      "sha256": "a8f38136bf5035b3a673cb457cba48b1ac375233d65ad118c9c5d7f7a64bb17d"
+    },
+    {
+      "experiment": "F03",
+      "subtask": "T2_MLP",
+      "file": "runs/F03/T2_MLP/receipt.json",
+      "status": "PASS",
+      "sha256": "a343e2198e527dc83a6e010a31fe99ddee9fb3498172e61e952c0831fab08098"
+    },
+    {
+      "experiment": "F03",
+      "subtask": "T3_MLP",
+      "file": "runs/F03/T3_MLP/receipt.json",
+      "status": "PASS",
+      "sha256": "f258e46f5633f8e2b588e8d565120af0c05036f37a0a4f79b62ff2af5cbaca10"
+    },
+    {
+      "experiment": "F04",
+      "subtask": "T2_GRU",
+      "file": "runs/F04/T2_GRU/receipt.json",
+      "status": "PASS",
+      "sha256": "1cc388866f7c977bc4ffd155247b7fae0d60e436a524c63c6068595a48f3819f"
+    },
+    {
+      "experiment": "F04",
+      "subtask": "T2_LSTM",
+      "file": "runs/F04/T2_LSTM/receipt.json",
+      "status": "PASS",
+      "sha256": "5bbc99691d98515dee662db1fd97a6cfa0fd46c262eaab141f656b09626b1d48"
+    },
+    {
+      "experiment": "F04",
+      "subtask": "T3_GRU",
+      "file": "runs/F04/T3_GRU/receipt.json",
+      "status": "PASS",
+      "sha256": "79e4d0534d37416f0b28a9a4683fe6e2e8d791fa8e2c391d82254b5e49f0c039"
+    },
+    {
+      "experiment": "F04",
+      "subtask": "T3_LSTM",
+      "file": "runs/F04/T3_LSTM/receipt.json",
+      "status": "PASS",
+      "sha256": "8cb22fb74f8293e58a8ffceeb48684ec08ebf34b6ef79e10a545b99a8cc7e31b"
+    },
+    {
+      "experiment": "F05",
+      "subtask": "T2_BiGRU_Attention",
+      "file": "runs/F05/T2_BiGRU_Attention/receipt.json",
+      "status": "PASS",
+      "sha256": "c4233e286379d63158c25b46ea351093bdaf8cc7239bcf2f9588a79bb083d631"
+    },
+    {
+      "experiment": "F05",
+      "subtask": "T4_BiGRU_Attention",
+      "file": "runs/F05/T4_BiGRU_Attention/receipt.json",
+      "status": "PASS",
+      "sha256": "c89303adcfa77cb479d774d03b726ddfd92b0543f0119ed0c23cebf5ef6f4df0"
+    },
+    {
+      "experiment": "F06",
+      "subtask": "T2_TCN",
+      "file": "runs/F06/T2_TCN/receipt.json",
+      "status": "PASS",
+      "sha256": "c21aa430f17fed07573a6841019cd0a5c41bc1e3c9934f400cd0cb2350dac606"
+    },
+    {
+      "experiment": "F06",
+      "subtask": "T3_TCN",
+      "file": "runs/F06/T3_TCN/receipt.json",
+      "status": "PASS",
+      "sha256": "caa865239716f9e2a6a245a2a78ac675d0bec5418080855c8b54ae817c08a94f"
+    },
+    {
+      "experiment": "F07",
+      "subtask": "T2_Patch_Transformer",
+      "file": "runs/F07/T2_Patch_Transformer/receipt.json",
+      "status": "PASS",
+      "sha256": "fdf0c3d2fc97a59044ddaf124e8921419e4f72d75da568dcb2392596696f2001"
+    },
+    {
+      "experiment": "F07",
+      "subtask": "T3_Patch_Transformer",
+      "file": "runs/F07/T3_Patch_Transformer/receipt.json",
+      "status": "PASS",
+      "sha256": "d65df4e5e76ff5956686f471a88421e351c6f10e145f121da4b1dd4acea68d12"
+    },
+    {
+      "experiment": "F08",
+      "subtask": "T2_GRU_fill",
+      "file": "runs/F08/T2_GRU_fill/receipt.json",
+      "status": "PASS",
+      "sha256": "75ac6ad2f5d3db84b58f5bc9042c85a34cadd1af12a5557d9879ffaac4a62498"
+    },
+    {
+      "experiment": "F08",
+      "subtask": "T2_GRU_mask",
+      "file": "runs/F08/T2_GRU_mask/receipt.json",
+      "status": "PASS",
+      "sha256": "4eae63eec8d5fa1bd2e2095deff8c4fa6ce231639d909064d0b123a814ed729f"
+    },
+    {
+      "experiment": "F08",
+      "subtask": "T2_GRUD",
+      "file": "runs/F08/T2_GRUD/receipt.json",
+      "status": "PASS",
+      "sha256": "4ab8c702dd49327711ed1d661128e39aaf76cac1cd24c9d2cc0a08ab66f46ed6"
+    },
+    {
+      "experiment": "F08",
+      "subtask": "T2_single_vs_multi",
+      "file": "runs/F08/T2_single_vs_multi/receipt.json",
+      "status": "PASS",
+      "sha256": "d5a8a4005eeeeb28a8bf12e4e623168661fdeaed8a90ec1608aaa0293ba12e48"
+    },
+    {
+      "experiment": "F08",
+      "subtask": "T2_independent_vs_joint",
+      "file": "runs/F08/T2_independent_vs_joint/receipt.json",
+      "status": "PASS",
+      "sha256": "39614577aeea69fb121f34d3c5acf58c6facbc0b5336492bdaff963147e03ae3"
+    },
+    {
+      "experiment": "F08",
+      "subtask": "T3_GRU_fill",
+      "file": "runs/F08/T3_GRU_fill/receipt.json",
+      "status": "PASS",
+      "sha256": "66cf279081975c6bec6fbc34644c58f1c6d70fe4d4ac53292c17c430a06f3f05"
+    },
+    {
+      "experiment": "F08",
+      "subtask": "T3_GRU_mask",
+      "file": "runs/F08/T3_GRU_mask/receipt.json",
+      "status": "PASS",
+      "sha256": "2527307c736364f1e67f9e9c3783a1fc1c56042cc490cf056ecd55675a0e4b0a"
+    },
+    {
+      "experiment": "F08",
+      "subtask": "T3_GRUD",
+      "file": "runs/F08/T3_GRUD/receipt.json",
+      "status": "PASS",
+      "sha256": "7515650f3dc03fea0af0ba31f787f2321d5630c668458966cbd1cbfb03fe8342"
+    },
+    {
+      "experiment": "F09",
+      "subtask": "T2_random_knn_eco_K5_K20",
+      "file": "runs/F09/T2_random_knn_eco_K5_K20/receipt.json",
+      "status": "PASS",
+      "sha256": "9f4f05a6d36cc43279075c3466b237c6e9f3383aea4f92a073e811fdea0a7546"
+    },
+    {
+      "experiment": "F09",
+      "subtask": "T3_random_knn_eco_K5_K20",
+      "file": "runs/F09/T3_random_knn_eco_K5_K20/receipt.json",
+      "status": "PASS",
+      "sha256": "bdfa362ec223b04b975a70c57263d1564a365da7876b50c8c99bf5f4d5797dea"
+    },
+    {
+      "experiment": "F09",
+      "subtask": "Moirai_legal_interface_and_real_inference",
+      "file": "runs/F09/Moirai_legal_interface_and_real_inference/receipt.json",
+      "status": "PASS",
+      "sha256": "3fb0bebd3c8bf228fa8e5132545f16740e1fb333035cc766af0ea4e9c834d031"
+    },
+    {
+      "experiment": "G01",
+      "subtask": "tree_feature_groups",
+      "file": "runs/G01/tree_feature_groups/receipt.json",
+      "status": "PASS",
+      "sha256": "e2af7aef96a282a87409f5f09039913b94b1845e605e02bae93f8099641379f6"
+    },
+    {
+      "experiment": "G01",
+      "subtask": "temporal_feature_groups",
+      "file": "runs/G01/temporal_feature_groups/receipt.json",
+      "status": "PASS",
+      "sha256": "88fe6fed474cc024d45821f398888b97a92f9cd1dc80392ac79b37c4ae671d13"
+    },
+    {
+      "experiment": "G01",
+      "subtask": "tree_shap",
+      "file": "runs/G01/tree_shap/receipt.json",
+      "status": "PASS",
+      "sha256": "85374e57b8b37b67d8e021cfd460032c4a47f43f189db364b2bfd177a41f6d74"
+    },
+    {
+      "experiment": "G01",
+      "subtask": "main_ale",
+      "file": "runs/G01/main_ale/receipt.json",
+      "status": "PASS",
+      "sha256": "7067e9f65f6b026d73392cb4f2deb2a9315907132a34d0cf0ebc183ba93f4439"
+    },
+    {
+      "experiment": "G01",
+      "subtask": "two_bivariate_ale",
+      "file": "runs/G01/two_bivariate_ale/receipt.json",
+      "status": "PASS",
+      "sha256": "e4554e1dd25197ed11887d685183070ec9c1b50569e7c40fe38d23a5918a787f"
+    },
+    {
+      "experiment": "G01",
+      "subtask": "temporal_occlusion",
+      "file": "runs/G01/temporal_occlusion/receipt.json",
+      "status": "PASS",
+      "sha256": "d354fe54f959186aab859d63590293a594446d56ab6f23e2a743a0443484fe46"
+    },
+    {
+      "experiment": "G02",
+      "subtask": "crossfit_cross_grid",
+      "file": "runs/G02/crossfit_cross_grid/receipt.json",
+      "status": "PASS",
+      "sha256": "f8c8ea360848076b6f43b848d9ba0ef50785b1b540d7812e61187f526017a636"
+    },
+    {
+      "experiment": "G02",
+      "subtask": "crossfit_same_grid",
+      "file": "runs/G02/crossfit_same_grid/receipt.json",
+      "status": "PASS",
+      "sha256": "83105f35e1ec6145425a107e3fc46685bc9e9440c63079a58b6300f437df3eac"
+    },
+    {
+      "experiment": "G02",
+      "subtask": "scientific_identifiability",
+      "file": "runs/G02/scientific_identifiability/receipt.json",
+      "status": "PASS",
+      "sha256": "785f2592d9ed3995feb9a2f2b3563e4f977f3bcb7333f0ae8475ec1a5ec0f92a"
+    },
+    {
+      "experiment": "G03",
+      "subtask": "tree_and_temporal_support",
+      "file": "runs/G03/tree_and_temporal_support/receipt.json",
+      "status": "PASS",
+      "sha256": "01185c51beabb1ac3322d9ee6616cc5e576527c58e2088fd5bde1f21c99406da"
+    },
+    {
+      "experiment": "G03",
+      "subtask": "CF0",
+      "file": "runs/G03/CF0/receipt.json",
+      "status": "PASS",
+      "sha256": "0c54c575c06976d1da53236e14e0f60b267aeb6d55ca637955f64d45238abe2d"
+    },
+    {
+      "experiment": "G03",
+      "subtask": "CF1",
+      "file": "runs/G03/CF1/receipt.json",
+      "status": "PASS",
+      "sha256": "e49c572de744885a705383a72d787af95232af66aca05ae6c0dab90092fea870"
+    },
+    {
+      "experiment": "G03",
+      "subtask": "CF2",
+      "file": "runs/G03/CF2/receipt.json",
+      "status": "PASS",
+      "sha256": "017f0b0646c287364e61d077be1bacff266778ffa45429a87d15cd815f2f98ac"
+    },
+    {
+      "experiment": "G03",
+      "subtask": "CF3",
+      "file": "runs/G03/CF3/receipt.json",
+      "status": "PASS",
+      "sha256": "71bec507f7812efe2cc063b6fd609b481434c9c5b46f0ee0d96ba825f90a959d"
+    },
+    {
+      "experiment": "G03",
+      "subtask": "CF4",
+      "file": "runs/G03/CF4/receipt.json",
+      "status": "PASS",
+      "sha256": "6c12b4aeaa2a91bc76f8a14c86e726149624cf759c3c7d953aa6cdaede5d9c06"
+    },
+    {
+      "experiment": "G04",
+      "subtask": "quiet_year_extension",
+      "file": "runs/G04/quiet_year_extension/receipt.json",
+      "status": "PASS",
+      "sha256": "44b9281d005dee75e54d65a1048bb8c462727cabf3bc33acaa780763ed60d2b3"
+    },
+    {
+      "experiment": "G04",
+      "subtask": "pre_placebo",
+      "file": "runs/G04/pre_placebo/receipt.json",
+      "status": "PASS",
+      "sha256": "80f24014e03ec55a9763c7be54a786b32a1b5e6ab5390368f1010c950144d516"
+    },
+    {
+      "experiment": "G04",
+      "subtask": "same_type_donor",
+      "file": "runs/G04/same_type_donor/receipt.json",
+      "status": "PASS",
+      "sha256": "8c955ce5722a28642bdd8bfb009d9d0d1da670025dc7ffd82b5babf4401e5128"
+    },
+    {
+      "experiment": "G04",
+      "subtask": "history_shuffle",
+      "file": "runs/G04/history_shuffle/receipt.json",
+      "status": "PASS",
+      "sha256": "25183d54d50c0235bf0784ae19ac14d6ecde75e36efe919fb8e628f471d7ce05"
+    },
+    {
+      "experiment": "G04",
+      "subtask": "remove_coordinates",
+      "file": "runs/G04/remove_coordinates/receipt.json",
+      "status": "PASS",
+      "sha256": "7d8be6c20a414bfd5d61cba440d22ee55c307d6a8e760184240514228cb9f6bb"
+    },
+    {
+      "experiment": "G04",
+      "subtask": "product_coupling",
+      "file": "runs/G04/product_coupling/receipt.json",
+      "status": "PASS",
+      "sha256": "ba280c12240938599c1a7372ea1dd00ac114dac28b1a9e53f5450a2e30e518ed"
+    },
+    {
+      "experiment": "G05",
+      "subtask": "observed_model_consistency",
+      "file": "runs/G05/observed_model_consistency/receipt.json",
+      "status": "PASS",
+      "sha256": "34b50c6ae3b1e9a4a9bb3c721b8ada2809800f8c019bd455976a86b4fa8018cc"
+    },
+    {
+      "experiment": "G05",
+      "subtask": "counterexample_registry",
+      "file": "runs/G05/counterexample_registry/receipt.json",
+      "status": "PASS",
+      "sha256": "a49c382c6e8505055d503d4fa89c6ce0d494f3d3b55227a4ad8dbd8f4657dc32"
+    },
+    {
+      "experiment": "H01",
+      "subtask": "no_2014",
+      "file": "runs/H01/no_2014/receipt.json",
+      "status": "PASS",
+      "sha256": "34fa2b54bc58ea165d8b9e1a71001e687dd4652715b72c55a14a9a48235fdbb9"
+    },
+    {
+      "experiment": "H01",
+      "subtask": "joint_native_qa",
+      "file": "runs/H01/joint_native_qa/receipt.json",
+      "status": "PASS",
+      "sha256": "575b871499c580b89ccd7a9636d584cc9a77228587ec4b6304a9d07b93909a52"
+    },
+    {
+      "experiment": "H01",
+      "subtask": "area_weight",
+      "file": "runs/H01/area_weight/receipt.json",
+      "status": "PASS",
+      "sha256": "b83a6e206e74be9aef3e79897116c245602a9888cba809a65be9742f7ac6bd62"
+    },
+    {
+      "experiment": "H01",
+      "subtask": "stable_identity",
+      "file": "runs/H01/stable_identity/receipt.json",
+      "status": "PASS",
+      "sha256": "40d091979434567c8bf96bca22eb450d26a0c4cff2526539b8fb6d4ee3663545"
+    },
+    {
+      "experiment": "H01",
+      "subtask": "prior_disturbance",
+      "file": "runs/H01/prior_disturbance/receipt.json",
+      "status": "PASS",
+      "sha256": "52ccac889e5076ca0585db251563801fb736b9cfdc9da7a76419d14ce22aaadc"
+    },
+    {
+      "experiment": "H01",
+      "subtask": "one_vs_two",
+      "file": "runs/H01/one_vs_two/receipt.json",
+      "status": "PASS",
+      "sha256": "f286e880140b1b6b96a9d9e6d34675facec347b10ae7ab6a987f4991d9879052"
+    },
+    {
+      "experiment": "H02",
+      "subtask": "definitions",
+      "file": "runs/H02/definitions/receipt.json",
+      "status": "PASS",
+      "sha256": "c546232d94a61d142db9e73b3e74b29989cb9297757000defc893529454d19ad"
+    },
+    {
+      "experiment": "H02",
+      "subtask": "fixed_historical",
+      "file": "runs/H02/fixed_historical/receipt.json",
+      "status": "PASS",
+      "sha256": "d7b3a948ed16a02f230827eaa4c356987320290aa298414724633b7c4753232e"
+    },
+    {
+      "experiment": "H02",
+      "subtask": "depth",
+      "file": "runs/H02/depth/receipt.json",
+      "status": "PASS",
+      "sha256": "0daddc546605b1c16d1374a1c26dfcd3a8823bc0091f3f7f15587dcd5478b4f8"
+    },
+    {
+      "experiment": "H02",
+      "subtask": "four_windows",
+      "file": "runs/H02/four_windows/receipt.json",
+      "status": "PASS",
+      "sha256": "b0442f387a4e043850200ff77a3d0fc37d1f20e13a201b654fda0ac11fe55b98"
+    },
+    {
+      "experiment": "H02",
+      "subtask": "three_baselines",
+      "file": "runs/H02/three_baselines/receipt.json",
+      "status": "PASS",
+      "sha256": "bbec6ec3635679a9bccbacf239b6ab2374d0649385e35c26c825d4480c45d71e"
+    },
+    {
+      "experiment": "H02",
+      "subtask": "history",
+      "file": "runs/H02/history/receipt.json",
+      "status": "PASS",
+      "sha256": "27eaa0b6a5c886f216b05465b658a0d080e0be03b56f09d7bd0751cd393217b9"
+    },
+    {
+      "experiment": "H02",
+      "subtask": "representative_refits",
+      "file": "runs/H02/representative_refits/receipt.json",
+      "status": "PASS",
+      "sha256": "848876b598afe5fd7e733999f08910e6aef6ede0eab967a84c2e14f89f3a2313"
+    },
+    {
+      "experiment": "H03",
+      "subtask": "all_development_and_transfer",
+      "file": "runs/H03/all_development_and_transfer/receipt.json",
+      "status": "PASS",
+      "sha256": "e037c62b701a2672fe1cf3d050d557c4c867eb578ad28d49e2914b2efcc0ba86"
+    },
+    {
+      "experiment": "H03",
+      "subtask": "space_calibration",
+      "file": "runs/H03/space_calibration/receipt.json",
+      "status": "PASS",
+      "sha256": "d790b07d0752bfacd7ef73722378884e5471227be5833d38074cedd2be0087d9"
+    },
+    {
+      "experiment": "H03",
+      "subtask": "block_2_and_4",
+      "file": "runs/H03/block_2_and_4/receipt.json",
+      "status": "PASS",
+      "sha256": "547b390f6e85a7d600d0b597b8c42a5d87cae84af737a5a2f49216966e97ce3f"
+    },
+    {
+      "experiment": "H03",
+      "subtask": "year_region_leave_out",
+      "file": "runs/H03/year_region_leave_out/receipt.json",
+      "status": "PASS",
+      "sha256": "5d287593bd9c645f342ec216e09627d7292e602448aeb13fd55f74036b7f22cc"
+    },
+    {
+      "experiment": "H03",
+      "subtask": "family_multiplicity",
+      "file": "runs/H03/family_multiplicity/receipt.json",
+      "status": "PASS",
+      "sha256": "78e8a8bcd7fabf10d071ed415a7b4da3e3c5cc57624d6fff62f525d6edb4e813"
+    },
+    {
+      "experiment": "H04",
+      "subtask": "embargo_evidence",
+      "file": "runs/H04/embargo_evidence/receipt.json",
+      "status": "PASS",
+      "sha256": "fc0c9a15a155245ee7b2744a049c8be5dbfe066d53a0db28fe8bcfcfaa4fd07d"
+    },
+    {
+      "experiment": "H04",
+      "subtask": "candidate_preregistration_or_no_candidate",
+      "file": "runs/H04/candidate_preregistration_or_no_candidate/receipt.json",
+      "status": "PASS",
+      "sha256": "92d16759c69ff12fc3e790228e310a45671c6a82652e6ae002169418d8b8993f"
+    },
+    {
+      "experiment": "H04",
+      "subtask": "single_confirm_or_documented_replacement",
+      "file": "runs/H04/single_confirm_or_documented_replacement/receipt.json",
+      "status": "PASS",
+      "sha256": "d015eff27b138a610ca5dca4b3b334b282271524fbc9de318e4fe90439afd7e7"
+    },
+    {
+      "experiment": "H05",
+      "subtask": "evidence_grades",
+      "file": "runs/H05/evidence_grades/receipt.json",
+      "status": "PASS",
+      "sha256": "65f4c789845aa467d5eb9d4496efdbc82c65076ff3f8632157d74fbadcd64df0"
+    },
+    {
+      "experiment": "H05",
+      "subtask": "max_5_candidates",
+      "file": "runs/H05/max_5_candidates/receipt.json",
+      "status": "PASS",
+      "sha256": "90acb6f557d76ee442a92e054d4ef78744b9ed3f06ce264ebc6cad0b55ec6242"
+    },
+    {
+      "experiment": "H05",
+      "subtask": "full_matrix_review",
+      "file": "runs/H05/full_matrix_review/receipt.json",
+      "status": "PASS",
+      "sha256": "05786d6541b1cc9f32cad5731ddf58c3218414481f87204679c0966b7d6baa65"
+    }
+  ],
+  "unresolved": [],
+  "pending_receipts": {
+    "runs/A01/independent_boundary_check": "PASS",
+    "runs/A01/national_regions": "PASS",
+    "runs/A01/paper_differences": "PASS",
+    "runs/A01/primary_and_historical_reference": "PASS",
+    "runs/A02/event_overlap_and_migration": "PASS",
+    "runs/A02/independent_segmentation": "PASS",
+    "runs/A02/r01": "PASS",
+    "runs/A02/r04_subset": "PASS",
+    "runs/A02/speed_4_5_6": "PASS",
+    "runs/A03/continuous_exposure_cross_layer": "PASS",
+    "runs/A03/layer1": "PASS",
+    "runs/A03/layer2": "PASS",
+    "runs/A03/layer3": "PASS",
+    "runs/A03/rootzone": "PASS",
+    "runs/A03/shallow_0_28cm": "PASS",
+    "runs/A04/four_quadrants": "PASS",
+    "runs/A04/p80_sensitivity": "PASS",
+    "runs/A04/rain_vpd": "PASS",
+    "runs/A04/soil_heat": "PASS",
+    "runs/A04/soil_vpd": "PASS",
+    "runs/A05/previous_events": "PASS",
+    "runs/A05/prior_fire_loss": "PASS",
+    "runs/A05/repeated_events": "PASS",
+    "runs/A05/water_30_90_180_365": "PASS",
+    "runs/A06/area_weight": "PASS",
+    "runs/A06/background_standardized": "PASS",
+    "runs/A06/dominant_80_70": "PASS",
+    "runs/A06/dual_grid": "PASS",
+    "runs/B01/common_vs_natural_coverage": "PASS",
+    "runs/B01/dry_reference_exclusion": "PASS",
+    "runs/B01/harmonic": "PASS",
+    "runs/B01/mean": "PASS",
+    "runs/B01/median": "PASS",
+    "runs/B02/first_low_64_days": "PASS",
+    "runs/B02/fixed_vs_available_cohort": "PASS",
+    "runs/B02/onset_64_days": "PASS",
+    "runs/B02/phase_trajectories": "PASS",
+    "runs/B02/rewetting_64_days": "PASS",
+    "runs/B02/three_anchor_trajectories": "PASS",
+    "runs/B03/gpp_observed_integral": "PASS",
+    "runs/B03/one_vs_two_periods": "PASS",
+    "runs/B03/window_16": "PASS",
+    "runs/B03/window_32": "PASS",
+    "runs/B03/window_64": "PASS",
+    "runs/B03/window_8": "PASS",
+    "runs/B04/event_vs_non_event": "PASS",
+    "runs/B04/full_individual_panel": "PASS",
+    "runs/B04/history_1_2_4_8": "PASS",
+    "runs/B04/paired_panel": "PASS",
+    "runs/B05/evi_gpp_common_native_support": "PASS",
+    "runs/B05/lagged_peak_direction": "PASS",
+    "runs/B05/paired_metric_difference": "PASS",
+    "runs/B05/sif_grid_support_and_comparison": "PASS",
+    "runs/B06/interval_recovery": "PASS",
+    "runs/B06/post_16_32_64": "PASS",
+    "runs/B06/repeat_drought": "PASS",
+    "runs/B06/right_censor_bounds": "PASS",
+    "runs/B06_E03_recovery_and_legacy": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2003": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2004": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2005": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2006": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2007": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2008": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2009": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2010": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2011": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2012": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2013": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2014": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2017": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2018": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2019": "PASS",
+    "runs/B06_E03_recovery_and_legacy/year=2020": "PASS",
+    "runs/B_EVENT_ENDPOINTS": "PASS",
+    "runs/C01/calendar_pair": "PASS",
+    "runs/C01/equal_grid_vs_area": "PASS",
+    "runs/C01/event_pair": "PASS",
+    "runs/C01/selection": "PASS",
+    "runs/C02/dominance_sensitivity": "PASS",
+    "runs/C02/ecology_matched_exposure": "PASS",
+    "runs/C02/knn_1": "PASS",
+    "runs/C02/knn_5": "PASS",
+    "runs/C02/smd_support_ess": "PASS",
+    "runs/C03/grid_forest_season_fe": "PASS",
+    "runs/C03/paired_time_fe": "PASS",
+    "runs/C03/regional_partial_pooling": "PASS",
+    "runs/C03_D01_panel_associations": "PASS",
+    "runs/C04/balance_and_effect": "PASS",
+    "runs/C04/logit_propensity_overlap": "PASS",
+    "runs/C04/tree_propensity_overlap": "PASS",
+    "runs/D01/gam": "PASS",
+    "runs/D01/individual_and_paired_metrics": "PASS",
+    "runs/D01/quantile_bins": "PASS",
+    "runs/D01/splines": "PASS",
+    "runs/D02/forest_exposure_interactions": "PASS",
+    "runs/D02/history_and_context_interactions": "PASS",
+    "runs/D02/joint_support": "PASS",
+    "runs/D02/weather_exposure_interactions": "PASS",
+    "runs/D03/conditional_means": "PASS",
+    "runs/D03/event_rf_xgb": "PASS",
+    "runs/D03/holdout_residuals": "PASS",
+    "runs/D03/panel_rf_xgb": "PASS",
+    "runs/D04/leave_region_out": "PASS",
+    "runs/D04/season_background": "PASS",
+    "runs/D04/seven_regions": "PASS",
+    "runs/D04/terrain_area_cover_stability": "PASS",
+    "runs/D05/candidates_and_counterexamples": "PASS",
+    "runs/D_B_measurement_extension/landcover": "PASS",
+    "runs/D_B_measurement_extension/nonlocal_harmonic": "PASS",
+    "runs/D_resume/event/evi/individual": "PASS",
+    "runs/D_resume/event/evi/pair": "PASS",
+    "runs/D_resume/event/gpp/individual": "PASS",
+    "runs/D_resume/event/gpp/pair": "PASS",
+    "runs/D_resume/panel/evi/individual": "PASS",
+    "runs/D_resume/panel/evi/pair": "PASS",
+    "runs/D_resume/panel/gpp/individual": "PASS",
+    "runs/D_resume/panel/gpp/pair": "PASS",
+    "runs/E01/development_lag_associations": "PASS",
+    "runs/E01/evi_gpp_pair_lag_0_16": "PASS",
+    "runs/E01/linear_dlm": "PASS",
+    "runs/E01/nonlinear_crossbasis": "PASS",
+    "runs/E02/eco_4_12_24_46": "PASS",
+    "runs/E02/gam_xgb_history": "PASS",
+    "runs/E02/gru_history": "PASS",
+    "runs/E02/legal_shuffle": "PASS",
+    "runs/E02/tcn_history": "PASS",
+    "runs/E02/water_history_30_90_180_365": "PASS",
+    "runs/E02_F08_history/T2/gru_all_joint_current_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/gru_all_joint_disturbance_h12_eco12": "PASS",
+    "runs/E02_F08_history/T2/gru_all_joint_disturbance_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/gru_all_joint_disturbance_h46_eco12": "PASS",
+    "runs/E02_F08_history/T2/gru_all_joint_disturbance_h46_eco24": "PASS",
+    "runs/E02_F08_history/T2/gru_all_joint_disturbance_h46_eco4": "PASS",
+    "runs/E02_F08_history/T2/gru_all_joint_disturbance_h46_eco46": "PASS",
+    "runs/E02_F08_history/T2/gru_all_joint_ecology_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/gru_all_joint_long_water_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/gru_all_joint_short_water_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/gru_all_joint_shuffle_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/gru_forest_separated_disturbance_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/gru_metric_separated_disturbance_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/gru_pair_consistency_disturbance_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/tcn_all_joint_current_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/tcn_all_joint_disturbance_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/tcn_all_joint_ecology_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/tcn_all_joint_long_water_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/tcn_all_joint_short_water_h24_eco24": "PASS",
+    "runs/E02_F08_history/T2/tcn_all_joint_shuffle_h24_eco24": "PASS",
+    "runs/E02_F08_history/T3/gru_all_joint_current_h24_eco24": "PASS",
+    "runs/E02_F08_history/T3/gru_all_joint_disturbance_h12_eco12": "PASS",
+    "runs/E02_F08_history/T3/gru_all_joint_disturbance_h24_eco24": "PASS",
+    "runs/E02_F08_history/T3/gru_all_joint_disturbance_h46_eco12": "PASS",
+    "runs/E02_F08_history/T3/gru_all_joint_disturbance_h46_eco24": "PASS",
+    "runs/E02_F08_history/T3/gru_all_joint_disturbance_h46_eco4": "PASS",
+    "runs/E02_F08_history/T3/gru_all_joint_disturbance_h46_eco46": "PASS",
+    "runs/E02_F08_history/T3/gru_all_joint_ecology_h24_eco24": "PASS",
+    "runs/E02_F08_history/T3/gru_all_joint_long_water_h24_eco24": "PASS",
+    "runs/E02_F08_history/T3/gru_all_joint_short_water_h24_eco24": "PASS",
+    "runs/E02_F08_history/T3/gru_all_joint_shuffle_h24_eco24": "PASS",
+    "runs/E02_F08_history/T3/tcn_all_joint_current_h24_eco24": "PASS",
+    "runs/E02_F08_history/T3/tcn_all_joint_disturbance_h24_eco24": "PASS",
+    "runs/E02_F08_history/T3/tcn_all_joint_ecology_h24_eco24": "PASS",
+    "runs/E02_F08_history/T3/tcn_all_joint_long_water_h24_eco24": "PASS",
+    "runs/E02_F08_history/T3/tcn_all_joint_short_water_h24_eco24": "PASS",
+    "runs/E02_F08_history/T3/tcn_all_joint_shuffle_h24_eco24": "PASS",
+    "runs/E03/interval_30_90_180": "PASS",
+    "runs/E03/matched_current_dose": "PASS",
+    "runs/E03/prior_state_and_disturbance": "PASS",
+    "runs/E04/development_validation": "PASS",
+    "runs/E04/model_vs_observation": "PASS",
+    "runs/E04/previously_opened_transfer": "PASS",
+    "runs/F01/T1_R04_mean_ridge_quadratic": "PASS",
+    "runs/F01/T2_zero_persistence_ridge": "PASS",
+    "runs/F01/T3_zero_persistence_ridge": "PASS",
+    "runs/F01/T4_climatology_ridge": "PASS",
+    "runs/F02/T1_GAM": "PASS",
+    "runs/F02/T1_GPP_R04_Bridge": "PASS_GPP_R04_BRIDGE_ONLY",
+    "runs/F02/T1_RF": "PASS",
+    "runs/F02/T1_XGB": "PASS",
+    "runs/F02/T2_GAM": "PASS",
+    "runs/F02/T2_RF": "PASS",
+    "runs/F02/T2_XGB": "PASS",
+    "runs/F02/T3_XGB": "PASS",
+    "runs/F02/T4_XGB": "PASS",
+    "runs/F02_learning_curves/T1/GAM": "PASS",
+    "runs/F02_learning_curves/T1/RF": "PASS",
+    "runs/F02_learning_curves/T1/XGB": "PASS",
+    "runs/F02_learning_curves/T2/GAM": "PASS",
+    "runs/F02_learning_curves/T2/RF": "PASS",
+    "runs/F02_learning_curves/T2/XGB": "PASS",
+    "runs/F02_learning_curves/T3/XGB": "PASS",
+    "runs/F03/T1_GPP_R04_MLP": "PASS",
+    "runs/F03/T1_MLP": "PASS",
+    "runs/F03/T2_MLP": "PASS",
+    "runs/F03/T3_MLP": "PASS",
+    "runs/F04/T2_GRU": "PASS",
+    "runs/F04/T2_LSTM": "PASS",
+    "runs/F04/T3_GRU": "PASS",
+    "runs/F04/T3_LSTM": "PASS",
+    "runs/F05/T2_BiGRU_Attention": "PASS",
+    "runs/F05/T4_BiGRU_Attention": "PASS",
+    "runs/F06/T2_TCN": "PASS",
+    "runs/F06/T3_TCN": "PASS",
+    "runs/F07/T2_Patch_Transformer": "PASS",
+    "runs/F07/T3_Patch_Transformer": "PASS",
+    "runs/F08/T2_GRUD": "PASS",
+    "runs/F08/T2_GRU_fill": "PASS",
+    "runs/F08/T2_GRU_mask": "PASS",
+    "runs/F08/T2_independent_vs_joint": "PASS",
+    "runs/F08/T2_single_vs_multi": "PASS",
+    "runs/F08/T3_GRUD": "PASS",
+    "runs/F08/T3_GRU_fill": "PASS",
+    "runs/F08/T3_GRU_mask": "PASS",
+    "runs/F09/Moirai_legal_interface_and_real_inference": "PASS",
+    "runs/F09/T2_random_knn_eco_K5_K20": "PASS",
+    "runs/F09/T3_random_knn_eco_K5_K20": "PASS",
+    "runs/F09/actual_opened_retrieval/T2/dev_time_2": "PASS",
+    "runs/F09/actual_opened_retrieval/T2/joint_local_calibration": "PASS",
+    "runs/F09/actual_opened_retrieval/T2/joint_no_calibration": "PASS",
+    "runs/F09/actual_opened_retrieval/T2/spatial_local_calibration": "PASS",
+    "runs/F09/actual_opened_retrieval/T2/spatial_no_calibration": "PASS",
+    "runs/F09/actual_opened_retrieval/T2/temporal": "PASS",
+    "runs/F09/actual_opened_retrieval/T3/dev_time_2": "PASS",
+    "runs/F09/actual_opened_retrieval/T3/joint_local_calibration": "PASS",
+    "runs/F09/actual_opened_retrieval/T3/joint_no_calibration": "PASS",
+    "runs/F09/actual_opened_retrieval/T3/spatial_local_calibration": "PASS",
+    "runs/F09/actual_opened_retrieval/T3/spatial_no_calibration": "PASS",
+    "runs/F09/actual_opened_retrieval/T3/temporal": "PASS",
+    "runs/F09/retrieval_development/T2_dev_time_2_s42": "PASS",
+    "runs/F09/retrieval_development/T3_dev_time_2_s42": "PASS",
+    "runs/F_event_extended/fits/GAM": "PASS",
+    "runs/F_event_extended/fits/MLP": "PASS",
+    "runs/F_event_extended/fits/RF": "PASS",
+    "runs/F_event_extended/fits/XGB": "PASS",
+    "runs/F_event_extended/fits/ridge": "PASS",
+    "runs/F_stratified/T2": "PASS",
+    "runs/F_stratified/T3": "PASS",
+    "runs/F_transfer/common_v1/T2/neural/dev_time_2": "PASS",
+    "runs/F_transfer/common_v1/T2/neural/joint_local_calibration": "PASS",
+    "runs/F_transfer/common_v1/T2/neural/joint_no_calibration": "PASS",
+    "runs/F_transfer/common_v1/T2/neural/spatial_local_calibration": "PASS",
+    "runs/F_transfer/common_v1/T2/neural/spatial_no_calibration": "PASS",
+    "runs/F_transfer/common_v1/T2/neural/temporal": "PASS",
+    "runs/F_transfer/common_v1/T2/tabular/dev_time_2": "PASS",
+    "runs/F_transfer/common_v1/T2/tabular/joint_local_calibration": "PASS",
+    "runs/F_transfer/common_v1/T2/tabular/joint_no_calibration": "PASS",
+    "runs/F_transfer/common_v1/T2/tabular/spatial_local_calibration": "PASS",
+    "runs/F_transfer/common_v1/T2/tabular/spatial_no_calibration": "PASS",
+    "runs/F_transfer/common_v1/T2/tabular/temporal": "PASS",
+    "runs/F_transfer/common_v1/T3/neural/dev_time_2": "PASS",
+    "runs/F_transfer/common_v1/T3/neural/joint_local_calibration": "PASS",
+    "runs/F_transfer/common_v1/T3/neural/joint_no_calibration": "PASS",
+    "runs/F_transfer/common_v1/T3/neural/spatial_local_calibration": "PASS",
+    "runs/F_transfer/common_v1/T3/neural/spatial_no_calibration": "PASS",
+    "runs/F_transfer/common_v1/T3/neural/temporal": "PASS",
+    "runs/F_transfer/common_v1/T3/tabular/dev_time_2": "PASS",
+    "runs/F_transfer/common_v1/T3/tabular/joint_local_calibration": "PASS",
+    "runs/F_transfer/common_v1/T3/tabular/joint_no_calibration": "PASS",
+    "runs/F_transfer/common_v1/T3/tabular/spatial_local_calibration": "PASS",
+    "runs/F_transfer/common_v1/T3/tabular/spatial_no_calibration": "PASS",
+    "runs/F_transfer/common_v1/T3/tabular/temporal": "PASS",
+    "runs/G01/main_ale": "PASS",
+    "runs/G01/temporal_feature_groups": "PASS",
+    "runs/G01/temporal_occlusion": "PASS",
+    "runs/G01/tree_feature_groups": "PASS",
+    "runs/G01/tree_shap": "PASS",
+    "runs/G01/two_bivariate_ale": "PASS",
+    "runs/G02/crossfit_cross_grid": "PASS",
+    "runs/G02/crossfit_same_grid": "PASS",
+    "runs/G02/scientific_identifiability": "PASS",
+    "runs/G03/CF0": "PASS",
+    "runs/G03/CF1": "PASS",
+    "runs/G03/CF2": "PASS",
+    "runs/G03/CF3": "PASS",
+    "runs/G03/CF4": "PASS",
+    "runs/G03/temporal_scenario_diagnostics": "PASS",
+    "runs/G03/tree_and_temporal_support": "PASS",
+    "runs/G04/history_shuffle": "PASS",
+    "runs/G04/pre_placebo": "PASS",
+    "runs/G04/product_coupling": "PASS",
+    "runs/G04/quiet_year_extension": "PASS",
+    "runs/G04/remove_coordinates": "PASS",
+    "runs/G04/same_type_donor": "PASS",
+    "runs/G05/counterexample_registry": "PASS",
+    "runs/G05/observed_model_consistency": "PASS",
+    "runs/G_analysis/development_diagnostics": "PASS",
+    "runs/G_resume/native_tree_attribution": "PASS",
+    "runs/G_resume/temporal_ablation/all": "PASS",
+    "runs/G_resume/temporal_ablation/current_soil": "PASS",
+    "runs/G_resume/temporal_ablation/current_weather": "PASS",
+    "runs/G_resume/temporal_ablation/location_only": "PASS",
+    "runs/G_resume/temporal_ablation/past_ecology": "PASS",
+    "runs/G_resume/temporal_ablation/past_weather_and_disturbance": "PASS",
+    "runs/G_resume/temporal_ablation/season_location": "PASS",
+    "runs/G_resume/temporal_ablation/static_forest_terrain": "PASS",
+    "runs/G_resume/tree_and_sequence_scenarios": "PASS",
+    "runs/H01/area_weight": "PASS",
+    "runs/H01/joint_native_qa": "PASS",
+    "runs/H01/no_2014": "PASS",
+    "runs/H01/one_vs_two": "PASS",
+    "runs/H01/pair_measurement_sensitivity": "PASS",
+    "runs/H01/prior_disturbance": "PASS",
+    "runs/H01/stable_identity": "PASS",
+    "runs/H02/definitions": "PASS",
+    "runs/H02/depth": "PASS",
+    "runs/H02/fixed_historical": "PASS",
+    "runs/H02/four_windows": "PASS",
+    "runs/H02/history": "PASS",
+    "runs/H02/representative_refits": "PASS",
+    "runs/H02/three_baselines": "PASS",
+    "runs/H03/all_development_and_transfer": "PASS",
+    "runs/H03/block_2_and_4": "PASS",
+    "runs/H03/family_multiplicity": "PASS",
+    "runs/H03/space_calibration": "PASS",
+    "runs/H03/year_region_leave_out": "PASS",
+    "runs/H04/candidate_preregistration_or_no_candidate": "PASS",
+    "runs/H04/embargo_evidence": "PASS",
+    "runs/H04/single_confirm_or_documented_replacement": "PASS",
+    "runs/H05/evidence_grades": "PASS",
+    "runs/H05/full_matrix_review": "PASS",
+    "runs/H05/max_5_candidates": "PASS",
+    "runs/H_resume/event_cohorts": "PASS",
+    "runs/H_resume/event_refits": "PASS",
+    "runs/H_resume/panel_2014": "PASS",
+    "runs/P0/independent_20_source_recomputations": "PASS",
+    "runs/P0/prior_17_tests": "PASS",
+    "runs/P0/prior_files_hashes": "PASS",
+    "runs/P1/inject_future_leakage_tests": "PASS",
+    "runs/P1/provenance_embargo": "PASS_POLICY_GUARD",
+    "runs/P1/spatial_development_3": "PASS",
+    "runs/P1/temporal_development_2": "PASS",
+    "runs/P2/V1_HYDRO": "PASS",
+    "runs/P2/V2_EVENT": "PASS",
+    "runs/P2/V3_PANEL": "PASS",
+    "runs/P2/V4_PAIR": "PASS",
+    "runs/P2/national_cohort_and_short_event_support": "PASS",
+    "runs/P3/cache_and_resume": "PASS",
+    "runs/P3/schema_units_keys": "PASS",
+    "runs/P3/stratified_real_pilot": "PASS",
+    "runs/T4/bigru4_dev_time_2_s42": "PASS",
+    "runs/T4/bigru_dev_space_0_s42": "PASS",
+    "runs/T4/bigru_dev_space_1_s42": "PASS",
+    "runs/T4/bigru_dev_space_2_s42": "PASS",
+    "runs/T4/bigru_dev_time_1_s42": "PASS",
+    "runs/T4/bigru_dev_time_2_s42": "PASS",
+    "runs/T4/bigru_joint_s42": "PASS",
+    "runs/T4/bigru_spatial_s42": "PASS",
+    "runs/T4/bigru_temporal_s42": "PASS",
+    "runs/T4/calendar_dev_space_0_s42": "PASS",
+    "runs/T4/calendar_dev_space_1_s42": "PASS",
+    "runs/T4/calendar_dev_space_2_s42": "PASS",
+    "runs/T4/calendar_dev_time_1_s42": "PASS",
+    "runs/T4/calendar_dev_time_2_s42": "PASS",
+    "runs/T4/calendar_joint_s42": "PASS",
+    "runs/T4/calendar_spatial_s42": "PASS",
+    "runs/T4/calendar_temporal_s42": "PASS",
+    "runs/T4/ridge_dev_space_0_s42": "PASS",
+    "runs/T4/ridge_dev_space_1_s42": "PASS",
+    "runs/T4/ridge_dev_space_2_s42": "PASS",
+    "runs/T4/ridge_dev_time_1_s42": "PASS",
+    "runs/T4/ridge_dev_time_2_s42": "PASS",
+    "runs/T4/ridge_joint_s42": "PASS",
+    "runs/T4/ridge_spatial_s42": "PASS",
+    "runs/T4/ridge_temporal_s42": "PASS",
+    "runs/T4/xgb3_dev_space_0_s42": "PASS",
+    "runs/T4/xgb3_dev_space_1_s42": "PASS",
+    "runs/T4/xgb3_dev_space_2_s42": "PASS",
+    "runs/T4/xgb3_dev_time_1_s42": "PASS",
+    "runs/T4/xgb3_dev_time_2_s42": "PASS",
+    "runs/T4/xgb6_dev_space_0_s42": "PASS",
+    "runs/T4/xgb6_dev_space_1_s42": "PASS",
+    "runs/T4/xgb6_dev_space_2_s42": "PASS",
+    "runs/T4/xgb6_dev_time_1_s42": "PASS",
+    "runs/T4/xgb6_dev_time_2_s42": "PASS",
+    "runs/T4/xgb6_joint_s42": "PASS",
+    "runs/T4/xgb6_spatial_s42": "PASS",
+    "runs/T4/xgb6_temporal_s42": "PASS",
+    "runs/condition_resume/C02_design_support": "PASS",
+    "runs/condition_resume/C04_ecological_overlap": "PASS",
+    "runs/condition_resume/E03_matched_current_dose": "PASS",
+    "runs/condition_resume/G02_cross_grid_ecology": "PASS",
+    "runs/condition_resume/G02_same_grid_ecology": "PASS",
+    "runs/cross_grid_hydro": "PASS",
+    "runs/lag_placebo_resume/E04_lag_transfer": "PASS",
+    "runs/lag_placebo_resume/G04_product_coupling": "PASS",
+    "runs/lag_placebo_resume/G04_quiet_extension": "PASS",
+    "runs/observation_resume/B01_dry_reference": "PASS",
+    "runs/observation_resume/B05_native_date_and_metric": "PASS",
+    "runs/observation_resume/C01_event_and_slot": "PASS",
+    "runs/observation_resume/H03_observed_cluster_leaveout": "PASS",
+    "runs/sequence/ablations_T2_bigru_attn_dev_time_2_s42_w64_h24_lead1_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_gru_dev_time_2_s42_w64_h24_lead1_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_gru_dev_time_2_s42_w64_h24_lead8_fill": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_gru_dev_time_2_s42_w64_h24_lead8_mask": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_gru_dev_time_2_s42_w64_h24_lead8_none": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_grud_dev_time_2_s42_w64_h24_lead1_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_lstm_dev_time_2_s42_w64_h24_lead1_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_mlp_dev_time_2_s42_w64_h24_lead1_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_patch_dev_time_2_s42_w64_h24_lead1_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_patch_dev_time_2_s42_w64_h24_lead8_fill": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_patch_dev_time_2_s42_w64_h24_lead8_mask": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_patch_dev_time_2_s42_w64_h24_lead8_none": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_tcn_dev_time_2_s42_w64_h24_lead1_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_tcn_dev_time_2_s42_w64_h24_lead8_fill": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_tcn_dev_time_2_s42_w64_h24_lead8_mask": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T2_tcn_dev_time_2_s42_w64_h24_lead8_none": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T3_gru_dev_time_2_s42_w64_h24_lead8_fill": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T3_gru_dev_time_2_s42_w64_h24_lead8_mask": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T3_gru_dev_time_2_s42_w64_h24_lead8_none": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T3_patch_dev_time_2_s42_w64_h24_lead8_fill": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T3_patch_dev_time_2_s42_w64_h24_lead8_mask": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T3_patch_dev_time_2_s42_w64_h24_lead8_none": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T3_tcn_dev_time_2_s42_w64_h24_lead8_fill": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T3_tcn_dev_time_2_s42_w64_h24_lead8_mask": "DEVELOPMENT_TRAINED",
+    "runs/sequence/ablations_T3_tcn_dev_time_2_s42_w64_h24_lead8_none": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T2_bigru_attn_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T2_gru_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T2_grud_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T2_lstm_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T2_mlp_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T2_patch_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T2_tcn_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T3_gru_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T3_grud_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T3_lstm_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T3_mlp_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T3_patch_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/development_T3_tcn_dt2_s42_w64": "DEVELOPMENT_TRAINED",
+    "runs/sequence/pilot_T2_bigru_attn_dt2_s42_w64": "REAL_PILOT_TRAINED",
+    "runs/sequence/pilot_T2_gru_dt2_s42_w64": "REAL_PILOT_TRAINED",
+    "runs/sequence/pilot_T2_tcn_dt2_s42_w64": "REAL_PILOT_TRAINED",
+    "runs/sequence/pilot_T3_grud_dt2_s42_w64": "REAL_PILOT_TRAINED",
+    "runs/sequence/pilot_T3_lstm_dt2_s42_w64": "REAL_PILOT_TRAINED",
+    "runs/sequence/pilot_T3_patch_dt2_s42_w64": "REAL_PILOT_TRAINED",
+    "runs/sequence/replication_T2_bigru_attn_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_bigru_attn_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_gru_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_gru_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_grud_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_grud_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_lstm_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_lstm_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_mlp_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_mlp_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_patch_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_patch_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_tcn_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T2_tcn_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T3_gru_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T3_gru_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T3_grud_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T3_grud_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T3_lstm_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T3_lstm_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T3_mlp_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T3_mlp_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T3_patch_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T3_patch_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T3_tcn_dev_space_0_s3407_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/replication_T3_tcn_dev_time_1_s2026_w128_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_bigru_attn_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_bigru_attn_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_gru_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_gru_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_grud_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_grud_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_lstm_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_lstm_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_mlp_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_mlp_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_patch_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_patch_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_tcn_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T2_tcn_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T3_gru_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T3_gru_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T3_grud_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T3_grud_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T3_lstm_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T3_lstm_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T3_mlp_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T3_mlp_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T3_patch_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T3_patch_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T3_tcn_dev_space_1_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence/spatial_remaining_T3_tcn_dev_space_2_s42_w64_h24_lead8_age": "DEVELOPMENT_TRAINED",
+    "runs/sequence_baselines/T2_gam4_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T2_gam6_dev_space_0_s42": "PASS",
+    "runs/sequence_baselines/T2_gam6_dev_space_1_s42": "PASS",
+    "runs/sequence_baselines/T2_gam6_dev_space_2_s42": "PASS",
+    "runs/sequence_baselines/T2_gam6_dev_time_1_s42": "PASS",
+    "runs/sequence_baselines/T2_gam6_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T2_persistence_dev_space_0_s42": "PASS",
+    "runs/sequence_baselines/T2_persistence_dev_space_1_s42": "PASS",
+    "runs/sequence_baselines/T2_persistence_dev_space_2_s42": "PASS",
+    "runs/sequence_baselines/T2_persistence_dev_time_1_s42": "PASS",
+    "runs/sequence_baselines/T2_persistence_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T2_rf14_dev_space_0_s42": "PASS",
+    "runs/sequence_baselines/T2_rf14_dev_space_1_s42": "PASS",
+    "runs/sequence_baselines/T2_rf14_dev_space_2_s42": "PASS",
+    "runs/sequence_baselines/T2_rf14_dev_time_1_s42": "PASS",
+    "runs/sequence_baselines/T2_rf14_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T2_rf8_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T2_ridge_dev_space_0_s42": "PASS",
+    "runs/sequence_baselines/T2_ridge_dev_space_1_s42": "PASS",
+    "runs/sequence_baselines/T2_ridge_dev_space_2_s42": "PASS",
+    "runs/sequence_baselines/T2_ridge_dev_time_1_s42": "PASS",
+    "runs/sequence_baselines/T2_ridge_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T2_seasonal_dev_space_0_s42": "PASS",
+    "runs/sequence_baselines/T2_seasonal_dev_space_1_s42": "PASS",
+    "runs/sequence_baselines/T2_seasonal_dev_space_2_s42": "PASS",
+    "runs/sequence_baselines/T2_seasonal_dev_time_1_s42": "PASS",
+    "runs/sequence_baselines/T2_seasonal_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T2_xgb3_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T2_xgb6_dev_space_0_s42": "PASS",
+    "runs/sequence_baselines/T2_xgb6_dev_space_1_s42": "PASS",
+    "runs/sequence_baselines/T2_xgb6_dev_space_2_s42": "PASS",
+    "runs/sequence_baselines/T2_xgb6_dev_time_1_s42": "PASS",
+    "runs/sequence_baselines/T2_xgb6_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T3_persistence_dev_space_0_s42": "PASS",
+    "runs/sequence_baselines/T3_persistence_dev_space_1_s42": "PASS",
+    "runs/sequence_baselines/T3_persistence_dev_space_2_s42": "PASS",
+    "runs/sequence_baselines/T3_persistence_dev_time_1_s42": "PASS",
+    "runs/sequence_baselines/T3_persistence_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T3_ridge_dev_space_0_s42": "PASS",
+    "runs/sequence_baselines/T3_ridge_dev_space_1_s42": "PASS",
+    "runs/sequence_baselines/T3_ridge_dev_space_2_s42": "PASS",
+    "runs/sequence_baselines/T3_ridge_dev_time_1_s42": "PASS",
+    "runs/sequence_baselines/T3_ridge_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T3_seasonal_dev_space_0_s42": "PASS",
+    "runs/sequence_baselines/T3_seasonal_dev_space_1_s42": "PASS",
+    "runs/sequence_baselines/T3_seasonal_dev_space_2_s42": "PASS",
+    "runs/sequence_baselines/T3_seasonal_dev_time_1_s42": "PASS",
+    "runs/sequence_baselines/T3_seasonal_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T3_xgb3_dev_time_2_s42": "PASS",
+    "runs/sequence_baselines/T3_xgb6_dev_space_0_s42": "PASS",
+    "runs/sequence_baselines/T3_xgb6_dev_space_1_s42": "PASS",
+    "runs/sequence_baselines/T3_xgb6_dev_space_2_s42": "PASS",
+    "runs/sequence_baselines/T3_xgb6_dev_time_1_s42": "PASS",
+    "runs/sequence_baselines/T3_xgb6_dev_time_2_s42": "PASS"
+  },
+  "frozen_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+  "reg_sha256": "3cde7ec8d5ffb7f7f9d232c32953eaaa18c31744347b54c682c919d3923929d1",
+  "scope": "Current progress and hashed inventory of compact artifacts. Scientific final audit still requires full registered scope, matched targets, trained parameters, and verified final sources.",
+  "final_receipt_sha256": "82d3bf8dc02a0997093d3f2779b81c8e8ec357dbd9270a30ce9f533eb19694dc"
+}

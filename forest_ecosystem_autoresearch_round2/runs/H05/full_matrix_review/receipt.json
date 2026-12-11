@@ -1,0 +1,807 @@
+{
+  "status": "PASS",
+  "rows": 199,
+  "review_utc": "2026-12-11T04:18:09.265325+00:00",
+  "input_proofs": [
+    {
+      "key": "P0.prior_files_hashes",
+      "receipt_sha256": "51b6453eddace615679823312e787508502c10ab60fa19493ad2d77f6c9f6e59"
+    },
+    {
+      "key": "P0.prior_17_tests",
+      "receipt_sha256": "46f574a838d2446e600da0a77611bd551d5f25945e788a3421a833b0d490bce7"
+    },
+    {
+      "key": "P0.independent_20_source_recomputations",
+      "receipt_sha256": "dae23b9f6aa68db6a01aff0bb7474ffb78c4e59901550e25318d28fc9a217b82"
+    },
+    {
+      "key": "P1.provenance_embargo",
+      "receipt_sha256": "b00f9da88d937a5027af734b8920c494355f2f3cfa4befe7f4b146d03172edf0"
+    },
+    {
+      "key": "P1.temporal_development_2",
+      "receipt_sha256": "d13961e0e06dd4a86edfb62e0bf6e93e43f9e01c77e5cd852c299fb7224bb88e"
+    },
+    {
+      "key": "P1.spatial_development_3",
+      "receipt_sha256": "b08f7ba6c8b700047b01a86df71998fdf485b67ee527143ce9d565e4c9bafc6c"
+    },
+    {
+      "key": "P1.inject_future_leakage_tests",
+      "receipt_sha256": "dfed43cce80419a3e5a4aeca64d471292b196ad54f5f8e54e77d314d648f6e64"
+    },
+    {
+      "key": "P2.V1_HYDRO",
+      "receipt_sha256": "80974f40dc410a16bdb532be27db9ac85b33a6747589e44930a77e88bfe8b05f"
+    },
+    {
+      "key": "P2.V2_EVENT",
+      "receipt_sha256": "c7d8f090a481e570cca4cbd1d1c8d988f24a8b6e69ff52d6df28651a0282d442"
+    },
+    {
+      "key": "P2.V3_PANEL",
+      "receipt_sha256": "85d93c6bc88122462b2e09f9b3af0e4406a151676db35666f7cf318578572947"
+    },
+    {
+      "key": "P2.V4_PAIR",
+      "receipt_sha256": "65629ab104d7d9b6e447e2f128a7b3935da5d91b7bbebf49dd3fa8ab3c8d3230"
+    },
+    {
+      "key": "P2.national_cohort_and_short_event_support",
+      "receipt_sha256": "485eb5e05101727eb99322e3972661d1dea606614ec68fbc578a6d03ff976ff2"
+    },
+    {
+      "key": "P3.schema_units_keys",
+      "receipt_sha256": "ca0c162132949d730453ffdb7b2466d25a2623c1255ba3d4cfbdbbad25f3bcc8"
+    },
+    {
+      "key": "P3.cache_and_resume",
+      "receipt_sha256": "240f9cfe94b43f4d995888b87a7c684295f65ec9c1a52004b76328db34c9a24c"
+    },
+    {
+      "key": "P3.stratified_real_pilot",
+      "receipt_sha256": "a7b734e7a52492d79eaf2f8df97be4bdf4d38594b83b077cbf4c5f746b4bf679"
+    },
+    {
+      "key": "A01.paper_differences",
+      "receipt_sha256": "55593a5c0e0c1ee42dee36464c7a237bc3ad46588795098aca566553bbb3aaa5"
+    },
+    {
+      "key": "A01.independent_boundary_check",
+      "receipt_sha256": "d14edd39bafaa4f96341825dc6cec17fb923b36cabb37dfcfefd0767b5e76b07"
+    },
+    {
+      "key": "A01.primary_and_historical_reference",
+      "receipt_sha256": "d4f462833297d3d8928b810817ec833edfd1fce35ee9881ab561bfc15ee77175"
+    },
+    {
+      "key": "A01.national_regions",
+      "receipt_sha256": "c459121880123fc02dac2ac3699d3f55dea50de263f1baa458a120a803f697b2"
+    },
+    {
+      "key": "A02.r01",
+      "receipt_sha256": "2d6111625069719bdba250ab3ef67aa731d1da3b06dd5353980fa4be65f41f4c"
+    },
+    {
+      "key": "A02.r04_subset",
+      "receipt_sha256": "b5bf643c8725a5d70af21469ddf16a5072b2b7a2be7bb4f0f9f2ee594aa8f32d"
+    },
+    {
+      "key": "A02.independent_segmentation",
+      "receipt_sha256": "288c3afc2f7e14d8685e2b300096db333eb8d7cca63bbe163b69422c3cb99eff"
+    },
+    {
+      "key": "A02.speed_4_5_6",
+      "receipt_sha256": "595703d0263955f8802d3e3e1e67c39a6ae021fc701d45e8858fc35db777b6ec"
+    },
+    {
+      "key": "A02.event_overlap_and_migration",
+      "receipt_sha256": "98931888e596bdd172fc6753a1123759e579a97d7b7df43768d45c28a2fabade"
+    },
+    {
+      "key": "A03.layer1",
+      "receipt_sha256": "ba404eb7118ef15e6d58d38c4fd0b59576c463825466f9a2f31053fec2258a56"
+    },
+    {
+      "key": "A03.layer2",
+      "receipt_sha256": "02d8949e6eb7cb78562c14043aed97cb90710cf7a1e4a86d8b7311a007aeb4ed"
+    },
+    {
+      "key": "A03.layer3",
+      "receipt_sha256": "35ae92d313c23e91f589f88c2ecde20298ff4ea82ed0038a50b92836db9d9ffa"
+    },
+    {
+      "key": "A03.rootzone",
+      "receipt_sha256": "08b8e4ec5c05f967ffd70fd76f80aa1b5ff8fcb9af5dccc91ac814a96bc33aee"
+    },
+    {
+      "key": "A03.shallow_0_28cm",
+      "receipt_sha256": "0d56bb09536fb3ca3a1af35da60ed87bd8284758f2d78da065d487862e1530cd"
+    },
+    {
+      "key": "A03.continuous_exposure_cross_layer",
+      "receipt_sha256": "80f29a5e0c6288ba4804f72bd43f3700d07439b4fe4af567c3bc59004bb0e757"
+    },
+    {
+      "key": "A04.soil_vpd",
+      "receipt_sha256": "024aa8025441fa86bff56e20926d03ac34c2b87ea6a9c58bf807cd1edc2c6851"
+    },
+    {
+      "key": "A04.soil_heat",
+      "receipt_sha256": "e0c755bf80c15822318a7e7eac16df7143d29311f440268eefc1173dfaa66762"
+    },
+    {
+      "key": "A04.rain_vpd",
+      "receipt_sha256": "43923fd8ef6800f9847234f33d1c350a25e93adcfbc70efc8106d0c680bea5ea"
+    },
+    {
+      "key": "A04.four_quadrants",
+      "receipt_sha256": "a869a443dfe4442d38ace5a29d8419b96e9cb17b339b50b5a3a196a7542bc40b"
+    },
+    {
+      "key": "A04.p80_sensitivity",
+      "receipt_sha256": "d44e5b276018db5108aa3759ad22d09ca05bf2b3ef7d5620e1aaf06e3999731f"
+    },
+    {
+      "key": "A05.water_30_90_180_365",
+      "receipt_sha256": "c6ab00d9e404b73a4e20ca60d4b4784c2455794b8ff91a105ef75e8a2536d10b"
+    },
+    {
+      "key": "A05.previous_events",
+      "receipt_sha256": "71e1850b14a42059876b4e0c7a585b2f66f2d5d84313c936d883e2f7a5e297c2"
+    },
+    {
+      "key": "A05.prior_fire_loss",
+      "receipt_sha256": "7c0e4ae1403b18130ae8df5b89f409a768b1d54f11706df6d30b9564faf52e5e"
+    },
+    {
+      "key": "A05.repeated_events",
+      "receipt_sha256": "3e7724e108f95256d86a767433411610e7a0505a1d21da6043bca84169025a56"
+    },
+    {
+      "key": "A06.dual_grid",
+      "receipt_sha256": "5af63e45ca5c972099032c0ede14969249821afd2e75c747990368cde0d2124e"
+    },
+    {
+      "key": "A06.dominant_80_70",
+      "receipt_sha256": "422eb8dbc28fb963cc27221a87a0a87e3a0742169ac6e0d6303472d22b483551"
+    },
+    {
+      "key": "A06.area_weight",
+      "receipt_sha256": "03c4575e36323a4cf6f3fa042de4254288e28edbca59b2e8904e1cc4eedbb688"
+    },
+    {
+      "key": "A06.background_standardized",
+      "receipt_sha256": "e8f88268d03ac52b4a1a96408fc7d9c1064a611f35ad30e552ae07a82f40f27e"
+    },
+    {
+      "key": "B01.median",
+      "receipt_sha256": "17162273796568354d240af50e4ced53689ebf30139b7c420630c624933bd092"
+    },
+    {
+      "key": "B01.mean",
+      "receipt_sha256": "3ef9e0c2bdfa8b31e87da34dfc96cb86060d23da7cfe019660249c131a4cca62"
+    },
+    {
+      "key": "B01.harmonic",
+      "receipt_sha256": "b8f682906998e6a982a1049e0ea5f69f7a3e6953332b7572052e766c3fd902ed"
+    },
+    {
+      "key": "B01.dry_reference_exclusion",
+      "receipt_sha256": "405beabd386be9c13f29df41429d94bf433545d048daa0657bd3828fc6a9bf23"
+    },
+    {
+      "key": "B01.common_vs_natural_coverage",
+      "receipt_sha256": "8266d6370c9c2175c6cd637f2cf6088fd0abd689eba8895f5c07a2472dd8eded"
+    },
+    {
+      "key": "B02.onset_64_days",
+      "receipt_sha256": "6b7fcf6451a9b7d2f14e83d341630979381feab0780e4c1e4f43a06d153731cc"
+    },
+    {
+      "key": "B02.first_low_64_days",
+      "receipt_sha256": "ee663f8e55f9134024a1bd770e3bcd983a42da161f1ddc907a51323814ee45d8"
+    },
+    {
+      "key": "B02.rewetting_64_days",
+      "receipt_sha256": "dafcfabfc144b94c94b231ecd04d6a0b5e974923df173600beead68616d95352"
+    },
+    {
+      "key": "B02.phase_trajectories",
+      "receipt_sha256": "0914eb5184a1c5518dcafa2dac8990a1fb0cdb5332d9b8e9d3d1ef8e816d2632"
+    },
+    {
+      "key": "B02.fixed_vs_available_cohort",
+      "receipt_sha256": "4438d15f2dd2b09e9ff806ac46adbea929230054822ec2da84e14c324e241a98"
+    },
+    {
+      "key": "B03.window_8",
+      "receipt_sha256": "f5a5020ef0456c911a10e54feb9d32257c79b32ac24a0590cc76e6a6c46d3d4d"
+    },
+    {
+      "key": "B03.window_16",
+      "receipt_sha256": "c200378c38fae2512c5bcfe331b0e083392f689333a24fe568eeef53e55573bb"
+    },
+    {
+      "key": "B03.window_32",
+      "receipt_sha256": "2b2a14fedeb0eba403ba13f4574071bc64e022629ed4315cafc9afec7b596368"
+    },
+    {
+      "key": "B03.window_64",
+      "receipt_sha256": "df6fe471eb253eca9d82b22de01eb43d5fde593de3855a6447a726a00be12274"
+    },
+    {
+      "key": "B03.one_vs_two_periods",
+      "receipt_sha256": "7cf478f5f2624f2760ed083d3a52fa7a3d237b8d31290840ca778eb2c5e37756"
+    },
+    {
+      "key": "B03.gpp_observed_integral",
+      "receipt_sha256": "ba0a3baef0b47a7cd603190f2e3b1eedf9db5a35e88aa0c5296f6fb26c4614cc"
+    },
+    {
+      "key": "B04.full_individual_panel",
+      "receipt_sha256": "608de4e53059b49fc1ac14bd5b061ba9dae7fcab309bae36f207870dedb8590a"
+    },
+    {
+      "key": "B04.paired_panel",
+      "receipt_sha256": "079db7f68127db03130caab61a85a372ccb4ff58397fce0a2e6bceb766b6af86"
+    },
+    {
+      "key": "B04.history_1_2_4_8",
+      "receipt_sha256": "4f5c55d7a34ecfc754bb1c9106f71f591b673aadef547f6dad0d95e8e04b033d"
+    },
+    {
+      "key": "B04.event_vs_non_event",
+      "receipt_sha256": "4de71ac0bcb32a4d2ebee266657bd500d19160cb97f5c10fc2988e29311551b7"
+    },
+    {
+      "key": "B05.evi_gpp_common_native_support",
+      "receipt_sha256": "77996186c9eb7ec5c68af5b16122d96cff4b2783319b56a8299bf09c2c5d390c"
+    },
+    {
+      "key": "B05.paired_metric_difference",
+      "receipt_sha256": "826a9e086aa270429dd52228e8ab355a890ddad2d833c33a0bdc5ccffb19eab9"
+    },
+    {
+      "key": "B05.lagged_peak_direction",
+      "receipt_sha256": "452a0a3d15c65caee87fdba323ec2f8e6faef5d1b21b974eb2d6be9ef3f9b462"
+    },
+    {
+      "key": "B05.sif_grid_support_and_comparison",
+      "receipt_sha256": "8c11e6458a2d61941b192d729d189689ef87653211197c297b834343f8919ec5"
+    },
+    {
+      "key": "B06.interval_recovery",
+      "receipt_sha256": "479a5df4a0b8ff2cd60945c0e144c942b997a7fb61669a3d39e92ad2585bc16c"
+    },
+    {
+      "key": "B06.post_16_32_64",
+      "receipt_sha256": "1ab50af8e88283b1f0a2afa605192b0e003df4c6d1ed6287eba7c93b6e9c948a"
+    },
+    {
+      "key": "B06.right_censor_bounds",
+      "receipt_sha256": "1b7b8bbf112a0de3def22ca40aec519803125ccce673e4daf0fe0c19c9bab602"
+    },
+    {
+      "key": "B06.repeat_drought",
+      "receipt_sha256": "97f1490657efbfc71682f9d9457787613eac369bc14becc03393c1668ad4c4cf"
+    },
+    {
+      "key": "C01.event_pair",
+      "receipt_sha256": "795decdc098a8aedd243283fd0a94b192feda4feb20b0c96dbe602fff6eb8fb7"
+    },
+    {
+      "key": "C01.calendar_pair",
+      "receipt_sha256": "336773ff85218da8d1d96146e1f02ab08e71da20c005757a34e1d988c926d5fd"
+    },
+    {
+      "key": "C01.equal_grid_vs_area",
+      "receipt_sha256": "ae235bba5fb0c4995b3fbbf02c7fea90b83907e2b215fa9399c5d1a9dc5c74f4"
+    },
+    {
+      "key": "C01.selection",
+      "receipt_sha256": "d1df8dfe4e96065364040915f0ceaab251785cdd572375398804fa0a42fb8ca3"
+    },
+    {
+      "key": "C02.knn_1",
+      "receipt_sha256": "643fefe09b1949fb92a39bff30ff59f34189c1a6e0bdfa490d42dec787982b60"
+    },
+    {
+      "key": "C02.knn_5",
+      "receipt_sha256": "e87eae97d5c3f12c008cfae324cb2f0621bcaa2532a96bbc7d81fb8ca548d10c"
+    },
+    {
+      "key": "C02.dominance_sensitivity",
+      "receipt_sha256": "336ee2645e115f81a82758f0bcf2aca96c27f9c7a7b83cf7fb3ce4bbbfdc86a5"
+    },
+    {
+      "key": "C02.smd_support_ess",
+      "receipt_sha256": "9b536d309554fc88f0bac4313b23c5c95411db8908556cd6cb509f4563f82746"
+    },
+    {
+      "key": "C03.paired_time_fe",
+      "receipt_sha256": "6c5604953227a75a06d3ffbb211d987b5c2cb861b025bc3e6bfb09fe9ff8ad44"
+    },
+    {
+      "key": "C03.grid_forest_season_fe",
+      "receipt_sha256": "3faa94ffc30041a1ee5d3856369fcbc0f71f96ba6d18aad58a00befed1c5336e"
+    },
+    {
+      "key": "C03.regional_partial_pooling",
+      "receipt_sha256": "833fe4c91c06c01b67d5adc3547b9abb20aaebb0437aee3f6c9d7504ebf0500a"
+    },
+    {
+      "key": "C04.logit_propensity_overlap",
+      "receipt_sha256": "1e2bad38d02363a0671ff54e76991d7ac2ebe15286aa33b8d8b4bdfb11c0d011"
+    },
+    {
+      "key": "C04.tree_propensity_overlap",
+      "receipt_sha256": "00e6c58d84a1e772ce17b16a157c9c6c7fd23b8a4c8c3727d49ca6cf73737437"
+    },
+    {
+      "key": "C04.balance_and_effect",
+      "receipt_sha256": "2986ea6c30bd24124da5baf71426883c15010cdc127796bbb607016617cf8b92"
+    },
+    {
+      "key": "D01.quantile_bins",
+      "receipt_sha256": "89eac2df1933d302ed6fd2f51fe9db585082f957ebc4323913ba2e87c16163d3"
+    },
+    {
+      "key": "D01.splines",
+      "receipt_sha256": "ae5ca1dce42a0fc32ef2f1930f02ec8f40fe83800e8a91b818e6227c9258f64e"
+    },
+    {
+      "key": "D01.gam",
+      "receipt_sha256": "9ca9de756ee52c4a8610dc0db2b54c76f6032e8835d454a404e1c94ea0ea8ecf"
+    },
+    {
+      "key": "D01.individual_and_paired_metrics",
+      "receipt_sha256": "39c49599177cadcaf978731cd5e97fc34639617a78d3974e39d5a414849a2c3f"
+    },
+    {
+      "key": "D02.forest_exposure_interactions",
+      "receipt_sha256": "2f021f0165a2464c9ab6427afad5abd4b8d11405adde0e6d9658cc69c1b137f4"
+    },
+    {
+      "key": "D02.weather_exposure_interactions",
+      "receipt_sha256": "d872740dee38be8e92e79c35f62b5a695f64627b3ee801dedbd756dd22be31d1"
+    },
+    {
+      "key": "D02.history_and_context_interactions",
+      "receipt_sha256": "95459211a26e6090ca8e6f2cd21d6ce182779aa27d7bca21c7285a536ce5b4b6"
+    },
+    {
+      "key": "D02.joint_support",
+      "receipt_sha256": "95d05a3dec9a26c14726af0aed7f51f353def9c5239b4c7e4c5401a499d24009"
+    },
+    {
+      "key": "D03.event_rf_xgb",
+      "receipt_sha256": "cec3bc0b1b7d1c64c8f3e8bb706f73b65a269c499e006688629959ad7c5b2185"
+    },
+    {
+      "key": "D03.panel_rf_xgb",
+      "receipt_sha256": "0c4a2851009f6e83a22ec76881eea8a38ef145782f46910f904356f1e7b2b766"
+    },
+    {
+      "key": "D03.conditional_means",
+      "receipt_sha256": "f835ad2fa4ee3a3cb6b5cd8ee675f820c1e33a46048da1ec068596b2390b590a"
+    },
+    {
+      "key": "D03.holdout_residuals",
+      "receipt_sha256": "99a6d897d664a3a99a034db0cb00ec95107f8cd0349323aa7841fe77cf198565"
+    },
+    {
+      "key": "D04.seven_regions",
+      "receipt_sha256": "8ab485c208aca7ecf1c4d826df605a7687b1eddef34892c92d5a619292d8f3b7"
+    },
+    {
+      "key": "D04.season_background",
+      "receipt_sha256": "b02983fc2e4146b1e055b663cacae34cfa427e7e40bc63a15f77bfc146b05a4f"
+    },
+    {
+      "key": "D04.terrain_area_cover_stability",
+      "receipt_sha256": "3049979846ee0d49156f5c6b0829d79913942a9962561214174ad44366b916f3"
+    },
+    {
+      "key": "D04.leave_region_out",
+      "receipt_sha256": "ba6bed0ecf95806d354276bd42c66e0ace9b8df865cc860590015eace2de8228"
+    },
+    {
+      "key": "D05.candidates_and_counterexamples",
+      "receipt_sha256": "55c94738878069a3f39b7874f4cb443f899727532d6c550ddf1ff672310b9d0e"
+    },
+    {
+      "key": "E01.linear_dlm",
+      "receipt_sha256": "07201a6dba9c7fb82a47e34832a5d9bccbe9f3ae5f8908be8a4b93458bc4e112"
+    },
+    {
+      "key": "E01.nonlinear_crossbasis",
+      "receipt_sha256": "7fab9f62a43ca697132978e9edd17a26039a8a6eeccbbe6b26c7ae7d9e5ca364"
+    },
+    {
+      "key": "E01.evi_gpp_pair_lag_0_16",
+      "receipt_sha256": "0df102f9efa0388a8e9d74f4181a5928da187fcb1dc3d4702392371a9e98c65f"
+    },
+    {
+      "key": "E02.water_history_30_90_180_365",
+      "receipt_sha256": "feb3371177d8cd48e55612a47a520f1df84848e61ffc453c60f94e08302fb358"
+    },
+    {
+      "key": "E02.eco_4_12_24_46",
+      "receipt_sha256": "6a20e853841dc135c2b0344c58a4814764faa4de873418a0719a2fdc7b690591"
+    },
+    {
+      "key": "E02.gam_xgb_history",
+      "receipt_sha256": "646f008631831c8fc0bc8b7cce27f8e71e4ed94e48951d1b1ac1e34096b76a7d"
+    },
+    {
+      "key": "E02.gru_history",
+      "receipt_sha256": "7f27e706d342ac9075ac062f69b1d1d40c281613733cf5854429911a9d3ea073"
+    },
+    {
+      "key": "E02.tcn_history",
+      "receipt_sha256": "51387836b4e65bfa13a8476e914a36710ed0fb70f1bfde3bdce112dda6a2d8b2"
+    },
+    {
+      "key": "E02.legal_shuffle",
+      "receipt_sha256": "56af6ca0c68b1279fe4d90ef5d64ad36160be1bfac9ebe585166e68471bcf803"
+    },
+    {
+      "key": "E03.interval_30_90_180",
+      "receipt_sha256": "a1c84c113e0a6eeaadbf6ed5bc2718f27dc9a4ab430f0b15a61c5c58872c0754"
+    },
+    {
+      "key": "E03.matched_current_dose",
+      "receipt_sha256": "5a2463feb5d91d9373123e02a13e24f2dbd94b841e3c100867e8ad15ac25f449"
+    },
+    {
+      "key": "E03.prior_state_and_disturbance",
+      "receipt_sha256": "a545741db04617242a7063daee13f94f96c5b726e1dc2253c3fb7d7c61b14ead"
+    },
+    {
+      "key": "E04.development_validation",
+      "receipt_sha256": "a41c6af0a3f774c28ccd27cf61376bcd1a982996ecb024b52296b3b342586dce"
+    },
+    {
+      "key": "E04.previously_opened_transfer",
+      "receipt_sha256": "600143e99d9c1d20fc5817c9bf12eb339670975cc0765167e78ee173fcb0316e"
+    },
+    {
+      "key": "E04.model_vs_observation",
+      "receipt_sha256": "b7b6fef28cc3819e24483af49b4b3f251e7f3c333fd9a2b2a8474879516d5b0a"
+    },
+    {
+      "key": "F01.T1_R04_mean_ridge_quadratic",
+      "receipt_sha256": "ab4ad08a471103cf8398d96305fd05e84d0cc09ab0b065d55de1ba0a32362e2a"
+    },
+    {
+      "key": "F01.T2_zero_persistence_ridge",
+      "receipt_sha256": "7a4feb1d2f3b8a63826549dfbb7c744d20df1ea14cae8530d6636a0ac9d8e484"
+    },
+    {
+      "key": "F01.T3_zero_persistence_ridge",
+      "receipt_sha256": "70e8abe7d86c6120350332719add0b98a288139946b823d9730c107933ba9aec"
+    },
+    {
+      "key": "F01.T4_climatology_ridge",
+      "receipt_sha256": "38418786606a97874104fd8b9bc650d59fa24887a72d476a6002f4f70bcce269"
+    },
+    {
+      "key": "F02.T1_GAM",
+      "receipt_sha256": "1dffb726422e312f4bf3b390b59e21fb458746f41c92b616f9a8a3bce2f7af9e"
+    },
+    {
+      "key": "F02.T1_RF",
+      "receipt_sha256": "621e630ef3836fe72e8e3127207a1cb9294e13f3b59d4657f95a2c08536f910a"
+    },
+    {
+      "key": "F02.T1_XGB",
+      "receipt_sha256": "eed3836c3591ec91e732e3ec416e78ced50a26d416ebcd412e427c7b9502009f"
+    },
+    {
+      "key": "F02.T2_GAM",
+      "receipt_sha256": "054f7e4b248f121c97e8a66c75fe831775b7b7c20f5dddc7e2bccbbc45dc2214"
+    },
+    {
+      "key": "F02.T2_RF",
+      "receipt_sha256": "054f7e4b248f121c97e8a66c75fe831775b7b7c20f5dddc7e2bccbbc45dc2214"
+    },
+    {
+      "key": "F02.T2_XGB",
+      "receipt_sha256": "054f7e4b248f121c97e8a66c75fe831775b7b7c20f5dddc7e2bccbbc45dc2214"
+    },
+    {
+      "key": "F02.T3_XGB",
+      "receipt_sha256": "b38da74bbcb56ba2b1a66b7ad69287fc2b83ef3ba758f98daf4e69090b799354"
+    },
+    {
+      "key": "F02.T4_XGB",
+      "receipt_sha256": "ad72b0ad5a1b3d4f5dce4e34cad236293b97e8e638e28a927895a2b89c0cec1d"
+    },
+    {
+      "key": "F03.T1_MLP",
+      "receipt_sha256": "a8f38136bf5035b3a673cb457cba48b1ac375233d65ad118c9c5d7f7a64bb17d"
+    },
+    {
+      "key": "F03.T2_MLP",
+      "receipt_sha256": "a343e2198e527dc83a6e010a31fe99ddee9fb3498172e61e952c0831fab08098"
+    },
+    {
+      "key": "F03.T3_MLP",
+      "receipt_sha256": "f258e46f5633f8e2b588e8d565120af0c05036f37a0a4f79b62ff2af5cbaca10"
+    },
+    {
+      "key": "F04.T2_GRU",
+      "receipt_sha256": "1cc388866f7c977bc4ffd155247b7fae0d60e436a524c63c6068595a48f3819f"
+    },
+    {
+      "key": "F04.T2_LSTM",
+      "receipt_sha256": "5bbc99691d98515dee662db1fd97a6cfa0fd46c262eaab141f656b09626b1d48"
+    },
+    {
+      "key": "F04.T3_GRU",
+      "receipt_sha256": "79e4d0534d37416f0b28a9a4683fe6e2e8d791fa8e2c391d82254b5e49f0c039"
+    },
+    {
+      "key": "F04.T3_LSTM",
+      "receipt_sha256": "8cb22fb74f8293e58a8ffceeb48684ec08ebf34b6ef79e10a545b99a8cc7e31b"
+    },
+    {
+      "key": "F05.T2_BiGRU_Attention",
+      "receipt_sha256": "c4233e286379d63158c25b46ea351093bdaf8cc7239bcf2f9588a79bb083d631"
+    },
+    {
+      "key": "F05.T4_BiGRU_Attention",
+      "receipt_sha256": "c89303adcfa77cb479d774d03b726ddfd92b0543f0119ed0c23cebf5ef6f4df0"
+    },
+    {
+      "key": "F06.T2_TCN",
+      "receipt_sha256": "c21aa430f17fed07573a6841019cd0a5c41bc1e3c9934f400cd0cb2350dac606"
+    },
+    {
+      "key": "F06.T3_TCN",
+      "receipt_sha256": "caa865239716f9e2a6a245a2a78ac675d0bec5418080855c8b54ae817c08a94f"
+    },
+    {
+      "key": "F07.T2_Patch_Transformer",
+      "receipt_sha256": "fdf0c3d2fc97a59044ddaf124e8921419e4f72d75da568dcb2392596696f2001"
+    },
+    {
+      "key": "F07.T3_Patch_Transformer",
+      "receipt_sha256": "d65df4e5e76ff5956686f471a88421e351c6f10e145f121da4b1dd4acea68d12"
+    },
+    {
+      "key": "F08.T2_GRU_fill",
+      "receipt_sha256": "75ac6ad2f5d3db84b58f5bc9042c85a34cadd1af12a5557d9879ffaac4a62498"
+    },
+    {
+      "key": "F08.T2_GRU_mask",
+      "receipt_sha256": "4eae63eec8d5fa1bd2e2095deff8c4fa6ce231639d909064d0b123a814ed729f"
+    },
+    {
+      "key": "F08.T2_GRUD",
+      "receipt_sha256": "4ab8c702dd49327711ed1d661128e39aaf76cac1cd24c9d2cc0a08ab66f46ed6"
+    },
+    {
+      "key": "F08.T2_single_vs_multi",
+      "receipt_sha256": "d5a8a4005eeeeb28a8bf12e4e623168661fdeaed8a90ec1608aaa0293ba12e48"
+    },
+    {
+      "key": "F08.T2_independent_vs_joint",
+      "receipt_sha256": "39614577aeea69fb121f34d3c5acf58c6facbc0b5336492bdaff963147e03ae3"
+    },
+    {
+      "key": "F08.T3_GRU_fill",
+      "receipt_sha256": "66cf279081975c6bec6fbc34644c58f1c6d70fe4d4ac53292c17c430a06f3f05"
+    },
+    {
+      "key": "F08.T3_GRU_mask",
+      "receipt_sha256": "2527307c736364f1e67f9e9c3783a1fc1c56042cc490cf056ecd55675a0e4b0a"
+    },
+    {
+      "key": "F08.T3_GRUD",
+      "receipt_sha256": "7515650f3dc03fea0af0ba31f787f2321d5630c668458966cbd1cbfb03fe8342"
+    },
+    {
+      "key": "F09.T2_random_knn_eco_K5_K20",
+      "receipt_sha256": "9f4f05a6d36cc43279075c3466b237c6e9f3383aea4f92a073e811fdea0a7546"
+    },
+    {
+      "key": "F09.T3_random_knn_eco_K5_K20",
+      "receipt_sha256": "bdfa362ec223b04b975a70c57263d1564a365da7876b50c8c99bf5f4d5797dea"
+    },
+    {
+      "key": "F09.Moirai_legal_interface_and_real_inference",
+      "receipt_sha256": "3fb0bebd3c8bf228fa8e5132545f16740e1fb333035cc766af0ea4e9c834d031"
+    },
+    {
+      "key": "G01.tree_feature_groups",
+      "receipt_sha256": "e2af7aef96a282a87409f5f09039913b94b1845e605e02bae93f8099641379f6"
+    },
+    {
+      "key": "G01.temporal_feature_groups",
+      "receipt_sha256": "88fe6fed474cc024d45821f398888b97a92f9cd1dc80392ac79b37c4ae671d13"
+    },
+    {
+      "key": "G01.tree_shap",
+      "receipt_sha256": "85374e57b8b37b67d8e021cfd460032c4a47f43f189db364b2bfd177a41f6d74"
+    },
+    {
+      "key": "G01.main_ale",
+      "receipt_sha256": "7067e9f65f6b026d73392cb4f2deb2a9315907132a34d0cf0ebc183ba93f4439"
+    },
+    {
+      "key": "G01.two_bivariate_ale",
+      "receipt_sha256": "e4554e1dd25197ed11887d685183070ec9c1b50569e7c40fe38d23a5918a787f"
+    },
+    {
+      "key": "G01.temporal_occlusion",
+      "receipt_sha256": "d354fe54f959186aab859d63590293a594446d56ab6f23e2a743a0443484fe46"
+    },
+    {
+      "key": "G02.crossfit_cross_grid",
+      "receipt_sha256": "f8c8ea360848076b6f43b848d9ba0ef50785b1b540d7812e61187f526017a636"
+    },
+    {
+      "key": "G02.crossfit_same_grid",
+      "receipt_sha256": "83105f35e1ec6145425a107e3fc46685bc9e9440c63079a58b6300f437df3eac"
+    },
+    {
+      "key": "G02.scientific_identifiability",
+      "receipt_sha256": "785f2592d9ed3995feb9a2f2b3563e4f977f3bcb7333f0ae8475ec1a5ec0f92a"
+    },
+    {
+      "key": "G03.tree_and_temporal_support",
+      "receipt_sha256": "01185c51beabb1ac3322d9ee6616cc5e576527c58e2088fd5bde1f21c99406da"
+    },
+    {
+      "key": "G03.CF0",
+      "receipt_sha256": "0c54c575c06976d1da53236e14e0f60b267aeb6d55ca637955f64d45238abe2d"
+    },
+    {
+      "key": "G03.CF1",
+      "receipt_sha256": "e49c572de744885a705383a72d787af95232af66aca05ae6c0dab90092fea870"
+    },
+    {
+      "key": "G03.CF2",
+      "receipt_sha256": "017f0b0646c287364e61d077be1bacff266778ffa45429a87d15cd815f2f98ac"
+    },
+    {
+      "key": "G03.CF3",
+      "receipt_sha256": "71bec507f7812efe2cc063b6fd609b481434c9c5b46f0ee0d96ba825f90a959d"
+    },
+    {
+      "key": "G03.CF4",
+      "receipt_sha256": "6c12b4aeaa2a91bc76f8a14c86e726149624cf759c3c7d953aa6cdaede5d9c06"
+    },
+    {
+      "key": "G04.quiet_year_extension",
+      "receipt_sha256": "44b9281d005dee75e54d65a1048bb8c462727cabf3bc33acaa780763ed60d2b3"
+    },
+    {
+      "key": "G04.pre_placebo",
+      "receipt_sha256": "80f24014e03ec55a9763c7be54a786b32a1b5e6ab5390368f1010c950144d516"
+    },
+    {
+      "key": "G04.same_type_donor",
+      "receipt_sha256": "8c955ce5722a28642bdd8bfb009d9d0d1da670025dc7ffd82b5babf4401e5128"
+    },
+    {
+      "key": "G04.history_shuffle",
+      "receipt_sha256": "25183d54d50c0235bf0784ae19ac14d6ecde75e36efe919fb8e628f471d7ce05"
+    },
+    {
+      "key": "G04.remove_coordinates",
+      "receipt_sha256": "7d8be6c20a414bfd5d61cba440d22ee55c307d6a8e760184240514228cb9f6bb"
+    },
+    {
+      "key": "G04.product_coupling",
+      "receipt_sha256": "ba280c12240938599c1a7372ea1dd00ac114dac28b1a9e53f5450a2e30e518ed"
+    },
+    {
+      "key": "G05.observed_model_consistency",
+      "receipt_sha256": "34b50c6ae3b1e9a4a9bb3c721b8ada2809800f8c019bd455976a86b4fa8018cc"
+    },
+    {
+      "key": "G05.counterexample_registry",
+      "receipt_sha256": "a49c382c6e8505055d503d4fa89c6ce0d494f3d3b55227a4ad8dbd8f4657dc32"
+    },
+    {
+      "key": "H01.no_2014",
+      "receipt_sha256": "34fa2b54bc58ea165d8b9e1a71001e687dd4652715b72c55a14a9a48235fdbb9"
+    },
+    {
+      "key": "H01.joint_native_qa",
+      "receipt_sha256": "575b871499c580b89ccd7a9636d584cc9a77228587ec4b6304a9d07b93909a52"
+    },
+    {
+      "key": "H01.area_weight",
+      "receipt_sha256": "b83a6e206e74be9aef3e79897116c245602a9888cba809a65be9742f7ac6bd62"
+    },
+    {
+      "key": "H01.stable_identity",
+      "receipt_sha256": "40d091979434567c8bf96bca22eb450d26a0c4cff2526539b8fb6d4ee3663545"
+    },
+    {
+      "key": "H01.prior_disturbance",
+      "receipt_sha256": "52ccac889e5076ca0585db251563801fb736b9cfdc9da7a76419d14ce22aaadc"
+    },
+    {
+      "key": "H01.one_vs_two",
+      "receipt_sha256": "f286e880140b1b6b96a9d9e6d34675facec347b10ae7ab6a987f4991d9879052"
+    },
+    {
+      "key": "H02.definitions",
+      "receipt_sha256": "c546232d94a61d142db9e73b3e74b29989cb9297757000defc893529454d19ad"
+    },
+    {
+      "key": "H02.fixed_historical",
+      "receipt_sha256": "d7b3a948ed16a02f230827eaa4c356987320290aa298414724633b7c4753232e"
+    },
+    {
+      "key": "H02.depth",
+      "receipt_sha256": "0daddc546605b1c16d1374a1c26dfcd3a8823bc0091f3f7f15587dcd5478b4f8"
+    },
+    {
+      "key": "H02.four_windows",
+      "receipt_sha256": "b0442f387a4e043850200ff77a3d0fc37d1f20e13a201b654fda0ac11fe55b98"
+    },
+    {
+      "key": "H02.three_baselines",
+      "receipt_sha256": "bbec6ec3635679a9bccbacf239b6ab2374d0649385e35c26c825d4480c45d71e"
+    },
+    {
+      "key": "H02.history",
+      "receipt_sha256": "27eaa0b6a5c886f216b05465b658a0d080e0be03b56f09d7bd0751cd393217b9"
+    },
+    {
+      "key": "H02.representative_refits",
+      "receipt_sha256": "848876b598afe5fd7e733999f08910e6aef6ede0eab967a84c2e14f89f3a2313"
+    },
+    {
+      "key": "H03.all_development_and_transfer",
+      "receipt_sha256": "e037c62b701a2672fe1cf3d050d557c4c867eb578ad28d49e2914b2efcc0ba86"
+    },
+    {
+      "key": "H03.space_calibration",
+      "receipt_sha256": "d790b07d0752bfacd7ef73722378884e5471227be5833d38074cedd2be0087d9"
+    },
+    {
+      "key": "H03.block_2_and_4",
+      "receipt_sha256": "547b390f6e85a7d600d0b597b8c42a5d87cae84af737a5a2f49216966e97ce3f"
+    },
+    {
+      "key": "H03.year_region_leave_out",
+      "receipt_sha256": "5d287593bd9c645f342ec216e09627d7292e602448aeb13fd55f74036b7f22cc"
+    },
+    {
+      "key": "H03.family_multiplicity",
+      "receipt_sha256": "78e8a8bcd7fabf10d071ed415a7b4da3e3c5cc57624d6fff62f525d6edb4e813"
+    },
+    {
+      "key": "H04.embargo_evidence",
+      "receipt_sha256": "fc0c9a15a155245ee7b2744a049c8be5dbfe066d53a0db28fe8bcfcfaa4fd07d"
+    },
+    {
+      "key": "H04.candidate_preregistration_or_no_candidate",
+      "receipt_sha256": "92d16759c69ff12fc3e790228e310a45671c6a82652e6ae002169418d8b8993f"
+    },
+    {
+      "key": "H04.single_confirm_or_documented_replacement",
+      "receipt_sha256": "d015eff27b138a610ca5dca4b3b334b282271524fbc9de318e4fe90439afd7e7"
+    },
+    {
+      "key": "H05.evidence_grades",
+      "receipt_sha256": "65f4c789845aa467d5eb9d4496efdbc82c65076ff3f8632157d74fbadcd64df0"
+    },
+    {
+      "key": "H05.max_5_candidates",
+      "receipt_sha256": "90acb6f557d76ee442a92e054d4ef78744b9ed3f06ce264ebc6cad0b55ec6242"
+    }
+  ],
+  "independent_software_tests": 11,
+  "prior_protocol_tests": 17,
+  "prior_protocol_test_log_sha256": "4b500df6d27d2e985dab230284c957e98fd29b443a9ec99c0db32ac64261d018",
+  "test_log_sha256": "ec687587d768c41d20320456b8f772adccadb71fe1f3e08a502025e4088f0532"
+}

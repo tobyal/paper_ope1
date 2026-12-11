@@ -1,0 +1,31 @@
+{
+  "status": "PASS_POLICY_GUARD",
+  "scope": "Protocol for a genuinely unseen external dataset, not a study result.",
+  "original_target_years_sealed": [
+    2015,
+    2016
+  ],
+  "because": "UNVERIFIED_KEEP_SEALED",
+  "eligible_external_test": "First independently acquired at least three consecutively available calendar years after the 2020 freeze. Verify scientific non-access from complete access log, signed asset versions and hash manifest; roll forward a common frozen sensor crosswalk and lawful strictly prior forest identity. An independent tower/remote-sensing product can be a separate pre-registered test estimand.",
+  "candidate_rules": [
+    "At most two distinct observational hypotheses, or one and one predictive contrast, without using external target outcomes for selection.",
+    "Freeze the cohort, endpoint and units, expected direction if warranted, minimum practical effect defined by the development-only review, fold/weights and missing masks in a timestamped preregistration before outcome lookup.",
+    "Train/choose sources and parameters on lawful development only. Confirm with blocked spatial and year uncertainty and predeclared family correction. Publish all candidate signs and rejections after one gated run.",
+    "If no representative candidate or three supported years are eligible, keep both external and original sealed outcomes unread and document the concrete support audit."
+  ],
+  "baseline_training_period": [
+    2003,
+    2014
+  ],
+  "missing_targets_imputed": false,
+  "currently_scored_external_targets": 0,
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "scripts/cache_replay_and_holdout.py": "04a0c24bd9e63b20b4b7121398e4dfe8f20c1c2377ba2eab455e9da2860596e4"
+    },
+    "utc": "2026-12-11T03:12:16.591081+00:00"
+  }
+}

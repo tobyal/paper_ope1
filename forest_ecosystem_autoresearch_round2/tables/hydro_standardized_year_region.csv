@@ -1,0 +1,9 @@
+drought_type,scope,metric,year_region_strata,overlap_grid_years,pf_minus_nf
+FD,dominant_70,MPDD_pct,190,120670.0,-0.6323446358114609
+FD,dominant_70,frequency_per_5_years,190,120670.0,-0.305501929994533
+FD,dominant_80,MPDD_pct,190,84010.0,-0.7270892265135238
+FD,dominant_80,frequency_per_5_years,190,84010.0,-0.3171473731575697
+SD,dominant_70,MPDD_pct,190,120670.0,0.6207049659993702
+SD,dominant_70,frequency_per_5_years,190,120670.0,0.11814249872400384
+SD,dominant_80,MPDD_pct,190,84010.0,0.6510162897770064
+SD,dominant_80,frequency_per_5_years,190,84010.0,0.1255033117565766

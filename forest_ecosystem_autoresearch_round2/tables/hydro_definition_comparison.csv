@@ -1,0 +1,11 @@
+_merge,drought_type_r01,drought_type_alt,r04_strict,events
+left_only,FD,,False,543465
+left_only,FD,,True,3659
+left_only,SD,,False,12728
+right_only,,FD,,41436
+both,FD,FD,False,98024
+both,FD,FD,True,400406
+both,FD,SD,False,386549
+both,FD,SD,True,47
+both,SD,FD,False,9768
+both,SD,SD,False,250489

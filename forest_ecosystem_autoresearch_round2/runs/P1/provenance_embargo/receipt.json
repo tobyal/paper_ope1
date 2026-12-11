@@ -1,0 +1,778 @@
+{
+  "status": "PASS_POLICY_GUARD",
+  "source_status": "FINAL_DATASET_READY",
+  "strict_embargo_years": [
+    2015,
+    2016
+  ],
+  "clean_confirmation_status": "UNVERIFIED_KEEP_SEALED",
+  "past_scientific_reads": {
+    "Round1_pilot_and_discovery": {
+      "ecology_years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "receipt": {
+        "stage": "discovery",
+        "hydro_events_considered": 610765,
+        "enrolled_events": 286079,
+        "confirmation_outcomes_read": 0,
+        "eco_years": [
+          2003,
+          2014
+        ]
+      }
+    },
+    "Round1_confirmation": {
+      "ecology_years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2017,
+        2018,
+        2019,
+        2020
+      ],
+      "eco_receipt": {
+        "historical_reference_years": [
+          2003,
+          2004,
+          2005,
+          2006,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014
+        ],
+        "target_time_years": [
+          2017,
+          2018,
+          2019,
+          2020
+        ],
+        "internal_outcomes_read": false,
+        "source_code_sha256": "e6132db0303fb012bd1756f900931997ad3a8dfc7dd076ba13b573442e46639d"
+      },
+      "2015_2016": [
+        {
+          "year": 2015,
+          "partitions": 46,
+          "schema": "PASS",
+          "outcome_values_loaded": false
+        },
+        {
+          "year": 2016,
+          "partitions": 46,
+          "schema": "PASS",
+          "outcome_values_loaded": false
+        }
+      ]
+    },
+    "Round1_R03_R04": {
+      "ecology": "Prior discovery and confirmed datasets; 1991–2020 nationwide water is separately open.",
+      "r04_features": {
+        "status": "PASS",
+        "rows": 11024,
+        "counts": {
+          "discovery": 7093,
+          "space_calibrated": 1864,
+          "temporal": 1591,
+          "joint_calibrated": 476
+        },
+        "feature_code_sha256": "aca07728db47a2d08cab30940e075ee9ad86382a4d5541ce8bf7c9ef4f844699"
+      }
+    },
+    "Stage1C": {
+      "scope": "Production aggregation and QA accessed ecological source files; these checks do not establish scientific target separation for all prior projects."
+    },
+    "historical_scope": {
+      "state": "UNPROVEN_OUTSIDE_ARCHIVED_RUNS",
+      "notes": "Archives show synthetic/analysis specifications with 2015/2016 labels, and early real pilots. Until verified locally and in older histories, no fresh independent status is assumed."
+    }
+  },
+  "source_footers": [
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-01-01.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-01-09.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-01-17.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-01-25.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-02-02.parquet",
+      "schema_columns": 87,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-02-10.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-02-18.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-02-26.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-03-06.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-03-14.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-03-22.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-03-30.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-04-07.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-04-15.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-04-23.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-05-01.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-05-09.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-05-17.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-05-25.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-06-02.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-06-10.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-06-18.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-06-26.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-07-04.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-07-12.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-07-20.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-07-28.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-08-05.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-08-13.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-08-21.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-08-29.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-09-06.parquet",
+      "schema_columns": 87,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-09-14.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-09-22.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-09-30.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-10-08.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-10-16.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-10-24.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-11-01.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-11-09.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-11-17.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-11-25.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-12-03.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-12-11.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-12-19.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2015,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2015/2015-12-27.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-01-01.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-01-09.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-01-17.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-01-25.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-02-02.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-02-10.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-02-18.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-02-26.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-03-05.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-03-13.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-03-21.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-03-29.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-04-06.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-04-14.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-04-22.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-04-30.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-05-08.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-05-16.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-05-24.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-06-01.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-06-09.parquet",
+      "schema_columns": 87,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-06-17.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-06-25.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-07-03.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-07-11.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-07-19.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-07-27.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-08-04.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-08-12.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-08-20.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-08-28.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-09-05.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-09-13.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-09-21.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-09-29.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-10-07.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-10-15.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-10-23.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-10-31.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-11-08.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-11-16.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-11-24.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-12-02.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-12-10.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-12-18.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    },
+    {
+      "year": 2016,
+      "path": "data/processed/final_research_dataset_v1/ecological_timeseries/year=2016/2016-12-26.parquet",
+      "schema_columns": 88,
+      "metadata_rows": 47539,
+      "read_scope": "footers only, target columns not decoded"
+    }
+  ],
+  "provenance": {
+    "protocol_sha256": "a1189ab2b3c576897fbb438c13ac250b9496562e7e29e6e90ce10efe95a51470",
+    "stage1c_version_sha256": "b15c4fae4cd620a570d3c0629cd3b5b66ab3f48aee9308d42140be541443e5ac",
+    "round1_receipt_sha256": "600aafc557fd0d1a5af99ad4afd81fe5113bbd565d8c314d2ce7d6312581329b",
+    "code": {
+      "src/preflight.py": "48b24de6a2f290a2aa3adfdd0d0024026cab3c1c687753a5d6288d2b5d2e0086"
+    },
+    "utc": "2026-12-10T16:42:39.838414+00:00"
+  },
+  "fold_grid_counts": {
+    "0": 9861,
+    "2": 8966,
+    "1": 7285,
+    "-1": 5725
+  },
+  "non_r2_holdout_status": "PREVIOUSLY_OPENED_TRANSFER"
+}
